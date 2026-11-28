@@ -2023,20 +2023,6 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "PointDdayClosed",
-      "campaign": "KAKAO_alimtalk",
-      "term": "PointDdayClosed",
-      "item_id": "C62YL6533191",
-      "item_name": "W’s Garden to Park™ Crew",
-      "items": 1,
-      "revenue": 69000.0
-    },
-    {
-      "date": "2025-05-14",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
       "send_id": "KAKAO_CH_MENU_0314_PEAKFREAK",
       "campaign": "KAKAO_CH_MENU_0314_PEAKFREAK",
       "term": "-",
@@ -2044,6 +2030,20 @@
       "item_name": "PEAKFREAK RUSH™ OUTDRY™ WIDE",
       "items": 1,
       "revenue": 199000.0
+    },
+    {
+      "date": "2025-05-14",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MENU_0429_SEASONOFF",
+      "campaign": "KAKAO_CH_MENU_0429_SEASONOFF",
+      "term": "-",
+      "item_id": "C56YU9706278",
+      "item_name": "Dillons Run Falls™ Bandana",
+      "items": 1,
+      "revenue": 12000.0
     },
     {
       "date": "2025-05-14",
@@ -2093,13 +2093,13 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MENU_0429_SEASONOFF",
-      "campaign": "KAKAO_CH_MENU_0429_SEASONOFF",
-      "term": "-",
-      "item_id": "C56YU9706278",
-      "item_name": "Dillons Run Falls™ Bandana",
+      "send_id": "PointDdayClosed",
+      "campaign": "KAKAO_alimtalk",
+      "term": "PointDdayClosed",
+      "item_id": "C62YL6533191",
+      "item_name": "W’s Garden to Park™ Crew",
       "items": 1,
-      "revenue": 12000.0
+      "revenue": 69000.0
     },
     {
       "date": "2025-05-14",
@@ -2117,6 +2117,21 @@
     }
   ],
   "product_users": [
+    {
+      "date": "2025-05-14",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MENU_0314_PEAKFREAK",
+      "campaign": "KAKAO_CH_MENU_0314_PEAKFREAK",
+      "term": "-",
+      "item_id": "C65BI9168091",
+      "item_name": "PEAKFREAK RUSH™ OUTDRY™ WIDE",
+      "user_id": "masked_e45c1235f4ba",
+      "items": 1,
+      "revenue": 199000.0
+    },
     {
       "date": "2025-05-14",
       "year": "2025",
@@ -2138,14 +2153,14 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MENU_0314_PEAKFREAK",
-      "campaign": "KAKAO_CH_MENU_0314_PEAKFREAK",
-      "term": "-",
-      "item_id": "C65BI9168091",
-      "item_name": "PEAKFREAK RUSH™ OUTDRY™ WIDE",
-      "user_id": "masked_e45c1235f4ba",
+      "send_id": "PointDdayClosed",
+      "campaign": "KAKAO_alimtalk",
+      "term": "PointDdayClosed",
+      "item_id": "C62YL6533191",
+      "item_name": "W’s Garden to Park™ Crew",
+      "user_id": "masked_d1b624dc7dac",
       "items": 1,
-      "revenue": 199000.0
+      "revenue": 69000.0
     },
     {
       "date": "2025-05-14",
@@ -2161,36 +2176,6 @@
       "user_id": "masked_8778d5eb2a71",
       "items": 1,
       "revenue": 12000.0
-    },
-    {
-      "date": "2025-05-14",
-      "year": "2025",
-      "mmdd": "0506",
-      "has_group_mmdd": true,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MESSAGE_0506_SEASONOFF",
-      "campaign": "KAKAO_CH_MESSAGE_0506_SEASONOFF",
-      "term": "-",
-      "item_id": "C55PU8665221",
-      "item_name": "Panacea™ 25L Backpack",
-      "user_id": "masked_f87096d6dc95",
-      "items": 1,
-      "revenue": 89000.0
-    },
-    {
-      "date": "2025-05-14",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "PointDdayClosed",
-      "campaign": "KAKAO_alimtalk",
-      "term": "PointDdayClosed",
-      "item_id": "C62YL6533191",
-      "item_name": "W’s Garden to Park™ Crew",
-      "user_id": "masked_d1b624dc7dac",
-      "items": 1,
-      "revenue": 69000.0
     },
     {
       "date": "2025-05-14",
@@ -2221,6 +2206,21 @@
       "user_id": "masked_d766a51d239e",
       "items": 1,
       "revenue": 41000.0
+    },
+    {
+      "date": "2025-05-14",
+      "year": "2025",
+      "mmdd": "0506",
+      "has_group_mmdd": true,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MESSAGE_0506_SEASONOFF",
+      "campaign": "KAKAO_CH_MESSAGE_0506_SEASONOFF",
+      "term": "-",
+      "item_id": "C55PU8665221",
+      "item_name": "Panacea™ 25L Backpack",
+      "user_id": "masked_f87096d6dc95",
+      "items": 1,
+      "revenue": 89000.0
     }
   ],
   "message_log": [

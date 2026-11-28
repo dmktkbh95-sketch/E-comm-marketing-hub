@@ -2327,27 +2327,13 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "kakao_coupon_welcom",
-      "campaign": "(direct)",
-      "term": "kakao_coupon_welcom",
-      "item_id": "C46BM6754010",
-      "item_name": "PEAKFREAK II MID OUTDRY LEATHER",
-      "items": 1,
-      "revenue": 137000.0
-    },
-    {
-      "date": "2025-03-14",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "Restock",
+      "send_id": "PointDdayClosed",
       "campaign": "KAKAO_alimtalk",
-      "term": "Restock",
-      "item_id": "C51WE4267011",
-      "item_name": "Painted Peak™ Wind Jacket",
+      "term": "PointDdayClosed",
+      "item_id": "C55PU8688010",
+      "item_name": "Always By Side™ S Hip Bag",
       "items": 1,
-      "revenue": 59000.0
+      "revenue": 23000.0
     },
     {
       "date": "2025-03-14",
@@ -2372,10 +2358,24 @@
       "send_id": "PointDdayClosed",
       "campaign": "KAKAO_alimtalk",
       "term": "PointDdayClosed",
-      "item_id": "C55PU8688010",
-      "item_name": "Always By Side™ S Hip Bag",
+      "item_id": "C46RWS876039",
+      "item_name": "WOMENS SNOWFLAKEREPREVE® CREW",
       "items": 1,
-      "revenue": 23000.0
+      "revenue": 11000.0
+    },
+    {
+      "date": "2025-03-14",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MENU_0304_COUPONPACK",
+      "campaign": "KAKAO_CH_MENU_0304_COUPONPACK",
+      "term": "-",
+      "item_id": "C65YU0369010",
+      "item_name": "Bonre Forest™ 20L Packable Backpack",
+      "items": 1,
+      "revenue": 62100.0
     },
     {
       "date": "2025-03-14",
@@ -2397,13 +2397,13 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "PointDdayClosed",
+      "send_id": "Restock",
       "campaign": "KAKAO_alimtalk",
-      "term": "PointDdayClosed",
-      "item_id": "C46RWS876039",
-      "item_name": "WOMENS SNOWFLAKEREPREVE® CREW",
+      "term": "Restock",
+      "item_id": "C51WE4267011",
+      "item_name": "Painted Peak™ Wind Jacket",
       "items": 1,
-      "revenue": 11000.0
+      "revenue": 59000.0
     },
     {
       "date": "2025-03-14",
@@ -2411,13 +2411,13 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MENU_0304_COUPONPACK",
-      "campaign": "KAKAO_CH_MENU_0304_COUPONPACK",
-      "term": "-",
-      "item_id": "C65YU0369010",
-      "item_name": "Bonre Forest™ 20L Packable Backpack",
+      "send_id": "kakao_coupon_welcom",
+      "campaign": "(direct)",
+      "term": "kakao_coupon_welcom",
+      "item_id": "C46BM6754010",
+      "item_name": "PEAKFREAK II MID OUTDRY LEATHER",
       "items": 1,
-      "revenue": 62100.0
+      "revenue": 137000.0
     }
   ],
   "product_users": [
@@ -2435,36 +2435,6 @@
       "user_id": "masked_8252b7ea5266",
       "items": 1,
       "revenue": 10800.0
-    },
-    {
-      "date": "2025-03-14",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MENU_0304_COUPONPACK",
-      "campaign": "KAKAO_CH_MENU_0304_COUPONPACK",
-      "term": "-",
-      "item_id": "C65YU0369010",
-      "item_name": "Bonre Forest™ 20L Packable Backpack",
-      "user_id": "masked_9d1cb34725d8",
-      "items": 1,
-      "revenue": 62100.0
-    },
-    {
-      "date": "2025-03-14",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "PointDdayClosed",
-      "campaign": "KAKAO_alimtalk",
-      "term": "PointDdayClosed",
-      "item_id": "C46RWS876039",
-      "item_name": "WOMENS SNOWFLAKEREPREVE® CREW",
-      "user_id": "masked_d257f0d86ad5",
-      "items": 1,
-      "revenue": 11000.0
     },
     {
       "date": "2025-03-14",
@@ -2502,14 +2472,14 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "kakao_coupon_welcom",
-      "campaign": "(direct)",
-      "term": "kakao_coupon_welcom",
-      "item_id": "C46BM6754010",
-      "item_name": "PEAKFREAK II MID OUTDRY LEATHER",
-      "user_id": "masked_b5c21acbd284",
+      "send_id": "KAKAO_CH_MENU_0304_COUPONPACK",
+      "campaign": "KAKAO_CH_MENU_0304_COUPONPACK",
+      "term": "-",
+      "item_id": "C65YU0369010",
+      "item_name": "Bonre Forest™ 20L Packable Backpack",
+      "user_id": "masked_9d1cb34725d8",
       "items": 1,
-      "revenue": 137000.0
+      "revenue": 62100.0
     },
     {
       "date": "2025-03-14",
@@ -2525,6 +2495,36 @@
       "user_id": "masked_ec134bc1d788",
       "items": 1,
       "revenue": 59000.0
+    },
+    {
+      "date": "2025-03-14",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "PointDdayClosed",
+      "campaign": "KAKAO_alimtalk",
+      "term": "PointDdayClosed",
+      "item_id": "C46RWS876039",
+      "item_name": "WOMENS SNOWFLAKEREPREVE® CREW",
+      "user_id": "masked_d257f0d86ad5",
+      "items": 1,
+      "revenue": 11000.0
+    },
+    {
+      "date": "2025-03-14",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "kakao_coupon_welcom",
+      "campaign": "(direct)",
+      "term": "kakao_coupon_welcom",
+      "item_id": "C46BM6754010",
+      "item_name": "PEAKFREAK II MID OUTDRY LEATHER",
+      "user_id": "masked_b5c21acbd284",
+      "items": 1,
+      "revenue": 137000.0
     }
   ],
   "message_log": [
