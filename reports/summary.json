@@ -1,4 +1,5 @@
 {
+<<<<<<< Updated upstream
   "member_funnel": {
     "title": "Member Funnel",
     "updated_at": "2026-11-29 07:35:36 KST",
@@ -8,5 +9,109 @@
     },
     "sessions": 139318,
     "buyers": 0
+=======
+  "external_signal": {
+    "updated_at": "2026-11-29 07:56 KST",
+    "target_days": 7,
+    "dcinside": {
+      "posts_collected": 187,
+      "brands_active": 4,
+      "total_mentions": 16,
+      "week_posts": 150,
+      "week_mentions": 16,
+      "top5": [
+        {
+          "brand": "코오롱스포츠",
+          "posts_count": 1,
+          "title_hits": 0,
+          "comment_mentions": 0,
+          "total_mentions": 6
+        },
+        {
+          "brand": "아크테릭스",
+          "posts_count": 1,
+          "title_hits": 1,
+          "comment_mentions": 0,
+          "total_mentions": 5
+        },
+        {
+          "brand": "호카",
+          "posts_count": 2,
+          "title_hits": 0,
+          "comment_mentions": 0,
+          "total_mentions": 3
+        },
+        {
+          "brand": "컬럼비아",
+          "posts_count": 2,
+          "title_hits": 0,
+          "comment_mentions": 0,
+          "total_mentions": 2
+        }
+      ]
+    },
+    "naver_cafe": {
+      "posts_collected": 325,
+      "brands_active": 14,
+      "total_mentions": 449,
+      "week_posts": 325,
+      "week_mentions": 449,
+      "top5": [
+        {
+          "brand": "파타고니아",
+          "posts_count": 72,
+          "title_hits": 0,
+          "comment_mentions": 0,
+          "total_mentions": 96
+        },
+        {
+          "brand": "아크테릭스",
+          "posts_count": 81,
+          "title_hits": 0,
+          "comment_mentions": 0,
+          "total_mentions": 90
+        },
+        {
+          "brand": "살로몬",
+          "posts_count": 46,
+          "title_hits": 0,
+          "comment_mentions": 0,
+          "total_mentions": 59
+        },
+        {
+          "brand": "블랙야크",
+          "posts_count": 39,
+          "title_hits": 0,
+          "comment_mentions": 0,
+          "total_mentions": 51
+        },
+        {
+          "brand": "노스페이스",
+          "posts_count": 40,
+          "title_hits": 0,
+          "comment_mentions": 0,
+          "total_mentions": 49
+        }
+      ],
+      "warning": ""
+    },
+    "eomisae": {
+      "posts_collected": 111,
+      "brands_active": 1,
+      "total_mentions": 3,
+      "week_posts": 101,
+      "week_mentions": 3,
+      "top5": [
+        {
+          "brand": "노스페이스",
+          "posts_count": 2,
+          "title_hits": 1,
+          "comment_mentions": 0,
+          "total_mentions": 3
+        }
+      ],
+      "warning": "어미새 자유게시판 page 2: HTTP 403; 어미새 패션게시판 page 2: HTTP 403"
+    }
+>>>>>>> Stashed changes
   }
 }
