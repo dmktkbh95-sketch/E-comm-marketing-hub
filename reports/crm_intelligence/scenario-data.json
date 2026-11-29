@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-11-28T02:59:27.026712+00:00",
+  "generated_at": "2026-11-29T01:41:12.065043+00:00",
   "scope": "KR public HTML and first-party script; no runtime send confirmation",
   "stages": [
     {
@@ -60,17 +60,41 @@
     {
       "brand": "TNF",
       "url": "https://www.thenorthfacekorea.co.kr/",
-      "pages": [],
+      "pages": [
+        "https://www.thenorthfacekorea.co.kr/",
+        "https://www.thenorthfacekorea.co.kr/event/view/eventlistnf/93003"
+      ],
       "scripts": [],
       "evidence": [],
-      "vendors": [],
-      "failures": [
+      "vendors": [
         {
+          "name": "GA4/GTM",
           "source": "https://www.thenorthfacekorea.co.kr/",
-          "reason": "robots HTTP 403"
+          "kind": "inline_script"
+        },
+        {
+          "name": "Groobee",
+          "source": "https://www.thenorthfacekorea.co.kr/",
+          "kind": "inline_script"
+        },
+        {
+          "name": "Meta Pixel",
+          "source": "https://www.thenorthfacekorea.co.kr/",
+          "kind": "inline_script"
+        },
+        {
+          "name": "CREMA",
+          "source": "https://www.thenorthfacekorea.co.kr/",
+          "kind": "inline_script"
+        },
+        {
+          "name": "Clarity",
+          "source": "https://www.thenorthfacekorea.co.kr/",
+          "kind": "inline_script"
         }
       ],
-      "status": "blocked_or_unavailable"
+      "failures": [],
+      "status": "scanned"
     },
     {
       "brand": "KOLON SPORT",
@@ -259,11 +283,17 @@
       ],
       "scripts": [
         "https://www.byn.kr/_skin/sw_kor_bcc/common_js/app_info.js",
+        "https://www.byn.kr/_skin/sw_kor_bcc/common_js/common.js",
+        "https://www.byn.kr/_skin/sw_kor_bcc/common_js/gnb_data.js",
+        "https://www.byn.kr/_skin/sw_kor_bcc/common_js/handlebars.js",
+        "https://www.byn.kr/_skin/sw_kor_bcc/common_js/handlebars_helper.js",
+        "https://www.byn.kr/_skin/sw_kor_bcc/common_js/swiper/swiper-bundle.min.js",
+        "https://www.byn.kr/_skin/sw_kor_bcc/common_js/swiper/swiper-helper.js",
+        "https://www.byn.kr/_skin/sw_kor_bcc/common_js/util.js",
         "https://www.byn.kr/_skin/sw_kor_bcc/script.js",
         "https://www.byn.kr/_skin/sw_kor_bcc/slick.min.js",
         "https://www.byn.kr/_skin/sw_kor_bcc/swiper.min.js",
-        "https://www.byn.kr/wm_engine_SW/_engine/common/jquery/jquery-1.11.3.min.js",
-        "https://www.byn.kr/wm_engine_SW/_engine/common/jquery/jquery-ui-1.11.3.min.js"
+        "https://www.byn.kr/wm_engine_SW/_engine/common/jquery/jquery-1.11.3.min.js"
       ],
       "evidence": [
         {
@@ -320,10 +350,27 @@
       "brand": "K2",
       "url": "https://www.k-village.co.kr/k2",
       "pages": [
-        "https://www.k-village.co.kr/k2"
+        "https://www.k-village.co.kr/k2",
+        "https://www.k-village.co.kr/policies/useTerms",
+        "https://www.k-village.co.kr/policies/privacy"
       ],
       "scripts": [],
-      "evidence": [],
+      "evidence": [
+        {
+          "scenario": "welcome",
+          "kind": "visible_text",
+          "source": "https://www.k-village.co.kr/k2",
+          "signal": "회원가입",
+          "status": "public_clue"
+        },
+        {
+          "scenario": "welcome",
+          "kind": "visible_text",
+          "source": "https://www.k-village.co.kr/policies/useTerms",
+          "signal": "회원가입",
+          "status": "public_clue"
+        }
+      ],
       "vendors": [
         {
           "name": "Airbridge",
@@ -337,6 +384,21 @@
         },
         {
           "name": "GA4/GTM",
+          "source": "https://www.k-village.co.kr/k2",
+          "kind": "inline_script"
+        },
+        {
+          "name": "Criteo",
+          "source": "https://www.k-village.co.kr/k2",
+          "kind": "script_reference"
+        },
+        {
+          "name": "Kakao",
+          "source": "https://www.k-village.co.kr/k2",
+          "kind": "inline_script"
+        },
+        {
+          "name": "Groobee",
           "source": "https://www.k-village.co.kr/k2",
           "kind": "inline_script"
         }
@@ -351,7 +413,15 @@
         "https://www.k-village.co.kr/eider"
       ],
       "scripts": [],
-      "evidence": [],
+      "evidence": [
+        {
+          "scenario": "welcome",
+          "kind": "visible_text",
+          "source": "https://www.k-village.co.kr/eider",
+          "signal": "회원가입",
+          "status": "public_clue"
+        }
+      ],
       "vendors": [
         {
           "name": "Airbridge",
@@ -365,6 +435,21 @@
         },
         {
           "name": "GA4/GTM",
+          "source": "https://www.k-village.co.kr/eider",
+          "kind": "inline_script"
+        },
+        {
+          "name": "Criteo",
+          "source": "https://www.k-village.co.kr/eider",
+          "kind": "script_reference"
+        },
+        {
+          "name": "Kakao",
+          "source": "https://www.k-village.co.kr/eider",
+          "kind": "inline_script"
+        },
+        {
+          "name": "Groobee",
           "source": "https://www.k-village.co.kr/eider",
           "kind": "inline_script"
         }
@@ -437,8 +522,22 @@
         {
           "scenario": "welcome",
           "kind": "visible_text",
-          "source": "https://www.nplus.co.kr/customer/notice.asp",
+          "source": "https://www.nplus.co.kr/customer/faq.asp",
           "signal": "회원가입",
+          "status": "public_clue"
+        },
+        {
+          "scenario": "welcome",
+          "kind": "visible_text",
+          "source": "https://www.nplus.co.kr/customer/membership2.asp",
+          "signal": "회원가입",
+          "status": "public_clue"
+        },
+        {
+          "scenario": "loyalty",
+          "kind": "visible_text",
+          "source": "https://www.nplus.co.kr/customer/membership2.asp",
+          "signal": "마일리지 적립",
           "status": "public_clue"
         }
       ],
@@ -513,11 +612,25 @@
           "status": "public_clue"
         },
         {
+          "scenario": "repeat",
+          "kind": "inline_script",
+          "source": "https://arcteryx.co.kr/board/faq",
+          "signal": "재구매",
+          "status": "technical_signal"
+        },
+        {
           "scenario": "welcome",
           "kind": "visible_text",
           "source": "https://arcteryx.co.kr/board/faq/delivery",
           "signal": "회원가입",
           "status": "public_clue"
+        },
+        {
+          "scenario": "repeat",
+          "kind": "inline_script",
+          "source": "https://arcteryx.co.kr/board/faq/delivery",
+          "signal": "재구매",
+          "status": "technical_signal"
         },
         {
           "scenario": "welcome",
@@ -527,11 +640,25 @@
           "status": "public_clue"
         },
         {
+          "scenario": "repeat",
+          "kind": "inline_script",
+          "source": "https://arcteryx.co.kr/board/notice",
+          "signal": "재구매",
+          "status": "technical_signal"
+        },
+        {
           "scenario": "welcome",
           "kind": "visible_text",
           "source": "https://arcteryx.co.kr/contents/terms",
           "signal": "회원가입",
           "status": "public_clue"
+        },
+        {
+          "scenario": "repeat",
+          "kind": "inline_script",
+          "source": "https://arcteryx.co.kr/contents/terms",
+          "signal": "재구매",
+          "status": "technical_signal"
         },
         {
           "scenario": "welcome",
@@ -546,6 +673,13 @@
           "source": "https://arcteryx.co.kr/board/faq/product",
           "signal": "회원가입",
           "status": "public_clue"
+        },
+        {
+          "scenario": "repeat",
+          "kind": "inline_script",
+          "source": "https://arcteryx.co.kr/board/faq/product",
+          "signal": "재구매",
+          "status": "technical_signal"
         }
       ],
       "vendors": [
@@ -796,6 +930,11 @@
           "name": "Groobee",
           "source": "https://www.columbiakorea.co.kr/main/main.asp",
           "kind": "script_reference"
+        },
+        {
+          "name": "Kakao",
+          "source": "https://www.columbiakorea.co.kr/about/notice.asp",
+          "kind": "inline_script"
         }
       ],
       "failures": [],
