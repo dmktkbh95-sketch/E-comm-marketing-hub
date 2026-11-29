@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "generated_at_kst": "2026-11-29T17:32:35+09:00",
+  "generated_at_kst": "2026-11-29T23:21:53+09:00",
   "report_date": "2026-11-28",
   "event": {
     "status": "verified_ga4",
@@ -155,7 +155,7 @@
         "current_date": "2026-11-28",
         "previous_date": "2025-11-29",
         "current": {
-          "sessions": 16577,
+          "sessions": 16582,
           "orders": 183,
           "revenue": 28453369,
           "cvr_pct": 1.104
@@ -166,12 +166,12 @@
           "revenue": 32123830,
           "cvr_pct": 0.975
         },
-        "data_finality": "provisional_intraday"
+        "data_finality": "daily_partition"
       }
     ],
     "totals": {
       "current": {
-        "sessions": 212176,
+        "sessions": 212181,
         "orders": 2162,
         "revenue": 355078626,
         "cvr_pct": 1.019
@@ -186,7 +186,7 @@
     "comparison": "same_event_day_same_weekday_364_offset",
     "source_report_date": "2026-11-28",
     "source": "daily_digest_ga4_bigquery_session_key_v1",
-    "last_day_finality": "provisional_intraday",
+    "last_day_finality": "daily_partition",
     "causal": false
   },
   "weekly_media": {
@@ -1094,14 +1094,14 @@
       "status": "reconciled",
       "terms": {
         "sessions": {
-          "amount_krw": -7751060,
+          "amount_krw": -7743329,
           "value_before": 217255,
-          "value_after": 212176
+          "value_after": 212181
         },
         "cvr": {
-          "amount_krw": 62367818,
+          "amount_krw": 62360089,
           "value_before": 0.008418678511426664,
-          "value_after": 0.010189653872256994
+          "value_after": 0.010189413755237273
         },
         "aov": {
           "amount_krw": 878327,
@@ -1117,9 +1117,9 @@
         "id": "conversion",
         "axis": "funnel",
         "title": "구매전환 효율 변화",
-        "headline": 62367818,
+        "headline": 62360089,
         "subtitle": "CVR 변화의 매출 산술 배분액 (원)",
-        "evidence": "CVR 0.84% → 1.02%; 주문 1829 → 2162; 세션 217,255 → 212,176",
+        "evidence": "CVR 0.84% → 1.02%; 주문 1829 → 2162; 세션 217,255 → 212,181",
         "interpretation": "유입 증가만으로 설명되지 않는 전환율 변화가 관측됐습니다. 판촉 자체의 인과 기여로 단정할 수 없습니다.",
         "verify_next": "제품상세→장바구니→결제 퍼널, 신규·기존 구매자, 가격/쿠폰 및 디바이스별 전환을 전년 동일 구간으로 대조",
         "confidence": "measured_descriptive",
@@ -1218,7 +1218,7 @@
     "roas_eligible": false,
     "caution": "GA4 attribution is descriptive, not causal. Media costs are separately verified. No ad-platform campaign spend is implied.",
     "source_report_date": "2026-11-28",
-    "latest_day_finality": "provisional_intraday",
+    "latest_day_finality": "daily_partition",
     "marketing_ops_date": "2026-11-27"
   }
 }
