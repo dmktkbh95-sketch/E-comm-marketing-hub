@@ -12,7 +12,7 @@
   "owned_discount_pair_available": false,
   "accessible_brands": 10,
   "accessible_pct": 90.91,
-  "collected_pages": 248,
+  "collected_pages": 250,
   "strict_candidate_brands": 4,
   "strict_candidate_pct": 36.36,
   "target_met_strict_candidate": false,
@@ -24,7 +24,7 @@
   "verified_success_pct": null,
   "verified_sample_count": null,
   "target_met_verified": null,
-  "checked_at_kst": "2026-11-28T12:22:54.998372+09:00",
+  "checked_at_kst": "2026-11-29T11:16:21.597856+09:00",
   "target": 11,
   "denominator": 11,
   "candidate_usable": 8,
@@ -33,31 +33,18 @@
   "brands": [
     {
       "brand": "TNF",
-      "pages": 33,
-      "promotion_pages": 11,
-      "price_pages": 31,
+      "pages": 36,
+      "promotion_pages": 16,
+      "price_pages": 33,
       "candidate_usable": true,
       "strict_candidate": true,
-      "dated_promotion_pages": 11,
+      "dated_promotion_pages": 16,
       "structured_price_pair_count": 0,
       "discount_candidate_count": 6,
       "verified_sample_count": null,
       "verified_correct_count": null,
       "verified_accuracy_pct": null,
-      "errors": [
-        {
-          "url": "https://www.thenorthfacekorea.co.kr/",
-          "error": "robots HTTP 403"
-        },
-        {
-          "url": "https://www.thenorthfacekorea.co.kr/event/view/eventlistnf/85573",
-          "error": "robots HTTP 403"
-        },
-        {
-          "url": "https://www.thenorthfacekorea.co.kr/category/n/activity?sold_out=false&sort=SALES_COUNT_DESC",
-          "error": "robots HTTP 403"
-        }
-      ],
+      "errors": [],
       "paired_discount_cards_count": 6,
       "structured_product_prices_count": 0
     },
@@ -70,7 +57,7 @@
       "strict_candidate": false,
       "dated_promotion_pages": 0,
       "structured_price_pair_count": 0,
-      "discount_candidate_count": 90,
+      "discount_candidate_count": 87,
       "verified_sample_count": null,
       "verified_correct_count": null,
       "verified_accuracy_pct": null,
@@ -84,7 +71,7 @@
           "error": "navigation failed HTTP 200"
         }
       ],
-      "paired_discount_cards_count": 90,
+      "paired_discount_cards_count": 87,
       "structured_product_prices_count": 0
     },
     {
@@ -118,12 +105,12 @@
       "strict_candidate": true,
       "dated_promotion_pages": 2,
       "structured_price_pair_count": 0,
-      "discount_candidate_count": 8,
+      "discount_candidate_count": 12,
       "verified_sample_count": null,
       "verified_correct_count": null,
       "verified_accuracy_pct": null,
       "errors": [],
-      "paired_discount_cards_count": 8,
+      "paired_discount_cards_count": 12,
       "structured_product_prices_count": 0
     },
     {
@@ -147,7 +134,7 @@
       "brand": "KOLON SPORT",
       "pages": 36,
       "promotion_pages": 15,
-      "price_pages": 30,
+      "price_pages": 32,
       "candidate_usable": true,
       "strict_candidate": true,
       "dated_promotion_pages": 15,
@@ -169,7 +156,7 @@
       "strict_candidate": true,
       "dated_promotion_pages": 13,
       "structured_price_pair_count": 0,
-      "discount_candidate_count": 45,
+      "discount_candidate_count": 46,
       "verified_sample_count": null,
       "verified_correct_count": null,
       "verified_accuracy_pct": null,
@@ -179,7 +166,7 @@
           "error": "navigation failed HTTP 200"
         }
       ],
-      "paired_discount_cards_count": 45,
+      "paired_discount_cards_count": 46,
       "structured_product_prices_count": 0
     },
     {
@@ -206,9 +193,9 @@
     },
     {
       "brand": "SNOW PEAK",
-      "pages": 32,
+      "pages": 31,
       "promotion_pages": 2,
-      "price_pages": 24,
+      "price_pages": 23,
       "candidate_usable": true,
       "strict_candidate": false,
       "dated_promotion_pages": 0,
@@ -233,6 +220,10 @@
         {
           "url": "https://snowpeakstore.co.kr/goods/event_sale.php?sno=663",
           "error": "robots disallowed path"
+        },
+        {
+          "url": "https://m.snowpeakstore.co.kr/goods/goods_view.php?goodsNo=",
+          "error": "Page.evaluate: Execution context was destroyed, most likely because of a navigation"
         }
       ],
       "paired_discount_cards_count": 27,
@@ -298,7 +289,7 @@
     "brand": "COLUMBIA",
     "pages": 33,
     "promotion_pages": 29,
-    "price_pages": 29,
+    "price_pages": 28,
     "candidate_usable": true,
     "strict_candidate": false,
     "paired_discount_cards": [],
@@ -325,8 +316,8 @@
     ]
   },
   "note": "Candidate coverage only; human verification of dates and paired prices still required.",
-  "run_id": "46102461246",
-  "source_sha": "4e7bbc633dae7d0d12e693dac6b3285daa9caad8",
+  "run_id": "46214884768",
+  "source_sha": "ce7d0cab38c32cbc3f8427c85d52c37de86fee98",
   "job_status": "failure",
-  "published_at": "2026-11-28T03:39:01.871710+00:00"
+  "published_at": "2026-11-29T02:32:51.914016+00:00"
 }

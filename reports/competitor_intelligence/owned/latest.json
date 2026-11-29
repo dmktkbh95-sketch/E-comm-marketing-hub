@@ -1,6 +1,6 @@
 {
-  "date": "2026-11-28",
-  "checked_at_kst": "2026-11-28T12:22:54.998372+09:00",
+  "date": "2026-11-29",
+  "checked_at_kst": "2026-11-29T11:16:21.597856+09:00",
   "brand": "COLUMBIA",
   "status": "partial",
   "pages_checked": 33,
@@ -182,8 +182,8 @@
       "date_mentions": []
     },
     {
-      "title": "FALL SEASON OFF UP TO 30% | 컬럼비아 COLUMBIA",
-      "url": "https://www.columbiakorea.co.kr/event/261015/seasonoff.asp",
+      "title": "ALL-DAY COMFORT | 컬럼비아 COLUMBIA",
+      "url": "https://www.columbiakorea.co.kr/event/261013/helvetia-solid.asp",
       "evidence": [
         "Sale"
       ],
@@ -272,14 +272,6 @@
       "date_mentions": []
     },
     {
-      "title": "ALL-DAY COMFORT | 컬럼비아 COLUMBIA",
-      "url": "https://www.columbiakorea.co.kr/event/261013/helvetia-solid.asp",
-      "evidence": [
-        "Sale"
-      ],
-      "date_mentions": []
-    },
-    {
       "title": "EVENT | 컬럼비아 COLUMBIA",
       "url": "https://www.columbiakorea.co.kr/event/240708/review.asp",
       "evidence": [
@@ -299,6 +291,14 @@
     {
       "title": "EXCLUSIVE SPECIAL OFFER | 컬럼비아 COLUMBIA",
       "url": "https://www.columbiakorea.co.kr/event/261022/exclusive-offer.asp",
+      "evidence": [
+        "Sale"
+      ],
+      "date_mentions": []
+    },
+    {
+      "title": "FALL SEASON OFF UP TO 30% | 컬럼비아 COLUMBIA",
+      "url": "https://www.columbiakorea.co.kr/event/261015/seasonoff.asp",
       "evidence": [
         "Sale"
       ],
