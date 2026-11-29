@@ -2,7 +2,7 @@
   "date": "2026-09-19",
   "selected_date": "2026-09-19",
   "loaded_date": "2026-09-19",
-  "latest_available_date": "2026-11-26",
+  "latest_available_date": "2026-11-27",
   "available_dates": [
     "2025-01-01",
     "2025-01-02",
@@ -698,7 +698,8 @@
     "2026-11-23",
     "2026-11-24",
     "2026-11-25",
-    "2026-11-26"
+    "2026-11-26",
+    "2026-11-27"
   ],
   "campaign_dates": [
     "2026-09-19"
@@ -2726,13 +2727,13 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MENU_0211_NEW_MEN",
-      "campaign": "KAKAO_CH_MENU_0211_NEW_MEN",
-      "term": "-",
-      "item_id": "C64YM7587211",
-      "item_name": "M’s Dart Forest Corduroy Shirts",
+      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_2",
+      "campaign": "KAKAO_alimtalk",
+      "term": "KAKAO_alimtalk_0623NEWMEMBERS_2",
+      "item_id": "C76YU0366010",
+      "item_name": "REDWOOD30 N.PLUS BACKPACK",
       "items": 1,
-      "revenue": 107000.0
+      "revenue": 149000.0
     },
     {
       "date": "2026-09-19",
@@ -2754,27 +2755,13 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "PointDdayClosed",
-      "campaign": "KAKAO_alimtalk",
-      "term": "PointDdayClosed",
-      "item_id": "C63AR4742010",
-      "item_name": "Brea Falls Cotton Ripstop Pant",
+      "send_id": "KAKAO_CH_MENU_0211_NEW_WOMEN",
+      "campaign": "KAKAO_CH_MENU_0211_NEW_WOMEN",
+      "term": "-",
+      "item_id": "C74AR5760555",
+      "item_name": "Helvetia II Printed Cropped Half Snap",
       "items": 1,
-      "revenue": 65000.0
-    },
-    {
-      "date": "2026-09-19",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_2",
-      "campaign": "KAKAO_alimtalk",
-      "term": "KAKAO_alimtalk_0623NEWMEMBERS_2",
-      "item_id": "C76YU0366010",
-      "item_name": "REDWOOD30 N.PLUS BACKPACK",
-      "items": 1,
-      "revenue": 149000.0
+      "revenue": 119000.0
     },
     {
       "date": "2026-09-19",
@@ -2813,6 +2800,20 @@
       "send_id": "KAKAO_CH_MENU_0211_NEW_MEN",
       "campaign": "KAKAO_CH_MENU_0211_NEW_MEN",
       "term": "-",
+      "item_id": "C64YM7587211",
+      "item_name": "M’s Dart Forest Corduroy Shirts",
+      "items": 1,
+      "revenue": 107000.0
+    },
+    {
+      "date": "2026-09-19",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MENU_0211_NEW_MEN",
+      "campaign": "KAKAO_CH_MENU_0211_NEW_MEN",
+      "term": "-",
       "item_id": "C76PU8663010",
       "item_name": "Castle Rock 20L Backpack II",
       "items": 1,
@@ -2824,13 +2825,13 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MENU_0211_NEW_WOMEN",
-      "campaign": "KAKAO_CH_MENU_0211_NEW_WOMEN",
-      "term": "-",
-      "item_id": "C74AR5760555",
-      "item_name": "Helvetia II Printed Cropped Half Snap",
+      "send_id": "PointDdayClosed",
+      "campaign": "KAKAO_alimtalk",
+      "term": "PointDdayClosed",
+      "item_id": "C63AR4742010",
+      "item_name": "Brea Falls Cotton Ripstop Pant",
       "items": 1,
-      "revenue": 119000.0
+      "revenue": 65000.0
     }
   ],
   "product_users": [
@@ -2843,11 +2844,26 @@
       "send_id": "PointDdayClosed",
       "campaign": "KAKAO_alimtalk",
       "term": "PointDdayClosed",
-      "item_id": "C64FO9344013",
-      "item_name": "PFG Uncharted Fleece Full Zip",
-      "user_id": "masked_05f6bf963726",
+      "item_id": "C63AR4742010",
+      "item_name": "Brea Falls Cotton Ripstop Pant",
+      "user_id": "masked_c68b6a9014e1",
       "items": 1,
-      "revenue": 59000.0
+      "revenue": 65000.0
+    },
+    {
+      "date": "2026-09-19",
+      "year": "2026",
+      "mmdd": "0807",
+      "has_group_mmdd": true,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MESSAGE_0807_OMNISHADE",
+      "campaign": "KAKAO_CH_MESSAGE_0807_OMNISHADE",
+      "term": "-",
+      "item_id": "C71AE8980010",
+      "item_name": "Silver Ridge Elite Convertible Pant",
+      "user_id": "masked_145634dd49c5",
+      "items": 1,
+      "revenue": 119200.0
     },
     {
       "date": "2026-09-19",
@@ -2860,7 +2876,7 @@
       "term": "-",
       "item_id": "C76PU8663010",
       "item_name": "Castle Rock 20L Backpack II",
-      "user_id": "masked_eaf654bb3dc3",
+      "user_id": "masked_ca4f14383e32",
       "items": 1,
       "revenue": 89000.0
     },
@@ -2875,7 +2891,7 @@
       "term": "-",
       "item_id": "C64YM7587211",
       "item_name": "M’s Dart Forest Corduroy Shirts",
-      "user_id": "masked_fbbede54ca90",
+      "user_id": "masked_fecef67f2ddb",
       "items": 1,
       "revenue": 107000.0
     },
@@ -2888,26 +2904,11 @@
       "send_id": "PointDdayClosed",
       "campaign": "KAKAO_alimtalk",
       "term": "PointDdayClosed",
-      "item_id": "C63AR4742010",
-      "item_name": "Brea Falls Cotton Ripstop Pant",
-      "user_id": "masked_0dd341acf5c9",
+      "item_id": "C64FO9344013",
+      "item_name": "PFG Uncharted Fleece Full Zip",
+      "user_id": "masked_a7633c311da7",
       "items": 1,
-      "revenue": 65000.0
-    },
-    {
-      "date": "2026-09-19",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_2",
-      "campaign": "KAKAO_alimtalk",
-      "term": "KAKAO_alimtalk_0623NEWMEMBERS_2",
-      "item_id": "C76YU0366010",
-      "item_name": "REDWOOD30 N.PLUS BACKPACK",
-      "user_id": "masked_4ac20df25ff1",
-      "items": 1,
-      "revenue": 149000.0
+      "revenue": 59000.0
     },
     {
       "date": "2026-09-19",
@@ -2920,7 +2921,7 @@
       "term": "-",
       "item_id": "C74AR5760555",
       "item_name": "Helvetia II Printed Cropped Half Snap",
-      "user_id": "masked_4857298be9b9",
+      "user_id": "masked_c77185ab4fff",
       "items": 1,
       "revenue": 119000.0
     },
@@ -2935,24 +2936,24 @@
       "term": "-",
       "item_id": "C76CU0047010",
       "item_name": "Trail Shaker Gaiter",
-      "user_id": "masked_4857298be9b9",
+      "user_id": "masked_c77185ab4fff",
       "items": 1,
       "revenue": 20000.0
     },
     {
       "date": "2026-09-19",
-      "year": "2026",
-      "mmdd": "0807",
-      "has_group_mmdd": true,
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MESSAGE_0807_OMNISHADE",
-      "campaign": "KAKAO_CH_MESSAGE_0807_OMNISHADE",
-      "term": "-",
-      "item_id": "C71AE8980010",
-      "item_name": "Silver Ridge Elite Convertible Pant",
-      "user_id": "masked_33ce5cf88899",
+      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_2",
+      "campaign": "KAKAO_alimtalk",
+      "term": "KAKAO_alimtalk_0623NEWMEMBERS_2",
+      "item_id": "C76YU0366010",
+      "item_name": "REDWOOD30 N.PLUS BACKPACK",
+      "user_id": "masked_2294b69b0381",
       "items": 1,
-      "revenue": 119200.0
+      "revenue": 149000.0
     }
   ],
   "message_log": [

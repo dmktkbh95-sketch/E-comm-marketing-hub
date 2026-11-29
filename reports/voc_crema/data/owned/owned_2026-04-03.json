@@ -2,7 +2,7 @@
   "date": "2026-04-03",
   "selected_date": "2026-04-03",
   "loaded_date": "2026-04-03",
-  "latest_available_date": "2026-11-26",
+  "latest_available_date": "2026-11-27",
   "available_dates": [
     "2025-01-01",
     "2025-01-02",
@@ -698,7 +698,8 @@
     "2026-11-23",
     "2026-11-24",
     "2026-11-25",
-    "2026-11-26"
+    "2026-11-26",
+    "2026-11-27"
   ],
   "campaign_dates": [
     "2026-04-03"
@@ -2707,13 +2708,13 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MENU_0330_EFW",
-      "campaign": "KAKAO_CH_MENU_0330_EFW",
-      "term": "-",
-      "item_id": "C75PU8663031",
-      "item_name": "Castle Rock 20L Backpack II",
+      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
+      "campaign": "da",
+      "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
+      "item_id": "C71YM6611375",
+      "item_name": "M’s Pines to Avenue L/S Crew",
       "items": 1,
-      "revenue": 89000.0
+      "revenue": 99000.0
     },
     {
       "date": "2026-04-03",
@@ -2735,13 +2736,13 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
-      "campaign": "da",
-      "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
-      "item_id": "C71YM6611375",
-      "item_name": "M’s Pines to Avenue L/S Crew",
+      "send_id": "KAKAO_CH_MENU_0211_NEW_MEN",
+      "campaign": "KAKAO_CH_MENU_0211_NEW_MEN",
+      "term": "-",
+      "item_id": "C71XE9920010",
+      "item_name": "Centrillium II Jacket",
       "items": 1,
-      "revenue": 99000.0
+      "revenue": 299000.0
     },
     {
       "date": "2026-04-03",
@@ -2749,13 +2750,13 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MENU_0211_NEW_MEN",
-      "campaign": "KAKAO_CH_MENU_0211_NEW_MEN",
+      "send_id": "KAKAO_CH_MENU_0330_EFW",
+      "campaign": "KAKAO_CH_MENU_0330_EFW",
       "term": "-",
-      "item_id": "C72FM8467464",
-      "item_name": "Shadowcaster Zero Hoodie",
+      "item_id": "C75PU8663031",
+      "item_name": "Castle Rock 20L Backpack II",
       "items": 1,
-      "revenue": 129000.0
+      "revenue": 89000.0
     },
     {
       "date": "2026-04-03",
@@ -2780,10 +2781,10 @@
       "send_id": "KAKAO_CH_MENU_0211_NEW_MEN",
       "campaign": "KAKAO_CH_MENU_0211_NEW_MEN",
       "term": "-",
-      "item_id": "C75YU0154431",
-      "item_name": "HAZY JOURNEY™ II WATERPROOF",
+      "item_id": "C72FM8467464",
+      "item_name": "Shadowcaster Zero Hoodie",
       "items": 1,
-      "revenue": 149000.0
+      "revenue": 129000.0
     },
     {
       "date": "2026-04-03",
@@ -2794,10 +2795,10 @@
       "send_id": "KAKAO_CH_MENU_0211_NEW_MEN",
       "campaign": "KAKAO_CH_MENU_0211_NEW_MEN",
       "term": "-",
-      "item_id": "C71XE9920010",
-      "item_name": "Centrillium II Jacket",
+      "item_id": "C75YU0154431",
+      "item_name": "HAZY JOURNEY™ II WATERPROOF",
       "items": 1,
-      "revenue": 299000.0
+      "revenue": 149000.0
     }
   ],
   "product_users": [
@@ -2812,7 +2813,7 @@
       "term": "-",
       "item_id": "C72FM8467464",
       "item_name": "Shadowcaster Zero Hoodie",
-      "user_id": "masked_3d31a39e202f",
+      "user_id": "masked_b6076ea595d5",
       "items": 1,
       "revenue": 129000.0
     },
@@ -2827,54 +2828,9 @@
       "term": "Restock",
       "item_id": "C75BK0998096",
       "item_name": "CRESTWOOD™ MID WATERPROOF WIDE",
-      "user_id": "masked_e2b8f6f5d212",
+      "user_id": "masked_54117017d5d8",
       "items": 1,
       "revenue": 127200.0
-    },
-    {
-      "date": "2026-04-03",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
-      "campaign": "da",
-      "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
-      "item_id": "C71YM6611375",
-      "item_name": "M’s Pines to Avenue L/S Crew",
-      "user_id": "masked_2a74a94c77e6",
-      "items": 1,
-      "revenue": 99000.0
-    },
-    {
-      "date": "2026-04-03",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MENU_0211_NEW_MEN",
-      "campaign": "KAKAO_CH_MENU_0211_NEW_MEN",
-      "term": "-",
-      "item_id": "C75YU0154431",
-      "item_name": "HAZY JOURNEY™ II WATERPROOF",
-      "user_id": "masked_16be4b4b0130",
-      "items": 1,
-      "revenue": 149000.0
-    },
-    {
-      "date": "2026-04-03",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_alimtalk_COUPONCLOSE",
-      "campaign": "KAKAO_alimtalk",
-      "term": "KAKAO_alimtalk_COUPONCLOSE",
-      "item_id": "C61XE5850010",
-      "item_name": "Centrillium 2.5L Jacket",
-      "user_id": "masked_0c2ae6b4ca31",
-      "items": 1,
-      "revenue": 155000.0
     },
     {
       "date": "2026-04-03",
@@ -2887,9 +2843,24 @@
       "term": "-",
       "item_id": "C71XE9920010",
       "item_name": "Centrillium II Jacket",
-      "user_id": "masked_ecfc7756d1db",
+      "user_id": "masked_b53f9b9a372c",
       "items": 1,
       "revenue": 299000.0
+    },
+    {
+      "date": "2026-04-03",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MENU_0211_NEW_MEN",
+      "campaign": "KAKAO_CH_MENU_0211_NEW_MEN",
+      "term": "-",
+      "item_id": "C75YU0154431",
+      "item_name": "HAZY JOURNEY™ II WATERPROOF",
+      "user_id": "masked_d32495276e02",
+      "items": 1,
+      "revenue": 149000.0
     },
     {
       "date": "2026-04-03",
@@ -2902,9 +2873,39 @@
       "term": "-",
       "item_id": "C75PU8663031",
       "item_name": "Castle Rock 20L Backpack II",
-      "user_id": "masked_a0c0e6f409ab",
+      "user_id": "masked_da40bb608810",
       "items": 1,
       "revenue": 89000.0
+    },
+    {
+      "date": "2026-04-03",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_alimtalk_COUPONCLOSE",
+      "campaign": "KAKAO_alimtalk",
+      "term": "KAKAO_alimtalk_COUPONCLOSE",
+      "item_id": "C61XE5850010",
+      "item_name": "Centrillium 2.5L Jacket",
+      "user_id": "masked_1aba35289a73",
+      "items": 1,
+      "revenue": 155000.0
+    },
+    {
+      "date": "2026-04-03",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
+      "campaign": "da",
+      "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
+      "item_id": "C71YM6611375",
+      "item_name": "M’s Pines to Avenue L/S Crew",
+      "user_id": "masked_9dad8d0c6d19",
+      "items": 1,
+      "revenue": 99000.0
     }
   ],
   "message_log": [

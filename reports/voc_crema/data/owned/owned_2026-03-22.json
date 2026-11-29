@@ -2,7 +2,7 @@
   "date": "2026-03-22",
   "selected_date": "2026-03-22",
   "loaded_date": "2026-03-22",
-  "latest_available_date": "2026-11-26",
+  "latest_available_date": "2026-11-27",
   "available_dates": [
     "2025-01-01",
     "2025-01-02",
@@ -698,7 +698,8 @@
     "2026-11-23",
     "2026-11-24",
     "2026-11-25",
-    "2026-11-26"
+    "2026-11-26",
+    "2026-11-27"
   ],
   "campaign_dates": [
     "2026-03-22"
@@ -2536,20 +2537,6 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "PointDdayClosed",
-      "campaign": "KAKAO_alimtalk",
-      "term": "PointDdayClosed",
-      "item_id": "C75BM7473010",
-      "item_name": "KONOS TRILLIUM ATR",
-      "items": 1,
-      "revenue": 179000.0
-    },
-    {
-      "date": "2026-03-22",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
       "send_id": "KAKAO_alimtalk_point",
       "campaign": "KAKAO_alimtalk",
       "term": "KAKAO_alimtalk_point",
@@ -2564,13 +2551,13 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MENU_0211_NEW_MEN",
-      "campaign": "KAKAO_CH_MENU_0211_NEW_MEN",
-      "term": "-",
-      "item_id": "C75CU7808125",
-      "item_name": "Wingmark Cap",
+      "send_id": "PointDdayClosed",
+      "campaign": "KAKAO_alimtalk",
+      "term": "PointDdayClosed",
+      "item_id": "C75BM7473010",
+      "item_name": "KONOS TRILLIUM ATR",
       "items": 1,
-      "revenue": 39000.0
+      "revenue": 179000.0
     },
     {
       "date": "2026-03-22",
@@ -2585,6 +2572,20 @@
       "item_name": "Speed Trail Ball Cap",
       "items": 1,
       "revenue": 49000.0
+    },
+    {
+      "date": "2026-03-22",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MENU_0211_NEW_MEN",
+      "campaign": "KAKAO_CH_MENU_0211_NEW_MEN",
+      "term": "-",
+      "item_id": "C75CU7808125",
+      "item_name": "Wingmark Cap",
+      "items": 1,
+      "revenue": 39000.0
     },
     {
       "date": "2026-03-22",
@@ -2608,27 +2609,12 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "KAKAO_alimtalk_point",
-      "campaign": "KAKAO_alimtalk",
-      "term": "KAKAO_alimtalk_point",
-      "item_id": "C66BM7922010",
-      "item_name": "VOYAGER FLX PCT",
-      "user_id": "masked_9753cdd56e8d",
-      "items": 1,
-      "revenue": 111300.0
-    },
-    {
-      "date": "2026-03-22",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
       "send_id": "KAKAO_CH_MENU_0211_NEW_MEN",
       "campaign": "KAKAO_CH_MENU_0211_NEW_MEN",
       "term": "-",
       "item_id": "C75CU7808125",
       "item_name": "Wingmark Cap",
-      "user_id": "masked_6ca186d8033f",
+      "user_id": "masked_dbb86c524c7e",
       "items": 1,
       "revenue": 39000.0
     },
@@ -2643,9 +2629,24 @@
       "term": "PointDdayClosed",
       "item_id": "C75BM7473010",
       "item_name": "KONOS TRILLIUM ATR",
-      "user_id": "masked_7af0ae2db0ab",
+      "user_id": "masked_cfc480da504f",
       "items": 1,
       "revenue": 179000.0
+    },
+    {
+      "date": "2026-03-22",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_alimtalk_point",
+      "campaign": "KAKAO_alimtalk",
+      "term": "KAKAO_alimtalk_point",
+      "item_id": "C66BM7922010",
+      "item_name": "VOYAGER FLX PCT",
+      "user_id": "masked_4eac0e9b98e5",
+      "items": 1,
+      "revenue": 111300.0
     },
     {
       "date": "2026-03-22",
@@ -2658,7 +2659,7 @@
       "term": "KAKAO_alimtalk_0623NEWMEMBERS_2",
       "item_id": "C65BL8261252",
       "item_name": "NEWTON RIDGE BC",
-      "user_id": "masked_fb10e1c46c3d",
+      "user_id": "masked_39987de34cb9",
       "items": 2,
       "revenue": 194600.0
     },
@@ -2673,7 +2674,7 @@
       "term": "kakao_coupon_welcom",
       "item_id": "C75CU8623278",
       "item_name": "Speed Trail Ball Cap",
-      "user_id": "masked_e905bba39a89",
+      "user_id": "masked_229f73dc9fef",
       "items": 1,
       "revenue": 49000.0
     }
