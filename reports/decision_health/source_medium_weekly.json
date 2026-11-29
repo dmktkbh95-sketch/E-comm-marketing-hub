@@ -1,453 +1,433 @@
 {
   "schema": 1,
   "status": "ga4_subchannel_aggregated",
-  "report_date": "2026-11-27",
+  "report_date": "2026-11-28",
   "period": {
     "previous": {
-      "start": "2026-11-14",
-      "end": "2026-11-20"
+      "start": "2026-11-15",
+      "end": "2026-11-21"
     },
     "current": {
-      "start": "2026-11-21",
-      "end": "2026-11-27"
+      "start": "2026-11-22",
+      "end": "2026-11-28"
     }
   },
   "definition": "Daily Digest 채널 버킷×세부채널 합산. 원본 GA4 source/medium과 동등하지 않음.",
   "source": "reports/daily_digest/data/daily/YYYY-MM-DD.json:channel_detail_map",
   "totals": {
     "previous": {
-      "sessions": 134393.0,
-      "transactions": 876.0,
-      "revenue": 134038093.0,
-      "cvr_pct": 0.652
+      "sessions": 143178.0,
+      "transactions": 1042.0,
+      "revenue": 159760406.0,
+      "cvr_pct": 0.728
     },
     "current": {
-      "sessions": 158973.0,
-      "transactions": 1612.0,
-      "revenue": 268659624.0,
-      "cvr_pct": 1.014
+      "sessions": 149002.0,
+      "transactions": 1557.0,
+      "revenue": 260626070.0,
+      "cvr_pct": 1.045
     }
   },
   "rows": [
     {
       "source_medium": "Paid Ad · Paid Social · 메타광고",
       "previous": {
-        "sessions": 21761.0,
-        "transactions": 70.0,
-        "revenue": 12292113.0,
-        "cvr_pct": 0.322
+        "sessions": 22676.0,
+        "transactions": 72.0,
+        "revenue": 12707698.0,
+        "cvr_pct": 0.318
       },
       "current": {
-        "sessions": 28928.0,
+        "sessions": 27990.0,
         "transactions": 70.0,
-        "revenue": 10834453.0,
-        "cvr_pct": 0.242
+        "revenue": 11255033.0,
+        "cvr_pct": 0.25
       },
-      "sessions_change_pct": 32.94,
-      "session_delta": 7167,
-      "transactions_delta": 0,
-      "cvr_change_pp": -0.08,
-      "revenue_delta": -1457660.0
+      "sessions_change_pct": 23.43,
+      "session_delta": 5314,
+      "transactions_delta": -2,
+      "cvr_change_pp": -0.067,
+      "revenue_delta": -1452665.0
     },
     {
       "source_medium": "Paid Ad · Paid Search · 네이버브랜드검색광고",
       "previous": {
-        "sessions": 19170.0,
-        "transactions": 302.0,
-        "revenue": 51085833.0,
-        "cvr_pct": 1.575
+        "sessions": 21282.0,
+        "transactions": 388.0,
+        "revenue": 66599403.0,
+        "cvr_pct": 1.823
       },
       "current": {
-        "sessions": 28486.0,
-        "transactions": 592.0,
-        "revenue": 109022597.0,
-        "cvr_pct": 2.078
+        "sessions": 27103.0,
+        "transactions": 557.0,
+        "revenue": 101934045.0,
+        "cvr_pct": 2.055
       },
-      "sessions_change_pct": 48.6,
-      "session_delta": 9316,
-      "transactions_delta": 290,
-      "cvr_change_pp": 0.503,
-      "revenue_delta": 57936764.0
+      "sessions_change_pct": 27.35,
+      "session_delta": 5821,
+      "transactions_delta": 169,
+      "cvr_change_pp": 0.232,
+      "revenue_delta": 35334642.0
     },
     {
       "source_medium": "Awareness · Paid Social · 메타광고",
       "previous": {
-        "sessions": 33834.0,
-        "transactions": 1.0,
-        "revenue": 482700.0,
-        "cvr_pct": 0.003
+        "sessions": 36446.0,
+        "transactions": 2.0,
+        "revenue": 547250.0,
+        "cvr_pct": 0.005
       },
       "current": {
-        "sessions": 26779.0,
-        "transactions": 5.0,
-        "revenue": 514000.0,
-        "cvr_pct": 0.019
+        "sessions": 19190.0,
+        "transactions": 4.0,
+        "revenue": 449450.0,
+        "cvr_pct": 0.021
       },
-      "sessions_change_pct": -20.85,
-      "session_delta": -7055,
-      "transactions_delta": 4,
-      "cvr_change_pp": 0.016,
-      "revenue_delta": 31300.0
+      "sessions_change_pct": -47.35,
+      "session_delta": -17256,
+      "transactions_delta": 2,
+      "cvr_change_pp": 0.015,
+      "revenue_delta": -97800.0
     },
     {
       "source_medium": "Paid Ad · Paid Omni Channel · 구글피맥스광고",
       "previous": {
-        "sessions": 6570.0,
-        "transactions": 43.0,
-        "revenue": 5976946.0,
-        "cvr_pct": 0.654
+        "sessions": 8252.0,
+        "transactions": 55.0,
+        "revenue": 7468006.0,
+        "cvr_pct": 0.667
       },
       "current": {
-        "sessions": 12116.0,
-        "transactions": 102.0,
-        "revenue": 15388895.0,
-        "cvr_pct": 0.842
+        "sessions": 12768.0,
+        "transactions": 107.0,
+        "revenue": 16355728.0,
+        "cvr_pct": 0.838
       },
-      "sessions_change_pct": 84.41,
-      "session_delta": 5546,
-      "transactions_delta": 59,
-      "cvr_change_pp": 0.187,
-      "revenue_delta": 9411949.0
+      "sessions_change_pct": 54.73,
+      "session_delta": 4516,
+      "transactions_delta": 52,
+      "cvr_change_pp": 0.172,
+      "revenue_delta": 8887722.0
     },
     {
       "source_medium": "Organic Traffic · Direct · 직접유입",
       "previous": {
-        "sessions": 9626.0,
-        "transactions": 84.0,
-        "revenue": 11508990.0,
-        "cvr_pct": 0.873
+        "sessions": 10046.0,
+        "transactions": 99.0,
+        "revenue": 14380140.0,
+        "cvr_pct": 0.985
       },
       "current": {
-        "sessions": 10914.0,
-        "transactions": 157.0,
-        "revenue": 32264660.0,
-        "cvr_pct": 1.439
+        "sessions": 10606.0,
+        "transactions": 150.0,
+        "revenue": 32451340.0,
+        "cvr_pct": 1.414
       },
-      "sessions_change_pct": 13.38,
-      "session_delta": 1288,
-      "transactions_delta": 73,
-      "cvr_change_pp": 0.566,
-      "revenue_delta": 20755670.0
+      "sessions_change_pct": 5.57,
+      "session_delta": 560,
+      "transactions_delta": 51,
+      "cvr_change_pp": 0.429,
+      "revenue_delta": 18071200.0
     },
     {
       "source_medium": "Paid Ad · Paid Display · 기타배너광고",
       "previous": {
-        "sessions": 792.0,
+        "sessions": 1534.0,
         "transactions": 1.0,
-        "revenue": 36500.0,
-        "cvr_pct": 0.126
+        "revenue": 102600.0,
+        "cvr_pct": 0.065
       },
       "current": {
-        "sessions": 7939.0,
-        "transactions": 5.0,
-        "revenue": 370760.0,
-        "cvr_pct": 0.063
+        "sessions": 8391.0,
+        "transactions": 4.0,
+        "revenue": 268160.0,
+        "cvr_pct": 0.048
       },
-      "sessions_change_pct": 902.4,
-      "session_delta": 7147,
-      "transactions_delta": 4,
-      "cvr_change_pp": -0.063,
-      "revenue_delta": 334260.0
+      "sessions_change_pct": 447.0,
+      "session_delta": 6857,
+      "transactions_delta": 3,
+      "cvr_change_pp": -0.018,
+      "revenue_delta": 165560.0
     },
     {
       "source_medium": "Paid Ad · Paid Display · 크리테오광고",
       "previous": {
-        "sessions": 5824.0,
-        "transactions": 18.0,
-        "revenue": 2377620.0,
-        "cvr_pct": 0.309
+        "sessions": 5834.0,
+        "transactions": 26.0,
+        "revenue": 3465170.0,
+        "cvr_pct": 0.446
       },
       "current": {
-        "sessions": 5482.0,
-        "transactions": 40.0,
-        "revenue": 5362140.0,
-        "cvr_pct": 0.73
+        "sessions": 5419.0,
+        "transactions": 35.0,
+        "revenue": 4608220.0,
+        "cvr_pct": 0.646
       },
-      "sessions_change_pct": -5.87,
-      "session_delta": -342,
-      "transactions_delta": 22,
-      "cvr_change_pp": 0.421,
-      "revenue_delta": 2984520.0
-    },
-    {
-      "source_medium": "etc · 미분류 · (not set) / (not set)",
-      "previous": {
-        "sessions": 397.0,
-        "transactions": 0.0,
-        "revenue": 0.0,
-        "cvr_pct": 0.0
-      },
-      "current": {
-        "sessions": 4478.0,
-        "transactions": 89.0,
-        "revenue": 13413441.0,
-        "cvr_pct": 1.987
-      },
-      "sessions_change_pct": 1027.96,
-      "session_delta": 4081,
-      "transactions_delta": 89,
-      "cvr_change_pp": 1.987,
-      "revenue_delta": 13413441.0
-    },
-    {
-      "source_medium": "Paid Ad · Paid Display · 카카오광고",
-      "previous": {
-        "sessions": 1000.0,
-        "transactions": 3.0,
-        "revenue": 245580.0,
-        "cvr_pct": 0.3
-      },
-      "current": {
-        "sessions": 4467.0,
-        "transactions": 29.0,
-        "revenue": 3512263.0,
-        "cvr_pct": 0.649
-      },
-      "sessions_change_pct": 346.7,
-      "session_delta": 3467,
-      "transactions_delta": 26,
-      "cvr_change_pp": 0.349,
-      "revenue_delta": 3266683.0
+      "sessions_change_pct": -7.11,
+      "session_delta": -415,
+      "transactions_delta": 9,
+      "cvr_change_pp": 0.2,
+      "revenue_delta": 1143050.0
     },
     {
       "source_medium": "Owned Channel · LMS · 문자메시지유입",
       "previous": {
-        "sessions": 3622.0,
-        "transactions": 24.0,
-        "revenue": 2583720.0,
-        "cvr_pct": 0.663
+        "sessions": 3511.0,
+        "transactions": 25.0,
+        "revenue": 2966980.0,
+        "cvr_pct": 0.712
       },
       "current": {
-        "sessions": 3870.0,
-        "transactions": 44.0,
-        "revenue": 7281353.0,
-        "cvr_pct": 1.137
+        "sessions": 4844.0,
+        "transactions": 63.0,
+        "revenue": 9222563.0,
+        "cvr_pct": 1.301
       },
-      "sessions_change_pct": 6.85,
-      "session_delta": 248,
-      "transactions_delta": 20,
-      "cvr_change_pp": 0.474,
-      "revenue_delta": 4697633.0
+      "sessions_change_pct": 37.97,
+      "session_delta": 1333,
+      "transactions_delta": 38,
+      "cvr_change_pp": 0.589,
+      "revenue_delta": 6255583.0
+    },
+    {
+      "source_medium": "etc · 미분류 · (not set) / (not set)",
+      "previous": {
+        "sessions": 400.0,
+        "transactions": 1.0,
+        "revenue": 186500.0,
+        "cvr_pct": 0.25
+      },
+      "current": {
+        "sessions": 4456.0,
+        "transactions": 88.0,
+        "revenue": 13226941.0,
+        "cvr_pct": 1.975
+      },
+      "sessions_change_pct": 1014.0,
+      "session_delta": 4056,
+      "transactions_delta": 87,
+      "cvr_change_pp": 1.725,
+      "revenue_delta": 13040441.0
+    },
+    {
+      "source_medium": "Paid Ad · Paid Display · 카카오광고",
+      "previous": {
+        "sessions": 1607.0,
+        "transactions": 6.0,
+        "revenue": 976880.0,
+        "cvr_pct": 0.373
+      },
+      "current": {
+        "sessions": 4353.0,
+        "transactions": 31.0,
+        "revenue": 3496288.0,
+        "cvr_pct": 0.712
+      },
+      "sessions_change_pct": 170.88,
+      "session_delta": 2746,
+      "transactions_delta": 25,
+      "cvr_change_pp": 0.339,
+      "revenue_delta": 2519408.0
     },
     {
       "source_medium": "Paid Ad · Paid Search · 구글검색광고",
       "previous": {
-        "sessions": 1680.0,
-        "transactions": 27.0,
-        "revenue": 4723420.0,
-        "cvr_pct": 1.607
+        "sessions": 2280.0,
+        "transactions": 36.0,
+        "revenue": 6616310.0,
+        "cvr_pct": 1.579
       },
       "current": {
-        "sessions": 3803.0,
-        "transactions": 75.0,
-        "revenue": 13165905.0,
-        "cvr_pct": 1.972
+        "sessions": 3663.0,
+        "transactions": 77.0,
+        "revenue": 13069575.0,
+        "cvr_pct": 2.102
       },
-      "sessions_change_pct": 126.37,
-      "session_delta": 2123,
-      "transactions_delta": 48,
-      "cvr_change_pp": 0.365,
-      "revenue_delta": 8442485.0
+      "sessions_change_pct": 60.66,
+      "session_delta": 1383,
+      "transactions_delta": 41,
+      "cvr_change_pp": 0.523,
+      "revenue_delta": 6453265.0
     },
     {
       "source_medium": "Organic Traffic · Organic Search · 구글자연검색",
       "previous": {
-        "sessions": 2872.0,
-        "transactions": 22.0,
-        "revenue": 4720030.0,
-        "cvr_pct": 0.766
+        "sessions": 3042.0,
+        "transactions": 25.0,
+        "revenue": 4983410.0,
+        "cvr_pct": 0.822
       },
       "current": {
-        "sessions": 3561.0,
-        "transactions": 32.0,
-        "revenue": 5232460.0,
-        "cvr_pct": 0.899
+        "sessions": 3400.0,
+        "transactions": 30.0,
+        "revenue": 5171280.0,
+        "cvr_pct": 0.882
       },
-      "sessions_change_pct": 23.99,
-      "session_delta": 689,
-      "transactions_delta": 10,
-      "cvr_change_pp": 0.133,
-      "revenue_delta": 512430.0
-    },
-    {
-      "source_medium": "Owned Channel · Kakao Channel · 카카오톡채널메시지",
-      "previous": {
-        "sessions": 7507.0,
-        "transactions": 87.0,
-        "revenue": 10831845.0,
-        "cvr_pct": 1.159
-      },
-      "current": {
-        "sessions": 3025.0,
-        "transactions": 83.0,
-        "revenue": 10954608.0,
-        "cvr_pct": 2.744
-      },
-      "sessions_change_pct": -59.7,
-      "session_delta": -4482,
-      "transactions_delta": -4,
-      "cvr_change_pp": 1.585,
-      "revenue_delta": 122763.0
-    },
-    {
-      "source_medium": "Organic Traffic · Referral · 네이버기타유입",
-      "previous": {
-        "sessions": 2192.0,
-        "transactions": 28.0,
-        "revenue": 4155858.0,
-        "cvr_pct": 1.277
-      },
-      "current": {
-        "sessions": 2778.0,
-        "transactions": 59.0,
-        "revenue": 9989493.0,
-        "cvr_pct": 2.124
-      },
-      "sessions_change_pct": 26.73,
-      "session_delta": 586,
-      "transactions_delta": 31,
-      "cvr_change_pp": 0.846,
-      "revenue_delta": 5833635.0
+      "sessions_change_pct": 11.77,
+      "session_delta": 358,
+      "transactions_delta": 5,
+      "cvr_change_pp": 0.061,
+      "revenue_delta": 187870.0
     },
     {
       "source_medium": "Paid Ad · Paid Search · 네이버파워링크광고",
       "previous": {
-        "sessions": 4457.0,
-        "transactions": 39.0,
-        "revenue": 6686514.0,
-        "cvr_pct": 0.875
+        "sessions": 4129.0,
+        "transactions": 34.0,
+        "revenue": 5030974.0,
+        "cvr_pct": 0.823
       },
       "current": {
-        "sessions": 2723.0,
-        "transactions": 33.0,
-        "revenue": 6099710.0,
-        "cvr_pct": 1.212
+        "sessions": 2650.0,
+        "transactions": 34.0,
+        "revenue": 6642730.0,
+        "cvr_pct": 1.283
       },
-      "sessions_change_pct": -38.91,
-      "session_delta": -1734,
-      "transactions_delta": -6,
-      "cvr_change_pp": 0.337,
-      "revenue_delta": -586804.0
+      "sessions_change_pct": -35.82,
+      "session_delta": -1479,
+      "transactions_delta": 0,
+      "cvr_change_pp": 0.46,
+      "revenue_delta": 1611756.0
+    },
+    {
+      "source_medium": "Organic Traffic · Referral · 네이버기타유입",
+      "previous": {
+        "sessions": 2401.0,
+        "transactions": 36.0,
+        "revenue": 5098738.0,
+        "cvr_pct": 1.499
+      },
+      "current": {
+        "sessions": 2584.0,
+        "transactions": 52.0,
+        "revenue": 9582633.0,
+        "cvr_pct": 2.012
+      },
+      "sessions_change_pct": 7.62,
+      "session_delta": 183,
+      "transactions_delta": 16,
+      "cvr_change_pp": 0.513,
+      "revenue_delta": 4483895.0
+    },
+    {
+      "source_medium": "Owned Channel · Kakao Channel · 카카오톡채널메시지",
+      "previous": {
+        "sessions": 8253.0,
+        "transactions": 108.0,
+        "revenue": 12877103.0,
+        "cvr_pct": 1.309
+      },
+      "current": {
+        "sessions": 2369.0,
+        "transactions": 64.0,
+        "revenue": 8905750.0,
+        "cvr_pct": 2.702
+      },
+      "sessions_change_pct": -71.3,
+      "session_delta": -5884,
+      "transactions_delta": -44,
+      "cvr_change_pp": 1.393,
+      "revenue_delta": -3971353.0
     },
     {
       "source_medium": "Owned Channel · Kakao Alimtalk · 카카오톡알림톡",
       "previous": {
-        "sessions": 720.0,
-        "transactions": 43.0,
-        "revenue": 5461879.0,
-        "cvr_pct": 5.972
+        "sessions": 819.0,
+        "transactions": 45.0,
+        "revenue": 5757629.0,
+        "cvr_pct": 5.495
       },
       "current": {
-        "sessions": 1639.0,
-        "transactions": 95.0,
-        "revenue": 10888848.0,
-        "cvr_pct": 5.796
+        "sessions": 1630.0,
+        "transactions": 94.0,
+        "revenue": 10412618.0,
+        "cvr_pct": 5.767
       },
-      "sessions_change_pct": 127.64,
-      "session_delta": 919,
-      "transactions_delta": 52,
-      "cvr_change_pp": -0.176,
-      "revenue_delta": 5426969.0
-    },
-    {
-      "source_medium": "Owned Channel · Email · 이메일유입",
-      "previous": {
-        "sessions": 1184.0,
-        "transactions": 8.0,
-        "revenue": 705649.0,
-        "cvr_pct": 0.676
-      },
-      "current": {
-        "sessions": 1119.0,
-        "transactions": 12.0,
-        "revenue": 929150.0,
-        "cvr_pct": 1.072
-      },
-      "sessions_change_pct": -5.49,
-      "session_delta": -65,
-      "transactions_delta": 4,
-      "cvr_change_pp": 0.397,
-      "revenue_delta": 223501.0
+      "sessions_change_pct": 99.02,
+      "session_delta": 811,
+      "transactions_delta": 49,
+      "cvr_change_pp": 0.272,
+      "revenue_delta": 4654989.0
     },
     {
       "source_medium": "Organic Traffic · Organic Search · 네이버쇼핑자연검색",
       "previous": {
-        "sessions": 480.0,
-        "transactions": 11.0,
-        "revenue": 1610710.0,
-        "cvr_pct": 2.292
+        "sessions": 534.0,
+        "transactions": 13.0,
+        "revenue": 1849340.0,
+        "cvr_pct": 2.434
       },
       "current": {
-        "sessions": 965.0,
-        "transactions": 23.0,
-        "revenue": 2353048.0,
-        "cvr_pct": 2.383
+        "sessions": 971.0,
+        "transactions": 22.0,
+        "revenue": 2274318.0,
+        "cvr_pct": 2.266
       },
-      "sessions_change_pct": 101.04,
-      "session_delta": 485,
-      "transactions_delta": 12,
-      "cvr_change_pp": 0.092,
-      "revenue_delta": 742338.0
+      "sessions_change_pct": 81.84,
+      "session_delta": 437,
+      "transactions_delta": 9,
+      "cvr_change_pp": -0.169,
+      "revenue_delta": 424978.0
+    },
+    {
+      "source_medium": "Owned Channel · Email · 이메일유입",
+      "previous": {
+        "sessions": 1408.0,
+        "transactions": 11.0,
+        "revenue": 1067209.0,
+        "cvr_pct": 0.781
+      },
+      "current": {
+        "sessions": 969.0,
+        "transactions": 9.0,
+        "revenue": 567590.0,
+        "cvr_pct": 0.929
+      },
+      "sessions_change_pct": -31.18,
+      "session_delta": -439,
+      "transactions_delta": -2,
+      "cvr_change_pp": 0.148,
+      "revenue_delta": -499619.0
     },
     {
       "source_medium": "Organic Traffic · Organic Search · 다음자연검색",
       "previous": {
-        "sessions": 750.0,
-        "transactions": 6.0,
-        "revenue": 851680.0,
-        "cvr_pct": 0.8
+        "sessions": 772.0,
+        "transactions": 9.0,
+        "revenue": 1381720.0,
+        "cvr_pct": 1.166
       },
       "current": {
-        "sessions": 877.0,
-        "transactions": 21.0,
-        "revenue": 3200750.0,
-        "cvr_pct": 2.395
+        "sessions": 871.0,
+        "transactions": 19.0,
+        "revenue": 2752478.0,
+        "cvr_pct": 2.181
       },
-      "sessions_change_pct": 16.93,
-      "session_delta": 127,
-      "transactions_delta": 15,
-      "cvr_change_pp": 1.595,
-      "revenue_delta": 2349070.0
-    },
-    {
-      "source_medium": "Organic Traffic · Social · 페이스북자연유입",
-      "previous": {
-        "sessions": 658.0,
-        "transactions": 1.0,
-        "revenue": 49050.0,
-        "cvr_pct": 0.152
-      },
-      "current": {
-        "sessions": 822.0,
-        "transactions": 1.0,
-        "revenue": 67050.0,
-        "cvr_pct": 0.122
-      },
-      "sessions_change_pct": 24.92,
-      "session_delta": 164,
-      "transactions_delta": 0,
-      "cvr_change_pp": -0.03,
-      "revenue_delta": 18000.0
+      "sessions_change_pct": 12.82,
+      "session_delta": 99,
+      "transactions_delta": 10,
+      "cvr_change_pp": 1.016,
+      "revenue_delta": 1370758.0
     },
     {
       "source_medium": "Organic Traffic · Organic Search · 네이버사이트자연검색",
       "previous": {
-        "sessions": 619.0,
-        "transactions": 6.0,
-        "revenue": 1089489.0,
-        "cvr_pct": 0.969
+        "sessions": 657.0,
+        "transactions": 8.0,
+        "revenue": 1236769.0,
+        "cvr_pct": 1.218
       },
       "current": {
-        "sessions": 784.0,
-        "transactions": 12.0,
-        "revenue": 2303870.0,
-        "cvr_pct": 1.531
+        "sessions": 753.0,
+        "transactions": 11.0,
+        "revenue": 2271160.0,
+        "cvr_pct": 1.461
       },
-      "sessions_change_pct": 26.66,
-      "session_delta": 165,
-      "transactions_delta": 6,
-      "cvr_change_pp": 0.561,
-      "revenue_delta": 1214381.0
+      "sessions_change_pct": 14.61,
+      "session_delta": 96,
+      "transactions_delta": 3,
+      "cvr_change_pp": 0.243,
+      "revenue_delta": 1034391.0
     },
     {
       "source_medium": "Paid Ad · Paid Search · 네이버쇼핑검색광고",
@@ -470,181 +450,201 @@
       "revenue_delta": 610550.0
     },
     {
-      "source_medium": "Organic Traffic · Referral · LLM",
+      "source_medium": "Organic Traffic · Social · 페이스북자연유입",
       "previous": {
-        "sessions": 220.0,
-        "transactions": 6.0,
-        "revenue": 943230.0,
-        "cvr_pct": 2.727
+        "sessions": 825.0,
+        "transactions": 1.0,
+        "revenue": 49050.0,
+        "cvr_pct": 0.121
       },
       "current": {
-        "sessions": 611.0,
+        "sessions": 643.0,
+        "transactions": 1.0,
+        "revenue": 67050.0,
+        "cvr_pct": 0.156
+      },
+      "sessions_change_pct": -22.06,
+      "session_delta": -182,
+      "transactions_delta": 0,
+      "cvr_change_pp": 0.034,
+      "revenue_delta": 18000.0
+    },
+    {
+      "source_medium": "Organic Traffic · Referral · LLM",
+      "previous": {
+        "sessions": 329.0,
+        "transactions": 6.0,
+        "revenue": 943230.0,
+        "cvr_pct": 1.824
+      },
+      "current": {
+        "sessions": 560.0,
         "transactions": 5.0,
         "revenue": 974890.0,
-        "cvr_pct": 0.818
+        "cvr_pct": 0.893
       },
-      "sessions_change_pct": 177.73,
-      "session_delta": 391,
+      "sessions_change_pct": 70.21,
+      "session_delta": 231,
       "transactions_delta": -1,
-      "cvr_change_pp": -1.909,
+      "cvr_change_pp": -0.931,
       "revenue_delta": 31660.0
     },
     {
       "source_medium": "Awareness · Referral · 네이버기타유입",
       "previous": {
-        "sessions": 482.0,
+        "sessions": 478.0,
         "transactions": 1.0,
         "revenue": 64600.0,
-        "cvr_pct": 0.207
+        "cvr_pct": 0.209
       },
       "current": {
-        "sessions": 546.0,
+        "sessions": 557.0,
         "transactions": 0.0,
         "revenue": 0.0,
         "cvr_pct": 0.0
       },
-      "sessions_change_pct": 13.28,
-      "session_delta": 64,
+      "sessions_change_pct": 16.53,
+      "session_delta": 79,
       "transactions_delta": -1,
-      "cvr_change_pp": -0.207,
+      "cvr_change_pp": -0.209,
       "revenue_delta": -64600.0
     },
     {
       "source_medium": "Organic Traffic · Referral · 기타추천유입",
       "previous": {
-        "sessions": 346.0,
+        "sessions": 341.0,
         "transactions": 3.0,
         "revenue": 254100.0,
-        "cvr_pct": 0.867
+        "cvr_pct": 0.88
       },
       "current": {
-        "sessions": 360.0,
-        "transactions": 3.0,
-        "revenue": 194960.0,
-        "cvr_pct": 0.833
+        "sessions": 354.0,
+        "transactions": 4.0,
+        "revenue": 263860.0,
+        "cvr_pct": 1.13
       },
-      "sessions_change_pct": 4.05,
-      "session_delta": 14,
-      "transactions_delta": 0,
-      "cvr_change_pp": -0.034,
-      "revenue_delta": -59140.0
+      "sessions_change_pct": 3.81,
+      "session_delta": 13,
+      "transactions_delta": 1,
+      "cvr_change_pp": 0.25,
+      "revenue_delta": 9760.0
     },
     {
       "source_medium": "Organic Traffic · Referral · 다음기타유입",
       "previous": {
-        "sessions": 247.0,
-        "transactions": 2.0,
-        "revenue": 593180.0,
-        "cvr_pct": 0.81
+        "sessions": 246.0,
+        "transactions": 0.0,
+        "revenue": 0.0,
+        "cvr_pct": 0.0
       },
       "current": {
-        "sessions": 314.0,
-        "transactions": 4.0,
-        "revenue": 599970.0,
-        "cvr_pct": 1.274
+        "sessions": 309.0,
+        "transactions": 5.0,
+        "revenue": 662020.0,
+        "cvr_pct": 1.618
       },
-      "sessions_change_pct": 27.13,
-      "session_delta": 67,
-      "transactions_delta": 2,
-      "cvr_change_pp": 0.464,
-      "revenue_delta": 6790.0
+      "sessions_change_pct": 25.61,
+      "session_delta": 63,
+      "transactions_delta": 5,
+      "cvr_change_pp": 1.618,
+      "revenue_delta": 662020.0
     },
     {
       "source_medium": "Organic Traffic · 미배분(원본 세부채널 없음)",
       "previous": {
-        "sessions": 116.0,
+        "sessions": 138.0,
         "transactions": 2.0,
         "revenue": 361960.0,
-        "cvr_pct": 1.724
+        "cvr_pct": 1.449
       },
       "current": {
-        "sessions": 230.0,
+        "sessions": 226.0,
         "transactions": 9.0,
         "revenue": 811540.0,
-        "cvr_pct": 3.913
+        "cvr_pct": 3.982
       },
-      "sessions_change_pct": 98.28,
-      "session_delta": 114,
+      "sessions_change_pct": 63.77,
+      "session_delta": 88,
       "transactions_delta": 7,
-      "cvr_change_pp": 2.189,
+      "cvr_change_pp": 2.533,
       "revenue_delta": 449580.0
     },
     {
       "source_medium": "Organic Traffic · Referral · 구글기타유입",
       "previous": {
-        "sessions": 99.0,
-        "transactions": 3.0,
-        "revenue": 292400.0,
-        "cvr_pct": 3.03
+        "sessions": 113.0,
+        "transactions": 2.0,
+        "revenue": 81820.0,
+        "cvr_pct": 1.77
       },
       "current": {
-        "sessions": 195.0,
+        "sessions": 205.0,
         "transactions": 3.0,
         "revenue": 468560.0,
-        "cvr_pct": 1.538
+        "cvr_pct": 1.463
       },
-      "sessions_change_pct": 96.97,
-      "session_delta": 96,
-      "transactions_delta": 0,
-      "cvr_change_pp": -1.492,
-      "revenue_delta": 176160.0
-    },
-    {
-      "source_medium": "Organic Traffic · Referral · 인스타그램 레퍼럴",
-      "previous": {
-        "sessions": 99.0,
-        "transactions": 1.0,
-        "revenue": 104300.0,
-        "cvr_pct": 1.01
-      },
-      "current": {
-        "sessions": 136.0,
-        "transactions": 1.0,
-        "revenue": 199550.0,
-        "cvr_pct": 0.735
-      },
-      "sessions_change_pct": 37.37,
-      "session_delta": 37,
-      "transactions_delta": 0,
-      "cvr_change_pp": -0.275,
-      "revenue_delta": 95250.0
+      "sessions_change_pct": 81.42,
+      "session_delta": 92,
+      "transactions_delta": 1,
+      "cvr_change_pp": -0.306,
+      "revenue_delta": 386740.0
     },
     {
       "source_medium": "Organic Traffic · Organic Search · 기타자연검색",
       "previous": {
-        "sessions": 96.0,
+        "sessions": 82.0,
         "transactions": 1.0,
         "revenue": 89800.0,
-        "cvr_pct": 1.042
+        "cvr_pct": 1.22
       },
       "current": {
-        "sessions": 127.0,
+        "sessions": 145.0,
         "transactions": 4.0,
         "revenue": 1137950.0,
-        "cvr_pct": 3.15
+        "cvr_pct": 2.759
       },
-      "sessions_change_pct": 32.29,
-      "session_delta": 31,
+      "sessions_change_pct": 76.83,
+      "session_delta": 63,
       "transactions_delta": 3,
-      "cvr_change_pp": 2.108,
+      "cvr_change_pp": 1.539,
       "revenue_delta": 1048150.0
+    },
+    {
+      "source_medium": "Organic Traffic · Referral · 인스타그램 레퍼럴",
+      "previous": {
+        "sessions": 111.0,
+        "transactions": 1.0,
+        "revenue": 104300.0,
+        "cvr_pct": 0.901
+      },
+      "current": {
+        "sessions": 134.0,
+        "transactions": 1.0,
+        "revenue": 199550.0,
+        "cvr_pct": 0.746
+      },
+      "sessions_change_pct": 20.72,
+      "session_delta": 23,
+      "transactions_delta": 0,
+      "cvr_change_pp": -0.155,
+      "revenue_delta": 95250.0
     },
     {
       "source_medium": "Awareness · Paid Video · 구글동영상광고",
       "previous": {
-        "sessions": 66.0,
+        "sessions": 68.0,
         "transactions": 0.0,
         "revenue": 0.0,
         "cvr_pct": 0.0
       },
       "current": {
-        "sessions": 56.0,
+        "sessions": 59.0,
         "transactions": 0.0,
         "revenue": 0.0,
         "cvr_pct": 0.0
       },
-      "sessions_change_pct": -15.15,
-      "session_delta": -10,
+      "sessions_change_pct": -13.24,
+      "session_delta": -9,
       "transactions_delta": 0,
       "cvr_change_pp": 0.0,
       "revenue_delta": 0.0
@@ -670,101 +670,81 @@
       "revenue_delta": -139000.0
     },
     {
-      "source_medium": "Owned Channel · Kakao Friendstalk · 카카오톡친구톡",
+      "source_medium": "Official SNS · Instagram Offical Shop · 인스타그램 샵",
       "previous": {
-        "sessions": 257.0,
-        "transactions": 8.0,
-        "revenue": 821107.0,
-        "cvr_pct": 3.113
+        "sessions": 2.0,
+        "transactions": 0.0,
+        "revenue": 0.0,
+        "cvr_pct": 0.0
       },
       "current": {
-        "sessions": 39.0,
-        "transactions": 1.0,
-        "revenue": 512200.0,
-        "cvr_pct": 2.564
+        "sessions": 31.0,
+        "transactions": 0.0,
+        "revenue": 0.0,
+        "cvr_pct": 0.0
       },
-      "sessions_change_pct": -84.82,
-      "session_delta": -218,
-      "transactions_delta": -7,
-      "cvr_change_pp": -0.549,
-      "revenue_delta": -308907.0
+      "sessions_change_pct": 1450.0,
+      "session_delta": 29,
+      "transactions_delta": 0,
+      "cvr_change_pp": 0.0,
+      "revenue_delta": 0.0
     },
     {
       "source_medium": "Paid Ad · Paid Ad · 구글기타광고",
       "previous": {
-        "sessions": 37.0,
+        "sessions": 43.0,
         "transactions": 0.0,
         "revenue": 0.0,
         "cvr_pct": 0.0
       },
       "current": {
-        "sessions": 35.0,
+        "sessions": 29.0,
         "transactions": 0.0,
         "revenue": 0.0,
         "cvr_pct": 0.0
       },
-      "sessions_change_pct": -5.41,
-      "session_delta": -2,
+      "sessions_change_pct": -32.56,
+      "session_delta": -14,
       "transactions_delta": 0,
       "cvr_change_pp": 0.0,
       "revenue_delta": 0.0
     },
     {
-      "source_medium": "Official SNS · Instagram Offical Shop · 인스타그램 샵",
+      "source_medium": "Owned Channel · Kakao Friendstalk · 카카오톡친구톡",
       "previous": {
-        "sessions": 3.0,
-        "transactions": 0.0,
-        "revenue": 0.0,
-        "cvr_pct": 0.0
+        "sessions": 274.0,
+        "transactions": 8.0,
+        "revenue": 821107.0,
+        "cvr_pct": 2.92
       },
       "current": {
         "sessions": 22.0,
-        "transactions": 0.0,
-        "revenue": 0.0,
-        "cvr_pct": 0.0
+        "transactions": 1.0,
+        "revenue": 512200.0,
+        "cvr_pct": 4.545
       },
-      "sessions_change_pct": 633.33,
-      "session_delta": 19,
-      "transactions_delta": 0,
-      "cvr_change_pp": 0.0,
-      "revenue_delta": 0.0
+      "sessions_change_pct": -91.97,
+      "session_delta": -252,
+      "transactions_delta": -7,
+      "cvr_change_pp": 1.626,
+      "revenue_delta": -308907.0
     },
     {
       "source_medium": "Paid Ad · Paid Display · 블라인드 배너 광고",
       "previous": {
-        "sessions": 7.0,
-        "transactions": 0.0,
-        "revenue": 0.0,
-        "cvr_pct": 0.0
-      },
-      "current": {
-        "sessions": 8.0,
-        "transactions": 0.0,
-        "revenue": 0.0,
-        "cvr_pct": 0.0
-      },
-      "sessions_change_pct": 14.29,
-      "session_delta": 1,
-      "transactions_delta": 0,
-      "cvr_change_pp": 0.0,
-      "revenue_delta": 0.0
-    },
-    {
-      "source_medium": "etc · 미분류 · Catalog / Catalog · Benefit_Review",
-      "previous": {
-        "sessions": 3.0,
-        "transactions": 0.0,
-        "revenue": 0.0,
-        "cvr_pct": 0.0
-      },
-      "current": {
         "sessions": 6.0,
         "transactions": 0.0,
         "revenue": 0.0,
         "cvr_pct": 0.0
       },
-      "sessions_change_pct": 100.0,
-      "session_delta": 3,
+      "current": {
+        "sessions": 10.0,
+        "transactions": 0.0,
+        "revenue": 0.0,
+        "cvr_pct": 0.0
+      },
+      "sessions_change_pct": 66.67,
+      "session_delta": 4,
       "transactions_delta": 0,
       "cvr_change_pp": 0.0,
       "revenue_delta": 0.0
@@ -790,12 +770,32 @@
       "revenue_delta": 0.0
     },
     {
-      "source_medium": "Official SNS · Instagram Feed · 인스타그램 피드",
+      "source_medium": "etc · 미분류 · Catalog / Catalog · Benefit_Review",
       "previous": {
-        "sessions": 0.0,
+        "sessions": 6.0,
         "transactions": 0.0,
         "revenue": 0.0,
-        "cvr_pct": null
+        "cvr_pct": 0.0
+      },
+      "current": {
+        "sessions": 4.0,
+        "transactions": 0.0,
+        "revenue": 0.0,
+        "cvr_pct": 0.0
+      },
+      "sessions_change_pct": -33.33,
+      "session_delta": -2,
+      "transactions_delta": 0,
+      "cvr_change_pp": 0.0,
+      "revenue_delta": 0.0
+    },
+    {
+      "source_medium": "Official SNS · Instagram Feed · 인스타그램 피드",
+      "previous": {
+        "sessions": 1.0,
+        "transactions": 0.0,
+        "revenue": 0.0,
+        "cvr_pct": 0.0
       },
       "current": {
         "sessions": 2.0,
@@ -803,10 +803,10 @@
         "revenue": 0.0,
         "cvr_pct": 0.0
       },
-      "sessions_change_pct": null,
-      "session_delta": 2,
+      "sessions_change_pct": 100.0,
+      "session_delta": 1,
       "transactions_delta": 0,
-      "cvr_change_pp": null,
+      "cvr_change_pp": 0.0,
       "revenue_delta": 0.0
     },
     {
@@ -832,7 +832,7 @@
     {
       "source_medium": "Paid Ad · 미배분(원본 세부채널 없음)",
       "previous": {
-        "sessions": 3.0,
+        "sessions": 2.0,
         "transactions": 0.0,
         "revenue": 0.0,
         "cvr_pct": 0.0
@@ -843,8 +843,8 @@
         "revenue": 0.0,
         "cvr_pct": 0.0
       },
-      "sessions_change_pct": -33.33,
-      "session_delta": -1,
+      "sessions_change_pct": 0.0,
+      "session_delta": 0,
       "transactions_delta": 0,
       "cvr_change_pp": 0.0,
       "revenue_delta": 0.0
@@ -910,9 +910,29 @@
       "revenue_delta": 0.0
     },
     {
+      "source_medium": "etc · 미분류 · Catalog / Catalog · Benefit_Ambassador",
+      "previous": {
+        "sessions": 4.0,
+        "transactions": 0.0,
+        "revenue": 0.0,
+        "cvr_pct": 0.0
+      },
+      "current": {
+        "sessions": 1.0,
+        "transactions": 0.0,
+        "revenue": 0.0,
+        "cvr_pct": 0.0
+      },
+      "sessions_change_pct": -75.0,
+      "session_delta": -3,
+      "transactions_delta": 0,
+      "cvr_change_pp": 0.0,
+      "revenue_delta": 0.0
+    },
+    {
       "source_medium": "Awareness · 미분류",
       "previous": {
-        "sessions": 3.0,
+        "sessions": 1.0,
         "transactions": 0.0,
         "revenue": 0.0,
         "cvr_pct": 0.0
@@ -924,7 +944,7 @@
         "cvr_pct": null
       },
       "sessions_change_pct": -100.0,
-      "session_delta": -3,
+      "session_delta": -1,
       "transactions_delta": 0,
       "cvr_change_pp": null,
       "revenue_delta": 0.0
@@ -1012,10 +1032,10 @@
     {
       "source_medium": "Paid Ad · Paid Display · 타게팅게이츠광고",
       "previous": {
-        "sessions": 136.0,
+        "sessions": 88.0,
         "transactions": 1.0,
         "revenue": 109980.0,
-        "cvr_pct": 0.735
+        "cvr_pct": 1.136
       },
       "current": {
         "sessions": 0.0,
@@ -1024,7 +1044,7 @@
         "cvr_pct": null
       },
       "sessions_change_pct": -100.0,
-      "session_delta": -136,
+      "session_delta": -88,
       "transactions_delta": -1,
       "cvr_change_pp": null,
       "revenue_delta": -109980.0
@@ -1052,10 +1072,10 @@
     {
       "source_medium": "Paid Ad · 미분류",
       "previous": {
-        "sessions": 6410.0,
-        "transactions": 23.0,
-        "revenue": 2788310.0,
-        "cvr_pct": 0.359
+        "sessions": 4093.0,
+        "transactions": 15.0,
+        "revenue": 1441630.0,
+        "cvr_pct": 0.366
       },
       "current": {
         "sessions": 0.0,
@@ -1064,10 +1084,10 @@
         "cvr_pct": null
       },
       "sessions_change_pct": -100.0,
-      "session_delta": -6410,
-      "transactions_delta": -23,
+      "session_delta": -4093,
+      "transactions_delta": -15,
       "cvr_change_pp": null,
-      "revenue_delta": -2788310.0
+      "revenue_delta": -1441630.0
     },
     {
       "source_medium": "etc · 미분류 · (not set) / MT · EFW_GLOBAL",
@@ -1105,26 +1125,6 @@
       },
       "sessions_change_pct": -100.0,
       "session_delta": -1,
-      "transactions_delta": 0,
-      "cvr_change_pp": null,
-      "revenue_delta": 0.0
-    },
-    {
-      "source_medium": "etc · 미분류 · Catalog / Catalog · Benefit_Ambassador",
-      "previous": {
-        "sessions": 4.0,
-        "transactions": 0.0,
-        "revenue": 0.0,
-        "cvr_pct": 0.0
-      },
-      "current": {
-        "sessions": 0.0,
-        "transactions": 0.0,
-        "revenue": 0.0,
-        "cvr_pct": null
-      },
-      "sessions_change_pct": -100.0,
-      "session_delta": -4,
       "transactions_delta": 0,
       "cvr_change_pp": null,
       "revenue_delta": 0.0
@@ -1196,30 +1196,16 @@
     "combined_cap": 6442450944,
     "dry_run_required": true,
     "dry_run_bytes": {
-      "previous": 2971702546,
-      "current": 4251824941
+      "previous": 3225120297,
+      "current": 3888850732
     },
-    "dry_run_total_bytes": 7223527487,
+    "dry_run_total_bytes": 7113971029,
     "billed_bytes": 0,
     "reused_aggregate": true
   },
   "quality": {
     "unstamped_traffic_source_days": [],
     "unallocated_rows": [
-      {
-        "date": "2026-11-14",
-        "bucket": "Paid Ad",
-        "sessions": 1.0,
-        "transactions": 0.0,
-        "revenue": 0.0
-      },
-      {
-        "date": "2026-11-14",
-        "bucket": "Organic Traffic",
-        "sessions": 5.0,
-        "transactions": 0.0,
-        "revenue": 0.0
-      },
       {
         "date": "2026-11-15",
         "bucket": "Paid Ad",
@@ -1331,6 +1317,13 @@
         "sessions": 28.0,
         "transactions": 3.0,
         "revenue": 128360.0
+      },
+      {
+        "date": "2026-11-28",
+        "bucket": "Organic Traffic",
+        "sessions": 23.0,
+        "transactions": 0.0,
+        "revenue": 0.0
       }
     ],
     "source_medium_exact": false,
