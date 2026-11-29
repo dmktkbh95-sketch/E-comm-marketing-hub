@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-11-28 23:10:08",
+  "collected_at": "2026-11-29 11:16:38",
   "brands": [
     {
       "brand": "컬럼비아",
@@ -27,7 +27,7 @@
         "단독 스페셜딜",
         "스페셜 기프트"
       ],
-      "collected_at": "2026-11-28 23:10:08",
+      "collected_at": "2026-11-29 11:16:38",
       "source": "https://search.naver.com/search.naver?query=%EC%BB%AC%EB%9F%BC%EB%B9%84%EC%95%84",
       "capture_path": "reports/daily_digest/data/powerlink_captures/컬럼비아.png",
       "capture_method": "playwright_element:desktop",
@@ -78,7 +78,7 @@
         "프로젝트 다운",
         "눕시 다운"
       ],
-      "collected_at": "2026-11-28 23:10:08",
+      "collected_at": "2026-11-29 11:16:38",
       "source": "https://search.naver.com/search.naver?query=%EB%85%B8%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4",
       "capture_path": "reports/daily_digest/data/powerlink_captures/노스페이스.png",
       "capture_method": "playwright_element:desktop",
@@ -129,7 +129,7 @@
         "BEST",
         "NEW"
       ],
-      "collected_at": "2026-11-28 23:10:08",
+      "collected_at": "2026-11-29 11:16:38",
       "source": "https://search.naver.com/search.naver?query=%EB%89%B4%EB%B0%9C%EB%9E%80%EC%8A%A4",
       "capture_path": "reports/daily_digest/data/powerlink_captures/뉴발란스.png",
       "capture_method": "playwright_element:desktop",
@@ -180,7 +180,7 @@
         "여성",
         "남성"
       ],
-      "collected_at": "2026-11-28 23:10:08",
+      "collected_at": "2026-11-29 11:16:38",
       "source": "https://search.naver.com/search.naver?query=%EC%95%84%ED%81%AC%ED%85%8C%EB%A6%AD%EC%8A%A4",
       "capture_path": "reports/daily_digest/data/powerlink_captures/아크테릭스.png",
       "capture_method": "playwright_element:desktop",
@@ -209,9 +209,9 @@
       "query": "블랙야크",
       "status": "ok",
       "status_label": "수집 성공",
-      "headline": "STONE MASTER",
-      "main_copy": "가벼움에 담은 강력한 보온",
-      "sub_copy": "스톤마스터 헤비다운",
+      "headline": "다이아퓨즈 다운자켓",
+      "main_copy": "강한 내구성과 뛰어난 경량성",
+      "sub_copy": "경험해보지 못한 고기능성 원단",
       "tags": [
         "남성 의류",
         "여성 의류",
@@ -219,7 +219,7 @@
         "등산배낭"
       ],
       "cards": [
-        "다이아퓨즈",
+        "스톤마스터",
         "써모쉴드 폴라텍",
         "블랙페스타"
       ],
@@ -228,19 +228,19 @@
         "여성 의류",
         "신발",
         "등산배낭",
-        "다이아퓨즈",
+        "스톤마스터",
         "써모쉴드 폴라텍"
       ],
-      "collected_at": "2026-11-28 23:10:08",
+      "collected_at": "2026-11-29 11:16:38",
       "source": "https://search.naver.com/search.naver?query=%EB%B8%94%EB%9E%99%EC%95%BC%ED%81%AC",
       "capture_path": "reports/daily_digest/data/powerlink_captures/블랙야크.png",
       "capture_method": "playwright_element:desktop",
-      "hero_image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261019_118%2F1792378034325c8yAA_JPEG%2F6ad584b2d037a3b6ca1a0d94.jpeg&type=o&size=472x472&ttype=input&autoRotate=true",
-      "thumb_area_image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261019_118%2F1792378034325c8yAA_JPEG%2F6ad584b2d037a3b6ca1a0d94.jpeg&type=o&size=472x472&ttype=input&autoRotate=true",
+      "hero_image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261120_282%2F179514825355628BKO_PNG%2F6affc9dd0d1bd7da8d29ce98.png&type=o&size=472x472&ttype=input&autoRotate=true",
+      "thumb_area_image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261120_282%2F179514825355628BKO_PNG%2F6affc9dd0d1bd7da8d29ce98.png&type=o&size=472x472&ttype=input&autoRotate=true",
       "cards_detail": [
         {
-          "name": "다이아퓨즈",
-          "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261120_278%2F1795148483543KUjHR_PNG%2F6affcac360cd13f15d98a594.png&type=o&size=232x152&ttype=input&autoRotate=true",
+          "name": "스톤마스터",
+          "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261019_214%2F1792380327416MqP8m_JPEG%2F6ad58da7869617a2d7ca1bcd.jpeg&type=o&size=232x152&ttype=input&autoRotate=true",
           "alt": ""
         },
         {
@@ -250,7 +250,7 @@
         },
         {
           "name": "블랙페스타",
-          "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261120_176%2F1795148483538f1ugF_PNG%2F6affcac360cd13f15d98a593.png&type=o&size=232x152&ttype=input&autoRotate=true",
+          "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261120_281%2F1795148253553krGhI_PNG%2F6affc9dd0d1bd7da8d29ce99.png&type=o&size=232x152&ttype=input&autoRotate=true",
           "alt": ""
         }
       ]
@@ -281,7 +281,7 @@
         "경량패딩",
         "헤비다운"
       ],
-      "collected_at": "2026-11-28 23:10:08",
+      "collected_at": "2026-11-29 11:16:38",
       "source": "https://search.naver.com/search.naver?query=%EC%95%84%EC%9D%B4%EB%8D%94",
       "capture_path": "reports/daily_digest/data/powerlink_captures/아이더.png",
       "capture_method": "playwright_element:desktop",
@@ -310,9 +310,9 @@
       "query": "K2",
       "status": "ok",
       "status_label": "수집 성공",
-      "headline": "K2 트리니티 퀸",
-      "main_copy": "퀸이 움직이면 추운 겨울이 사라진다.",
-      "sub_copy": "프리미엄 다운 G900 트리니티 퀸",
+      "headline": "K2 솔라스피어",
+      "main_copy": "들어온 열은 가두고 나가는 열은 막아주는",
+      "sub_copy": "프리미엄 유러피안 발열구스다운",
       "tags": [
         "K2패딩",
         "씬에어",
@@ -332,12 +332,12 @@
         "트리니티퀸",
         "씬에어 아토"
       ],
-      "collected_at": "2026-11-28 23:10:08",
+      "collected_at": "2026-11-29 11:16:38",
       "source": "https://search.naver.com/search.naver?query=K2",
       "capture_path": "reports/daily_digest/data/powerlink_captures/K2.png",
       "capture_method": "playwright_element:desktop",
-      "hero_image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261117_50%2F1794896019152Io5Yn_PNG%2F6afbf09367a9c14020c452cb.png&type=o&size=472x472&ttype=input&autoRotate=true",
-      "thumb_area_image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261117_50%2F1794896019152Io5Yn_PNG%2F6afbf09367a9c14020c452cb.png&type=o&size=472x472&ttype=input&autoRotate=true",
+      "hero_image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261027_103%2F1793067638524GVqBT_PNG%2F6ae00a765162c1d39239eb2b.png&type=o&size=472x472&ttype=input&autoRotate=true",
+      "thumb_area_image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261027_103%2F1793067638524GVqBT_PNG%2F6ae00a765162c1d39239eb2b.png&type=o&size=472x472&ttype=input&autoRotate=true",
       "cards_detail": [
         {
           "name": "트리니티퀸",
@@ -380,7 +380,7 @@
         "남성 다운",
         "윈터 슈즈"
       ],
-      "collected_at": "2026-11-28 23:10:08",
+      "collected_at": "2026-11-29 11:16:38",
       "source": "https://search.naver.com/search.naver?query=%EB%94%94%EC%8A%A4%EC%BB%A4%EB%B2%84%EB%A6%AC",
       "capture_path": "reports/daily_digest/data/powerlink_captures/디스커버리.png",
       "capture_method": "playwright_element:desktop",
@@ -431,7 +431,7 @@
         "울 베이스레이어",
         "콜드제로"
       ],
-      "collected_at": "2026-11-28 23:10:08",
+      "collected_at": "2026-11-29 11:16:38",
       "source": "https://search.naver.com/search.naver?query=%EB%B0%80%EB%A0%88",
       "capture_path": "reports/daily_digest/data/powerlink_captures/밀레.png",
       "capture_method": "playwright_element:desktop",
@@ -470,8 +470,8 @@
         "신규혜택"
       ],
       "cards": [
-        "아르테 럭스다운",
-        "벤투스3in1",
+        "아르테 필드파카",
+        "아르테 트렌치",
         "에어써밋 다운"
       ],
       "keyword_highlights": [
@@ -479,29 +479,29 @@
         "신상 모아보기",
         "등산화",
         "신규혜택",
-        "아르테 럭스다운",
-        "벤투스3in1"
+        "아르테 필드파카",
+        "아르테 트렌치"
       ],
-      "collected_at": "2026-11-28 23:10:08",
+      "collected_at": "2026-11-29 11:16:38",
       "source": "https://search.naver.com/search.naver?query=%EB%84%A4%ED%8C%8C",
       "capture_path": "reports/daily_digest/data/powerlink_captures/네파.png",
       "capture_method": "playwright_element:desktop",
-      "hero_image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261103_152%2F1793675765597FVOt0_JPEG%2F6ae951f5e3a3c6476c8048b8.jpg&type=o&size=472x472&ttype=input&autoRotate=true",
-      "thumb_area_image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261103_152%2F1793675765597FVOt0_JPEG%2F6ae951f5e3a3c6476c8048b8.jpg&type=o&size=472x472&ttype=input&autoRotate=true",
+      "hero_image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261103_29%2F17936759666561hVJj_JPEG%2F6ae952be379d9324cd4ee583.jpg&type=o&size=472x472&ttype=input&autoRotate=true",
+      "thumb_area_image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261103_29%2F17936759666561hVJj_JPEG%2F6ae952be379d9324cd4ee583.jpg&type=o&size=472x472&ttype=input&autoRotate=true",
       "cards_detail": [
         {
-          "name": "아르테 럭스다운",
-          "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261103_13%2F1793675765592OVNYI_JPEG%2F6ae951f5e3a3c6476c8048b5.jpg&type=o&size=232x152&ttype=input&autoRotate=true",
+          "name": "아르테 필드파카",
+          "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261103_287%2F1793675966658NoSI4_JPEG%2F6ae952be379d9324cd4ee585.jpg&type=o&size=232x152&ttype=input&autoRotate=true",
           "alt": ""
         },
         {
-          "name": "벤투스3in1",
-          "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261103_14%2F1793675765595cc6CW_JPEG%2F6ae951f5e3a3c6476c8048b6.jpg&type=o&size=232x152&ttype=input&autoRotate=true",
+          "name": "아르테 트렌치",
+          "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261103_68%2F1793675966660wBGpW_JPEG%2F6ae952be379d9324cd4ee582.jpg&type=o&size=232x152&ttype=input&autoRotate=true",
           "alt": ""
         },
         {
           "name": "에어써밋 다운",
-          "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261106_55%2F1793943385436cDvfn_JPEG%2F6aed6759426102c8fb3b4256.jpg&type=o&size=232x152&ttype=input&autoRotate=true",
+          "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20260929_207%2F1790673887377ooF7P_JPEG%2F6abb83df14978560fb34d432.jpg&type=o&size=232x152&ttype=input&autoRotate=true",
           "alt": ""
         }
       ]
