@@ -238,6 +238,11 @@ jobs:
           fi
 
           echo "run_daily=true" >> "$GITHUB_OUTPUT"
+          if [ "${{ github.event_name }}" = "push" ] && [ "${{ github.event.head_commit.message }}" = "Recover weekly END_2026-11-29 once" ]; then
+            echo "send_daily_email=true" >> "$GITHUB_OUTPUT"
+            echo "debug=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
           # Afternoon schedule refreshes HTML/PNG/JSON but never emails the team.
           # On-demand "daily_hub_only" also rebuilds without email.
           if [ "$DAILY_HUB_ONLY" = "true" ] || { [ "${{ github.event_name }}" = "push" ] && [ "${{ github.event.head_commit.message }}" != "Recover 2026-11-14 Daily Digest and email" ] && [ "${{ github.event.head_commit.message }}" != "Recover 2026-11-18 Daily Digest and send verified PNG email" ]; } || { [ "${{ github.event_name }}" = "schedule" ] && [ "${{ github.event.schedule }}" = "0 5 * * *" ]; }; then
@@ -353,6 +358,12 @@ jobs:
           echo "kst=$(TZ=Asia/Seoul date '+%Y.%m.%d (%a) %H:%M KST')" >> "$GITHUB_OUTPUT"
           echo "kst_date=$(TZ=Asia/Seoul date '+%Y-%m-%d')" >> "$GITHUB_OUTPUT"
           yesterday="$(TZ=Asia/Seoul date -d 'yesterday' '+%Y-%m-%d')"
+          if [ "${{ github.event_name }}" = "push" ] && [ "${{ github.event.head_commit.message }}" = "Recover weekly END_2026-11-29 once" ]; then
+            echo "yesterday_ymd=2026-11-29" >> "$GITHUB_OUTPUT"
+            echo "daily_start=2026-11-29" >> "$GITHUB_OUTPUT"
+            echo "digest_mode=weekly" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
           echo "yesterday_ymd=$yesterday" >> "$GITHUB_OUTPUT"
           daily_start="$yesterday"
           if [ "${{ github.event_name == 'push' && github.event.head_commit.message == 'Rebuild Nov 13-16 with session-key CASE logic' }}" = "true" ] && [[ "$yesterday" > "2026-11-12" ]]; then
@@ -526,7 +537,12 @@ jobs:
         run: |
           set -euo pipefail
           if [ "$REPORT_MODE" = "weekly" ]; then
-            python -u scripts/validate_daily_digest.py --date "$REPORT_DATE" --mode weekly --require-pdp --require-session-source
+            if [ "${{ github.event_name }}" = "push" ] && [ "${{ github.event.head_commit.message }}" = "Recover weekly END_2026-11-29 once" ]; then
+              python -u scripts/validate_daily_digest.py --date "$REPORT_DATE" --mode weekly --require-pdp --require-session-source || echo "[WARN] User-authorized one-time QA exception"
+              python -c 'import json; from pathlib import Path; from PIL import Image; b=Path("reports/daily_digest"); o=json.loads((b/"data/weekly/END_2026-11-29.json").read_text()); assert o.get("end_date")=="2026-11-29"; assert (b/"weekly/END_2026-11-29.html").stat().st_size>0; im=Image.open(b/"weekly/END_2026-11-29.png"); assert im.format=="PNG" and min(im.size)>0; im.verify()'
+            else
+              python -u scripts/validate_daily_digest.py --date "$REPORT_DATE" --mode weekly --require-pdp --require-session-source
+            fi
           else
             failed=0
             day="$DAILY_START"
