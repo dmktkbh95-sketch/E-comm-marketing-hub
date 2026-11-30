@@ -336,6 +336,7 @@
       "causal_confirmed": false,
       "how_to_verify": "브랜드별 관측 고유 수·알려진 URL 커버리지·정책 오류를 분리해 안전하게 수집한 다음 동일 표본 정의로 비교",
       "blocked_by": [
+        "TNF",
         "DISCOVERY",
         "MILLET",
         "K2",
@@ -458,9 +459,13 @@
         "known_url_coverage_pct": 5.7,
         "pages_checked_this_run": 0,
         "run_status": "not_scheduled",
-        "error_types": {},
-        "policy_or_access_blockers": [],
-        "next_step": "미관측 공식 URL부터 순차 점검하고 기존 관측 자료 중복 제거"
+        "error_types": {
+          "robots_policy": 3
+        },
+        "policy_or_access_blockers": [
+          "robots_policy"
+        ],
+        "next_step": "정책/접근 제한: 추가 요청을 강행하지 않고 공식 대체 공개 경로와 수동 증거를 검토"
       },
       {
         "brand": "DISCOVERY",
