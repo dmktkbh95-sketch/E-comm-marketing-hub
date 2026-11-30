@@ -1,55 +1,21 @@
 {
-  "collected_at": "2026-11-29 23:13:48",
+  "collected_at": "2026-11-30 11:11:34",
   "brands": [
     {
       "brand": "컬럼비아",
       "query": "컬럼비아",
-      "status": "ok",
-      "status_label": "수집 성공",
-      "headline": "이번 주말까지, 윈터페스티벌",
-      "main_copy": "UP TO 40% OFF 특가",
-      "sub_copy": "공식몰 단독 혜택까지 놓치지 마세요.",
-      "tags": [
-        "#New Arrivals",
-        "#BEST",
-        "#윈터페스티벌"
-      ],
-      "cards": [
-        "룰렛 이벤트",
-        "단독 스페셜딜",
-        "스페셜 기프트"
-      ],
-      "keyword_highlights": [
-        "#New Arrivals",
-        "#BEST",
-        "#윈터페스티벌",
-        "룰렛 이벤트",
-        "단독 스페셜딜",
-        "스페셜 기프트"
-      ],
-      "collected_at": "2026-11-29 23:13:48",
+      "status": "empty",
+      "status_label": "브랜드검색 박스 미검출",
+      "headline": "",
+      "main_copy": "",
+      "sub_copy": "",
+      "tags": [],
+      "cards": [],
+      "keyword_highlights": [],
+      "collected_at": "2026-11-30 11:11:34",
       "source": "https://search.naver.com/search.naver?query=%EC%BB%AC%EB%9F%BC%EB%B9%84%EC%95%84",
-      "capture_path": "reports/daily_digest/data/powerlink_captures/컬럼비아.png",
-      "capture_method": "playwright_element:desktop",
-      "hero_image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261119_74%2F1795058128389qI6hC_JPEG%2F6afe69d088d6e96eb5ef23d4.jpg&type=o&size=472x472&ttype=input&autoRotate=true",
-      "thumb_area_image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261119_74%2F1795058128389qI6hC_JPEG%2F6afe69d088d6e96eb5ef23d4.jpg&type=o&size=472x472&ttype=input&autoRotate=true",
-      "cards_detail": [
-        {
-          "name": "룰렛 이벤트",
-          "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261117_146%2F1794894541623ykYkp_JPEG%2F6afbeacd762d28164bbfbe14.jpg&type=o&size=232x152&ttype=input&autoRotate=true",
-          "alt": ""
-        },
-        {
-          "name": "단독 스페셜딜",
-          "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261117_199%2F17948945416239aTEg_JPEG%2F6afbeacd762d28164bbfbe16.jpg&type=o&size=232x152&ttype=input&autoRotate=true",
-          "alt": ""
-        },
-        {
-          "name": "스페셜 기프트",
-          "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261117_170%2F1794894541623DC1Fs_JPEG%2F6afbeacd762d28164bbfbe15.jpg&type=o&size=232x152&ttype=input&autoRotate=true",
-          "alt": ""
-        }
-      ]
+      "capture_path": "",
+      "capture_method": "playwright_element:not_found"
     },
     {
       "brand": "노스페이스",
@@ -78,7 +44,7 @@
         "블랙프라이데이",
         "프로젝트 다운"
       ],
-      "collected_at": "2026-11-29 23:13:48",
+      "collected_at": "2026-11-30 11:11:34",
       "source": "https://search.naver.com/search.naver?query=%EB%85%B8%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4",
       "capture_path": "reports/daily_digest/data/powerlink_captures/노스페이스.png",
       "capture_method": "playwright_element:desktop",
@@ -107,13 +73,14 @@
       "query": "뉴발란스",
       "status": "ok",
       "status_label": "수집 성공",
-      "headline": "뉴발란스 740BM2",
-      "main_copy": "스타일링의 중심을 잡아주는 740BM2",
-      "sub_copy": "뉴발란스 대표 블랙 컬러 신발을 만나보세요",
+      "headline": "연아의 NEW GREY Down",
+      "main_copy": "고급스러운 무드에 가벼움과 따뜻함까지",
+      "sub_copy": "다운의 새로운 기준, 뉴그레이 다운",
       "tags": [
         "740",
         "530",
-        "1906"
+        "1906",
+        "204L"
       ],
       "cards": [
         "BEST",
@@ -124,30 +91,30 @@
         "740",
         "530",
         "1906",
+        "204L",
         "BEST",
-        "NEW",
-        "런칭캘린더"
+        "NEW"
       ],
-      "collected_at": "2026-11-29 23:13:48",
+      "collected_at": "2026-11-30 11:11:34",
       "source": "https://search.naver.com/search.naver?query=%EB%89%B4%EB%B0%9C%EB%9E%80%EC%8A%A4",
       "capture_path": "reports/daily_digest/data/powerlink_captures/뉴발란스.png",
       "capture_method": "playwright_element:desktop",
-      "hero_image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261013_269%2F1791870821999A9dxW_JPEG%2F6acdc765a1e9189e0a48f5fe.jpg&type=o&size=472x472&ttype=input&autoRotate=true",
-      "thumb_area_image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261013_269%2F1791870821999A9dxW_JPEG%2F6acdc765a1e9189e0a48f5fe.jpg&type=o&size=472x472&ttype=input&autoRotate=true",
+      "hero_image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261117_43%2F1794891370382aeqXL_JPEG%2F6afbde6aefdd751a7165ec84.jpg&type=o&size=472x472&ttype=input&autoRotate=true",
+      "thumb_area_image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261117_43%2F1794891370382aeqXL_JPEG%2F6afbde6aefdd751a7165ec84.jpg&type=o&size=472x472&ttype=input&autoRotate=true",
       "cards_detail": [
         {
           "name": "BEST",
-          "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261013_67%2F1791870821996ylC6R_JPEG%2F6acdc765a1e9189e0a48f5fc.jpg&type=o&size=232x152&ttype=input&autoRotate=true",
+          "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261117_166%2F1794891370383y7rAM_JPEG%2F6afbde6aefdd751a7165ec83.jpg&type=o&size=232x152&ttype=input&autoRotate=true",
           "alt": ""
         },
         {
           "name": "NEW",
-          "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261013_56%2F1791870821987m6Nk0_JPEG%2F6acdc765a1e9189e0a48f5fd.jpg&type=o&size=232x152&ttype=input&autoRotate=true",
+          "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261117_157%2F17949033135505yrWB_JPEG%2F6afc0d1110e2f015520f4ea3.jpg&type=o&size=232x152&ttype=input&autoRotate=true",
           "alt": ""
         },
         {
           "name": "런칭캘린더",
-          "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261013_72%2F1791870821995BEerh_JPEG%2F6acdc765a1e9189e0a48f5fb.jpg&type=o&size=232x152&ttype=input&autoRotate=true",
+          "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261117_241%2F1794891370389xuxFA_JPEG%2F6afbde6aefdd751a7165ec81.jpg&type=o&size=232x152&ttype=input&autoRotate=true",
           "alt": ""
         }
       ]
@@ -179,7 +146,7 @@
         "여성",
         "남성"
       ],
-      "collected_at": "2026-11-29 23:13:48",
+      "collected_at": "2026-11-30 11:11:34",
       "source": "https://search.naver.com/search.naver?query=%EC%95%84%ED%81%AC%ED%85%8C%EB%A6%AD%EC%8A%A4",
       "capture_path": "reports/daily_digest/data/powerlink_captures/아크테릭스.png",
       "capture_method": "playwright_element:desktop",
@@ -230,7 +197,7 @@
         "다이아퓨즈",
         "써모쉴드 폴라텍"
       ],
-      "collected_at": "2026-11-29 23:13:48",
+      "collected_at": "2026-11-30 11:11:34",
       "source": "https://search.naver.com/search.naver?query=%EB%B8%94%EB%9E%99%EC%95%BC%ED%81%AC",
       "capture_path": "reports/daily_digest/data/powerlink_captures/블랙야크.png",
       "capture_method": "playwright_element:desktop",
@@ -259,16 +226,16 @@
       "query": "아이더",
       "status": "ok",
       "status_label": "수집 성공",
-      "headline": "그래티넘 푸퍼 다운",
-      "main_copy": "어떤 추위에도 움직임은 자유롭게",
-      "sub_copy": "가벼움에 볼륨을 더한 프리미엄 테크 다운",
+      "headline": "몽글릿 폭스다운",
+      "main_copy": "한눈에 시선을 사로잡는 풍성한 폭스 퍼",
+      "sub_copy": "몽글몽글한 부드러움, 우아한 실루엣",
       "tags": [
         "후리스",
         "트레킹화",
         "방한화"
       ],
       "cards": [
-        "몽글릿 폭스",
+        "그래티넘 푸퍼",
         "경량패딩",
         "헤비다운"
       ],
@@ -276,25 +243,25 @@
         "후리스",
         "트레킹화",
         "방한화",
-        "몽글릿 폭스",
+        "그래티넘 푸퍼",
         "경량패딩",
         "헤비다운"
       ],
-      "collected_at": "2026-11-29 23:13:48",
+      "collected_at": "2026-11-30 11:11:34",
       "source": "https://search.naver.com/search.naver?query=%EC%95%84%EC%9D%B4%EB%8D%94",
       "capture_path": "reports/daily_digest/data/powerlink_captures/아이더.png",
       "capture_method": "playwright_element:desktop",
-      "hero_image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261029_91%2F1793245040519IKfj1_PNG%2F6ae2bf70cbe5c4c271a6c4e8.png&type=o&size=472x472&ttype=input&autoRotate=true",
-      "thumb_area_image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261029_91%2F1793245040519IKfj1_PNG%2F6ae2bf70cbe5c4c271a6c4e8.png&type=o&size=472x472&ttype=input&autoRotate=true",
+      "hero_image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261109_9%2F1794200179094xHcXu_PNG%2F6af1527354d1fb71e4701150.png&type=o&size=472x472&ttype=input&autoRotate=true",
+      "thumb_area_image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261109_9%2F1794200179094xHcXu_PNG%2F6af1527354d1fb71e4701150.png&type=o&size=472x472&ttype=input&autoRotate=true",
       "cards_detail": [
         {
-          "name": "몽글릿 폭스",
-          "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261109_162%2F1794200662745fWnV8_PNG%2F6af154566a3aa01db1d04af0.png&type=o&size=232x152&ttype=input&autoRotate=true",
+          "name": "그래티넘 푸퍼",
+          "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261109_277%2F1794189366158nSVQR_PNG%2F6af12836ddd8a12b7d4cf732.png&type=o&size=232x152&ttype=input&autoRotate=true",
           "alt": ""
         },
         {
           "name": "경량패딩",
-          "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261029_40%2F1793244680565Vo5LV_PNG%2F6ae2be08541f7859d35c84b3.png&type=o&size=232x152&ttype=input&autoRotate=true",
+          "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261029_203%2F1793245040497Bet8C_PNG%2F6ae2bf70cbe5c4c271a6c4e4.png&type=o&size=232x152&ttype=input&autoRotate=true",
           "alt": ""
         },
         {
@@ -309,9 +276,9 @@
       "query": "K2",
       "status": "ok",
       "status_label": "수집 성공",
-      "headline": "K2 솔라스피어",
-      "main_copy": "들어온 열은 가두고 나가는 열은 막아주는",
-      "sub_copy": "프리미엄 유러피안 발열구스다운",
+      "headline": "K2 씬에어 아토",
+      "main_copy": "씬다운에 더블챔버시스템으로",
+      "sub_copy": "더욱 완벽해진 씬에어",
       "tags": [
         "K2패딩",
         "씬에어",
@@ -320,8 +287,8 @@
       ],
       "cards": [
         "트리니티퀸",
-        "씬에어 아토",
-        "도로시"
+        "솔라스피어",
+        "에어로스피어"
       ],
       "keyword_highlights": [
         "K2패딩",
@@ -329,14 +296,14 @@
         "플라이하이크",
         "등산화",
         "트리니티퀸",
-        "씬에어 아토"
+        "솔라스피어"
       ],
-      "collected_at": "2026-11-29 23:13:48",
+      "collected_at": "2026-11-30 11:11:34",
       "source": "https://search.naver.com/search.naver?query=K2",
       "capture_path": "reports/daily_digest/data/powerlink_captures/K2.png",
       "capture_method": "playwright_element:desktop",
-      "hero_image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261028_26%2F1793174719859tagC0_PNG%2F6ae1acbfcf495943e0cda82e.png&type=o&size=472x472&ttype=input&autoRotate=true",
-      "thumb_area_image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261028_26%2F1793174719859tagC0_PNG%2F6ae1acbfcf495943e0cda82e.png&type=o&size=472x472&ttype=input&autoRotate=true",
+      "hero_image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261103_69%2F1793693339459FimRc_PNG%2F6ae9969b665bc71c453e793e.png&type=o&size=472x472&ttype=input&autoRotate=true",
+      "thumb_area_image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261103_69%2F1793693339459FimRc_PNG%2F6ae9969b665bc71c453e793e.png&type=o&size=472x472&ttype=input&autoRotate=true",
       "cards_detail": [
         {
           "name": "트리니티퀸",
@@ -344,13 +311,13 @@
           "alt": ""
         },
         {
-          "name": "씬에어 아토",
-          "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261028_156%2F1793174464930kdW5z_PNG%2F6ae1abc07964b9593cff3f45.png&type=o&size=232x152&ttype=input&autoRotate=true",
+          "name": "솔라스피어",
+          "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261110_141%2F1794278780093q6xsM_PNG%2F6af2857cd29e289f129178ae.png&type=o&size=232x152&ttype=input&autoRotate=true",
           "alt": ""
         },
         {
-          "name": "도로시",
-          "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261028_26%2F179317446492709CVE_PNG%2F6ae1abc07964b9593cff3f47.png&type=o&size=232x152&ttype=input&autoRotate=true",
+          "name": "에어로스피어",
+          "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261110_104%2F1794278780095E8Kw2_PNG%2F6af2857cd29e289f129178b1.png&type=o&size=232x152&ttype=input&autoRotate=true",
           "alt": ""
         }
       ]
@@ -379,7 +346,7 @@
         "남성 다운",
         "윈터 슈즈"
       ],
-      "collected_at": "2026-11-29 23:13:48",
+      "collected_at": "2026-11-30 11:11:34",
       "source": "https://search.naver.com/search.naver?query=%EB%94%94%EC%8A%A4%EC%BB%A4%EB%B2%84%EB%A6%AC",
       "capture_path": "reports/daily_digest/data/powerlink_captures/디스커버리.png",
       "capture_method": "playwright_element:desktop",
@@ -430,7 +397,7 @@
         "밀레프랑스",
         "울 베이스레이어"
       ],
-      "collected_at": "2026-11-29 23:13:48",
+      "collected_at": "2026-11-30 11:11:34",
       "source": "https://search.naver.com/search.naver?query=%EB%B0%80%EB%A0%88",
       "capture_path": "reports/daily_digest/data/powerlink_captures/밀레.png",
       "capture_method": "playwright_element:desktop",
@@ -481,7 +448,7 @@
         "아르테 럭스다운",
         "벤투스3in1"
       ],
-      "collected_at": "2026-11-29 23:13:48",
+      "collected_at": "2026-11-30 11:11:34",
       "source": "https://search.naver.com/search.naver?query=%EB%84%A4%ED%8C%8C",
       "capture_path": "reports/daily_digest/data/powerlink_captures/네파.png",
       "capture_method": "playwright_element:desktop",
