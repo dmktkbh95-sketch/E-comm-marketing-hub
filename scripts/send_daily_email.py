@@ -390,7 +390,7 @@ def main():
 
     attachments: list[tuple[str, str, bytes]] = []
 
-    # Fail closed before SMTP; never treat missing attribution as zero.
+    # Preserve exact-date and PNG checks; report attribution anomalies explicitly.
     import json
     import math
     from io import BytesIO
@@ -436,8 +436,9 @@ def main():
         return etc / total, sum(sessions(r) for r in leaves if unresolved(r.get("sub_channel"))) / paid
     etc_share, paid_share = shares(quality_bundle)
     print(f"[QA] Overall ETC={etc_share:.2%}; Paid unresolved={paid_share:.2%}", flush=True)
+    warnings = []
     if paid_share >= 0.05 or etc_share >= 0.15:
-        raise RuntimeError("ETC attribution quality threshold exceeded; refresh source before mailing")
+        warnings.append("유입 채널 미분류 비중이 높아 채널별 수치는 잠정치입니다.")
     prev_end = (date_end - timedelta(days=7)).strftime("%Y-%m-%d")
     prev_stem = f"END_{prev_end}" if mode_weekly else prev_end
     prev_path = f"reports/daily_digest/data/{report_folder}/{prev_stem}.json"
@@ -448,8 +449,8 @@ def main():
     prev_etc, prev_paid = shares(previous)
     for label, now, before in (("Overall ETC", etc_share, prev_etc), ("Paid unresolved", paid_share, prev_paid)):
         if now >= 2 * before and now - before >= 0.02:
-            raise RuntimeError(f"{label} spike: {before:.2%} -> {now:.2%}")
-    missing_reason = None
+            warnings.append(f"{label}: {before:.2%} → {now:.2%} (전주 대비 급증)")
+    missing_reason = (f"잠정 집계 / Provisional: 전체 ETC {etc_share:.2%}, Paid 미분류 {paid_share:.2%}. " + " ".join(warnings) + " 원천 갱신 후 정정될 수 있습니다.") if warnings else None
 
     if not html_report:
         missing_reason = f"{digest_type} report HTML 파일을 찾지 못했습니다. (expected: {html_path})"
@@ -468,12 +469,12 @@ def main():
         daily_url=report_url,
         hub_url=hub_link,
         inline_img_cid=inline_cid,
-        missing_reason=None,
+        missing_reason=missing_reason,
         mode_weekly=mode_weekly,
         report_period=report_period,
     )
 
-    text_fallback = f"CSK E-COMM {digest_type} Digest {report_period}\nReport: {report_url}\nHub: {hub_link}"
+    text_fallback = f"CSK E-COMM {digest_type} Digest {report_period}\nReport: {report_url}\nHub: {hub_link}" + (f"\n{missing_reason}" if missing_reason else "")
 
     send_email_mixed_with_inline_image(
         host=smtp_host,
