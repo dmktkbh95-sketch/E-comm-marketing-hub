@@ -1,6 +1,6 @@
 {
-  "date": "2026-11-29",
-  "checked_at_kst": "2026-11-29T11:16:21.597856+09:00",
+  "date": "2026-11-30",
+  "checked_at_kst": "2026-11-30T11:47:12.567422+09:00",
   "brand": "COLUMBIA",
   "status": "partial",
   "pages_checked": 33,
@@ -24,16 +24,10 @@
       "title": "WARM TO<BR> THE CORE 배너 이미지"
     },
     {
-      "local_image": "8d067f6131ec8875a8e0.png",
-      "image": "https://assetscdn49.styleship.com/assets/columbia/data/event/261029_EFW_list.jpg",
-      "url": "https://www.columbiakorea.co.kr/event/261029/efw.asp",
-      "title": "극강 추위 반사<BR>최강 한파 반사 배너 이미지"
-    },
-    {
-      "local_image": "e98eae87abfdb3369d4f.png",
-      "image": "https://assetscdn49.styleship.com/assets/columbia/data/banner/261118_winter_open_mainbanner_dt_bg.jpg",
-      "url": "https://www.columbiakorea.co.kr/event/261120/winter_festival.asp",
-      "title": "WINTER FESTIVAL"
+      "local_image": "2d1dc73eef6ccf982eed.png",
+      "image": "https://assetscdn49.styleship.com/assets/columbia/data/banner/261130_ski_mainbanner_dt_bg.jpg",
+      "url": "https://www.columbiakorea.co.kr/event/261130/ski_collection.asp",
+      "title": "WHEN NATURE COMES OUT SWINGING."
     },
     {
       "local_image": "a10e1cb99c572f617496.png",
@@ -54,16 +48,22 @@
       "title": "BUGABOO™ IS BACK"
     },
     {
-      "local_image": "6eab24362b6d2a239294.png",
-      "image": "https://assetscdn49.styleship.com/assets/columbia/data/event/261118_winter_open_list.jpg",
-      "url": "https://www.columbiakorea.co.kr/event/261120/winter_festival.asp",
-      "title": "WINTER FESTIVAL"
+      "local_image": "0b681b23a6531ab97014.png",
+      "image": "https://assetscdn49.styleship.com/assets/columbia/data/event/261130_ski_list.jpg",
+      "url": "https://www.columbiakorea.co.kr/event/261130/ski_collection.asp",
+      "title": "WHEN NATURE<BR>COMES OUT<BR>SWINGING. 배너 이미지"
     },
     {
       "local_image": "ca9f3e4e4b081831defa.png",
       "image": "https://assetscdn49.styleship.com/assets/columbia/data/event/261022_BUGABOO_list.jpg",
       "url": "https://www.columbiakorea.co.kr/event/261116/bugaboo.asp",
       "title": "BUGABOO™\nIS BACK"
+    },
+    {
+      "local_image": "8d067f6131ec8875a8e0.png",
+      "image": "https://assetscdn49.styleship.com/assets/columbia/data/event/261029_EFW_list.jpg",
+      "url": "https://www.columbiakorea.co.kr/event/261029/efw.asp",
+      "title": "극강 추위 반사<BR>최강 한파 반사 배너 이미지"
     },
     {
       "local_image": "062a8e04df53ee71b569.png",
@@ -152,6 +152,14 @@
     {
       "title": "극강 추위 반사 최강 한파 반사 | 컬럼비아 COLUMBIA",
       "url": "https://www.columbiakorea.co.kr/event/261029/efw.asp",
+      "evidence": [
+        "Sale"
+      ],
+      "date_mentions": []
+    },
+    {
+      "title": "WHEN NATURE COMES OUT SWINGING | 컬럼비아 COLUMBIA",
+      "url": "https://www.columbiakorea.co.kr/event/261130/ski_collection.asp",
       "evidence": [
         "Sale"
       ],
@@ -272,6 +280,14 @@
       "date_mentions": []
     },
     {
+      "title": "FALL SEASON OFF UP TO 30% | 컬럼비아 COLUMBIA",
+      "url": "https://www.columbiakorea.co.kr/event/261015/seasonoff.asp",
+      "evidence": [
+        "Sale"
+      ],
+      "date_mentions": []
+    },
+    {
       "title": "EVENT | 컬럼비아 COLUMBIA",
       "url": "https://www.columbiakorea.co.kr/event/240708/review.asp",
       "evidence": [
@@ -291,14 +307,6 @@
     {
       "title": "EXCLUSIVE SPECIAL OFFER | 컬럼비아 COLUMBIA",
       "url": "https://www.columbiakorea.co.kr/event/261022/exclusive-offer.asp",
-      "evidence": [
-        "Sale"
-      ],
-      "date_mentions": []
-    },
-    {
-      "title": "FALL SEASON OFF UP TO 30% | 컬럼비아 COLUMBIA",
-      "url": "https://www.columbiakorea.co.kr/event/261015/seasonoff.asp",
       "evidence": [
         "Sale"
       ],
