@@ -229,9 +229,34 @@ jobs:
           python -c 'import json; from pathlib import Path; from PIL import Image; b=Path("reports/daily_digest"); o=json.loads((b/"data/weekly/END_2026-11-29.json").read_text()); assert o["mode"]=="weekly" and o["period"]=={"start":"2026-11-23","end":"2026-11-29"}; assert (b/"weekly/END_2026-11-29.html").stat().st_size>0; im=Image.open(b/"weekly/END_2026-11-29.png"); assert im.format=="PNG" and min(im.size)>0; im.verify()'
           python -u scripts/send_daily_email.py
 
+  send_today_existing_20261201:
+    if: ${{ github.event_name == 'push' && github.event.head_commit.message == 'Send existing November 30 digest with provisional warning' && github.run_attempt == 1 }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Send existing verified-date report (no new query)
+        env:
+          SMTP_HOST: ${{ vars.SMTP_HOST }}
+          SMTP_PORT: ${{ vars.SMTP_PORT }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASS: ${{ secrets.SMTP_PASS }}
+          DAILY_RECIPIENTS: ${{ vars.DAILY_RECIPIENTS }}
+          HUB_URL: ${{ vars.HUB_URL }}
+          REPORT_DATE: "2026-11-30"
+          REPORT_MODE: daily
+          MODE_DAILY_ONLY: "true"
+        run: |
+          set -euo pipefail
+          pip install pillow
+          python -m py_compile scripts/send_daily_email.py
+          python -u scripts/send_daily_email.py
+
   run:
     # One-time silent refresh for today; normal future refreshes use the schedule.
-    if: ${{ (github.event_name != 'push' || github.event.head_commit.message != 'Fix scheduled digest mode and mail QA smoke test') && (github.event_name != 'workflow_dispatch' || inputs.recovery_only != 'true') && (github.event_name != 'push' || github.event.head_commit.message != 'Diagnose ETC and PDP rebuild Nov 13-14 no email') && (github.event_name != 'push' || github.event.head_commit.message != 'Send existing weekly END_2026-11-29 PNG once') }}
+    if: ${{ (github.event_name != 'push' || (github.event.head_commit.message != 'Fix scheduled digest mode and mail QA smoke test' && github.event.head_commit.message != 'Send existing November 30 digest with provisional warning')) && (github.event_name != 'workflow_dispatch' || inputs.recovery_only != 'true') && (github.event_name != 'push' || github.event.head_commit.message != 'Diagnose ETC and PDP rebuild Nov 13-14 no email') && (github.event_name != 'push' || github.event.head_commit.message != 'Send existing weekly END_2026-11-29 PNG once') }}
     runs-on: ubuntu-latest
     env:
       FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: "true"
