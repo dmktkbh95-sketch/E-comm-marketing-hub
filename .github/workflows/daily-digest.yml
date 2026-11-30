@@ -231,7 +231,7 @@ jobs:
 
   run:
     # One-time silent refresh for today; normal future refreshes use the schedule.
-    if: ${{ (github.event_name != 'workflow_dispatch' || inputs.recovery_only != 'true') && (github.event_name != 'push' || github.event.head_commit.message != 'Diagnose ETC and PDP rebuild Nov 13-14 no email') && (github.event_name != 'push' || github.event.head_commit.message != 'Send existing weekly END_2026-11-29 PNG once') }}
+    if: ${{ (github.event_name != 'push' || github.event.head_commit.message != 'Fix scheduled digest mode and mail QA smoke test') && (github.event_name != 'workflow_dispatch' || inputs.recovery_only != 'true') && (github.event_name != 'push' || github.event.head_commit.message != 'Diagnose ETC and PDP rebuild Nov 13-14 no email') && (github.event_name != 'push' || github.event.head_commit.message != 'Send existing weekly END_2026-11-29 PNG once') }}
     runs-on: ubuntu-latest
     env:
       FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: "true"
@@ -324,7 +324,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          python -m py_compile daily_digest_live_final.py daily_digest_session_source.py scripts/validate_daily_digest.py
+          python -m py_compile daily_digest_live_final.py daily_digest_session_source.py scripts/validate_daily_digest.py scripts/send_daily_email.py
           python - <<'PY'
           from daily_digest_live_final import pdp_compare_svg, classify_looker_channel
           cases = [
@@ -398,7 +398,7 @@ jobs:
           echo "daily_start=$daily_start" >> "$GITHUB_OUTPUT"
           # The 14:00 rerun always refreshes YESTERDAY's daily report,
           # including Sundays reviewed on Monday. Keep Monday morning weekly.
-          if { [ "${{ github.event_name }}" = "schedule" ] && [ "${{ github.event.schedule }}" = "0 5 * * *" ]; } || [ "${{ github.event_name }}" = "push" ]; then
+          if { [ "${{ github.event_name }}" = "schedule" ] && [ "${{ github.event.schedule }}" = "0 5 * * *" ]; } || { [ "${{ github.event_name }}" = "push" ] && [ "${{ steps.modes.outputs.send_daily_email }}" != "true" ]; }; then
             echo "digest_mode=daily" >> "$GITHUB_OUTPUT"
           elif [ "$(TZ=Asia/Seoul date '+%u')" = "1" ]; then
             echo "digest_mode=weekly" >> "$GITHUB_OUTPUT"
