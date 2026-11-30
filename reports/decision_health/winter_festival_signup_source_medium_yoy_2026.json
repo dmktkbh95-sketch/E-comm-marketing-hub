@@ -1,14 +1,14 @@
 {
   "schema": 1,
   "status": "ga4_measured_yoy",
-  "generated_utc": "2026-11-23T04:47:15.468889+00:00",
+  "generated_utc": "2026-11-30T02:42:46.144015+00:00",
   "source": "GA4 Data API property 358593394",
   "definition": {
     "signup": "eventCount filtered to exact eventName=signup_complete (NOT GA4 newUsers)",
     "alternative_events": "sign_up and sign_up_complete shown separately; do NOT add automatically",
     "purchase": "same source/medium's ALL purchasers, not necessarily newly registered members",
     "attribution": "GA4 sessionSourceMedium for signup events and separate traffic metrics",
-    "same_weekday": "2025 11/21 Fri vs 2026 11/20 Fri; matched Fri-Sun 3-day comparison"
+    "same_weekday": "2025 11/21 Fri vs 2026 11/20 Fri; matched event elapsed days, full D1-D10 Fri-Sun; recent GA4 data may be revised"
   },
   "periods": {
     "D1-D2": {
@@ -6457,6 +6457,5473 @@
           "sessions": 90343,
           "orders": 933,
           "revenue": 144034405
+        }
+      },
+      "matched_signup_complete_in_both_years": true
+    },
+    "D1-D10": {
+      "period": {
+        "2025": [
+          "2025-11-21",
+          "2025-11-30"
+        ],
+        "2026": [
+          "2026-11-20",
+          "2026-11-29"
+        ]
+      },
+      "rows": [
+        {
+          "source_medium": "naverbs / cpc",
+          "2025": {
+            "signup_complete": 770,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 29653,
+            "orders": 678,
+            "revenue": 112681320
+          },
+          "2026": {
+            "signup_complete": 1347,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 39914,
+            "orders": 811,
+            "revenue": 147580930
+          }
+        },
+        {
+          "source_medium": "google / cpc",
+          "2025": {
+            "signup_complete": 233,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 39549,
+            "orders": 181,
+            "revenue": 31256880
+          },
+          "2026": {
+            "signup_complete": 335,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 24202,
+            "orders": 260,
+            "revenue": 42685547
+          }
+        },
+        {
+          "source_medium": "meta / banner",
+          "2025": {
+            "signup_complete": 185,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 24741,
+            "orders": 95,
+            "revenue": 10737475
+          },
+          "2026": {
+            "signup_complete": 343,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 26097,
+            "orders": 103,
+            "revenue": 17318268
+          }
+        },
+        {
+          "source_medium": "(direct) / (none)",
+          "2025": {
+            "signup_complete": 170,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 18327,
+            "orders": 174,
+            "revenue": 27840070
+          },
+          "2026": {
+            "signup_complete": 291,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 18527,
+            "orders": 258,
+            "revenue": 50749631
+          }
+        },
+        {
+          "source_medium": "naver / cpc",
+          "2025": {
+            "signup_complete": 230,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 8407,
+            "orders": 97,
+            "revenue": 24056885
+          },
+          "2026": {
+            "signup_complete": 105,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 3347,
+            "orders": 40,
+            "revenue": 7426234
+          }
+        },
+        {
+          "source_medium": "m.search.naver.com / referral",
+          "2025": {
+            "signup_complete": 133,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 5290,
+            "orders": 95,
+            "revenue": 17397915
+          },
+          "2026": {
+            "signup_complete": 127,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 3589,
+            "orders": 70,
+            "revenue": 12109351
+          }
+        },
+        {
+          "source_medium": "kakao / da",
+          "2025": {
+            "signup_complete": 59,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 4658,
+            "orders": 27,
+            "revenue": 4302260
+          },
+          "2026": {
+            "signup_complete": 98,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 6328,
+            "orders": 36,
+            "revenue": 4455878
+          }
+        },
+        {
+          "source_medium": "KAKAO_CH / KAKAO_CH",
+          "2025": {
+            "signup_complete": 71,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 20367,
+            "orders": 272,
+            "revenue": 34962425
+          },
+          "2026": {
+            "signup_complete": 80,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 10101,
+            "orders": 159,
+            "revenue": 18836853
+          }
+        },
+        {
+          "source_medium": "google / organic",
+          "2025": {
+            "signup_complete": 66,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 4319,
+            "orders": 50,
+            "revenue": 8321110
+          },
+          "2026": {
+            "signup_complete": 65,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 4819,
+            "orders": 40,
+            "revenue": 6494660
+          }
+        },
+        {
+          "source_medium": "daangn / da",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 111,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 10948,
+            "orders": 5,
+            "revenue": 370760
+          }
+        },
+        {
+          "source_medium": "(not set)",
+          "2025": {
+            "signup_complete": 7,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 838,
+            "orders": 9,
+            "revenue": 1015610
+          },
+          "2026": {
+            "signup_complete": 60,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 2670,
+            "orders": 120,
+            "revenue": 22899240
+          }
+        },
+        {
+          "source_medium": "criteo / banner",
+          "2025": {
+            "signup_complete": 46,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 8437,
+            "orders": 71,
+            "revenue": 9014840
+          },
+          "2026": {
+            "signup_complete": 18,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 5207,
+            "orders": 44,
+            "revenue": 6335070
+          }
+        },
+        {
+          "source_medium": "ig / paid",
+          "2025": {
+            "signup_complete": 4,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1594,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 51,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 9856,
+            "orders": 5,
+            "revenue": 622513
+          }
+        },
+        {
+          "source_medium": "naver / organic",
+          "2025": {
+            "signup_complete": 30,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1820,
+            "orders": 40,
+            "revenue": 15337950
+          },
+          "2026": {
+            "signup_complete": 20,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1060,
+            "orders": 16,
+            "revenue": 3026849
+          }
+        },
+        {
+          "source_medium": "naver / shopping_ad",
+          "2025": {
+            "signup_complete": 30,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1825,
+            "orders": 15,
+            "revenue": 4025185
+          },
+          "2026": {
+            "signup_complete": 11,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 661,
+            "orders": 3,
+            "revenue": 610550
+          }
+        },
+        {
+          "source_medium": "naver / da",
+          "2025": {
+            "signup_complete": 40,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 13840,
+            "orders": 6,
+            "revenue": 727050
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "msearch.shopping.naver.com / referral",
+          "2025": {
+            "signup_complete": 28,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 505,
+            "orders": 12,
+            "revenue": 1205410
+          },
+          "2026": {
+            "signup_complete": 11,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 474,
+            "orders": 5,
+            "revenue": 521270
+          }
+        },
+        {
+          "source_medium": "blind / da",
+          "2025": {
+            "signup_complete": 38,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 5017,
+            "orders": 4,
+            "revenue": 996650
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 11,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "daum / organic",
+          "2025": {
+            "signup_complete": 15,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1481,
+            "orders": 30,
+            "revenue": 3957760
+          },
+          "2026": {
+            "signup_complete": 22,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1272,
+            "orders": 25,
+            "revenue": 3667318
+          }
+        },
+        {
+          "source_medium": "toss / da",
+          "2025": {
+            "signup_complete": 35,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 4063,
+            "orders": 3,
+            "revenue": 334950
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "meta_BD / MT",
+          "2025": {
+            "signup_complete": 34,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 21843,
+            "orders": 2,
+            "revenue": 426200
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 5,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "META_BD / META_BD",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 30,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 34817,
+            "orders": 5,
+            "revenue": 514000
+          }
+        },
+        {
+          "source_medium": "search.shopping.naver.com / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 27,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 539,
+            "orders": 19,
+            "revenue": 2012298
+          }
+        },
+        {
+          "source_medium": "m.search.naver.com / cpc",
+          "2025": {
+            "signup_complete": 7,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 607,
+            "orders": 6,
+            "revenue": 1439870
+          },
+          "2026": {
+            "signup_complete": 16,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 540,
+            "orders": 10,
+            "revenue": 1388350
+          }
+        },
+        {
+          "source_medium": "m.search.daum.net / referral",
+          "2025": {
+            "signup_complete": 12,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 589,
+            "orders": 2,
+            "revenue": 260080
+          },
+          "2026": {
+            "signup_complete": 6,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 468,
+            "orders": 6,
+            "revenue": 814220
+          }
+        },
+        {
+          "source_medium": "chatgpt.com / ai-assistant",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 17,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 795,
+            "orders": 5,
+            "revenue": 802558
+          }
+        },
+        {
+          "source_medium": "m.blog.naver.com / referral",
+          "2025": {
+            "signup_complete": 2,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 164,
+            "orders": 1,
+            "revenue": 73600
+          },
+          "2026": {
+            "signup_complete": 15,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 209,
+            "orders": 1,
+            "revenue": 191050
+          }
+        },
+        {
+          "source_medium": "ig / social",
+          "2025": {
+            "signup_complete": 2,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 25,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 14,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 925,
+            "orders": 6,
+            "revenue": 884470
+          }
+        },
+        {
+          "source_medium": "bing / organic",
+          "2025": {
+            "signup_complete": 5,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 310,
+            "orders": 10,
+            "revenue": 1075860
+          },
+          "2026": {
+            "signup_complete": 8,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 289,
+            "orders": 9,
+            "revenue": 1665800
+          }
+        },
+        {
+          "source_medium": "criteo / display",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 11,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 2424,
+            "orders": 9,
+            "revenue": 1541060
+          }
+        },
+        {
+          "source_medium": "Facebook / banner",
+          "2025": {
+            "signup_complete": 4,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 2520,
+            "orders": 1,
+            "revenue": 219640
+          },
+          "2026": {
+            "signup_complete": 6,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 4146,
+            "orders": 5,
+            "revenue": 281350
+          }
+        },
+        {
+          "source_medium": "cr.shopping.naver.com / referral",
+          "2025": {
+            "signup_complete": 4,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 146,
+            "orders": 5,
+            "revenue": 1011250
+          },
+          "2026": {
+            "signup_complete": 5,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 241,
+            "orders": 4,
+            "revenue": 334920
+          }
+        },
+        {
+          "source_medium": "adwords / ppc",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 7,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 466,
+            "orders": 3,
+            "revenue": 177650
+          }
+        },
+        {
+          "source_medium": "l.instagram.com / referral",
+          "2025": {
+            "signup_complete": 5,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 294,
+            "orders": 2,
+            "revenue": 442880
+          },
+          "2026": {
+            "signup_complete": 2,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 166,
+            "orders": 2,
+            "revenue": 303850
+          }
+        },
+        {
+          "source_medium": "link.naver.com / referral",
+          "2025": {
+            "signup_complete": 4,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 67,
+            "orders": 3,
+            "revenue": 1256270
+          },
+          "2026": {
+            "signup_complete": 1,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 53,
+            "orders": 1,
+            "revenue": 174780
+          }
+        },
+        {
+          "source_medium": "blog.naver.com / referral",
+          "2025": {
+            "signup_complete": 2,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 70,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 2,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 38,
+            "orders": 1,
+            "revenue": 94320
+          }
+        },
+        {
+          "source_medium": "cr2.shopping.naver.com / referral",
+          "2025": {
+            "signup_complete": 2,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 46,
+            "orders": 2,
+            "revenue": 947770
+          },
+          "2026": {
+            "signup_complete": 2,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 96,
+            "orders": 3,
+            "revenue": 372240
+          }
+        },
+        {
+          "source_medium": "(data not available)",
+          "2025": {
+            "signup_complete": 2,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 790,
+            "orders": 2,
+            "revenue": 222200
+          },
+          "2026": {
+            "signup_complete": 1,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 416,
+            "orders": 2,
+            "revenue": 366380
+          }
+        },
+        {
+          "source_medium": "CREATOR_CREW / CREATOR_CREW",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 3,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 21,
+            "orders": 2,
+            "revenue": 361960
+          }
+        },
+        {
+          "source_medium": "LMS_ECOM / LMS_ECOM",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 5877,
+            "orders": 54,
+            "revenue": 6352490
+          },
+          "2026": {
+            "signup_complete": 2,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 5710,
+            "orders": 79,
+            "revenue": 11178313
+          }
+        },
+        {
+          "source_medium": "facebook.com / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 69,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 2,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 850,
+            "orders": 1,
+            "revenue": 67050
+          }
+        },
+        {
+          "source_medium": "namu.wiki / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 2,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 36,
+            "orders": 1,
+            "revenue": 68900
+          }
+        },
+        {
+          "source_medium": "naver.com / referral",
+          "2025": {
+            "signup_complete": 1,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 12,
+            "orders": 1,
+            "revenue": 114570
+          },
+          "2026": {
+            "signup_complete": 1,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 21,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "youtube / cpc",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 2,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 11,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "bit.ly / referral",
+          "2025": {
+            "signup_complete": 1,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 187,
+            "orders": 2,
+            "revenue": 45000
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 29,
+            "orders": 1,
+            "revenue": 17960
+          }
+        },
+        {
+          "source_medium": "br.nate.com / referral",
+          "2025": {
+            "signup_complete": 1,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 11,
+            "orders": 1,
+            "revenue": 55600
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 4,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "chatgpt.com / (none)",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 1,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 8,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "columbiasportswear.nl / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 2,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 1,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 4,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "m.keep.naver.com / referral",
+          "2025": {
+            "signup_complete": 1,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 43,
+            "orders": 2,
+            "revenue": 526170
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 49,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "pcmap.place.naver.com / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 48,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 1,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 31,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "youtube.com / referral",
+          "2025": {
+            "signup_complete": 1,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 11,
+            "orders": 1,
+            "revenue": 29000
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 17,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "(not set) / cpc",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 4,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "(other)",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 23,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "10.207.101.51 / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "10.88.24.18 / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "124.70.3.7 / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 7,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "127.0.0.1:4173 / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "183.97.56.145 / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "192.168.215.36 / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "2.mindfree23.com / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "365lighting.co.kr / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "Catalog / (not set)",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "Catalog / Catalog",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 13,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "DM / email",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 8,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 3,
+            "orders": 1,
+            "revenue": 80000
+          }
+        },
+        {
+          "source_medium": "E / (not set)",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "ECOM / ECOM",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "EDM / (not set)",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 59,
+            "orders": 2,
+            "revenue": 288200
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 22,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "EDM / EDM",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 429,
+            "orders": 10,
+            "revenue": 1563380
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1680,
+            "orders": 20,
+            "revenue": 1569659
+          }
+        },
+        {
+          "source_medium": "Email_mkt /",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "Email_mkt / (not set)",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 18,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 21,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "Email_mkt / Email_mkt",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 125,
+            "orders": 2,
+            "revenue": 240900
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 115,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "IGShopping / Social",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 16,
+            "orders": 1,
+            "revenue": 8250
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 36,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "Instagram / Feed",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 2,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "Instagram / feed",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "KAKAO_CH /",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 14,
+            "orders": 3,
+            "revenue": 318820
+          }
+        },
+        {
+          "source_medium": "KAKAO_CH / (none)",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "KAKAO_CH / (not set)",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 127,
+            "orders": 9,
+            "revenue": 2178570
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 195,
+            "orders": 12,
+            "revenue": 1478140
+          }
+        },
+        {
+          "source_medium": "KAKAO_FridnsTalk / KAKAO_FridnsTalk",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 320,
+            "orders": 19,
+            "revenue": 2680160
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 296,
+            "orders": 8,
+            "revenue": 1129487
+          }
+        },
+        {
+          "source_medium": "KAKAO_alimtalk /",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 39,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "KAKAO_alimtalk / (not set)",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 289,
+            "orders": 13,
+            "revenue": 2294515
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 284,
+            "orders": 7,
+            "revenue": 737575
+          }
+        },
+        {
+          "source_medium": "KAKAO_alimtalk / KAKAO_alimtalk",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 3275,
+            "orders": 159,
+            "revenue": 17629005
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1954,
+            "orders": 115,
+            "revenue": 13151075
+          }
+        },
+        {
+          "source_medium": "KAKAO_chatbot /",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "KAKAO_chatbot / (not set)",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 2,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "KAKAO_chatbot / KAKAO_chatbot",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 3,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 5,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "LME_ECOM /",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "LME_ECOM / (not set)",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "LMS_Brand_ECOM / LMS_Brand_ECOM",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 2,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "LMS_ECOM /",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 60,
+            "orders": 3,
+            "revenue": 490450
+          }
+        },
+        {
+          "source_medium": "LMS_ECOM / (none)",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 2,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "LMS_ECOM / (not set)",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 292,
+            "orders": 10,
+            "revenue": 1304970
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 564,
+            "orders": 17,
+            "revenue": 2369125
+          }
+        },
+        {
+          "source_medium": "LMS_ECOM / LMS_ECOM_0416_family",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 3,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "LMS_ECOM / LMS_ECOM_0416_seasonoff",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "LMS_ECOM / LMS_ECOM_0424_FamilyGift",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 2,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "LMS_ECOM / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 2,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "NAVER_BD / NAVER_BD",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 755,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "Seeding / Seeding",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "YOUTUBE_BD / YOUTUBE_BD",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 35,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "Youtube /",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "ad.search.naver.com / cpc",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 2,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "adsmanager.facebook.com / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 2,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "amazon.x-y.net / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "app-shopping.naver.com / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "ask / organic",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "b4u-ag.buynship.com / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 2,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "band.us / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "benz / partnership",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 9,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "bing / cpc",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 19,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "blekko.com / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "blindsearch.fejus.com / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "brandazine / archive",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 5,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "brandconnect.naver.com / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 23,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 2,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "cafe.daum.net / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "cafe.naver.com / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 2,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "calendar.naver.com / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 5,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "channel-b.lightning.force.com / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "chatgpt.com / (not set)",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 51,
+            "orders": 1,
+            "revenue": 81380
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "chatgpt.com / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 72,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "cn.bing.com / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 9,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 12,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "columbia.com / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 56,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 2,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "columbiamall.co.kr / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 12,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 9,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "columbiamall.kr / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "columbiamall.net / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 3,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "columbiasportswear.be / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 3,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "columbiasportswear.ch / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 3,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 4,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "columbiasportswear.co.uk / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 11,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 13,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "columbiasportswear.de / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 2,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "columbiasportswear.es / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "columbiasportswear.fi / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 2,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "columbiasportswear.fr / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 5,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "columbiasportswear.ie / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 2,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 2,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "consumerpicker.com / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 10,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "copilot.microsoft.com / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "criteo / (not set)",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 33,
+            "orders": 2,
+            "revenue": 277590
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 19,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "daangn /",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "daangn / (not set)",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 3,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "daum / cpc",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 27,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "dcinside.com / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "delivered.co.kr / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 4,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "dmitory.com / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 44,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "docuconv.mail.daum.net / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "duckduckgo / organic",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 2,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 8,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "ecosia.org / organic",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 3,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "ecoursefree.com / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "era-prod.hiforce.net / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 21,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "erp.leyifan.cn / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 6,
+            "orders": 3,
+            "revenue": 223800
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "eshgpt.xyz:9000 / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "excite.com / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "fb / paid",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 6,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "fit8.cre.ma / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 7,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "forms.cloud.microsoft / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 15,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "gall.dcinside.com / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "gcnk3329z4ky.feishu.cn / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 4,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "gemini.google.com / ai-assistant",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 38,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "gemini.google.com / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "google /",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 29,
+            "orders": 1,
+            "revenue": 35000
+          }
+        },
+        {
+          "source_medium": "google / (none)",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 2,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 2,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "google / (not set)",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 205,
+            "orders": 6,
+            "revenue": 1326980
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 310,
+            "orders": 14,
+            "revenue": 2137107
+          }
+        },
+        {
+          "source_medium": "google / YT",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 6,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "google / pmax",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "gwa.irons.co.kr / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "hcenter.shopping.naver.com / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "hi-force.feishu.cn / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 3,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "hk.search.yahoo.com / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 4,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "hulbee.com / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "iconseeker.com / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "ig / (not set)",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "ig / MT",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 3795,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "inhouse_purchase / inhouse_purchase",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 2,
+            "orders": 1,
+            "revenue": 5718240
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 5,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "instagram.com / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 57,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "ipconfirmer.com / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 13,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "itemdesc.ssg.com / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "kagi.com / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 2,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "kakao /",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 12,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "kakao / (not set)",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 76,
+            "orders": 3,
+            "revenue": 411740
+          }
+        },
+        {
+          "source_medium": "kakao_coupon / (not set)",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 4,
+            "orders": 2,
+            "revenue": 167760
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 5,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "kakao_coupon / kakao_coupon_welcom",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 68,
+            "orders": 4,
+            "revenue": 408260
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 84,
+            "orders": 5,
+            "revenue": 1009900
+          }
+        },
+        {
+          "source_medium": "keep.google.com / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 2,
+            "orders": 1,
+            "revenue": 219500
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "keep.naver.com / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 2,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "kr.hotdeals.com / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "kr.styletter.com / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 5,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "l.facebook.com / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 19,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 123,
+            "orders": 2,
+            "revenue": 539150
+          }
+        },
+        {
+          "source_medium": "l.threads.com / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 3,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "lm.facebook.com / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 6,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 153,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "localhost:8080 / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "lvpoiq4ue9.feishu.cn / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 35,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 12,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "m.ad.search.naver.com / cpc",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "m.baidu.com / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 3,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "m.columbiamall.co.kr / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "m.danawa.com / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 4,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 3,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "m.daum.net / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 2,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "m.dcinside.com / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 26,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "m.facebook.com / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 211,
+            "orders": 1,
+            "revenue": 90300
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 251,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "m.keep.naver.com / cpc",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 9,
+            "orders": 2,
+            "revenue": 202200
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "m.kin.naver.com / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "m.naver.com / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 10,
+            "orders": 1,
+            "revenue": 378160
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 12,
+            "orders": 2,
+            "revenue": 131890
+          }
+        },
+        {
+          "source_medium": "m.place.naver.com / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 58,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 55,
+            "orders": 1,
+            "revenue": 67050
+          }
+        },
+        {
+          "source_medium": "m.search.daum.net / cpc",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 14,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "m.shopping.naver.com / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "m.youtube.com / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "mail.google.com / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "mail.naver.com / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 2,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "managedq.com / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "manager.brandazine.com / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "map.kakao.com / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 2,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 3,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "media.adpnut.com / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 2,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "memo.naver.com / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "meta /",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 4,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "meta / (not set)",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 31,
+            "orders": 1,
+            "revenue": 59000
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 223,
+            "orders": 4,
+            "revenue": 383710
+          }
+        },
+        {
+          "source_medium": "meta-SiteLink / (not set)",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "meta-SiteLink / banner",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 43,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "meta_BD / banner_navy",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "mobile.facebook.com / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "moneyme90.tistory.com / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "mpointadmin.hyundaicard.com / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 73,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "msearch.shopping.naver.com / cpc",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "mstat.ifdo.co.kr:7443 / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 3,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "my.feishu.cn / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 4,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "my.naver.com / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 3,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "mywishlist.online / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 5,
+            "orders": 1,
+            "revenue": 119200
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "nativeapp.toutiao.com / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "naver / (not set)",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 55,
+            "orders": 5,
+            "revenue": 1431410
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 37,
+            "orders": 2,
+            "revenue": 463640
+          }
+        },
+        {
+          "source_medium": "naver / brand",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "naverbs /",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 77,
+            "orders": 2,
+            "revenue": 419620
+          }
+        },
+        {
+          "source_medium": "naverbs / (none)",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 5,
+            "orders": 1,
+            "revenue": 159760
+          }
+        },
+        {
+          "source_medium": "naverbs / (not set)",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 465,
+            "orders": 34,
+            "revenue": 5884630
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 846,
+            "orders": 43,
+            "revenue": 6745833
+          }
+        },
+        {
+          "source_medium": "newswp.net / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 5,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "nextgeeker.com / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "nsa-aet.sentinel.navercorp.com / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "ntp.msn.com / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 34,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 94,
+            "orders": 1,
+            "revenue": 149500
+          }
+        },
+        {
+          "source_medium": "omgili.com / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "omnimax_ig / omnimax_ig",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "payment-gateway-sandbox.tosspayments.com / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 16,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "perplexity /",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "perplexity / (not set)",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 14,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 9,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "perplexity.ai / ai-assistant",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 2,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "perplexity.ai / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 5,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "place.map.kakao.com / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 13,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 2,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "pocketpropel.com / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 5,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "poizon.feishu.cn / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 3,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "polymeta.com / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "prada.sentinel.navercorp.com / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "prod.danawa.com / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "pukinte-kkh.feishu.cn / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 3,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "r.search.yahoo.com / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "review8.cre.ma / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 114,
+            "orders": 7,
+            "revenue": 441330
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "risk-bpo.shizhuang-inc.com / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 9,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 5,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "roozzy.com / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "s.ppomppu.co.kr / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "scntcltx2wqx.feishu.cn / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "search.bestfinder.kr / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "search.todayfortune.co.kr / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 2,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "sg.search.yahoo.com / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "shield-ui.nsa-front-end.svc.pr1.io.navercorp.com / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 2,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "shopping.naver.com / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 14,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 2,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "silobreaker.com / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 2,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "skecherskorea.co.kr / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "squishysquashysearch.com / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 2,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "statics.teams.cdn.office.net / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 71,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "super-admin.shopfully.com / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "tagassistant.google.com / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "talk.naver.com / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 3,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "teams.public.onecdn.static.microsoft / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 49,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "themango.co.kr / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 2,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "theqoo.net / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "theriver.columbia.com / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 9,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "tmg1554.cafe24.com / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 13,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "tmg1772.cafe24.com / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 15,
+            "orders": 2,
+            "revenue": 89400
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 3,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "tmg4011.mycafe24.com / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "translate.google.com / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 3,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "tw.search.yahoo.com / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 6,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 2,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "uk.search.yahoo.com / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "valuu.net / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 8,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "vn.search.yahoo.com / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "web1.columbiakorea.co.kr / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 4,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 4,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "weberp.columbia.com / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 19,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 18,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "wedding21.co.kr / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "wishbucket / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "wiziny.tistory.com / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "ya.ru / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "yahoo / organic",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 12,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 17,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "yandex.kz / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 4,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 2,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "yandex.ru / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 13,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 7,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "youtube.com / YT",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 6,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "youtube_BD / YT",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 41,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "youtube_BD / video_vvc_s",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 1,
+            "orders": 0,
+            "revenue": 0
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          }
+        },
+        {
+          "source_medium": "zum.com / referral",
+          "2025": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 7,
+            "orders": 1,
+            "revenue": 49000
+          },
+          "2026": {
+            "signup_complete": 0,
+            "sign_up": 0,
+            "sign_up_complete": 0,
+            "sessions": 0,
+            "orders": 0,
+            "revenue": 0
+          }
+        }
+      ],
+      "totals": {
+        "2025": {
+          "signup_complete": 2280,
+          "sign_up": 0,
+          "sign_up_complete": 0,
+          "sessions": 239319,
+          "orders": 2256,
+          "revenue": 368026285
+        },
+        "2026": {
+          "signup_complete": 3280,
+          "sign_up": 0,
+          "sign_up_complete": 0,
+          "sessions": 231729,
+          "orders": 2442,
+          "revenue": 403302632
         }
       },
       "matched_signup_complete_in_both_years": true
