@@ -1,77 +1,16 @@
 {
   "schema": 1,
-  "status": "reconciled",
+  "status": "weekly_total_mismatch",
   "report_date": "2026-11-28",
   "current_period": "2026-11-22 ~ 2026-11-28",
   "previous_period": "2026-11-15 ~ 2026-11-21",
-  "channels": [
-    {
-      "channel": "Awareness",
-      "previous_revenue": 611850.0,
-      "current_revenue": 449450.0,
-      "delta_revenue": -162400.0,
-      "change_pct": -26.54,
-      "previous_orders": 3,
-      "current_orders": 4
-    },
-    {
-      "channel": "Official SNS",
-      "previous_revenue": 0.0,
-      "current_revenue": 0.0,
-      "delta_revenue": 0.0,
-      "change_pct": null,
-      "previous_orders": 0,
-      "current_orders": 0
-    },
-    {
-      "channel": "Owned Channel",
-      "previous_revenue": 23490028.0,
-      "current_revenue": 28874741.0,
-      "delta_revenue": 5384713.0,
-      "change_pct": 22.92,
-      "previous_orders": 197,
-      "current_orders": 225
-    },
-    {
-      "channel": "etc",
-      "previous_revenue": 186500.0,
-      "current_revenue": 20719641.0,
-      "delta_revenue": 20533141.0,
-      "change_pct": 11009.73,
-      "previous_orders": 1,
-      "current_orders": 128
-    },
-    {
-      "channel": "Organic Traffic",
-      "previous_revenue": 30814377.0,
-      "current_revenue": 54840289.0,
-      "delta_revenue": 24025912.0,
-      "change_pct": 77.97,
-      "previous_orders": 206,
-      "current_orders": 296
-    },
-    {
-      "channel": "Paid Ad",
-      "previous_revenue": 104657651.0,
-      "current_revenue": 155741949.0,
-      "delta_revenue": 51084298.0,
-      "change_pct": 48.81,
-      "previous_orders": 635,
-      "current_orders": 904
-    }
-  ],
+  "channels": [],
   "quality": {
     "missing_dates": [],
     "daily_channel_session_mismatch_dates": [],
     "channel_session_comparable": true,
     "scope": "14 complete daily GA4 aggregates, channel revenue and orders only if reconciled",
-    "taxonomy_warnings": [],
-    "daily_count": 14,
-    "revenue_reconciled": true,
-    "orders_reconciled": true,
-    "session_reconciled_at_channel_grain": true
+    "failed_window": "current"
   },
-  "note": "Channel attributed revenue shifts on the same 14 calendar dates as operations weekly; unclassified-channel changes may reflect tagging/taxonomy changes. Channel-level session CVR is suppressed if a daily session total fails reconciliation. This is not proof of incremental media performance.",
-  "net_revenue_delta": 100865664.0,
-  "sum_channel_delta": 100865664.0
+  "note": "Same-window channel revenue attribution; not channel causation or incremental lift."
 }
