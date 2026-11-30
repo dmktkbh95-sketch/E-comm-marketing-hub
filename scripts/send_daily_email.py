@@ -390,32 +390,66 @@ def main():
 
     attachments: list[tuple[str, str, bytes]] = []
 
-    # Detect early GA4 attribution anomalies without guessing their channels.
+    # Fail closed before SMTP; never treat missing attribution as zero.
+    import json
+    import math
+    from io import BytesIO
+    from PIL import Image
+    with Image.open(BytesIO(png_bytes)) as image:
+        if image.format != "PNG" or min(image.size) <= 0:
+            raise RuntimeError("Invalid report PNG dimensions or format")
+        image.verify()
+
+    cache_path = f"reports/daily_digest/data/{report_folder}/{report_file_stem}.json"
+    with open(cache_path, "r", encoding="utf-8") as quality_file:
+        quality_bundle = json.load(quality_file)
+    expected_start = (date_end - timedelta(days=6)).strftime("%Y-%m-%d") if mode_weekly else report_date
+    if quality_bundle.get("end_date") != report_date or quality_bundle.get("mode") != report_folder or quality_bundle.get("period") != {"start": expected_start, "end": report_date}:
+        raise RuntimeError("Report cache date/mode mismatch")
+    rows = quality_bundle.get("channel_snapshot") or []
+    paid_rows = quality_bundle.get("paid_detail") or []
+    def sessions(row):
+        v = float(row["sessions"])
+        if not math.isfinite(v) or v < 0:
+            raise RuntimeError("Invalid session metric")
+        return v
+    def required_row(items, key, value):
+        found = [r for r in items if str(r.get(key, "")).strip().lower() == value]
+        if len(found) != 1:
+            raise RuntimeError(f"Missing or duplicate QA row: {value}")
+        return found[0]
+    def unresolved(label):
+        return str(label).strip().lower() in {"etc", "other", "(other)", "(not set)", "(not provided)", "unassigned", "data not available", "미분류", "기타", ""}
+    def shares(bundle):
+        snap = bundle.get("channel_snapshot") or []
+        detail = bundle.get("paid_detail") or []
+        total = sessions(required_row(snap, "bucket", "total"))
+        paid = sessions(required_row(snap, "bucket", "paid ad"))
+        etc = sessions(required_row(snap, "bucket", "etc"))
+        leaves = [r for r in detail if str(r.get("sub_channel", "")).strip().lower() != "total"]
+        if total <= 0 or paid <= 0 or not leaves:
+            raise RuntimeError("Cannot calculate ETC/paid denominator")
+        if not math.isclose(sum(sessions(r) for r in leaves), paid, abs_tol=0.01):
+            raise RuntimeError("Paid session breakdown does not reconcile")
+        if abs(sum(sessions(r) for r in snap if str(r.get("bucket", "")).lower() != "total") - total) / total > 0.01:
+            raise RuntimeError("Channel session breakdown does not reconcile")
+        return etc / total, sum(sessions(r) for r in leaves if unresolved(r.get("sub_channel"))) / paid
+    etc_share, paid_share = shares(quality_bundle)
+    print(f"[QA] Overall ETC={etc_share:.2%}; Paid unresolved={paid_share:.2%}", flush=True)
+    if paid_share >= 0.05 or etc_share >= 0.15:
+        raise RuntimeError("ETC attribution quality threshold exceeded; refresh source before mailing")
+    prev_end = (date_end - timedelta(days=7)).strftime("%Y-%m-%d")
+    prev_stem = f"END_{prev_end}" if mode_weekly else prev_end
+    prev_path = f"reports/daily_digest/data/{report_folder}/{prev_stem}.json"
+    with open(prev_path, "r", encoding="utf-8") as previous_file:
+        previous = json.load(previous_file)
+    if previous.get("end_date") != prev_end or previous.get("mode") != report_folder:
+        raise RuntimeError("Comparison cache date/mode mismatch")
+    prev_etc, prev_paid = shares(previous)
+    for label, now, before in (("Overall ETC", etc_share, prev_etc), ("Paid unresolved", paid_share, prev_paid)):
+        if now >= 2 * before and now - before >= 0.02:
+            raise RuntimeError(f"{label} spike: {before:.2%} -> {now:.2%}")
     missing_reason = None
-    try:
-        import json
-        cache_path = f"reports/daily_digest/data/{report_folder}/{report_file_stem}.json"
-        with open(cache_path, "r", encoding="utf-8") as quality_file:
-            quality_bundle = json.load(quality_file)
-        rows = quality_bundle.get("channel_snapshot") or []
-        total_row = next((r for r in rows if r.get("bucket") == "Total"), {})
-        etc_row = next((r for r in rows if r.get("bucket") == "etc"), {})
-        total_sessions = float(total_row.get("sessions") or 0)
-        etc_sessions = float(etc_row.get("sessions") or 0)
-        bucket_sum = sum(float(r.get("sessions") or 0) for r in rows if r.get("bucket") != "Total")
-        etc_share = etc_sessions / total_sessions if total_sessions else 0
-        mismatch_share = abs(bucket_sum - total_sessions) / total_sessions if total_sessions else 0
-        if total_sessions and (etc_share >= 0.05 or mismatch_share >= 0.03):
-            missing_reason = (
-                f"GA4 유입 채널 잠정 집계: ETC {etc_sessions:,.0f}세션 "
-                f"({etc_share:.1%}), 채널 합계와 GA 전체 세션 차이 "
-                f"{bucket_sum - total_sessions:+,.0f}세션. "
-                "유입 정보 (not set)/(other) 미확정 가능성이 있어 채널별 수치는 "
-                "재집계 전 잠정값입니다. 임의로 Paid/Organic에 배분하지 않았습니다."
-            )
-            print(f"[WARN] GA4 channel attribution anomaly: {missing_reason}")
-    except (OSError, ValueError, TypeError, AttributeError) as exc:
-        print(f"[WARN] Cannot inspect GA4 channel QA cache: {type(exc).__name__}")
 
     if not html_report:
         missing_reason = f"{digest_type} report HTML 파일을 찾지 못했습니다. (expected: {html_path})"
