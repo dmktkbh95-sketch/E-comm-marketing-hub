@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "generated_at_kst": "2026-11-29T23:21:53+09:00",
+  "generated_at_kst": "2026-11-30T12:29:47+09:00",
   "report_date": "2026-11-28",
   "event": {
     "status": "verified_ga4",
@@ -191,19 +191,19 @@
   },
   "weekly_media": {
     "status": "unavailable",
-    "report_date": "2026-11-27",
+    "report_date": "2026-11-28",
     "period": {
       "previous": {
-        "start": "2026-11-14",
-        "end": "2026-11-20"
+        "start": "2026-11-15",
+        "end": "2026-11-21"
       },
       "current": {
-        "start": "2026-11-21",
-        "end": "2026-11-27"
+        "start": "2026-11-22",
+        "end": "2026-11-28"
       }
     },
     "rows": [],
-    "date_aligned_with_daily_kpi": false,
+    "date_aligned_with_daily_kpi": true,
     "source_type": "ga4_session_source_medium",
     "comparison": "current_7d_vs_previous_7d_NOT_year_over_year",
     "caveat": "GA4 session-attributed metrics. This 7-day period is not a festival-only D1-D3 cohort."
@@ -1214,11 +1214,11 @@
   "quality": {
     "reliable_event_days": 9,
     "event_media_measured": true,
-    "weekly_media_date_aligned": false,
+    "weekly_media_date_aligned": true,
     "roas_eligible": false,
     "caution": "GA4 attribution is descriptive, not causal. Media costs are separately verified. No ad-platform campaign spend is implied.",
     "source_report_date": "2026-11-28",
     "latest_day_finality": "daily_partition",
-    "marketing_ops_date": "2026-11-27"
+    "marketing_ops_date": "2026-11-28"
   }
 }
