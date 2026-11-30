@@ -8,6 +8,7 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+  pages: write
 concurrency:
   group: csk-winter-festival-membership-campaign-yoy
   cancel-in-progress: false
@@ -44,7 +45,7 @@ jobs:
           assert not any(x in str(j).lower() for x in
               ('user_pseudo_id','member_id','phone_number','email_address','transaction_id','ga_session_id'))
           if j['status']=='ga4_measured_yoy':
-              assert set(j['periods'])=={'D1-D2','D1-D3'}
+              assert set(j['periods'])=={'D1-D2','D1-D3','D1-D10'}
               for period in j['periods'].values():
                   for y in ('2025','2026'):
                       a=period['years'][y]
@@ -65,3 +66,7 @@ jobs:
             git rebase --abort || true
           done
           exit 1
+      - name: Request Pages rebuild after campaign data publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" --jq '.status'

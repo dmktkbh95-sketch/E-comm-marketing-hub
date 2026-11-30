@@ -8,6 +8,7 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+  pages: write
 concurrency:
   group: csk-winter-festival-signup-yoy
   cancel-in-progress: false
@@ -44,7 +45,7 @@ jobs:
           assert not any(x in str(result).lower() for x in
               ('user_pseudo_id','member_id','phone_number','email_address','ga_session_id','transaction_id'))
           if result['status']=='ga4_measured_yoy':
-              assert all(result['periods'][p]['totals']['2026']['signup_complete']>=0 for p in ('D1-D2','D1-D3'))
+              assert all(result['periods'][p]['totals']['2026']['signup_complete']>=0 for p in ('D1-D2','D1-D3','D1-D10'))
           print('GA4 historical signup report:',result['status'])
           PY
       - name: Publish aggregated history only
@@ -61,3 +62,7 @@ jobs:
             git rebase --abort || true
           done
           exit 1
+      - name: Request Pages rebuild after signup data publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" --jq '.status'

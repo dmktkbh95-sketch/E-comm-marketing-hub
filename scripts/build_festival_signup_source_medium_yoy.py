@@ -10,8 +10,8 @@ ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "reports/decision_health/winter_festival_signup_source_medium_yoy_2026.json"
 PROPERTY = "358593394"
 PERIODS = {
-  "2025": ["2025-11-21", "2025-11-23"],
-  "2026": ["2026-11-20", "2026-11-22"],
+  "2025": ["2025-11-21", "2025-11-30"],
+  "2026": ["2026-11-20", "2026-11-29"],
 }
 EVENTS = ("signup_complete", "sign_up", "sign_up_complete")
 UNSAFE = re.compile(r"@|https?://|[?&](?:uid|user_id|email|phone|token)=|\\+?[0-9][0-9().\\s-]{9,}[0-9]", re.I)
@@ -66,7 +66,7 @@ def run_report(session, year, kind):
 
 def summarize(raw):
     result = {}
-    for label, days in (("D1-D2", 2), ("D1-D3", 3)):
+    for label, days in (("D1-D2", 2), ("D1-D3", 3), ("D1-D10", 10)):
         rows = {}
         for year in ("2025","2026"):
             window_end = (dt.date.fromisoformat(PERIODS[year][0]) + dt.timedelta(days=days-1)).strftime('%Y%m%d')
@@ -133,7 +133,7 @@ def main():
                             "alternative_events":"sign_up and sign_up_complete shown separately; do NOT add automatically",
                             "purchase":"same source/medium's ALL purchasers, not necessarily newly registered members",
                             "attribution":"GA4 sessionSourceMedium for signup events and separate traffic metrics",
-                            "same_weekday":"2025 11/21 Fri vs 2026 11/20 Fri; matched Fri-Sun 3-day comparison"},
+                            "same_weekday":"2025 11/21 Fri vs 2026 11/20 Fri; matched event elapsed days, full D1-D10 Fri-Sun; recent GA4 data may be revised"},
               "periods":data,"causal":False,"contains_personal_data":False})
         print("SIGNUP YOY MEASURED", {p:{y:data[p]["totals"][y]["signup_complete"]
                                       for y in ("2025","2026")} for p in data})

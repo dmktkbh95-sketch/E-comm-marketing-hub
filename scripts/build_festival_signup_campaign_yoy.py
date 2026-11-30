@@ -9,7 +9,7 @@ from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 OUT=ROOT/"reports/decision_health/winter_festival_signup_campaign_yoy_2026.json"
 PROPERTY="358593394"
-PERIODS={"2025":("2025-11-21","2025-11-23"),"2026":("2026-11-20","2026-11-22")}
+PERIODS={"2025":("2025-11-21","2025-11-30"),"2026":("2026-11-20","2026-11-29")}
 # Deliberately strict: discounts/welcome/remarketing are NOT membership recruitment.
 STRICT=re.compile(r"회원\s*가입|회원\s*유치|회원획득|신규\s*회원\s*모집|sign[ _-]?up|registr(?:ation|ation)|member[ _-]?acq|membership[ _-]?(?:join|sign|registration)",re.I)
 UNSAFE=re.compile(r"@|https?://|[?&](?:uid|user_id|email|phone|token)=|(?:\+?\d[\d\s().-]{9,}\d)",re.I)
@@ -109,7 +109,7 @@ def main():
         raw={}
         for y in ("2025","2026"):
             raw[y]={"signup":call(session,y,"signup"),"traffic":call(session,y,"traffic")}
-        report={n:summarize(raw,d) for n,d in (("D1-D2",2),("D1-D3",3))}
+        report={n:summarize(raw,d) for n,d in (("D1-D2",2),("D1-D3",3),("D1-D10",10))}
         out={"schema":1,"status":"ga4_measured_yoy","generated_utc":dt.datetime.now(dt.timezone.utc).isoformat(),
              "ga4_property":PROPERTY,"source":"Google Analytics Data API",
              "scope":"Strict explicit membership-acquisition campaign names only, matching '회원가입/회원유치/signup/registration/member acquisition'",
@@ -117,7 +117,7 @@ def main():
                            "campaign":"GA4 sessionManualCampaignName (utm_campaign), NOT ad platform objective",
                            "event_purchase":"ALL visitors' ecommercePurchases attributed to the same campaign; NOT a signup-to-purchase cohort",
                            "cvr":"signup_complete eventCount / sessions; event rate rather than unique joined members",
-                           "yoy":"Corresponding Friday-to-Sunday event day windows"},
+                           "yoy":"Corresponding event elapsed-day windows D1-D10; recent GA4 data may be revised"},
              "periods":report,"contains_personal_data":False,"causal":False}
         write(out)
         print("GA4 SIGNUP CAMPAIGN YOY",

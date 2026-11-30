@@ -83,18 +83,47 @@
 <div>주문 원본에서 행사일 이전 구매 이력을 조회해 첫 구매와 재구매로 분류합니다. 과거 구매 이력이 완전하지 않을 수 있어 평생 첫 구매라고 단정하지 않으며, 회원 ID가 없는 주문은 미분류합니다. 고객군별 매출은 주문 원본 정의로 집계되어 GA4 구매매출과 합산하거나 동일하다고 취급하지 않습니다.</div></details>
 </section>
 <section class="panel" id="fm-signup-yoy" aria-label="윈터페스티벌 회원가입 이벤트 소스매체 전년 비교">
- <div class="fm-overline">MEMBERSHIP ACQUISITION / GA4 · D1–D3</div>
+ <div class="fm-overline">MEMBERSHIP ACQUISITION / GA4 · D1–D3 (기존 스냅샷)</div>
  <h2>회원가입 소스/매체 YoY</h2>
- <div class="fm-product-kpis">
+ <div class="fm-product-kpis" id="fm-signup-kpis">
  <div class="fm-mini-metric"><small>signup_complete 이벤트 전년</small><b>632건</b></div>
  <div class="fm-mini-metric"><small>signup_complete 이벤트 올해</small><b>1,321건</b><span>+109.0% YoY</span></div>
  <div class="fm-mini-metric"><small>명시적 회원가입 캠페인 올해</small><b>48건</b><span>2025 동명 캠페인 0건 관측</span></div>
  <div class="fm-mini-metric"><small>회원가입 캠페인 귀속 구매</small><b>5건</b><span>가입자 본인 구매전환 수가 아님</span></div></div>
- <div class="scroll"><table><thead><tr><th>유입 소스/매체</th><th>2025 가입 이벤트</th><th>2026 가입 이벤트</th><th>YoY</th></tr></thead><tbody>
+ <div class="scroll"><table><thead><tr><th>유입 소스/매체</th><th>2025 가입 이벤트</th><th>2026 가입 이벤트</th><th>YoY</th></tr></thead><tbody id="fm-signup-rows">
  <tr><th>naverbs / cpc</th><td>216</td><td>546</td><td>+152.8%</td></tr><tr><th>meta / banner</th><td>50</td><td>156</td><td>+212.0%</td></tr><tr><th>(direct) / (none)</th><td>48</td><td>135</td><td>+181.3%</td></tr></tbody></table></div>
- <p class="fm-note">GA4 signup_complete 발생 횟수로, 중복 제거된 실제 회원 수가 아닙니다. 매체 구매는 해당 소스/매체 전체 구매이며 가입자→구매 코호트 전환으로 해석하지 않습니다. 2025.11.21–23 vs 2026.11.20–22.</p>
- <p class="fm-note">원본: <a href="./winter_festival_signup_source_medium_yoy_2026.json">가입 소스/매체 YoY</a> · <a href="./winter_festival_signup_campaign_yoy_2026.json">회원가입 캠페인 실측</a></p>
-</section>
+ <p class="fm-note" id="fm-signup-data-note">GA4 signup_complete 발생 횟수로, 중복 제거된 실제 회원 수가 아닙니다. 매체 구매는 해당 소스/매체 전체 구매이며 가입자→구매 코호트 전환으로 해석하지 않습니다. 2025.11.21–23 vs 2026.11.20–22.</p>
+ <p class="fm-note" id="fm-signup-refresh-state" role="status">D1–D10 데이터 조회 중 · 미확인 시 기존 D1–D3 표시</p><p class="fm-note">원본: <a href="./winter_festival_signup_source_medium_yoy_2026.json">가입 소스/매체 YoY</a> · <a href="./winter_festival_signup_campaign_yoy_2026.json">회원가입 캠페인 실측</a></p>
+</section><script>
+(function(){
+  const root=document.getElementById('fm-signup-yoy');
+  if(!root)return;
+  const msg=root.querySelector('#fm-signup-refresh-state');
+  const fmt=n=>Number(n).toLocaleString('ko-KR');
+  const yoy=(a,b)=>a===0?(b===0?'—':'신규') : ((b-a)/a*100>=0?'+':'')+((b-a)/a*100).toFixed(1)+'%';
+  const get=path=>fetch(path,{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('unavailable');return r.json()}).catch(()=>null);
+  const valid=(j,key)=>j&&j.status==='ga4_measured_yoy'&&j.periods&&j.periods[key];
+  const dates=p=>p&&p.period&&p.period['2025'].join('/')==='2025-11-21/2025-11-30'&&p.period['2026'].join('/')==='2026-11-20/2026-11-29';
+  const metric=(label,value,detail)=>{const el=document.createElement('div');el.className='fm-mini-metric';for(const [tag,t] of [['small',label],['b',value],['span',detail]]){if(t){const n=document.createElement(tag);n.textContent=t;el.append(n)}}return el};
+  const row=(vals)=>{const tr=document.createElement('tr');vals.forEach((v,i)=>{const td=document.createElement(i===0?'th':'td');td.textContent=v;tr.append(td)});return tr};
+  Promise.all([get('./winter_festival_signup_source_medium_yoy_2026.json'),get('./winter_festival_signup_campaign_yoy_2026.json')]).then(([s,c])=>{
+    const p=valid(s,'D1-D10');
+    if(!dates(p)||!p.totals||!Array.isArray(p.rows)){msg.textContent='D1–D10 집계 미확인 · 기존 검증 D1–D3 유지';return}
+    const a=p.totals['2025'].signup_complete,b=p.totals['2026'].signup_complete;
+    if(!Number.isFinite(a)||!Number.isFinite(b)||p.rows.reduce((n,r)=>n+r['2025'].signup_complete,0)!==a||p.rows.reduce((n,r)=>n+r['2026'].signup_complete,0)!==b){msg.textContent='D1–D10 합계 검증 실패 · 기존 D1–D3 유지';return}
+    const q=valid(c,'D1-D10'),cq=dates(q)&&q.years&&q.years['2025']&&q.years['2026'];
+    root.querySelector('.fm-overline').textContent='MEMBERSHIP ACQUISITION / GA4 · D1–D10';
+    const cards=[metric('signup_complete 이벤트 전년',fmt(a)+'건',''),metric('signup_complete 이벤트 올해',fmt(b)+'건',yoy(a,b)+' YoY')];
+    if(cq){const ca=q.years['2025'].totals,cb=q.years['2026'].totals;cards.push(metric('명시적 회원가입 캠페인 올해',fmt(cb.signups)+'건','전년 '+fmt(ca.signups)+'건 · '+yoy(ca.signups,cb.signups)),metric('회원가입 캠페인 귀속 구매',fmt(cb.orders)+'건','가입자 본인 구매전환 수가 아님'))}
+    else{cards.push(metric('명시적 회원가입 캠페인','집계 미확인','동일 D1–D10 데이터 필요'),metric('회원가입 캠페인 귀속 구매','집계 미확인','기존 D1–D3 수치와 혼용하지 않음'))}
+    root.querySelector('#fm-signup-kpis').replaceChildren(...cards);
+    const rows=p.rows.filter(r=>r['2025'].signup_complete||r['2026'].signup_complete).sort((x,y)=>y['2026'].signup_complete-x['2026'].signup_complete||y['2025'].signup_complete-x['2025'].signup_complete);
+    root.querySelector('#fm-signup-rows').replaceChildren(row(['전체',fmt(a),fmt(b),yoy(a,b)]),...rows.map(r=>row([r.source_medium,fmt(r['2025'].signup_complete),fmt(r['2026'].signup_complete),yoy(r['2025'].signup_complete,r['2026'].signup_complete)])));
+    root.querySelector('#fm-signup-data-note').textContent='GA4 signup_complete 발생 횟수 (중복 제거된 실제 회원 수 아님). 2025.11.21–30 vs 2026.11.20–29 · 동일 행사 경과일 D1–D10. 최근 일자 GA4 데이터는 후속 보정될 수 있습니다. 매체 구매는 가입자 코호트 전환이 아닙니다.';
+    msg.textContent='GA4 D1–D10 조회 시점: '+(s.generated_utc||'미상')+(s.refresh?' · 최근 갱신 실패, 직전 실측 유지':'')+(cq&&c.refresh?' · 캠페인 최근 갱신 실패':'');
+  }).catch(()=>{msg.textContent='D1–D10 표시 오류 · 기존 스냅샷 확인 필요'});
+})();
+</script>
 <section class="panel fm-diagnosis" id="fm-diagnosis" aria-label="윈터페스티벌 잘된 이유와 부진한 이유 원인 분석">
 <div class="fm-cause-head">
  <div><div class="fm-overline">WHAT WORKED / WHAT DIDN'T</div><h2>왜 잘됐고, 어디서 성과가 새고 있을까?</h2>
