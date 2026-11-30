@@ -203,9 +203,35 @@ jobs:
           git pull --rebase origin main
           git push origin HEAD:main
 
+  resend_weekly_20261129:
+    if: ${{ github.event_name == 'push' && github.event.head_commit.message == 'Send existing weekly END_2026-11-29 PNG once' && github.run_attempt == 1 }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Verify original and send weekly CID email
+        env:
+          SMTP_HOST: ${{ vars.SMTP_HOST }}
+          SMTP_PORT: ${{ vars.SMTP_PORT }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASS: ${{ secrets.SMTP_PASS }}
+          DAILY_RECIPIENTS: 'hugh.kang@columbia.com,HMKim@columbia.com,DaHae.Kim@columbia.com,Juwon.Lee@columbia.com,SeonYoung.Jang@columbia.com,Brian.Han@columbia.com,NaYeon.Kwak@columbia.com'
+          HUB_URL: ${{ vars.HUB_URL }}
+          REPORT_DATE: '2026-11-29'
+          REPORT_MODE: weekly
+          DAILY_DIGEST_PNG_PATH: reports/daily_digest/weekly/END_2026-11-29.png
+          DAILY_DIGEST_HTML_PATH: reports/daily_digest/weekly/END_2026-11-29.html
+        run: |
+          set -euo pipefail
+          pip install pillow
+          python -c 'import json; from pathlib import Path; from PIL import Image; b=Path("reports/daily_digest"); o=json.loads((b/"data/weekly/END_2026-11-29.json").read_text()); assert o["mode"]=="weekly" and o["period"]=={"start":"2026-11-23","end":"2026-11-29"}; assert (b/"weekly/END_2026-11-29.html").stat().st_size>0; im=Image.open(b/"weekly/END_2026-11-29.png"); assert im.format=="PNG" and min(im.size)>0; im.verify()'
+          python -u scripts/send_daily_email.py
+
   run:
     # One-time silent refresh for today; normal future refreshes use the schedule.
-    if: ${{ (github.event_name != 'workflow_dispatch' || inputs.recovery_only != 'true') && (github.event_name != 'push' || github.event.head_commit.message != 'Diagnose ETC and PDP rebuild Nov 13-14 no email') }}
+    if: ${{ (github.event_name != 'workflow_dispatch' || inputs.recovery_only != 'true') && (github.event_name != 'push' || github.event.head_commit.message != 'Diagnose ETC and PDP rebuild Nov 13-14 no email') && (github.event_name != 'push' || github.event.head_commit.message != 'Send existing weekly END_2026-11-29 PNG once') }}
     runs-on: ubuntu-latest
     env:
       FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: "true"
