@@ -1,4 +1,4 @@
-# CSK Marketing Intelligence — 2026-11-29
+# CSK Marketing Intelligence — 2026-12-01
 검증 상태: BLOCKED
 
 ## KPI (전주 동요일 / 전년 동요일)
@@ -10,4 +10,4 @@
 
 원본 도착 후 재집계해야 합니다.
 
-원본: reports/daily_digest/data/daily/2026-11-29.json
+원본: reports/daily_digest/data/daily/2026-12-01.json
