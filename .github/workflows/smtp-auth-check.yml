@@ -1,0 +1,63 @@
+name: SMTP authentication check (no email)
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/smtp-auth-check.yml'
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Verify SMTP authentication without sending
+        env:
+          SMTP_HOST: ${{ vars.SMTP_HOST }}
+          SMTP_PORT: ${{ vars.SMTP_PORT }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASS: ${{ secrets.SMTP_PASS }}
+        shell: bash
+        run: |
+          python -u - <<'PY'
+          import os, re, smtplib, ssl
+          host = os.environ.get("SMTP_HOST", "").strip()
+          user = os.environ.get("SMTP_USER", "").strip()
+          password = os.environ.get("SMTP_PASS", "").strip()
+          if not all((host, user, password)):
+              raise SystemExit("SMTP configuration missing; no credentials printed")
+          port = int(os.environ.get("SMTP_PORT", "").strip() or "587")
+          ports = [port]
+          if host.lower() == "smtp.gmail.com" and port in (587, 465):
+              ports.append(465 if port == 587 else 587)
+          candidates = [("configured", password)]
+          compact = re.sub(r"\s+", "", password)
+          if host.lower() == "smtp.gmail.com" and compact != password and re.fullmatch(r"[A-Za-z]{16}", compact):
+              candidates.append(("space-normalized", compact))
+          for label, candidate in candidates:
+              for active_port in ports:
+                  smtp = None
+                  phase = "connect"
+                  try:
+                      ctx = ssl.create_default_context()
+                      if active_port == 465:
+                          smtp = smtplib.SMTP_SSL(host, active_port, timeout=20, context=ctx)
+                      else:
+                          smtp = smtplib.SMTP(host, active_port, timeout=20)
+                      phase = "tls"
+                      smtp.ehlo()
+                      if active_port != 465:
+                          smtp.starttls(context=ctx)
+                          smtp.ehlo()
+                      phase = "auth"
+                      smtp.login(user, candidate)
+                      print(f"AUTH OK port={active_port} mode={label}; no email sent", flush=True)
+                      raise SystemExit(0)
+                  except (smtplib.SMTPException, OSError) as exc:
+                      print(f"AUTH CHECK FAILED port={active_port} mode={label} phase={phase} error={type(exc).__name__}", flush=True)
+                  finally:
+                      if smtp is not None:
+                          smtp.close()
+          raise SystemExit("SMTP authentication failed; no email sent")
+          PY
