@@ -1,0 +1,48 @@
+name: Daily Digest owner-only SMTP test
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/digest-owner-test-20261201.yml'
+permissions:
+  contents: read
+jobs:
+  test:
+    if: ${{ github.run_attempt == 1 && github.event.head_commit.message == 'Send one owner-only CID PNG test after SMTP recovery' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Send exact existing report to owner only
+        env:
+          SMTP_HOST: ${{ vars.SMTP_HOST }}
+          SMTP_PORT: ${{ vars.SMTP_PORT }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASS: ${{ secrets.SMTP_PASS }}
+          DAILY_RECIPIENTS: 'hugh.kang@columbia.com'
+          DAILY_DIGEST_TEST_RECIPIENT: 'hugh.kang@columbia.com'
+          HUB_URL: ${{ vars.HUB_URL }}
+          REPORT_DATE: '2026-11-30'
+          REPORT_MODE: daily
+          MODE_DAILY_ONLY: 'true'
+        run: |
+          set -euo pipefail
+          pip install pillow
+          python -u - <<'PY'
+          import sys
+          sys.path.insert(0, 'scripts')
+          import send_daily_email as sender
+          original = sender.send_email_mixed_with_inline_image
+          def checked(**kw):
+              assert kw['to_list'] == ['hugh.kang@columbia.com'], 'Unexpected recipients'
+              assert kw['inline_png_bytes'] and kw['inline_png_cid']
+              assert 'cid:' + kw['inline_png_cid'] in kw['html_body']
+              assert any(t == 'png' and b == kw['inline_png_bytes'] for _, t, b in kw['attachments'])
+              print('[TEST] recipient count=1; CID reference and PNG attachment verified', flush=True)
+              original(**kw)
+          sender.send_email_mixed_with_inline_image = checked
+          sender.main()
+          PY
