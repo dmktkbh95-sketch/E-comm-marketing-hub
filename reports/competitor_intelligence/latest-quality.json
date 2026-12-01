@@ -9,10 +9,10 @@
     "MILLET",
     "SALOMON"
   ],
-  "owned_discount_pair_available": true,
+  "owned_discount_pair_available": false,
   "accessible_brands": 10,
   "accessible_pct": 90.91,
-  "collected_pages": 247,
+  "collected_pages": 246,
   "strict_candidate_brands": 4,
   "strict_candidate_pct": 36.36,
   "target_met_strict_candidate": false,
@@ -24,7 +24,7 @@
   "verified_success_pct": null,
   "verified_sample_count": null,
   "target_met_verified": null,
-  "checked_at_kst": "2026-11-30T11:47:12.567422+09:00",
+  "checked_at_kst": "2026-12-01T19:00:30.815034+09:00",
   "target": 11,
   "denominator": 11,
   "candidate_usable": 8,
@@ -33,32 +33,19 @@
   "brands": [
     {
       "brand": "TNF",
-      "pages": 33,
-      "promotion_pages": 11,
-      "price_pages": 31,
+      "pages": 36,
+      "promotion_pages": 18,
+      "price_pages": 33,
       "candidate_usable": true,
       "strict_candidate": true,
-      "dated_promotion_pages": 11,
+      "dated_promotion_pages": 18,
       "structured_price_pair_count": 0,
-      "discount_candidate_count": 6,
+      "discount_candidate_count": 9,
       "verified_sample_count": null,
       "verified_correct_count": null,
       "verified_accuracy_pct": null,
-      "errors": [
-        {
-          "url": "https://www.thenorthfacekorea.co.kr/",
-          "error": "robots HTTP 403"
-        },
-        {
-          "url": "https://www.thenorthfacekorea.co.kr/event/view/eventlistnf/85573",
-          "error": "robots HTTP 403"
-        },
-        {
-          "url": "https://www.thenorthfacekorea.co.kr/category/n/activity?sold_out=false&sort=SALES_COUNT_DESC",
-          "error": "robots HTTP 403"
-        }
-      ],
-      "paired_discount_cards_count": 6,
+      "errors": [],
+      "paired_discount_cards_count": 9,
       "structured_product_prices_count": 0
     },
     {
@@ -112,28 +99,28 @@
     {
       "brand": "BLACKYAK",
       "pages": 36,
-      "promotion_pages": 26,
-      "price_pages": 11,
+      "promotion_pages": 28,
+      "price_pages": 13,
       "candidate_usable": true,
       "strict_candidate": true,
-      "dated_promotion_pages": 2,
+      "dated_promotion_pages": 4,
       "structured_price_pair_count": 0,
-      "discount_candidate_count": 11,
+      "discount_candidate_count": 7,
       "verified_sample_count": null,
       "verified_correct_count": null,
       "verified_accuracy_pct": null,
       "errors": [],
-      "paired_discount_cards_count": 11,
+      "paired_discount_cards_count": 7,
       "structured_product_prices_count": 0
     },
     {
       "brand": "NEPA",
       "pages": 36,
       "promotion_pages": 23,
-      "price_pages": 27,
+      "price_pages": 25,
       "candidate_usable": true,
       "strict_candidate": false,
-      "dated_promotion_pages": 16,
+      "dated_promotion_pages": 14,
       "structured_price_pair_count": 0,
       "discount_candidate_count": 0,
       "verified_sample_count": null,
@@ -146,30 +133,30 @@
     {
       "brand": "KOLON SPORT",
       "pages": 36,
-      "promotion_pages": 15,
+      "promotion_pages": 14,
       "price_pages": 32,
       "candidate_usable": true,
       "strict_candidate": true,
-      "dated_promotion_pages": 15,
+      "dated_promotion_pages": 14,
       "structured_price_pair_count": 0,
-      "discount_candidate_count": 568,
+      "discount_candidate_count": 537,
       "verified_sample_count": null,
       "verified_correct_count": null,
       "verified_accuracy_pct": null,
       "errors": [],
-      "paired_discount_cards_count": 568,
-      "structured_product_prices_count": 2
+      "paired_discount_cards_count": 537,
+      "structured_product_prices_count": 3
     },
     {
       "brand": "EIDER",
       "pages": 24,
-      "promotion_pages": 14,
+      "promotion_pages": 15,
       "price_pages": 0,
       "candidate_usable": true,
       "strict_candidate": true,
-      "dated_promotion_pages": 12,
+      "dated_promotion_pages": 13,
       "structured_price_pair_count": 0,
-      "discount_candidate_count": 21,
+      "discount_candidate_count": 45,
       "verified_sample_count": null,
       "verified_correct_count": null,
       "verified_accuracy_pct": null,
@@ -179,7 +166,7 @@
           "error": "navigation failed HTTP 200"
         }
       ],
-      "paired_discount_cards_count": 21,
+      "paired_discount_cards_count": 45,
       "structured_product_prices_count": 0
     },
     {
@@ -206,14 +193,14 @@
     },
     {
       "brand": "SNOW PEAK",
-      "pages": 31,
+      "pages": 27,
       "promotion_pages": 2,
-      "price_pages": 23,
+      "price_pages": 19,
       "candidate_usable": true,
       "strict_candidate": false,
       "dated_promotion_pages": 0,
       "structured_price_pair_count": 0,
-      "discount_candidate_count": 27,
+      "discount_candidate_count": 25,
       "verified_sample_count": null,
       "verified_correct_count": null,
       "verified_accuracy_pct": null,
@@ -233,13 +220,9 @@
         {
           "url": "https://snowpeakstore.co.kr/goods/event_sale.php?sno=663",
           "error": "robots disallowed path"
-        },
-        {
-          "url": "https://m.snowpeakstore.co.kr/goods/goods_view.php?goodsNo=",
-          "error": "Page.evaluate: Execution context was destroyed, most likely because of a navigation"
         }
       ],
-      "paired_discount_cards_count": 27,
+      "paired_discount_cards_count": 25,
       "structured_product_prices_count": 0
     },
     {
@@ -300,28 +283,16 @@
   ],
   "owned": {
     "brand": "COLUMBIA",
-    "pages": 33,
-    "promotion_pages": 30,
+    "pages": 35,
+    "promotion_pages": 34,
     "price_pages": 29,
     "candidate_usable": true,
-    "strict_candidate": true,
-    "paired_discount_cards": [
-      {
-        "name": "공용 다운 투 다크 트래퍼",
-        "url": "https://www.columbiakorea.co.kr/product/view.asp?pno=20808",
-        "image": "https://assetscdn49.styleship.com/assets/columbia/data/productimages/a/3/C66YM0696231.jpg",
-        "regular_price": 85000,
-        "sale_price": 51000,
-        "discount_pct": 40,
-        "evidence": "공용 다운 투 다크 트래퍼\n\n51,000원\n\n85,000원\n40%",
-        "status": "candidate_same_card",
-        "price_pair_method": "advertised_rate_check"
-      }
-    ],
-    "dated_promotion_pages": 1,
+    "strict_candidate": false,
+    "paired_discount_cards": [],
+    "dated_promotion_pages": 0,
     "structured_product_prices": [],
     "structured_price_pair_count": 0,
-    "discount_candidate_count": 1,
+    "discount_candidate_count": 0,
     "verified_sample_count": null,
     "verified_correct_count": null,
     "verified_accuracy_pct": null,
@@ -329,20 +300,12 @@
       {
         "url": "https://www.columbiakorea.co.kr/event/240322/montrail1.asp",
         "error": "navigation failed HTTP 404"
-      },
-      {
-        "url": "https://www.columbiakorea.co.kr/product/view.asp?pno=19322",
-        "error": "navigation failed HTTP 200"
-      },
-      {
-        "url": "https://www.columbiakorea.co.kr/product/view.asp?pno=18774",
-        "error": "navigation failed HTTP 200"
       }
     ]
   },
   "note": "Candidate coverage only; human verification of dates and paired prices still required.",
-  "run_id": "46342847650",
-  "source_sha": "0d0b7cdaf74db8896f6cc892d1281690fff99460",
+  "run_id": "46621938380",
+  "source_sha": "4cd4dd4f55b92383618887bc61d80a8300aee880",
   "job_status": "failure",
-  "published_at": "2026-11-30T03:02:35.483286+00:00"
+  "published_at": "2026-12-01T10:17:21.973395+00:00"
 }
