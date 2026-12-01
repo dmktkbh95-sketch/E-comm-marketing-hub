@@ -1,12 +1,12 @@
 {
-  "build": "2026.12.01 (Tue) 19:09 KST",
+  "build": "2026.12.02 (Wed) 01:53 KST",
   "overall_status": "stale",
   "reports": {
     "utm_channel": {
       "key": "utm_channel",
       "status": "fresh",
       "data_end": "2026-11-29",
-      "age_days": 2,
+      "age_days": 3,
       "max_age_days": 3,
       "source_file": "reports/utm_channel/data/meta.json",
       "note": "ok"
@@ -14,7 +14,7 @@
     "product_keyword": {
       "key": "product_keyword",
       "status": "fresh",
-      "data_end": "2026-11-30",
+      "data_end": "2026-12-01",
       "age_days": 1,
       "max_age_days": 3,
       "source_file": "reports/product_keyword/data/meta.json",
@@ -24,15 +24,15 @@
       "key": "purchase_pattern",
       "status": "stale",
       "data_end": "2026-06-02",
-      "age_days": 182,
+      "age_days": 183,
       "max_age_days": 3,
       "source_file": "reports/purchase_pattern/data/summary.json",
-      "note": "data is 182 days old"
+      "note": "data is 183 days old"
     },
     "owned": {
       "key": "owned",
       "status": "fresh",
-      "data_end": "2026-11-29",
+      "data_end": "2026-11-30",
       "age_days": 2,
       "max_age_days": 3,
       "source_file": "reports/owned_portal/data/owned/available_dates.json",
