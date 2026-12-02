@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-02",
-  "generated_at_kst": "2026-12-02T15:06:20+09:00",
+  "as_of": "2026-12-03",
+  "generated_at_kst": "2026-12-03T03:30:33+09:00",
   "status": "fresh",
   "freshness": {
-    "last_snapshot": "2026-12-01",
+    "last_snapshot": "2026-12-02",
     "lag_days": 1,
     "snapshot_days": 63,
     "lookback_days": 65
   },
   "counts": {
-    "events": 21,
+    "events": 22,
     "owned_captured_events": 0,
     "dated_periods": 12,
-    "observed_only": 8,
+    "observed_only": 9,
     "verified_starts": 1
   },
   "brands": [
@@ -126,6 +126,26 @@
       "note": "해당 수집일에 할인 문구가 포착됨. 실제 행사 시작/종료일은 확인되지 않음",
       "first_seen": "2026-10-31",
       "last_seen": "2026-12-01"
+    },
+    {
+      "id": "observed-7aa4e9f788d7",
+      "brand": "blackyak",
+      "brand_name": "Black Yak",
+      "title": "2026 ISPO AWARDS 수상기념 15%가격인하 + 10% 쿠폰",
+      "kind": "observed_banner",
+      "start_date": null,
+      "end_date": null,
+      "date_status": "observed_only",
+      "observed_on": [
+        "2026-12-02"
+      ],
+      "benefit": null,
+      "source_url": null,
+      "source_type": "hero_banner_csv",
+      "channel": "공식몰 배너",
+      "note": "해당 수집일에 할인 문구가 포착됨. 실제 행사 시작/종료일은 확인되지 않음",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02"
     },
     {
       "id": "blackyak-fw-old-stock-20260910",
@@ -489,7 +509,8 @@
         "2026-11-28",
         "2026-11-29",
         "2026-11-30",
-        "2026-12-01"
+        "2026-12-01",
+        "2026-12-02"
       ],
       "benefit": "최대 9만원 할인",
       "source_url": "https://www.snowpeakstore.co.kr/goods/event_sale.php?sno=691",
@@ -497,7 +518,7 @@
       "channel": "공식몰 배너",
       "note": "해당 수집일에 할인 문구가 포착됨. 실제 행사 시작/종료일은 확인되지 않음",
       "first_seen": "2026-10-28",
-      "last_seen": "2026-12-01"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "snowpeak-down-instant-20261022",
