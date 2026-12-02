@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "status": "blocked_metadata",
-  "report_date": "2026-12-01",
+  "report_date": "2026-12-02",
   "cost": {
     "maximum_bytes_billed": 536870912,
     "dry_run_required": true

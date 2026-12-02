@@ -1,146 +1,146 @@
 {
   "schema": 1,
   "status": "ga4_measured",
-  "report_date": "2026-12-01",
+  "report_date": "2026-12-02",
   "period": {
-    "previous_start": "2026-11-18",
-    "previous_end": "2026-11-24",
-    "current_start": "2026-11-25",
-    "current_end": "2026-12-01"
+    "previous_start": "2026-11-19",
+    "previous_end": "2026-11-25",
+    "current_start": "2026-11-26",
+    "current_end": "2026-12-02"
   },
   "item_aov_bridge": {
-    "items_per_order_previous": 1.488,
-    "items_per_order_current": 1.424,
-    "realized_item_price_previous": 125563.78,
-    "realized_item_price_current": 129779.05,
-    "item_aov_previous": 186796.97,
-    "item_aov_current": 184801.65,
-    "item_aov_delta": -1995.32,
-    "items_per_order_effect": -8131.99,
-    "realized_item_revenue_effect": 6136.67,
+    "items_per_order_previous": 1.479,
+    "items_per_order_current": 1.419,
+    "realized_item_price_previous": 127575.68,
+    "realized_item_price_current": 127667.63,
+    "item_aov_previous": 188725.81,
+    "item_aov_current": 181205.67,
+    "item_aov_delta": -7520.14,
+    "items_per_order_effect": -7653.41,
+    "realized_item_revenue_effect": 133.28,
     "interpretation": "Arithmetic only: realized item revenue includes discount and SKU mix."
   },
   "basket_distribution": {
     "previous": {
-      "total_orders": 1581,
-      "classified_orders": 1579,
-      "classified_share_pct": 99.87,
-      "single_item_orders": 1205,
-      "multi_item_orders": 374,
-      "single_item_pct": 76.31,
-      "multi_item_pct": 23.69,
-      "two_item_orders": 229,
-      "three_plus_item_orders": 145,
-      "three_plus_pct": 9.18,
-      "multi_item_avg_units": 3.067,
-      "single_item_revenue": 164506289.0,
-      "multi_item_revenue": 95533305.0
+      "total_orders": 1717,
+      "classified_orders": 1717,
+      "classified_share_pct": 100.0,
+      "single_item_orders": 1306,
+      "multi_item_orders": 411,
+      "single_item_pct": 76.06,
+      "multi_item_pct": 23.94,
+      "two_item_orders": 256,
+      "three_plus_item_orders": 155,
+      "three_plus_pct": 9.03,
+      "multi_item_avg_units": 3.002,
+      "single_item_revenue": 183640940.0,
+      "multi_item_revenue": 101920235.0
     },
     "current": {
-      "total_orders": 1118,
-      "classified_orders": 1117,
-      "classified_share_pct": 99.91,
-      "single_item_orders": 851,
-      "multi_item_orders": 266,
-      "single_item_pct": 76.19,
-      "multi_item_pct": 23.81,
-      "two_item_orders": 176,
-      "three_plus_item_orders": 90,
-      "three_plus_pct": 8.06,
-      "multi_item_avg_units": 2.786,
-      "single_item_revenue": 120585487.0,
-      "multi_item_revenue": 61772441.0
+      "total_orders": 961,
+      "classified_orders": 960,
+      "classified_share_pct": 99.9,
+      "single_item_orders": 735,
+      "multi_item_orders": 225,
+      "single_item_pct": 76.56,
+      "multi_item_pct": 23.44,
+      "two_item_orders": 150,
+      "three_plus_item_orders": 75,
+      "three_plus_pct": 7.81,
+      "multi_item_avg_units": 2.796,
+      "single_item_revenue": 100095716.0,
+      "multi_item_revenue": 53615481.0
     },
-    "single_item_change_pp": -0.12,
-    "three_plus_change_pp": -1.12,
-    "multi_item_avg_units_change": -0.281,
+    "single_item_change_pp": 0.5,
+    "three_plus_change_pp": -1.22,
+    "multi_item_avg_units_change": -0.206,
     "interpretation": "GA4 transaction item quantities; percentages among classifiable orders, not all orders."
   },
   "sales_revenue_bridge": {
-    "qty_effect_krw": -97030276.69,
-    "realized_unit_revenue_effect_krw": 8312511.69,
-    "item_to_purchase_gap_effect_krw": 10711399.0,
-    "prior_item_to_purchase_gap_krw": 34925721.0,
-    "current_item_to_purchase_gap_krw": 24214322.0,
-    "purchase_revenue_delta_krw": -78006366.0,
-    "prior_total_units": 2352,
-    "current_total_units": 1592,
+    "qty_effect_krw": -150083064.61,
+    "realized_unit_revenue_effect_krw": 179499.61,
+    "item_to_purchase_gap_effect_krw": 18089587.0,
+    "prior_item_to_purchase_gap_krw": 38481040.0,
+    "current_item_to_purchase_gap_krw": 20391453.0,
+    "purchase_revenue_delta_krw": -131813978.0,
+    "prior_total_units": 2540,
+    "current_total_units": 1364,
     "note": "Accounting identity, not proof of coupon/discount/refund causality."
   },
   "category_bridge": {
-    "category_mix_effect_per_item": -4665.98,
-    "within_category_effect_per_item": 8881.25,
-    "realized_item_price_delta": 4215.27,
+    "category_mix_effect_per_item": -6500.38,
+    "within_category_effect_per_item": 6592.33,
+    "realized_item_price_delta": 91.96,
     "rows": [
       {
-        "category": "OUTER",
-        "share_previous_pct": 3.15,
-        "share_current_pct": 2.01,
-        "mix_effect_per_item": -3958.7,
-        "within_category_effect_per_item": -727.07
+        "category": "SALE",
+        "share_previous_pct": 63.19,
+        "share_current_pct": 58.21,
+        "mix_effect_per_item": -7418.11,
+        "within_category_effect_per_item": 6412.39
       },
       {
-        "category": "SALE",
-        "share_previous_pct": 61.73,
-        "share_current_pct": 60.49,
-        "mix_effect_per_item": -1858.54,
-        "within_category_effect_per_item": 9260.92
+        "category": "OUTER",
+        "share_previous_pct": 2.95,
+        "share_current_pct": 2.35,
+        "mix_effect_per_item": -2146.02,
+        "within_category_effect_per_item": -895.45
       },
       {
         "category": "TOPS",
-        "share_previous_pct": 2.59,
-        "share_current_pct": 5.03,
-        "mix_effect_per_item": 1608.55,
-        "within_category_effect_per_item": -719.55
+        "share_previous_pct": 2.56,
+        "share_current_pct": 5.13,
+        "mix_effect_per_item": 1587.06,
+        "within_category_effect_per_item": -204.19
       },
       {
         "category": "FLEECE",
-        "share_previous_pct": 13.9,
-        "share_current_pct": 12.75,
-        "mix_effect_per_item": -869.75,
-        "within_category_effect_per_item": 1412.85
+        "share_previous_pct": 13.03,
+        "share_current_pct": 13.86,
+        "mix_effect_per_item": 626.64,
+        "within_category_effect_per_item": 1700.26
       },
       {
         "category": "Acc",
-        "share_previous_pct": 4.85,
-        "share_current_pct": 6.16,
-        "mix_effect_per_item": 373.6,
-        "within_category_effect_per_item": -272.52
+        "share_previous_pct": 4.41,
+        "share_current_pct": 6.67,
+        "mix_effect_per_item": 607.96,
+        "within_category_effect_per_item": -639.43
       },
       {
         "category": "FOOTWEAR",
-        "share_previous_pct": 4.08,
-        "share_current_pct": 4.21,
-        "mix_effect_per_item": 223.73,
-        "within_category_effect_per_item": 206.28
+        "share_previous_pct": 4.13,
+        "share_current_pct": 4.47,
+        "mix_effect_per_item": 606.21,
+        "within_category_effect_per_item": 484.5
       },
       {
-        "category": "CAP",
-        "share_previous_pct": 5.99,
-        "share_current_pct": 5.65,
-        "mix_effect_per_item": -165.08,
-        "within_category_effect_per_item": -36.46
+        "category": "BAG",
+        "share_previous_pct": 1.93,
+        "share_current_pct": 1.76,
+        "mix_effect_per_item": -151.99,
+        "within_category_effect_per_item": -13.46
+      },
+      {
+        "category": "PANTS",
+        "share_previous_pct": 1.89,
+        "share_current_pct": 1.76,
+        "mix_effect_per_item": -117.51,
+        "within_category_effect_per_item": -209.83
       },
       {
         "category": "SET-UP",
         "share_previous_pct": 0.04,
         "share_current_pct": 0.0,
-        "mix_effect_per_item": -63.35,
+        "mix_effect_per_item": -58.66,
         "within_category_effect_per_item": 0.0
       },
       {
-        "category": "PANTS",
-        "share_previous_pct": 1.79,
-        "share_current_pct": 1.82,
-        "mix_effect_per_item": 31.22,
-        "within_category_effect_per_item": -555.35
-      },
-      {
-        "category": "BAG",
-        "share_previous_pct": 1.87,
-        "share_current_pct": 1.88,
-        "mix_effect_per_item": 12.34,
-        "within_category_effect_per_item": 312.13
+        "category": "CAP",
+        "share_previous_pct": 5.87,
+        "share_current_pct": 5.79,
+        "mix_effect_per_item": -35.95,
+        "within_category_effect_per_item": -42.46
       }
     ],
     "caveat": "New/retired categories attributed to mix; within-category price contains discount and mix."
@@ -154,12 +154,11 @@
         "C74YM3679270",
         "C74YM3679841"
       ],
-      "current_units": 5,
+      "current_units": 3,
       "previous_units": 27,
-      "current_revenue": 1695000.0,
+      "current_revenue": 1017000.0,
       "previous_revenue": 9153000.0,
       "daily_units": [
-        2,
         1,
         7,
         1,
@@ -172,6 +171,7 @@
         1,
         1,
         1,
+        0,
         0
       ]
     },
@@ -182,12 +182,11 @@
         "C74XE5842278",
         "C74XE5842342"
       ],
-      "current_units": 31,
-      "previous_units": 21,
-      "current_revenue": 8998000.0,
-      "previous_revenue": 6257700.0,
+      "current_units": 23,
+      "previous_units": 29,
+      "current_revenue": 6830300.0,
+      "previous_revenue": 8425400.0,
       "daily_units": [
-        1,
         1,
         0,
         3,
@@ -199,6 +198,7 @@
         4,
         4,
         9,
+        1,
         1,
         0
       ]
@@ -209,107 +209,24 @@
         "C74YM3672010",
         "C74YM3672365"
       ],
-      "current_units": 11,
-      "previous_units": 19,
-      "current_revenue": 6291000.0,
-      "previous_revenue": 10624800.0,
-      "daily_units": [
-        0,
-        0,
-        5,
-        4,
-        3,
-        3,
-        4,
-        2,
-        1,
-        3,
-        1,
-        3,
-        1,
-        0
-      ]
-    },
-    {
-      "name": "M’s Star Range Down Jacket",
-      "codes": [
-        "C74YM3663010",
-        "C74YM3663019",
-        "C74YM3663447"
-      ],
-      "current_units": 23,
+      "current_units": 9,
       "previous_units": 21,
-      "current_revenue": 6058200.0,
-      "previous_revenue": 5531400.0,
+      "current_revenue": 5172600.0,
+      "previous_revenue": 11743200.0,
       "daily_units": [
         0,
-        0,
-        5,
-        1,
-        8,
-        4,
-        3,
-        6,
-        4,
         5,
         4,
+        3,
+        3,
         4,
-        0,
-        0
-      ]
-    },
-    {
-      "name": "M’s Okana Rock Long Down Jacket",
-      "codes": [
-        "C74YM3687010",
-        "C74YM3687027"
-      ],
-      "current_units": 14,
-      "previous_units": 8,
-      "current_revenue": 5871600.0,
-      "previous_revenue": 3634800.0,
-      "daily_units": [
-        0,
-        1,
         2,
         1,
-        2,
-        2,
-        0,
-        5,
-        1,
-        2,
-        0,
-        6,
-        0,
-        0
-      ]
-    },
-    {
-      "name": "M’s MT.Hood Down Jacket",
-      "codes": [
-        "C74YM3674010",
-        "C74YM3674046",
-        "C74YM3674342"
-      ],
-      "current_units": 12,
-      "previous_units": 17,
-      "current_revenue": 5472300.0,
-      "previous_revenue": 7485100.0,
-      "daily_units": [
-        0,
-        0,
-        5,
-        2,
         3,
         1,
-        6,
         3,
         1,
-        2,
-        2,
-        3,
-        1,
+        0,
         0
       ]
     },
@@ -320,12 +237,11 @@
         "C74XE6524337",
         "C74XE6524682"
       ],
-      "current_units": 26,
-      "previous_units": 53,
-      "current_revenue": 5387200.0,
-      "previous_revenue": 10981600.0,
+      "current_units": 22,
+      "previous_units": 56,
+      "current_revenue": 4558400.0,
+      "previous_revenue": 11603200.0,
       "daily_units": [
-        4,
         4,
         14,
         4,
@@ -338,60 +254,34 @@
         4,
         7,
         1,
+        3,
         0
       ]
     },
     {
-      "name": "Bugaboo II 1986 Interchange Jacket",
+      "name": "M’s Star Range Down Jacket",
       "codes": [
-        "C74WE5875330",
-        "C74WE5875616",
-        "C74WM5875013"
+        "C74YM3663010",
+        "C74YM3663019",
+        "C74YM3663447"
       ],
-      "current_units": 16,
+      "current_units": 17,
       "previous_units": 27,
-      "current_revenue": 4784000.0,
-      "previous_revenue": 8073000.0,
+      "current_revenue": 4477800.0,
+      "previous_revenue": 7111800.0,
       "daily_units": [
-        2,
-        6,
-        4,
-        4,
-        6,
-        4,
-        1,
-        6,
-        4,
-        1,
-        2,
-        1,
-        2,
-        0
-      ]
-    },
-    {
-      "name": "W’s Star Range Down Jacket",
-      "codes": [
-        "C74YL3663010",
-        "C74YL3663231"
-      ],
-      "current_units": 18,
-      "previous_units": 20,
-      "current_revenue": 4525200.0,
-      "previous_revenue": 5195600.0,
-      "daily_units": [
-        1,
         0,
-        3,
-        3,
-        8,
-        2,
-        3,
-        2,
-        3,
-        2,
-        6,
         5,
+        1,
+        8,
+        4,
+        3,
+        6,
+        4,
+        5,
+        4,
+        4,
+        0,
         0,
         0
       ]
@@ -404,11 +294,10 @@
         "C76BK9380342"
       ],
       "current_units": 21,
-      "previous_units": 5,
-      "current_revenue": 4233000.0,
-      "previous_revenue": 996000.0,
+      "previous_units": 6,
+      "current_revenue": 4282800.0,
+      "previous_revenue": 1195200.0,
       "daily_units": [
-        0,
         0,
         0,
         0,
@@ -421,33 +310,7 @@
         3,
         6,
         1,
-        0
-      ]
-    },
-    {
-      "name": "M’s New Canal Down Jacket",
-      "codes": [
-        "C74YM3676010",
-        "C74YM3676231"
-      ],
-      "current_units": 12,
-      "previous_units": 23,
-      "current_revenue": 4191600.0,
-      "previous_revenue": 8183600.0,
-      "daily_units": [
-        0,
         1,
-        6,
-        3,
-        6,
-        2,
-        5,
-        2,
-        2,
-        3,
-        1,
-        4,
-        0,
         0
       ]
     },
@@ -463,7 +326,6 @@
       "previous_revenue": 298000.0,
       "daily_units": [
         0,
-        0,
         1,
         1,
         0,
@@ -475,35 +337,62 @@
         0,
         1,
         0,
+        0,
         0
       ]
     },
     {
-      "name": "Amaze Puff Hooded Jacket",
+      "name": "M’s MT.Hood Down Jacket",
       "codes": [
-        "C74WR9847010",
-        "C74WR9847126",
-        "C74WR9847254",
-        "C74WR9847618"
+        "C74YM3674010",
+        "C74YM3674046",
+        "C74YM3674342"
       ],
-      "current_units": 15,
-      "previous_units": 16,
-      "current_revenue": 3984900.0,
-      "previous_revenue": 4128500.0,
+      "current_units": 9,
+      "previous_units": 20,
+      "current_revenue": 4151400.0,
+      "previous_revenue": 8806000.0,
       "daily_units": [
         0,
-        0,
-        6,
-        1,
-        3,
         5,
+        2,
+        3,
         1,
-        4,
+        6,
+        3,
+        1,
+        2,
+        2,
+        3,
+        1,
         0,
+        0
+      ]
+    },
+    {
+      "name": "W’s Star Range Down Jacket",
+      "codes": [
+        "C74YL3663010",
+        "C74YL3663231"
+      ],
+      "current_units": 16,
+      "previous_units": 21,
+      "current_revenue": 4022400.0,
+      "previous_revenue": 5279400.0,
+      "daily_units": [
         0,
         3,
-        7,
-        1,
+        3,
+        8,
+        2,
+        3,
+        2,
+        3,
+        2,
+        6,
+        5,
+        0,
+        0,
         0
       ]
     },
@@ -514,11 +403,10 @@
         "C64WE9101278"
       ],
       "current_units": 23,
-      "previous_units": 23,
+      "previous_units": 22,
       "current_revenue": 3922650.0,
-      "previous_revenue": 4091991.0,
+      "previous_revenue": 3864991.0,
       "daily_units": [
-        1,
         2,
         13,
         4,
@@ -530,6 +418,34 @@
         2,
         4,
         10,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "M’s Okana Rock Long Down Jacket",
+      "codes": [
+        "C74YM3687010",
+        "C74YM3687027"
+      ],
+      "current_units": 9,
+      "previous_units": 13,
+      "current_revenue": 3774600.0,
+      "previous_revenue": 5731800.0,
+      "daily_units": [
+        1,
+        2,
+        1,
+        2,
+        2,
+        0,
+        5,
+        1,
+        2,
+        0,
+        6,
+        0,
         0,
         0
       ]
@@ -547,7 +463,6 @@
       "daily_units": [
         0,
         0,
-        0,
         1,
         1,
         0,
@@ -557,6 +472,7 @@
         0,
         0,
         5,
+        0,
         0,
         0
       ]
@@ -568,12 +484,11 @@
         "C74WE2458027",
         "C74WE2458342"
       ],
-      "current_units": 18,
-      "previous_units": 28,
-      "current_revenue": 3550800.0,
-      "previous_revenue": 5433800.0,
+      "current_units": 17,
+      "previous_units": 29,
+      "current_revenue": 3523900.0,
+      "previous_revenue": 5460700.0,
       "daily_units": [
-        2,
         0,
         8,
         3,
@@ -586,71 +501,91 @@
         5,
         4,
         2,
+        2,
         0
       ]
     },
     {
-      "name": "TELLURIX TITANIUM OUTDRY WIDE",
+      "name": "M’s New Canal Down Jacket",
       "codes": [
-        "C75BK8634010",
-        "C76BI8634010",
-        "C76BI8634083",
-        "C76BI8634383",
-        "C76BK8634050",
-        "C76BK8634083"
+        "C74YM3676010",
+        "C74YM3676231"
       ],
-      "current_units": 20,
-      "previous_units": 13,
-      "current_revenue": 3547800.0,
-      "previous_revenue": 2233800.0,
+      "current_units": 10,
+      "previous_units": 25,
+      "current_revenue": 3493000.0,
+      "previous_revenue": 8882200.0,
       "daily_units": [
-        0,
-        0,
+        1,
+        6,
+        3,
+        6,
+        2,
+        5,
+        2,
         2,
         3,
+        1,
+        4,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "Amaze Puff Hooded Jacket",
+      "codes": [
+        "C74WR9847010",
+        "C74WR9847126",
+        "C74WR9847254",
+        "C74WR9847618"
+      ],
+      "current_units": 12,
+      "previous_units": 20,
+      "current_revenue": 3338700.0,
+      "previous_revenue": 5133700.0,
+      "daily_units": [
+        0,
+        6,
+        1,
         3,
+        5,
+        1,
+        4,
+        0,
+        0,
+        3,
+        7,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "Bugaboo II 1986 Interchange Jacket",
+      "codes": [
+        "C74WE5875330",
+        "C74WE5875616",
+        "C74WM5875013"
+      ],
+      "current_units": 11,
+      "previous_units": 31,
+      "current_revenue": 3289000.0,
+      "previous_revenue": 9269000.0,
+      "daily_units": [
+        6,
+        4,
+        4,
+        6,
         4,
         1,
         6,
-        1,
-        4,
-        4,
         4,
         1,
-        0
-      ]
-    },
-    {
-      "name": "PEAKFREAK RUSH OUTDRY WIDE",
-      "codes": [
-        "C66BI9168091",
-        "C75BI9168005",
-        "C75BK9168028",
-        "C75BK9168091",
-        "C76BI9168010",
-        "C76BI9168050",
-        "C76BI9168096",
-        "C76BK9168089",
-        "C76BK9168342"
-      ],
-      "current_units": 25,
-      "previous_units": 21,
-      "current_revenue": 3482500.0,
-      "previous_revenue": 3104400.0,
-      "daily_units": [
-        9,
-        0,
-        3,
-        4,
-        3,
+        2,
         1,
+        2,
         1,
-        8,
-        5,
-        1,
-        1,
-        10,
-        0,
         0
       ]
     },
@@ -661,12 +596,11 @@
         "C74YL3671191",
         "C74YL3671231"
       ],
-      "current_units": 14,
-      "previous_units": 13,
-      "current_revenue": 3322200.0,
-      "previous_revenue": 3084900.0,
+      "current_units": 13,
+      "previous_units": 18,
+      "current_revenue": 3084900.0,
+      "previous_revenue": 4271400.0,
       "daily_units": [
-        0,
         0,
         1,
         1,
@@ -679,113 +613,7 @@
         0,
         3,
         0,
-        0
-      ]
-    },
-    {
-      "name": "Clove Summit Interchange Jacket",
-      "codes": [
-        "C64XE0098257"
-      ],
-      "current_units": 15,
-      "previous_units": 12,
-      "current_revenue": 3184000.0,
-      "previous_revenue": 2555500.0,
-      "daily_units": [
-        1,
-        0,
-        5,
-        2,
-        1,
-        2,
-        1,
-        2,
-        3,
-        1,
-        3,
-        5,
-        1,
-        0
-      ]
-    },
-    {
-      "name": "SAPLAND IV CHUKKA WP OH INFINITY",
-      "codes": [
-        "C76YU9682010",
-        "C76YU9682286"
-      ],
-      "current_units": 15,
-      "previous_units": 14,
-      "current_revenue": 3135000.0,
-      "previous_revenue": 2926000.0,
-      "daily_units": [
-        2,
-        1,
-        1,
-        1,
-        2,
-        1,
-        6,
-        7,
-        1,
-        1,
-        2,
-        2,
-        2,
-        0
-      ]
-    },
-    {
-      "name": "M’s Dart Forest Corduroy Shirts",
-      "codes": [
-        "C64YM7587211",
-        "C64YM7587439"
-      ],
-      "current_units": 37,
-      "previous_units": 59,
-      "current_revenue": 2980350.0,
-      "previous_revenue": 4805343.0,
-      "daily_units": [
-        0,
-        2,
-        17,
-        8,
-        15,
-        3,
-        14,
-        6,
-        6,
-        7,
-        11,
-        7,
-        0,
-        0
-      ]
-    },
-    {
-      "name": "SNOWPIA CHUKKA OMNI-TECH",
-      "codes": [
-        "C66YU4947010",
-        "C66YU4947100"
-      ],
-      "current_units": 42,
-      "previous_units": 76,
-      "current_revenue": 2838050.0,
-      "previous_revenue": 5117750.0,
-      "daily_units": [
-        0,
-        1,
-        22,
-        15,
-        12,
-        15,
-        11,
-        6,
-        7,
-        11,
-        11,
-        6,
-        1,
+        4,
         0
       ]
     },
@@ -803,7 +631,6 @@
       "previous_revenue": 3670800.0,
       "daily_units": [
         0,
-        0,
         4,
         3,
         4,
@@ -814,6 +641,152 @@
         2,
         3,
         6,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "Clove Summit Interchange Jacket",
+      "codes": [
+        "C64XE0098257"
+      ],
+      "current_units": 13,
+      "previous_units": 13,
+      "current_revenue": 2765000.0,
+      "previous_revenue": 2723500.0,
+      "daily_units": [
+        0,
+        5,
+        2,
+        1,
+        2,
+        1,
+        2,
+        3,
+        1,
+        3,
+        5,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "M’s Dart Forest Corduroy Shirts",
+      "codes": [
+        "C64YM7587211",
+        "C64YM7587439"
+      ],
+      "current_units": 33,
+      "previous_units": 65,
+      "current_revenue": 2711050.0,
+      "previous_revenue": 5288643.0,
+      "daily_units": [
+        2,
+        17,
+        8,
+        15,
+        3,
+        14,
+        6,
+        6,
+        7,
+        11,
+        7,
+        0,
+        2,
+        0
+      ]
+    },
+    {
+      "name": "TELLURIX TITANIUM OUTDRY WIDE",
+      "codes": [
+        "C75BK8634010",
+        "C76BI8634010",
+        "C76BI8634083",
+        "C76BI8634383",
+        "C76BK8634050",
+        "C76BK8634083"
+      ],
+      "current_units": 15,
+      "previous_units": 19,
+      "current_revenue": 2649900.0,
+      "previous_revenue": 3285000.0,
+      "daily_units": [
+        0,
+        2,
+        3,
+        3,
+        4,
+        1,
+        6,
+        1,
+        4,
+        4,
+        4,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "PEAKFREAK RUSH OUTDRY WIDE",
+      "codes": [
+        "C66BI9168091",
+        "C75BI9168005",
+        "C75BK9168028",
+        "C75BK9168091",
+        "C76BI9168010",
+        "C76BI9168050",
+        "C76BI9168096",
+        "C76BK9168089",
+        "C76BK9168342"
+      ],
+      "current_units": 18,
+      "previous_units": 20,
+      "current_revenue": 2527300.0,
+      "previous_revenue": 2786000.0,
+      "daily_units": [
+        0,
+        3,
+        4,
+        3,
+        1,
+        1,
+        8,
+        5,
+        1,
+        1,
+        10,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "SNOWPIA CHUKKA OMNI-TECH",
+      "codes": [
+        "C66YU4947010",
+        "C66YU4947100"
+      ],
+      "current_units": 37,
+      "previous_units": 82,
+      "current_revenue": 2524750.0,
+      "previous_revenue": 5520050.0,
+      "daily_units": [
+        1,
+        22,
+        15,
+        12,
+        15,
+        11,
+        6,
+        7,
+        11,
+        11,
+        6,
+        1,
         1,
         0
       ]
@@ -829,12 +802,11 @@
         "C74AE5780447",
         "C74AE5780632"
       ],
-      "current_units": 25,
-      "previous_units": 46,
-      "current_revenue": 2725000.0,
-      "previous_revenue": 5014000.0,
+      "current_units": 22,
+      "previous_units": 47,
+      "current_revenue": 2398000.0,
+      "previous_revenue": 5123000.0,
       "daily_units": [
-        6,
         11,
         12,
         6,
@@ -847,6 +819,7 @@
         3,
         3,
         3,
+        4,
         0
       ]
     },
@@ -858,12 +831,11 @@
         "C76YU2743256",
         "C76YU2743271"
       ],
-      "current_units": 18,
-      "previous_units": 35,
-      "current_revenue": 2502000.0,
-      "previous_revenue": 4865000.0,
+      "current_units": 16,
+      "previous_units": 39,
+      "current_revenue": 2224000.0,
+      "previous_revenue": 5421000.0,
       "daily_units": [
-        2,
         1,
         8,
         3,
@@ -876,87 +848,7 @@
         2,
         3,
         3,
-        0
-      ]
-    },
-    {
-      "name": "SAPLAND IV WP OMNI-HEAT INFINITY",
-      "codes": [
-        "C76YU9626010",
-        "C76YU9626286"
-      ],
-      "current_units": 10,
-      "previous_units": 16,
-      "current_revenue": 2290000.0,
-      "previous_revenue": 3664000.0,
-      "daily_units": [
-        2,
-        1,
         4,
-        1,
-        5,
-        3,
-        0,
-        1,
-        3,
-        5,
-        0,
-        1,
-        0,
-        0
-      ]
-    },
-    {
-      "name": "Timber Crest MTR Fleece Full Zip",
-      "codes": [
-        "C74AE8888010",
-        "C74AE8888278",
-        "C74AE8888464"
-      ],
-      "current_units": 32,
-      "previous_units": 170,
-      "current_revenue": 2278400.0,
-      "previous_revenue": 12228600.0,
-      "daily_units": [
-        3,
-        4,
-        14,
-        11,
-        1,
-        5,
-        132,
-        10,
-        7,
-        4,
-        6,
-        5,
-        0,
-        0
-      ]
-    },
-    {
-      "name": "W’s Path Dash Forest Down Jacket",
-      "codes": [
-        "C74YL3683010"
-      ],
-      "current_units": 5,
-      "previous_units": 6,
-      "current_revenue": 2277000.0,
-      "previous_revenue": 2732400.0,
-      "daily_units": [
-        0,
-        0,
-        3,
-        0,
-        1,
-        2,
-        0,
-        2,
-        1,
-        0,
-        1,
-        1,
-        0,
         0
       ]
     },
@@ -967,12 +859,11 @@
         "C54YL3473191",
         "C54YL3473607"
       ],
-      "current_units": 11,
-      "previous_units": 25,
-      "current_revenue": 2272050.0,
-      "previous_revenue": 5163750.0,
+      "current_units": 10,
+      "previous_units": 26,
+      "current_revenue": 2065500.0,
+      "previous_revenue": 5370300.0,
       "daily_units": [
-        0,
         0,
         4,
         7,
@@ -985,147 +876,34 @@
         1,
         3,
         0,
+        0,
         0
       ]
     },
     {
-      "name": "MT.Hood™ Long Down Jacket",
+      "name": "SAPLAND IV WP OMNI-HEAT INFINITY",
       "codes": [
-        "C54YM3479010",
-        "C54YM3479211"
+        "C76YU9626010",
+        "C76YU9626286"
       ],
       "current_units": 9,
-      "previous_units": 18,
-      "current_revenue": 2223450.0,
-      "previous_revenue": 4446900.0,
-      "daily_units": [
-        0,
-        0,
-        5,
-        3,
-        5,
-        3,
-        2,
-        3,
-        1,
-        1,
-        1,
-        3,
-        0,
-        0
-      ]
-    },
-    {
-      "name": "Dawn-to-DarkⅡ TRAPPER",
-      "codes": [
-        "C66YM0696231",
-        "C76YM0696010",
-        "C76YM0696027",
-        "C76YM0696046"
-      ],
-      "current_units": 41,
-      "previous_units": 86,
-      "current_revenue": 2142000.0,
-      "previous_revenue": 4420000.0,
+      "previous_units": 15,
+      "current_revenue": 2061000.0,
+      "previous_revenue": 3435000.0,
       "daily_units": [
         1,
-        1,
-        21,
-        11,
-        21,
-        15,
-        16,
-        11,
-        9,
-        8,
-        3,
-        7,
-        3,
-        0
-      ]
-    },
-    {
-      "name": "M’s Wing Hill Down Jacket",
-      "codes": [
-        "C74YM3671010",
-        "C74YM3671019"
-      ],
-      "current_units": 9,
-      "previous_units": 8,
-      "current_revenue": 2135700.0,
-      "previous_revenue": 1898400.0,
-      "daily_units": [
-        1,
-        1,
-        3,
-        1,
-        0,
-        2,
-        0,
-        3,
-        0,
-        1,
-        0,
         4,
         1,
-        0
-      ]
-    },
-    {
-      "name": "M’s Forest Garden Insulation Straight Pants",
-      "codes": [
-        "C74YM8676010",
-        "C74YM8676011"
-      ],
-      "current_units": 13,
-      "previous_units": 9,
-      "current_revenue": 2058600.0,
-      "previous_revenue": 1379700.0,
-      "daily_units": [
-        0,
-        0,
+        5,
         3,
-        1,
-        2,
-        2,
-        1,
-        2,
-        1,
+        0,
         1,
         3,
         5,
+        0,
         1,
-        0
-      ]
-    },
-    {
-      "name": "VOYAGER FLX PCT",
-      "codes": [
-        "C66BL7922010",
-        "C66BL7922125",
-        "C66BM7922010",
-        "C66BM7922036",
-        "C66BM7922083",
-        "C66BM7922397"
-      ],
-      "current_units": 28,
-      "previous_units": 34,
-      "current_revenue": 2050300.0,
-      "previous_revenue": 2432700.0,
-      "daily_units": [
         0,
         0,
-        14,
-        9,
-        4,
-        2,
-        5,
-        5,
-        4,
-        5,
-        4,
-        8,
-        2,
         0
       ]
     },
@@ -1134,12 +912,11 @@
       "codes": [
         "C74AR2484010"
       ],
-      "current_units": 37,
-      "previous_units": 11,
-      "current_revenue": 2042400.0,
-      "previous_revenue": 607200.0,
+      "current_units": 36,
+      "previous_units": 12,
+      "current_revenue": 1987200.0,
+      "previous_revenue": 662400.0,
       "daily_units": [
-        0,
         0,
         4,
         2,
@@ -1150,6 +927,7 @@
         0,
         0,
         36,
+        0,
         0,
         0,
         0
@@ -1164,12 +942,11 @@
         "C74AE4498397",
         "C74AE4498447"
       ],
-      "current_units": 16,
-      "previous_units": 23,
-      "current_revenue": 1904000.0,
-      "previous_revenue": 2737000.0,
+      "current_units": 15,
+      "previous_units": 26,
+      "current_revenue": 1785000.0,
+      "previous_revenue": 3094000.0,
       "daily_units": [
-        1,
         4,
         3,
         7,
@@ -1182,33 +959,91 @@
         3,
         1,
         4,
+        3,
         0
       ]
     },
     {
-      "name": "Powder Lite II Vest",
+      "name": "Dawn-to-DarkⅡ TRAPPER",
       "codes": [
-        "C74WE7352010",
-        "C74WE7352464"
+        "C66YM0696231",
+        "C76YM0696010",
+        "C76YM0696027",
+        "C76YM0696046"
       ],
-      "current_units": 19,
-      "previous_units": 12,
-      "current_revenue": 1758200.0,
-      "previous_revenue": 1132400.0,
+      "current_units": 33,
+      "previous_units": 96,
+      "current_revenue": 1759500.0,
+      "previous_revenue": 4904500.0,
       "daily_units": [
         1,
+        21,
+        11,
+        21,
+        15,
+        16,
+        11,
+        9,
+        8,
+        3,
+        7,
+        3,
+        3,
+        0
+      ]
+    },
+    {
+      "name": "M’s Forest Garden Insulation Straight Pants",
+      "codes": [
+        "C74YM8676010",
+        "C74YM8676011"
+      ],
+      "current_units": 11,
+      "previous_units": 11,
+      "current_revenue": 1752000.0,
+      "previous_revenue": 1686300.0,
+      "daily_units": [
         0,
-        4,
-        1,
-        1,
-        1,
-        4,
-        4,
         3,
-        6,
-        3,
+        1,
+        2,
         2,
         1,
+        2,
+        1,
+        1,
+        3,
+        5,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "Timber Crest MTR Fleece Full Zip",
+      "codes": [
+        "C74AE8888010",
+        "C74AE8888278",
+        "C74AE8888464"
+      ],
+      "current_units": 24,
+      "previous_units": 177,
+      "current_revenue": 1744400.0,
+      "previous_revenue": 12673600.0,
+      "daily_units": [
+        4,
+        14,
+        11,
+        1,
+        5,
+        132,
+        10,
+        7,
+        4,
+        6,
+        5,
+        0,
+        2,
         0
       ]
     },
@@ -1219,11 +1054,10 @@
         "C74YM3696046"
       ],
       "current_units": 10,
-      "previous_units": 12,
-      "current_revenue": 1672000.0,
-      "previous_revenue": 2048200.0,
+      "previous_units": 13,
+      "current_revenue": 1713800.0,
+      "previous_revenue": 2215400.0,
       "daily_units": [
-        0,
         1,
         1,
         6,
@@ -1236,6 +1070,120 @@
         2,
         3,
         0,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "VOYAGER FLX PCT",
+      "codes": [
+        "C66BL7922010",
+        "C66BL7922125",
+        "C66BM7922010",
+        "C66BM7922036",
+        "C66BM7922083",
+        "C66BM7922397"
+      ],
+      "current_units": 23,
+      "previous_units": 39,
+      "current_revenue": 1692550.0,
+      "previous_revenue": 2790450.0,
+      "daily_units": [
+        0,
+        14,
+        9,
+        4,
+        2,
+        5,
+        5,
+        4,
+        5,
+        4,
+        8,
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "SAPLAND IV CHUKKA WP OH INFINITY",
+      "codes": [
+        "C76YU9682010",
+        "C76YU9682286"
+      ],
+      "current_units": 8,
+      "previous_units": 19,
+      "current_revenue": 1672000.0,
+      "previous_revenue": 3971000.0,
+      "daily_units": [
+        1,
+        1,
+        1,
+        2,
+        1,
+        6,
+        7,
+        1,
+        1,
+        2,
+        2,
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "M’s Wing Hill Down Jacket",
+      "codes": [
+        "C74YM3671010",
+        "C74YM3671019"
+      ],
+      "current_units": 7,
+      "previous_units": 10,
+      "current_revenue": 1661100.0,
+      "previous_revenue": 2373000.0,
+      "daily_units": [
+        1,
+        3,
+        1,
+        0,
+        2,
+        0,
+        3,
+        0,
+        1,
+        0,
+        4,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "TELLURIX TITANIUM OUTDRY MID BOA WIDE",
+      "codes": [
+        "C76YI2258010",
+        "C76YI2258088",
+        "C76YI2258096"
+      ],
+      "current_units": 5,
+      "previous_units": 4,
+      "current_revenue": 1495000.0,
+      "previous_revenue": 1196000.0,
+      "daily_units": [
+        2,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        3,
         0
       ]
     },
@@ -1251,12 +1199,11 @@
         "C76BM4131012",
         "C76BM4131050"
       ],
-      "current_units": 11,
-      "previous_units": 16,
-      "current_revenue": 1630200.0,
-      "previous_revenue": 2340800.0,
+      "current_units": 10,
+      "previous_units": 17,
+      "current_revenue": 1483900.0,
+      "previous_revenue": 2487100.0,
       "daily_units": [
-        0,
         0,
         3,
         3,
@@ -1269,90 +1216,60 @@
         4,
         2,
         1,
+        0,
         0
       ]
     },
     {
-      "name": "High Cascades Shirt Jacket",
+      "name": "MT.Hood™ Long Down Jacket",
       "codes": [
-        "C64WE4925278",
-        "C64WE4925779"
+        "C54YM3479010",
+        "C54YM3479211"
       ],
-      "current_units": 20,
-      "previous_units": 29,
-      "current_revenue": 1590000.0,
-      "previous_revenue": 2336500.0,
+      "current_units": 6,
+      "previous_units": 21,
+      "current_revenue": 1482300.0,
+      "previous_revenue": 5188050.0,
       "daily_units": [
+        0,
+        5,
+        3,
+        5,
+        3,
+        2,
+        3,
         1,
         1,
-        12,
+        1,
+        3,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "Powder Lite II Vest",
+      "codes": [
+        "C74WE7352010",
+        "C74WE7352464"
+      ],
+      "current_units": 15,
+      "previous_units": 15,
+      "current_revenue": 1400600.0,
+      "previous_revenue": 1341000.0,
+      "daily_units": [
+        0,
+        4,
+        1,
+        1,
+        1,
+        4,
+        4,
         3,
         6,
         3,
-        3,
-        7,
-        4,
-        1,
-        5,
-        3,
-        0,
-        0
-      ]
-    },
-    {
-      "name": "W’s MT.Hood Long Down Jacket",
-      "codes": [
-        "C74YL3674010",
-        "C74YL3674046"
-      ],
-      "current_units": 3,
-      "previous_units": 8,
-      "current_revenue": 1581600.0,
-      "previous_revenue": 4217600.0,
-      "daily_units": [
-        0,
-        0,
-        4,
         2,
         1,
-        0,
-        1,
-        1,
-        0,
-        1,
-        0,
-        1,
-        0,
-        0
-      ]
-    },
-    {
-      "name": "Helvetia II Printed Cropped Half Snap",
-      "codes": [
-        "C74AR5760128",
-        "C74AR5760343",
-        "C74AR5760443",
-        "C74AR5760553",
-        "C74AR5760555",
-        "C74AR5760632"
-      ],
-      "current_units": 13,
-      "previous_units": 11,
-      "current_revenue": 1547000.0,
-      "previous_revenue": 1309000.0,
-      "daily_units": [
-        2,
-        1,
-        0,
-        4,
-        1,
-        2,
-        1,
-        3,
-        3,
-        0,
-        3,
-        4,
         0,
         0
       ]
@@ -1364,12 +1281,11 @@
         "C74AE5490235",
         "C74AE5490278"
       ],
-      "current_units": 23,
-      "previous_units": 70,
-      "current_revenue": 1469400.0,
-      "previous_revenue": 4471400.0,
+      "current_units": 21,
+      "previous_units": 71,
+      "current_revenue": 1374600.0,
+      "previous_revenue": 4487200.0,
       "daily_units": [
-        3,
         0,
         10,
         4,
@@ -1382,87 +1298,32 @@
         3,
         9,
         1,
+        2,
         0
       ]
     },
     {
-      "name": "M’s Adventure 365 Omni-Tech Down Jacket",
+      "name": "W’s Path Dash Forest Down Jacket",
       "codes": [
-        "C74YM3790010",
-        "C74YM3790256"
+        "C74YL3683010"
       ],
       "current_units": 3,
-      "previous_units": 4,
-      "current_revenue": 1437600.0,
-      "previous_revenue": 1916800.0,
+      "previous_units": 8,
+      "current_revenue": 1366200.0,
+      "previous_revenue": 3643200.0,
       "daily_units": [
-        0,
-        1,
-        0,
-        0,
-        1,
-        2,
-        0,
-        1,
-        1,
-        0,
-        0,
-        0,
-        1,
-        0
-      ]
-    },
-    {
-      "name": "Reign No Shine Jacket",
-      "codes": [
-        "C63WE0804010",
-        "C63WE0804262",
-        "C63WR0541010",
-        "C63WR0541364"
-      ],
-      "current_units": 11,
-      "previous_units": 28,
-      "current_revenue": 1424500.0,
-      "previous_revenue": 3677000.0,
-      "daily_units": [
-        2,
-        0,
-        2,
-        1,
-        6,
-        11,
-        6,
-        2,
-        2,
-        2,
-        2,
-        3,
-        0,
-        0
-      ]
-    },
-    {
-      "name": "Cloud Beach™ Long Down Jacket",
-      "codes": [
-        "C54YL3482105"
-      ],
-      "current_units": 6,
-      "previous_units": 6,
-      "current_revenue": 1401300.0,
-      "previous_revenue": 1401300.0,
-      "daily_units": [
-        0,
-        0,
-        2,
-        0,
-        2,
-        2,
         0,
         3,
         0,
         1,
+        2,
         0,
         2,
+        1,
+        0,
+        1,
+        1,
+        0,
         0,
         0
       ]
@@ -1479,7 +1340,6 @@
       "current_revenue": 1323000.0,
       "previous_revenue": 529200.0,
       "daily_units": [
-        0,
         1,
         0,
         0,
@@ -1492,110 +1352,89 @@
         1,
         2,
         7,
-        0
-      ]
-    },
-    {
-      "name": "W’s Anne Road II Down Jacket",
-      "codes": [
-        "C74YL3684010",
-        "C74YL3684102",
-        "C74YL3684309"
-      ],
-      "current_units": 6,
-      "previous_units": 5,
-      "current_revenue": 1291200.0,
-      "previous_revenue": 1076000.0,
-      "daily_units": [
-        0,
-        0,
-        1,
-        2,
-        2,
-        0,
-        0,
-        1,
-        1,
-        1,
-        1,
-        2,
         0,
         0
       ]
     },
     {
-      "name": "M’s Star Range II Down Jacket",
+      "name": "Reign No Shine Jacket",
       "codes": [
-        "C74YM3688011"
+        "C63WE0804010",
+        "C63WE0804262",
+        "C63WR0541010",
+        "C63WR0541364"
       ],
-      "current_units": 4,
-      "previous_units": 8,
-      "current_revenue": 1285200.0,
-      "previous_revenue": 2570400.0,
+      "current_units": 10,
+      "previous_units": 28,
+      "current_revenue": 1320500.0,
+      "previous_revenue": 3626000.0,
       "daily_units": [
         0,
-        0,
-        3,
         2,
-        2,
-        0,
         1,
-        1,
-        1,
-        1,
-        1,
-        0,
-        0,
-        0
-      ]
-    },
-    {
-      "name": "Midweight Stretch Long Sleeve Top",
-      "codes": [
-        "C74AE6323011"
-      ],
-      "current_units": 27,
-      "previous_units": 18,
-      "current_revenue": 1274400.0,
-      "previous_revenue": 861400.0,
-      "daily_units": [
-        1,
-        0,
-        2,
-        4,
         6,
-        3,
+        11,
+        6,
         2,
-        12,
-        4,
-        0,
+        2,
+        2,
+        2,
         3,
-        8,
         0,
+        1,
         0
       ]
     },
     {
-      "name": "Centrillium II Jacket",
+      "name": "Helvetia II Printed Cropped Half Snap",
       "codes": [
-        "C71XE9920010",
-        "C71XE9920278",
-        "C71XE9920464"
+        "C74AR5760343",
+        "C74AR5760443",
+        "C74AR5760553",
+        "C74AR5760555",
+        "C74AR5760632"
       ],
-      "current_units": 6,
-      "previous_units": 10,
-      "current_revenue": 1255800.0,
-      "previous_revenue": 2093000.0,
+      "current_units": 11,
+      "previous_units": 12,
+      "current_revenue": 1309000.0,
+      "previous_revenue": 1428000.0,
       "daily_units": [
-        0,
         1,
+        0,
+        4,
         1,
         2,
         1,
-        4,
-        1,
-        1,
         3,
+        3,
+        0,
+        3,
+        4,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "Cascade Peak VI Interchange Jacket",
+      "codes": [
+        "C74WE6671010",
+        "C74WE6671278"
+      ],
+      "current_units": 3,
+      "previous_units": 1,
+      "current_revenue": 1197000.0,
+      "previous_revenue": 399000.0,
+      "daily_units": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
         1,
         0,
         0,
@@ -1610,11 +1449,10 @@
         "C76BK2938271"
       ],
       "current_units": 8,
-      "previous_units": 3,
+      "previous_units": 2,
       "current_revenue": 1112000.0,
-      "previous_revenue": 417000.0,
+      "previous_revenue": 278000.0,
       "daily_units": [
-        1,
         0,
         0,
         1,
@@ -1626,64 +1464,118 @@
         4,
         1,
         1,
+        0,
         0,
         0
       ]
     },
     {
-      "name": "Timber Meadow MTR Fleece Hoodie",
+      "name": "W’s Anne Road II Down Jacket",
       "codes": [
-        "C74AR0355010",
-        "C74AR0355447",
-        "C74AR0355538"
+        "C74YL3684010",
+        "C74YL3684102",
+        "C74YL3684309"
       ],
-      "current_units": 20,
-      "previous_units": 33,
-      "current_revenue": 1106000.0,
-      "previous_revenue": 1848600.0,
+      "current_units": 5,
+      "previous_units": 6,
+      "current_revenue": 1076000.0,
+      "previous_revenue": 1291200.0,
       "daily_units": [
+        0,
         1,
-        0,
-        8,
-        9,
-        5,
-        8,
         2,
-        6,
-        4,
+        2,
         0,
-        6,
-        4,
+        0,
+        1,
+        1,
+        1,
+        1,
+        2,
+        0,
         0,
         0
       ]
     },
     {
-      "name": "CRESTWOOD WATERPROOF WIDE",
+      "name": "W’s MT.Hood Long Down Jacket",
       "codes": [
-        "C75BI1209089",
-        "C76BI1209053",
-        "C76BI1209255",
-        "C76BK0607088"
+        "C74YL3674010",
+        "C74YL3674046"
       ],
-      "current_units": 9,
-      "previous_units": 14,
-      "current_revenue": 1072800.0,
-      "previous_revenue": 1668800.0,
+      "current_units": 2,
+      "previous_units": 9,
+      "current_revenue": 1054400.0,
+      "previous_revenue": 4744800.0,
       "daily_units": [
         0,
-        5,
+        4,
         2,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "Centrillium II Jacket",
+      "codes": [
+        "C71XE9920010",
+        "C71XE9920278",
+        "C71XE9920464"
+      ],
+      "current_units": 5,
+      "previous_units": 11,
+      "current_revenue": 1046500.0,
+      "previous_revenue": 2302300.0,
+      "daily_units": [
+        1,
+        1,
+        2,
+        1,
+        4,
+        1,
         1,
         3,
-        2,
-        1,
-        1,
-        1,
         1,
         0,
-        5,
+        0,
         1,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "High Cascades Shirt Jacket",
+      "codes": [
+        "C64WE4925278",
+        "C64WE4925779"
+      ],
+      "current_units": 13,
+      "previous_units": 35,
+      "current_revenue": 1033500.0,
+      "previous_revenue": 2798000.0,
+      "daily_units": [
+        1,
+        12,
+        3,
+        6,
+        3,
+        3,
+        7,
+        4,
+        1,
+        5,
+        3,
+        0,
+        0,
         0
       ]
     },
@@ -1699,7 +1591,6 @@
       "previous_revenue": 2402400.0,
       "daily_units": [
         0,
-        0,
         2,
         2,
         2,
@@ -1710,6 +1601,7 @@
         0,
         1,
         2,
+        0,
         0,
         0
       ]
@@ -1725,7 +1617,6 @@
       "current_revenue": 1000800.0,
       "previous_revenue": 917400.0,
       "daily_units": [
-        0,
         1,
         1,
         2,
@@ -1737,6 +1628,7 @@
         1,
         4,
         3,
+        0,
         0,
         0
       ]
@@ -1752,7 +1644,6 @@
       "previous_revenue": 689850.0,
       "daily_units": [
         0,
-        0,
         1,
         1,
         3,
@@ -1763,6 +1654,7 @@
         2,
         4,
         2,
+        0,
         0,
         0
       ]
@@ -1781,7 +1673,6 @@
         0,
         0,
         0,
-        0,
         1,
         1,
         1,
@@ -1791,114 +1682,30 @@
         2,
         1,
         0,
-        0
-      ]
-    },
-    {
-      "name": "Time to Trail Omni-Heat Pant",
-      "codes": [
-        "C74XE9996010",
-        "C74XE9996028"
-      ],
-      "current_units": 8,
-      "previous_units": 13,
-      "current_revenue": 889600.0,
-      "previous_revenue": 1445600.0,
-      "daily_units": [
-        0,
-        0,
-        3,
-        3,
-        4,
-        0,
-        3,
-        3,
-        0,
-        3,
-        1,
-        1,
         0,
         0
       ]
     },
     {
-      "name": "365 TREK 2L Rain Jacket",
+      "name": "M’s Star Range II Down Jacket",
       "codes": [
-        "C73YM3593010"
+        "C74YM3688011"
       ],
       "current_units": 3,
-      "previous_units": 2,
-      "current_revenue": 861600.0,
-      "previous_revenue": 574400.0,
+      "previous_units": 9,
+      "current_revenue": 963900.0,
+      "previous_revenue": 2891700.0,
       "daily_units": [
         0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        2,
-        3,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
-      ]
-    },
-    {
-      "name": "Snowshoe DomeⅡ Earflap Cap",
-      "codes": [
-        "C76YU0672013",
-        "C76YU0672191",
-        "C76YU0672439"
-      ],
-      "current_units": 24,
-      "previous_units": 28,
-      "current_revenue": 840000.0,
-      "previous_revenue": 995000.0,
-      "daily_units": [
-        1,
-        0,
-        7,
-        8,
-        4,
-        2,
-        6,
-        9,
         3,
         2,
-        3,
-        7,
-        0,
-        0
-      ]
-    },
-    {
-      "name": "HAZY JOURNEY II WATERPROOF",
-      "codes": [
-        "C76YU0154010",
-        "C76YU0154023",
-        "C76YU0154200",
-        "C76YU0154273",
-        "C76YU0154278"
-      ],
-      "current_units": 8,
-      "previous_units": 18,
-      "current_revenue": 834400.0,
-      "previous_revenue": 1922100.0,
-      "daily_units": [
-        3,
-        0,
-        4,
-        1,
-        1,
-        5,
-        4,
-        3,
         2,
-        3,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
         0,
         0,
         0,
@@ -1906,243 +1713,112 @@
       ]
     },
     {
-      "name": "Birdree Lite 23L Backpack",
+      "name": "M’s Adventure 365 Omni-Tech Down Jacket",
       "codes": [
-        "C76PU7248010"
-      ],
-      "current_units": 6,
-      "previous_units": 0,
-      "current_revenue": 834000.0,
-      "previous_revenue": 0.0,
-      "daily_units": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        5,
-        0,
-        0,
-        0,
-        0,
-        1,
-        0
-      ]
-    },
-    {
-      "name": "Men’s Archer Ridge IV Jacket",
-      "codes": [
-        "C74PG2037010",
-        "C74PG2037022"
-      ],
-      "current_units": 4,
-      "previous_units": 0,
-      "current_revenue": 828800.0,
-      "previous_revenue": 0.0,
-      "daily_units": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
-        0,
-        0,
-        2,
-        1,
-        0,
-        0
-      ]
-    },
-    {
-      "name": "HOVERTUBER SNEAK COZY CLOG",
-      "codes": [
-        "C76YU4957010",
-        "C76YU4957286"
-      ],
-      "current_units": 7,
-      "previous_units": 13,
-      "current_revenue": 828100.0,
-      "previous_revenue": 1537896.0,
-      "daily_units": [
-        0,
-        0,
-        4,
-        4,
-        1,
-        4,
-        0,
-        1,
-        4,
-        1,
-        0,
-        1,
-        0,
-        0
-      ]
-    },
-    {
-      "name": "Cascade Peak VI Interchange Jacket",
-      "codes": [
-        "C74WE6671010",
-        "C74WE6671278"
+        "C74YM3790010",
+        "C74YM3790256"
       ],
       "current_units": 2,
-      "previous_units": 1,
-      "current_revenue": 798000.0,
-      "previous_revenue": 399000.0,
+      "previous_units": 5,
+      "current_revenue": 958400.0,
+      "previous_revenue": 2396000.0,
       "daily_units": [
-        0,
-        0,
-        0,
-        0,
         1,
         0,
         0,
-        0,
+        1,
+        2,
         0,
         1,
         1,
         0,
+        0,
+        0,
+        1,
         0,
         0
       ]
     },
     {
-      "name": "Powder Keg Heat Seal Down Vest",
+      "name": "CRESTWOOD WATERPROOF WIDE",
       "codes": [
-        "C74WE8328342"
+        "C75BI1209089",
+        "C76BI1209053",
+        "C76BI1209255",
+        "C76BK0607088"
       ],
-      "current_units": 4,
-      "previous_units": 2,
-      "current_revenue": 796800.0,
-      "previous_revenue": 398400.0,
+      "current_units": 8,
+      "previous_units": 15,
+      "current_revenue": 953600.0,
+      "previous_revenue": 1788000.0,
       "daily_units": [
-        0,
-        0,
-        0,
-        1,
-        1,
-        0,
-        0,
-        2,
-        1,
-        1,
-        0,
-        0,
-        0,
-        0
-      ]
-    },
-    {
-      "name": "W’s Star Range II Down Jacket",
-      "codes": [
-        "C74YL3664191",
-        "C74YL3664271"
-      ],
-      "current_units": 3,
-      "previous_units": 4,
-      "current_revenue": 790200.0,
-      "previous_revenue": 1053600.0,
-      "daily_units": [
-        0,
-        0,
-        1,
-        2,
-        0,
-        0,
-        1,
-        1,
-        0,
-        0,
-        0,
-        2,
-        0,
-        0
-      ]
-    },
-    {
-      "name": "Ws Fawn Peak™ Down Jacket",
-      "codes": [
-        "C54YL3487105",
-        "C54YL3487626"
-      ],
-      "current_units": 5,
-      "previous_units": 26,
-      "current_revenue": 785250.0,
-      "previous_revenue": 4083300.0,
-      "daily_units": [
-        0,
-        0,
-        2,
         5,
-        12,
-        4,
+        2,
+        1,
         3,
         2,
         1,
         1,
+        1,
+        1,
         0,
+        5,
         1,
         0,
         0
       ]
     },
     {
-      "name": "W’s Forest Garden Insulation Pants",
+      "name": "Timber Meadow MTR Fleece Hoodie",
       "codes": [
-        "C74YL8676010",
-        "C74YL8676011"
-      ],
-      "current_units": 5,
-      "previous_units": 9,
-      "current_revenue": 766500.0,
-      "previous_revenue": 1511100.0,
-      "daily_units": [
-        0,
-        2,
-        1,
-        2,
-        0,
-        3,
-        1,
-        2,
-        0,
-        1,
-        1,
-        1,
-        0,
-        0
-      ]
-    },
-    {
-      "name": "Brea Falls Cotton Ripstop Pant",
-      "codes": [
-        "C63AR4742010",
-        "C63AR4742271"
+        "C74AR0355010",
+        "C74AR0355447",
+        "C74AR0355538"
       ],
       "current_units": 15,
-      "previous_units": 23,
-      "current_revenue": 735750.0,
-      "previous_revenue": 1128142.0,
+      "previous_units": 38,
+      "current_revenue": 853200.0,
+      "previous_revenue": 2101400.0,
       "daily_units": [
         0,
-        0,
+        8,
+        9,
+        5,
         8,
         2,
         6,
-        1,
-        6,
-        2,
-        3,
-        3,
         4,
-        3,
         0,
+        6,
+        4,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "Midweight Stretch Long Sleeve Top",
+      "codes": [
+        "C74AE6323011"
+      ],
+      "current_units": 16,
+      "previous_units": 29,
+      "current_revenue": 767000.0,
+      "previous_revenue": 1368800.0,
+      "daily_units": [
+        0,
+        2,
+        4,
+        6,
+        3,
+        2,
+        12,
+        4,
+        0,
+        3,
+        8,
+        0,
+        1,
         0
       ]
     },
@@ -2158,7 +1834,6 @@
       "daily_units": [
         0,
         0,
-        0,
         2,
         1,
         3,
@@ -2169,58 +1844,59 @@
         4,
         2,
         0,
-        0
-      ]
-    },
-    {
-      "name": "W’s 365 TREK II Pants",
-      "codes": [
-        "C73YL8590010",
-        "C73YL8590395"
-      ],
-      "current_units": 5,
-      "previous_units": 6,
-      "current_revenue": 716000.0,
-      "previous_revenue": 859200.0,
-      "daily_units": [
-        0,
-        1,
-        0,
-        0,
-        0,
-        2,
-        3,
-        1,
-        1,
-        3,
-        0,
-        0,
         0,
         0
       ]
     },
     {
-      "name": "Midweight Stretch Tight",
+      "name": "HOVERTUBER SNEAK COZY CLOG",
       "codes": [
-        "C74AE8064011"
+        "C76YU4957010",
+        "C76YU4957286"
       ],
-      "current_units": 15,
-      "previous_units": 13,
-      "current_revenue": 708000.0,
-      "previous_revenue": 625400.0,
+      "current_units": 6,
+      "previous_units": 14,
+      "current_revenue": 709800.0,
+      "previous_revenue": 1656196.0,
       "daily_units": [
+        0,
+        4,
+        4,
+        1,
+        4,
+        0,
+        1,
+        4,
         1,
         0,
         1,
-        5,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "Cloud Beach™ Long Down Jacket",
+      "codes": [
+        "C54YL3482105"
+      ],
+      "current_units": 3,
+      "previous_units": 9,
+      "current_revenue": 700650.0,
+      "previous_revenue": 2101950.0,
+      "daily_units": [
+        0,
+        2,
+        0,
+        2,
+        2,
+        0,
         3,
+        0,
         1,
+        0,
         2,
-        5,
-        2,
-        2,
-        3,
-        3,
+        0,
         0,
         0
       ]
@@ -2239,7 +1915,6 @@
         0,
         0,
         0,
-        0,
         1,
         4,
         0,
@@ -2249,86 +1924,119 @@
         0,
         1,
         0,
+        0,
         0
       ]
     },
     {
-      "name": "HOVERTUBER II WATERPROOF",
+      "name": "HAZY JOURNEY II WATERPROOF",
       "codes": [
-        "C66YU0428247",
-        "C66YU0428286"
+        "C76YU0154010",
+        "C76YU0154023",
+        "C76YU0154200",
+        "C76YU0154273",
+        "C76YU0154278"
       ],
-      "current_units": 11,
-      "previous_units": 23,
-      "current_revenue": 638550.0,
-      "previous_revenue": 1354099.0,
+      "current_units": 6,
+      "previous_units": 18,
+      "current_revenue": 640700.0,
+      "previous_revenue": 1877400.0,
       "daily_units": [
-        1,
         0,
-        8,
+        4,
+        1,
+        1,
         5,
         4,
+        3,
+        2,
+        3,
+        0,
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "Brea Falls Cotton Ripstop Pant",
+      "codes": [
+        "C63AR4742010",
+        "C63AR4742271"
+      ],
+      "current_units": 13,
+      "previous_units": 25,
+      "current_revenue": 637650.0,
+      "previous_revenue": 1226242.0,
+      "daily_units": [
+        0,
+        8,
+        2,
+        6,
+        1,
+        6,
+        2,
+        3,
+        3,
+        4,
+        3,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "Men’s Archer Ridge IV Jacket",
+      "codes": [
+        "C74PG2037010",
+        "C74PG2037022"
+      ],
+      "current_units": 3,
+      "previous_units": 1,
+      "current_revenue": 621600.0,
+      "previous_revenue": 207200.0,
+      "daily_units": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        2,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "Bonre Forest 20L Packable Backpack",
+      "codes": [
+        "C76YU0369010",
+        "C76YU0369021",
+        "C76YU0369060",
+        "C76YU0369287"
+      ],
+      "current_units": 9,
+      "previous_units": 19,
+      "current_revenue": 621000.0,
+      "previous_revenue": 1311000.0,
+      "daily_units": [
+        2,
+        4,
+        2,
+        4,
+        2,
         4,
         1,
-        3,
-        3,
+        0,
         1,
         2,
         2,
-        0,
-        0
-      ]
-    },
-    {
-      "name": "TELLURIX TITANIUM OUTDRY MID BOA WIDE",
-      "codes": [
-        "C76YI2258010",
-        "C76YI2258088",
-        "C76YI2258096"
-      ],
-      "current_units": 2,
-      "previous_units": 4,
-      "current_revenue": 598000.0,
-      "previous_revenue": 1196000.0,
-      "daily_units": [
-        0,
         2,
-        0,
-        0,
-        0,
-        1,
-        1,
-        0,
-        0,
-        0,
-        1,
-        1,
-        0,
-        0
-      ]
-    },
-    {
-      "name": "REDWOOD30 N.PLUS BACKPACK",
-      "codes": [
-        "C76YU0366010"
-      ],
-      "current_units": 4,
-      "previous_units": 0,
-      "current_revenue": 596000.0,
-      "previous_revenue": 0.0,
-      "daily_units": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
-        0,
-        0,
-        1,
-        0,
         2,
         0
       ]
@@ -2345,7 +2053,6 @@
       "previous_revenue": 97300.0,
       "daily_units": [
         0,
-        0,
         1,
         0,
         0,
@@ -2356,6 +2063,7 @@
         0,
         2,
         4,
+        0,
         0,
         0
       ]
@@ -2368,11 +2076,10 @@
         "C64YL3586581"
       ],
       "current_units": 4,
-      "previous_units": 9,
+      "previous_units": 8,
       "current_revenue": 573600.0,
-      "previous_revenue": 1314200.0,
+      "previous_revenue": 1147200.0,
       "daily_units": [
-        1,
         0,
         3,
         1,
@@ -2385,6 +2092,88 @@
         1,
         0,
         0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "M’s 365 TREK II Pants",
+      "codes": [
+        "C73YM8590010",
+        "C73YM8590395"
+      ],
+      "current_units": 4,
+      "previous_units": 7,
+      "current_revenue": 572800.0,
+      "previous_revenue": 1002400.0,
+      "daily_units": [
+        0,
+        2,
+        1,
+        1,
+        2,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        2,
+        0
+      ]
+    },
+    {
+      "name": "W’s 365 TREK II Pants",
+      "codes": [
+        "C73YL8590010",
+        "C73YL8590395"
+      ],
+      "current_units": 4,
+      "previous_units": 7,
+      "current_revenue": 572800.0,
+      "previous_revenue": 1002400.0,
+      "daily_units": [
+        1,
+        0,
+        0,
+        0,
+        2,
+        3,
+        1,
+        1,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "Last Tracks III Jacket",
+      "codes": [
+        "C74WE3951010",
+        "C74WE3951012"
+      ],
+      "current_units": 2,
+      "previous_units": 0,
+      "current_revenue": 558000.0,
+      "previous_revenue": 0.0,
+      "daily_units": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
         0
       ]
     },
@@ -2395,11 +2184,10 @@
         "C74AR7779278"
       ],
       "current_units": 5,
-      "previous_units": 3,
+      "previous_units": 2,
       "current_revenue": 556000.0,
-      "previous_revenue": 361400.0,
+      "previous_revenue": 222400.0,
       "daily_units": [
-        1,
         0,
         0,
         1,
@@ -2412,89 +2200,34 @@
         0,
         5,
         0,
-        0
-      ]
-    },
-    {
-      "name": "Bonre Forest 20L Packable Backpack",
-      "codes": [
-        "C76YU0369010",
-        "C76YU0369021",
-        "C76YU0369060",
-        "C76YU0369287",
-        "C76YU0369841"
-      ],
-      "current_units": 8,
-      "previous_units": 20,
-      "current_revenue": 552000.0,
-      "previous_revenue": 1380000.0,
-      "daily_units": [
-        2,
-        2,
-        4,
-        2,
-        4,
-        2,
-        4,
-        1,
-        0,
-        1,
-        2,
-        2,
-        2,
-        0
-      ]
-    },
-    {
-      "name": "Omni-Heat Infinity Tight",
-      "codes": [
-        "C74AR4888010"
-      ],
-      "current_units": 10,
-      "previous_units": 7,
-      "current_revenue": 552000.0,
-      "previous_revenue": 386400.0,
-      "daily_units": [
-        0,
-        0,
-        0,
-        2,
-        0,
-        4,
-        1,
-        2,
-        2,
-        2,
-        2,
-        2,
         0,
         0
       ]
     },
     {
-      "name": "Helvetia II Cropped Half Snap Fleece",
+      "name": "Time to Trail Omni-Heat Pant",
       "codes": [
-        "C74AR7330258",
-        "C74AR7330272"
+        "C74XE9996010",
+        "C74XE9996028"
       ],
       "current_units": 5,
-      "previous_units": 4,
-      "current_revenue": 545000.0,
-      "previous_revenue": 436000.0,
+      "previous_units": 16,
+      "current_revenue": 556000.0,
+      "previous_revenue": 1779200.0,
       "daily_units": [
         0,
+        3,
+        3,
+        4,
         0,
+        3,
+        3,
+        0,
+        3,
+        1,
         1,
         0,
-        1,
         0,
-        2,
-        1,
-        0,
-        2,
-        0,
-        0,
-        2,
         0
       ]
     },
@@ -2505,11 +2238,10 @@
         "C74YL3696278"
       ],
       "current_units": 3,
-      "previous_units": 5,
+      "previous_units": 4,
       "current_revenue": 543400.0,
-      "previous_revenue": 919600.0,
+      "previous_revenue": 710600.0,
       "daily_units": [
-        1,
         1,
         0,
         2,
@@ -2522,87 +2254,141 @@
         1,
         1,
         1,
+        0,
         0
       ]
     },
     {
-      "name": "High Cascades French Terry LS",
+      "name": "W’s Millers Park Insulation Pants",
       "codes": [
-        "C63AE0848010",
-        "C63AE0848278"
+        "C74YL8685010"
       ],
-      "current_units": 11,
-      "previous_units": 18,
-      "current_revenue": 539550.0,
-      "previous_revenue": 882898.0,
+      "current_units": 3,
+      "previous_units": 0,
+      "current_revenue": 543400.0,
+      "previous_revenue": 0.0,
       "daily_units": [
         0,
         0,
-        8,
-        2,
-        4,
-        1,
-        3,
-        3,
-        2,
+        0,
+        0,
+        0,
+        0,
+        0,
         1,
         0,
-        5,
         0,
+        1,
+        0,
+        1,
         0
       ]
     },
     {
-      "name": "M’s 365 TREK LS Crew",
+      "name": "W’s Star Range II Down Jacket",
       "codes": [
-        "C63YM6593003",
-        "C63YM6593351",
-        "C63YM6593416"
-      ],
-      "current_units": 12,
-      "previous_units": 20,
-      "current_revenue": 534600.0,
-      "previous_revenue": 934349.0,
-      "daily_units": [
-        1,
-        2,
-        6,
-        3,
-        5,
-        1,
-        2,
-        2,
-        2,
-        0,
-        4,
-        4,
-        0,
-        0
-      ]
-    },
-    {
-      "name": "Falls Mile Interchange Jacket",
-      "codes": [
-        "C74XE3314010"
+        "C74YL3664191",
+        "C74YL3664271"
       ],
       "current_units": 2,
-      "previous_units": 16,
-      "current_revenue": 502600.0,
-      "previous_revenue": 4020800.0,
+      "previous_units": 5,
+      "current_revenue": 526800.0,
+      "previous_revenue": 1317000.0,
+      "daily_units": [
+        0,
+        1,
+        2,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "Snowshoe DomeⅡ Earflap Cap",
+      "codes": [
+        "C76YU0672013",
+        "C76YU0672191",
+        "C76YU0672439"
+      ],
+      "current_units": 15,
+      "previous_units": 36,
+      "current_revenue": 525000.0,
+      "previous_revenue": 1260000.0,
+      "daily_units": [
+        0,
+        7,
+        8,
+        4,
+        2,
+        6,
+        9,
+        3,
+        2,
+        3,
+        7,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "DUGLAS PASS 30 BACKPACK",
+      "codes": [
+        "C66YU0368010",
+        "C66YU0368397"
+      ],
+      "current_units": 5,
+      "previous_units": 4,
+      "current_revenue": 521500.0,
+      "previous_revenue": 417200.0,
+      "daily_units": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        2,
+        2,
+        0
+      ]
+    },
+    {
+      "name": "Omni-Heat Infinity Tight",
+      "codes": [
+        "C74AR4888010"
+      ],
+      "current_units": 9,
+      "previous_units": 9,
+      "current_revenue": 510600.0,
+      "previous_revenue": 496800.0,
       "daily_units": [
         0,
         0,
+        2,
         0,
+        4,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
         0,
         1,
-        0,
-        15,
-        1,
-        1,
-        0,
-        0,
-        0,
-        0,
         0
       ]
     },
@@ -2619,7 +2405,6 @@
       "daily_units": [
         0,
         0,
-        0,
         1,
         1,
         0,
@@ -2629,138 +2414,221 @@
         1,
         0,
         2,
-        0,
-        0
-      ]
-    },
-    {
-      "name": "Castle Rock 25L Backpack II",
-      "codes": [
-        "C76PU8662010",
-        "C76PU8662466"
-      ],
-      "current_units": 5,
-      "previous_units": 2,
-      "current_revenue": 495000.0,
-      "previous_revenue": 198000.0,
-      "daily_units": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        2,
-        0,
-        3,
-        0,
-        0,
-        1,
-        1,
-        0,
-        0
-      ]
-    },
-    {
-      "name": "Sequoia Grove Printed Full Zip",
-      "codes": [
-        "C64AE4742278"
-      ],
-      "current_units": 10,
-      "previous_units": 9,
-      "current_revenue": 495000.0,
-      "previous_revenue": 464500.0,
-      "daily_units": [
-        1,
-        1,
-        2,
-        0,
-        1,
-        4,
-        0,
-        2,
-        5,
-        2,
-        0,
-        1,
-        0,
-        0
-      ]
-    },
-    {
-      "name": "W’s Adventure 365 Omni-tech Down Jacket",
-      "codes": [
-        "C74YL3790010"
-      ],
-      "current_units": 1,
-      "previous_units": 0,
-      "current_revenue": 479200.0,
-      "previous_revenue": 0.0,
-      "daily_units": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
-        0,
-        0,
-        0,
         0,
         0,
         0
       ]
     },
     {
-      "name": "Infinity Trail Balaclava",
+      "name": "Pepper Rock 23L Backpack",
       "codes": [
-        "C76CU5879011",
-        "C76CU5879342"
-      ],
-      "current_units": 16,
-      "previous_units": 33,
-      "current_revenue": 464000.0,
-      "previous_revenue": 957000.0,
-      "daily_units": [
-        5,
-        2,
-        7,
-        1,
-        8,
-        7,
-        3,
-        3,
-        2,
-        3,
-        3,
-        3,
-        2,
-        0
-      ]
-    },
-    {
-      "name": "High Cascades Reversible Vest",
-      "codes": [
-        "C64WR2845278",
-        "C64WR2845779"
+        "C66PU8712010",
+        "C66PU8712326"
       ],
       "current_units": 7,
-      "previous_units": 7,
-      "current_revenue": 451500.0,
-      "previous_revenue": 464000.0,
+      "previous_units": 5,
+      "current_revenue": 485100.0,
+      "previous_revenue": 346500.0,
       "daily_units": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        2,
+        1,
         1,
         0,
         1,
         1,
+        3,
+        0
+      ]
+    },
+    {
+      "name": "PEAKFREAK 3 OUTDRY BOA WIDE",
+      "codes": [
+        "C76YI2581023",
+        "C76YI2581227"
+      ],
+      "current_units": 2,
+      "previous_units": 1,
+      "current_revenue": 478000.0,
+      "previous_revenue": 239000.0,
+      "daily_units": [
         1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
         1,
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "Midweight Stretch Tight",
+      "codes": [
+        "C74AE8064011"
+      ],
+      "current_units": 10,
+      "previous_units": 17,
+      "current_revenue": 472000.0,
+      "previous_revenue": 802400.0,
+      "daily_units": [
+        0,
+        1,
+        5,
+        3,
+        1,
+        2,
+        5,
         2,
         2,
         3,
+        3,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "Ws Fawn Peak™ Down Jacket",
+      "codes": [
+        "C54YL3487105",
+        "C54YL3487626"
+      ],
+      "current_units": 3,
+      "previous_units": 28,
+      "current_revenue": 471150.0,
+      "previous_revenue": 4397400.0,
+      "daily_units": [
+        0,
+        2,
+        5,
+        12,
+        4,
+        3,
+        2,
         1,
         1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "HOVERTUBER II WATERPROOF",
+      "codes": [
+        "C66YU0428247",
+        "C66YU0428286"
+      ],
+      "current_units": 8,
+      "previous_units": 25,
+      "current_revenue": 464400.0,
+      "previous_revenue": 1451249.0,
+      "daily_units": [
+        0,
+        8,
+        5,
+        4,
+        4,
+        1,
+        3,
+        3,
+        1,
+        2,
+        2,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "W’s Forest Garden Insulation Pants",
+      "codes": [
+        "C74YL8676010",
+        "C74YL8676011"
+      ],
+      "current_units": 3,
+      "previous_units": 11,
+      "current_revenue": 459900.0,
+      "previous_revenue": 1817700.0,
+      "daily_units": [
+        2,
+        1,
+        2,
+        0,
+        3,
+        1,
+        2,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "REDWOOD30 N.PLUS BACKPACK",
+      "codes": [
+        "C76YU0366010"
+      ],
+      "current_units": 3,
+      "previous_units": 1,
+      "current_revenue": 447000.0,
+      "previous_revenue": 149000.0,
+      "daily_units": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "M’s 365 TREK LS Crew",
+      "codes": [
+        "C63YM6593003",
+        "C63YM6593351",
+        "C63YM6593416"
+      ],
+      "current_units": 10,
+      "previous_units": 21,
+      "current_revenue": 445500.0,
+      "previous_revenue": 964449.0,
+      "daily_units": [
+        2,
+        6,
+        3,
+        5,
+        1,
+        2,
+        2,
+        2,
+        0,
+        4,
+        4,
         0,
         0,
         0
@@ -2777,7 +2645,6 @@
       "current_revenue": 444800.0,
       "previous_revenue": 250200.0,
       "daily_units": [
-        0,
         1,
         0,
         0,
@@ -2789,33 +2656,6 @@
         0,
         1,
         2,
-        0,
-        0
-      ]
-    },
-    {
-      "name": "Pacific Arch 200 1/2 Zip Fleece",
-      "codes": [
-        "C74AE8905010",
-        "C74AE8905442",
-        "C74AE8905632"
-      ],
-      "current_units": 4,
-      "previous_units": 2,
-      "current_revenue": 444800.0,
-      "previous_revenue": 222400.0,
-      "daily_units": [
-        0,
-        0,
-        0,
-        0,
-        2,
-        0,
-        0,
-        1,
-        2,
-        1,
-        0,
         0,
         0,
         0
@@ -2836,7 +2676,6 @@
       "previous_revenue": 550000.0,
       "daily_units": [
         0,
-        0,
         3,
         1,
         3,
@@ -2847,107 +2686,269 @@
         1,
         3,
         3,
-        0,
-        0
-      ]
-    },
-    {
-      "name": "M’s 365 TREK II Pants",
-      "codes": [
-        "C73YM8590010",
-        "C73YM8590395"
-      ],
-      "current_units": 3,
-      "previous_units": 6,
-      "current_revenue": 429600.0,
-      "previous_revenue": 859200.0,
-      "daily_units": [
-        0,
-        0,
-        2,
-        1,
-        1,
-        2,
-        0,
-        1,
-        1,
-        0,
-        1,
         0,
         0,
         0
       ]
     },
     {
-      "name": "Trail Shaker Gaiter",
+      "name": "Helvetia II Cropped Half Snap Fleece",
       "codes": [
-        "C76CU0047010",
-        "C76CU0047023",
-        "C76CU0047464"
+        "C74AR7330258",
+        "C74AR7330272"
       ],
-      "current_units": 21,
-      "previous_units": 50,
-      "current_revenue": 420000.0,
-      "previous_revenue": 1000000.0,
+      "current_units": 4,
+      "previous_units": 5,
+      "current_revenue": 436000.0,
+      "previous_revenue": 545000.0,
       "daily_units": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        2,
+        1,
+        0,
+        2,
+        0,
+        0,
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "Infinity Trail Balaclava",
+      "codes": [
+        "C76CU5879011",
+        "C76CU5879342"
+      ],
+      "current_units": 15,
+      "previous_units": 31,
+      "current_revenue": 435000.0,
+      "previous_revenue": 899000.0,
+      "daily_units": [
+        2,
         7,
-        9,
+        1,
         8,
-        8,
-        9,
+        7,
         3,
-        6,
-        6,
+        3,
+        2,
+        3,
+        3,
+        3,
+        2,
+        2,
+        0
+      ]
+    },
+    {
+      "name": "W’s River to Sweep Turtleneck",
+      "codes": [
+        "C74YL6583011",
+        "C74YL6583278"
+      ],
+      "current_units": 6,
+      "previous_units": 4,
+      "current_revenue": 410800.0,
+      "previous_revenue": 252800.0,
+      "daily_units": [
+        0,
+        2,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
         4,
         0,
         2,
-        7,
+        0
+      ]
+    },
+    {
+      "name": "Powder Keg Heat Seal Down Vest",
+      "codes": [
+        "C74WE8328342"
+      ],
+      "current_units": 2,
+      "previous_units": 4,
+      "current_revenue": 398400.0,
+      "previous_revenue": 796800.0,
+      "daily_units": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
         2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "High Cascades Interchange Jacket",
+      "codes": [
+        "C64WR7970010"
+      ],
+      "current_units": 2,
+      "previous_units": 2,
+      "current_revenue": 397550.0,
+      "previous_revenue": 341100.0,
+      "daily_units": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "KONOS TRS OUTDRY",
+      "codes": [
+        "C75BL6246012",
+        "C75BM6246036",
+        "C76BL6246101",
+        "C76BM6246012",
+        "C76BM6246442"
+      ],
+      "current_units": 3,
+      "previous_units": 4,
+      "current_revenue": 396900.0,
+      "previous_revenue": 529200.0,
+      "daily_units": [
+        0,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "Sequoia Grove Printed Full Zip",
+      "codes": [
+        "C64AE4742278"
+      ],
+      "current_units": 8,
+      "previous_units": 10,
+      "current_revenue": 396000.0,
+      "previous_revenue": 504500.0,
+      "daily_units": [
+        1,
+        2,
+        0,
+        1,
+        4,
+        0,
+        2,
+        5,
+        2,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "High Cascades French Terry LS",
+      "codes": [
+        "C63AE0848010",
+        "C63AE0848278"
+      ],
+      "current_units": 8,
+      "previous_units": 21,
+      "current_revenue": 392400.0,
+      "previous_revenue": 1030048.0,
+      "daily_units": [
+        0,
+        8,
+        2,
+        4,
+        1,
+        3,
+        3,
+        2,
+        1,
+        0,
+        5,
+        0,
+        0,
         0
       ]
     }
   ],
   "totals": {
     "previous": {
-      "orders": 1581,
+      "orders": 1717,
       "missing_tx": 0,
       "duplicates": 0,
       "missing_revenue": 0,
-      "purchase_revenue": 260400294.0,
-      "units": 2352.0,
-      "item_revenue": 295326015.0,
+      "purchase_revenue": 285561175.0,
+      "units": 2540.0,
+      "item_revenue": 324042215.0,
       "missing_item_revenue": 0,
-      "single_item_orders": 1205,
-      "multi_item_orders": 374,
-      "unknown_basket_orders": 2,
-      "two_item_orders": 229,
-      "three_plus_item_orders": 145,
-      "multi_item_units": 1147.0,
-      "single_item_revenue": 164506289.0,
-      "multi_item_revenue": 95533305.0,
+      "single_item_orders": 1306,
+      "multi_item_orders": 411,
+      "unknown_basket_orders": 0,
+      "two_item_orders": 256,
+      "three_plus_item_orders": 155,
+      "multi_item_units": 1234.0,
+      "single_item_revenue": 183640940.0,
+      "multi_item_revenue": 101920235.0,
       "bad_quantity": 0,
-      "discount_null": 2167,
+      "discount_null": 2350,
       "reported_discount": 0.0
     },
     "current": {
-      "orders": 1118,
+      "orders": 961,
       "missing_tx": 0,
       "duplicates": 0,
       "missing_revenue": 0,
-      "purchase_revenue": 182393928.0,
-      "units": 1592.0,
-      "item_revenue": 206608250.0,
+      "purchase_revenue": 153747197.0,
+      "units": 1364.0,
+      "item_revenue": 174138650.0,
       "missing_item_revenue": 0,
-      "single_item_orders": 851,
-      "multi_item_orders": 266,
+      "single_item_orders": 735,
+      "multi_item_orders": 225,
       "unknown_basket_orders": 1,
-      "two_item_orders": 176,
-      "three_plus_item_orders": 90,
-      "multi_item_units": 741.0,
-      "single_item_revenue": 120585487.0,
-      "multi_item_revenue": 61772441.0,
+      "two_item_orders": 150,
+      "three_plus_item_orders": 75,
+      "multi_item_units": 629.0,
+      "single_item_revenue": 100095716.0,
+      "multi_item_revenue": 53615481.0,
       "bad_quantity": 0,
-      "discount_null": 1499,
+      "discount_null": 1281,
       "reported_discount": 0.0
     }
   },
@@ -2955,12 +2956,12 @@
     "comparable": false,
     "periods": {
       "current": {
-        "order_gap_pct": 28.2,
-        "revenue_gap_pct": 30.02
+        "order_gap_pct": 38.28,
+        "revenue_gap_pct": 41.01
       },
       "previous": {
-        "order_gap_pct": 51.73,
-        "revenue_gap_pct": 62.99
+        "order_gap_pct": 64.78,
+        "revenue_gap_pct": 78.74
       }
     },
     "caveat": "GA4 event and administrative net revenue/order definitions can differ."
@@ -2968,12 +2969,12 @@
   "quality": {
     "missing_transaction_ids": 0,
     "missing_item_revenue_rows": 0,
-    "null_discount_rows": 3666
+    "null_discount_rows": 3631
   },
   "source_scope": "GA4 daily purchase items; aggregated by item name, deduplicated on valid transaction ID. No customer data or causal conclusions.",
   "cost": {
-    "dry_run_bytes": 751676422,
-    "billed_bytes": 752877568,
+    "dry_run_bytes": 739995061,
+    "billed_bytes": 741343232,
     "maximum_bytes_billed_total": 1073741824,
     "dry_run_required": true
   }

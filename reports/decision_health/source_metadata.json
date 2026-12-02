@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "report_date": "2026-12-01",
+  "report_date": "2026-12-02",
   "status": "metadata_inspected",
   "ga4_events": {
-    "table": "columbia-ga4.analytics_358593394.events_20261201",
+    "table": "columbia-ga4.analytics_358593394.events_20261202",
     "accessible": false,
     "error_type": "NotFound",
     "required_fields": {
