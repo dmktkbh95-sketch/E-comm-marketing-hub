@@ -1,0 +1,679 @@
+{
+  "prev_csv": "hero_main_banners_2026-12-01.csv",
+  "curr_csv": "hero_main_banners_2026-12-02.csv",
+  "summary": {
+    "added": 0,
+    "removed": 1,
+    "changed": 7,
+    "brands_touched": 5,
+    "subtypes": {
+      "image_changed": 6,
+      "landing_text_changed": 1
+    }
+  },
+  "by_brand": {
+    "blackyak": {
+      "added": 0,
+      "removed": 0,
+      "changed": 2,
+      "subtypes": {
+        "image_changed": 2,
+        "title_changed": 2
+      }
+    },
+    "discovery": {
+      "added": 0,
+      "removed": 0,
+      "changed": 1,
+      "subtypes": {
+        "landing_text_changed": 1
+      }
+    },
+    "k2": {
+      "added": 0,
+      "removed": 0,
+      "changed": 1,
+      "subtypes": {
+        "image_changed": 1,
+        "title_changed": 1
+      }
+    },
+    "kolonsport": {
+      "added": 0,
+      "removed": 0,
+      "changed": 1,
+      "subtypes": {
+        "image_changed": 1
+      }
+    },
+    "salomon": {
+      "added": 0,
+      "removed": 1,
+      "changed": 2,
+      "subtypes": {
+        "image_changed": 2,
+        "link_changed": 1
+      }
+    }
+  },
+  "added": [],
+  "removed": [
+    {
+      "date": "2026-12-01",
+      "brand_key": "salomon",
+      "brand_name": "Salomon",
+      "rank": "11",
+      "title": "image",
+      "href": "https://salomon.co.kr/collections/winter-trail",
+      "href_clean": "https://salomon.co.kr/collections/winter-trail",
+      "plan_start": "",
+      "plan_end": "",
+      "img_url": "https://salomon.co.kr/cdn/shop/files/MO_750x1000_C__4038.jpg?v=1794967557",
+      "img_local": "salomon_12_1683278f4f.jpg",
+      "img_status": "ok",
+      "img_w": "750",
+      "img_h": "1000",
+      "img_bytes": "137237",
+      "img_signature": "7475eda8131a284e",
+      "brand_resolved_url": "https://salomon.co.kr/",
+      "extract_source": "generic_fallback",
+      "confidence_score": "0.55",
+      "is_fallback": "1",
+      "is_primary_hero": "0",
+      "landing_title": "",
+      "landing_subtitle": "",
+      "landing_summary": "",
+      "landing_keywords": "",
+      "landing_category": "",
+      "landing_text_status": "skipped"
+    }
+  ],
+  "changed": [
+    {
+      "identity": "href:https://rF0pCk9RNUKFcOSlGwiXrw.adtouch.adbrix.io/api/v1/click/EvjEPC8TuUieH6SZ23nREA",
+      "brand_key": "blackyak",
+      "rank": "3",
+      "prev_rank": "3",
+      "subtype": "image_changed",
+      "subtypes": [
+        "image_changed",
+        "title_changed"
+      ],
+      "diffs": {
+        "title": {
+          "prev": "MEMBER PRIVILEGE BYN통합회원 첫 구매 20% 혜택",
+          "curr": "MEMBER PRIVILEGE BYN통합회원 12월 첫 구매 20% 혜택"
+        },
+        "img_url": {
+          "prev": "https://cdn.byn.kr/real/_data/banner/96b3dc136248a3b160dfd3c02460b88b.jpg",
+          "curr": "https://cdn.byn.kr/real/_data/banner/b15e3251672ff01fdc76afeae61d2583.jpg"
+        },
+        "img_local": {
+          "prev": "blackyak_3_c9ad12270c.jpg",
+          "curr": "blackyak_3_c52633b85e.jpg"
+        },
+        "img_signature": {
+          "prev": "dba5a118a113e75f",
+          "curr": "012d22ad532cdf6b"
+        }
+      },
+      "prev": {
+        "date": "2026-12-01",
+        "brand_key": "blackyak",
+        "brand_name": "Black Yak",
+        "rank": "3",
+        "title": "MEMBER PRIVILEGE BYN통합회원 첫 구매 20% 혜택",
+        "href": "https://rF0pCk9RNUKFcOSlGwiXrw.adtouch.adbrix.io/api/v1/click/EvjEPC8TuUieH6SZ23nREA?utm_source=BY_pc&utm_medium=pc_by_main_banner_dec_membership20",
+        "href_clean": "https://rF0pCk9RNUKFcOSlGwiXrw.adtouch.adbrix.io/api/v1/click/EvjEPC8TuUieH6SZ23nREA",
+        "plan_start": "",
+        "plan_end": "",
+        "img_url": "https://cdn.byn.kr/real/_data/banner/96b3dc136248a3b160dfd3c02460b88b.jpg",
+        "img_local": "blackyak_3_c9ad12270c.jpg",
+        "img_status": "ok",
+        "img_w": "1100",
+        "img_h": "535",
+        "img_bytes": "86658",
+        "img_signature": "dba5a118a113e75f",
+        "brand_resolved_url": "https://www.byn.kr/blackyak",
+        "extract_source": "blackyak_swiper",
+        "confidence_score": "0.93",
+        "is_fallback": "0",
+        "is_primary_hero": "0",
+        "landing_title": "",
+        "landing_subtitle": "",
+        "landing_summary": "",
+        "landing_keywords": "",
+        "landing_category": "",
+        "landing_text_status": "skipped"
+      },
+      "curr": {
+        "date": "2026-12-02",
+        "brand_key": "blackyak",
+        "brand_name": "Black Yak",
+        "rank": "3",
+        "title": "MEMBER PRIVILEGE BYN통합회원 12월 첫 구매 20% 혜택",
+        "href": "https://rF0pCk9RNUKFcOSlGwiXrw.adtouch.adbrix.io/api/v1/click/EvjEPC8TuUieH6SZ23nREA?utm_source=BY_pc&utm_medium=pc_by_main_banner_dec_membership20",
+        "href_clean": "https://rF0pCk9RNUKFcOSlGwiXrw.adtouch.adbrix.io/api/v1/click/EvjEPC8TuUieH6SZ23nREA",
+        "plan_start": "",
+        "plan_end": "",
+        "img_url": "https://cdn.byn.kr/real/_data/banner/b15e3251672ff01fdc76afeae61d2583.jpg",
+        "img_local": "blackyak_3_c52633b85e.jpg",
+        "img_status": "ok",
+        "img_w": "1100",
+        "img_h": "535",
+        "img_bytes": "15657",
+        "img_signature": "012d22ad532cdf6b",
+        "brand_resolved_url": "https://www.byn.kr/blackyak",
+        "extract_source": "blackyak_swiper",
+        "confidence_score": "0.93",
+        "is_fallback": "0",
+        "is_primary_hero": "0",
+        "landing_title": "",
+        "landing_subtitle": "",
+        "landing_summary": "",
+        "landing_keywords": "",
+        "landing_category": "",
+        "landing_text_status": "skipped"
+      }
+    },
+    {
+      "identity": "href:https://rF0pCk9RNUKFcOSlGwiXrw.adtouch.adbrix.io/api/v1/click/y4PWbfbe40iusr6sRKHdmQ",
+      "brand_key": "blackyak",
+      "rank": "9",
+      "prev_rank": "9",
+      "subtype": "image_changed",
+      "subtypes": [
+        "image_changed",
+        "title_changed"
+      ],
+      "diffs": {
+        "title": {
+          "prev": "K-SALE FESTA 15%할인 + 추가 10% 장바구니 쿠폰",
+          "curr": "2026 ISPO AWARDS 수상기념 15%가격인하 + 10% 쿠폰"
+        },
+        "img_url": {
+          "prev": "https://cdn.byn.kr/real/_data/banner/861ee35e0a06080decc211bf09f6381c.jpg",
+          "curr": "https://cdn.byn.kr/real/_data/banner/3ab924a42dfcf41115807157d983f829.jpg"
+        },
+        "img_local": {
+          "prev": "blackyak_9_0e4f599b60.jpg",
+          "curr": "blackyak_9_a3620d2f63.jpg"
+        },
+        "img_signature": {
+          "prev": "ab040a4c9d3ed453",
+          "curr": "510ec9ae382010dd"
+        }
+      },
+      "prev": {
+        "date": "2026-12-01",
+        "brand_key": "blackyak",
+        "brand_name": "Black Yak",
+        "rank": "9",
+        "title": "K-SALE FESTA 15%할인 + 추가 10% 장바구니 쿠폰",
+        "href": "https://rF0pCk9RNUKFcOSlGwiXrw.adtouch.adbrix.io/api/v1/click/y4PWbfbe40iusr6sRKHdmQ?utm_source=BY_pc&utm_medium=pc_by_main_banner_sep_autumn_holiday",
+        "href_clean": "https://rF0pCk9RNUKFcOSlGwiXrw.adtouch.adbrix.io/api/v1/click/y4PWbfbe40iusr6sRKHdmQ",
+        "plan_start": "",
+        "plan_end": "",
+        "img_url": "https://cdn.byn.kr/real/_data/banner/861ee35e0a06080decc211bf09f6381c.jpg",
+        "img_local": "blackyak_9_0e4f599b60.jpg",
+        "img_status": "ok",
+        "img_w": "1100",
+        "img_h": "538",
+        "img_bytes": "124406",
+        "img_signature": "ab040a4c9d3ed453",
+        "brand_resolved_url": "https://www.byn.kr/blackyak",
+        "extract_source": "blackyak_swiper",
+        "confidence_score": "0.93",
+        "is_fallback": "0",
+        "is_primary_hero": "0",
+        "landing_title": "",
+        "landing_subtitle": "",
+        "landing_summary": "",
+        "landing_keywords": "",
+        "landing_category": "",
+        "landing_text_status": "skipped"
+      },
+      "curr": {
+        "date": "2026-12-02",
+        "brand_key": "blackyak",
+        "brand_name": "Black Yak",
+        "rank": "9",
+        "title": "2026 ISPO AWARDS 수상기념 15%가격인하 + 10% 쿠폰",
+        "href": "https://rF0pCk9RNUKFcOSlGwiXrw.adtouch.adbrix.io/api/v1/click/y4PWbfbe40iusr6sRKHdmQ?utm_source=BY_pc&utm_medium=pc_by_main_banner_sep_autumn_holiday",
+        "href_clean": "https://rF0pCk9RNUKFcOSlGwiXrw.adtouch.adbrix.io/api/v1/click/y4PWbfbe40iusr6sRKHdmQ",
+        "plan_start": "",
+        "plan_end": "",
+        "img_url": "https://cdn.byn.kr/real/_data/banner/3ab924a42dfcf41115807157d983f829.jpg",
+        "img_local": "blackyak_9_a3620d2f63.jpg",
+        "img_status": "ok",
+        "img_w": "1100",
+        "img_h": "538",
+        "img_bytes": "71156",
+        "img_signature": "510ec9ae382010dd",
+        "brand_resolved_url": "https://www.byn.kr/blackyak",
+        "extract_source": "blackyak_swiper",
+        "confidence_score": "0.93",
+        "is_fallback": "0",
+        "is_primary_hero": "0",
+        "landing_title": "",
+        "landing_subtitle": "",
+        "landing_summary": "",
+        "landing_keywords": "",
+        "landing_category": "",
+        "landing_text_status": "skipped"
+      }
+    },
+    {
+      "identity": "href:https://www.discovery-expedition.com/display/promotions/collection/2086?gf=A",
+      "brand_key": "discovery",
+      "rank": "1",
+      "prev_rank": "1",
+      "subtype": "landing_text_changed",
+      "subtypes": [
+        "landing_text_changed"
+      ],
+      "diffs": {
+        "landing_keywords": {
+          "prev": "신발",
+          "curr": "신발, 베스트"
+        }
+      },
+      "prev": {
+        "date": "2026-12-01",
+        "brand_key": "discovery",
+        "brand_name": "Discovery Expedition",
+        "rank": "1",
+        "title": "메인 배너",
+        "href": "https://www.discovery-expedition.com/display/promotions/collection/2086?gf=A",
+        "href_clean": "https://www.discovery-expedition.com/display/promotions/collection/2086?gf=A",
+        "plan_start": "2026-11-25",
+        "plan_end": "2026-12-06",
+        "img_url": "https://cdn-onlinemall.discovery-expedition.com/cdn-cgi/image/q=88,w=2850,format=auto,fit=scale-down,onerror=redirect/images/DXM-1e1faffb0104417d8c763189efb66e9d.png",
+        "img_local": "discovery_1_7d00837adc.jpg",
+        "img_status": "ok",
+        "img_w": "1100",
+        "img_h": "366",
+        "img_bytes": "42276",
+        "img_signature": "3a723b66c7a591ff",
+        "brand_resolved_url": "https://www.discovery-expedition.com/?gf=A",
+        "extract_source": "discovery_swiper",
+        "confidence_score": "0.93",
+        "is_fallback": "0",
+        "is_primary_hero": "1",
+        "landing_title": "디스커버리 익스페디션 AIRWELL WEEK",
+        "landing_subtitle": "(주) 에프앤에프 사업자 정보",
+        "landing_summary": "신규 회원가입 혜택부터 멤버십 & 온라인 공식몰 전용 특별 혜택까지! 지금 바로 디스커버리 익스페디션의 프로모션을 확인해 보세요.",
+        "landing_keywords": "신발",
+        "landing_category": "풋웨어",
+        "landing_text_status": "ok"
+      },
+      "curr": {
+        "date": "2026-12-02",
+        "brand_key": "discovery",
+        "brand_name": "Discovery Expedition",
+        "rank": "1",
+        "title": "메인 배너",
+        "href": "https://www.discovery-expedition.com/display/promotions/collection/2086?gf=A",
+        "href_clean": "https://www.discovery-expedition.com/display/promotions/collection/2086?gf=A",
+        "plan_start": "2026-11-25",
+        "plan_end": "2026-12-06",
+        "img_url": "https://cdn-onlinemall.discovery-expedition.com/cdn-cgi/image/q=88,w=2850,format=auto,fit=scale-down,onerror=redirect/images/DXM-1e1faffb0104417d8c763189efb66e9d.png",
+        "img_local": "discovery_1_7d00837adc.jpg",
+        "img_status": "ok",
+        "img_w": "1100",
+        "img_h": "366",
+        "img_bytes": "42276",
+        "img_signature": "3a723b66c7a591ff",
+        "brand_resolved_url": "https://www.discovery-expedition.com/?gf=A",
+        "extract_source": "discovery_swiper",
+        "confidence_score": "0.93",
+        "is_fallback": "0",
+        "is_primary_hero": "1",
+        "landing_title": "디스커버리 익스페디션 AIRWELL WEEK",
+        "landing_subtitle": "(주) 에프앤에프 사업자 정보",
+        "landing_summary": "신규 회원가입 혜택부터 멤버십 & 온라인 공식몰 전용 특별 혜택까지! 지금 바로 디스커버리 익스페디션의 프로모션을 확인해 보세요.",
+        "landing_keywords": "신발, 베스트",
+        "landing_category": "풋웨어",
+        "landing_text_status": "ok"
+      }
+    },
+    {
+      "identity": "href:javascript:void(0)",
+      "brand_key": "k2",
+      "rank": "1",
+      "prev_rank": "1",
+      "subtype": "image_changed",
+      "subtypes": [
+        "image_changed",
+        "title_changed"
+      ],
+      "diffs": {
+        "title": {
+          "prev": "더 완벽해진 트리니티 퀸 Queen of WINTER",
+          "curr": "메인 배너"
+        },
+        "img_url": {
+          "prev": "https://contents.k-village.co.kr/Prod/temp/1795473552613.png/k2dims/optimize",
+          "curr": "https://contents.k-village.co.kr/VSL_con/20261130/img/1796013051324.jpg/k2dims/optimize"
+        },
+        "img_local": {
+          "prev": "k2_1_a78c9c5354.jpg",
+          "curr": "k2_1_273378b50d.jpg"
+        },
+        "img_signature": {
+          "prev": "bd281e523d8bb934",
+          "curr": "a53a85122e606a04"
+        }
+      },
+      "prev": {
+        "date": "2026-12-01",
+        "brand_key": "k2",
+        "brand_name": "K2",
+        "rank": "1",
+        "title": "더 완벽해진 트리니티 퀸 Queen of WINTER",
+        "href": "javascript:void(0)",
+        "href_clean": "javascript:void(0)",
+        "plan_start": "",
+        "plan_end": "",
+        "img_url": "https://contents.k-village.co.kr/Prod/temp/1795473552613.png/k2dims/optimize",
+        "img_local": "k2_1_a78c9c5354.jpg",
+        "img_status": "ok",
+        "img_w": "1100",
+        "img_h": "401",
+        "img_bytes": "44750",
+        "img_signature": "bd281e523d8bb934",
+        "brand_resolved_url": "https://www.k-village.co.kr/K2",
+        "extract_source": "hero_slider_container",
+        "confidence_score": "0.88",
+        "is_fallback": "0",
+        "is_primary_hero": "1",
+        "landing_title": "",
+        "landing_subtitle": "",
+        "landing_summary": "",
+        "landing_keywords": "",
+        "landing_category": "",
+        "landing_text_status": "exception"
+      },
+      "curr": {
+        "date": "2026-12-02",
+        "brand_key": "k2",
+        "brand_name": "K2",
+        "rank": "1",
+        "title": "메인 배너",
+        "href": "javascript:void(0)",
+        "href_clean": "javascript:void(0)",
+        "plan_start": "",
+        "plan_end": "",
+        "img_url": "https://contents.k-village.co.kr/VSL_con/20261130/img/1796013051324.jpg/k2dims/optimize",
+        "img_local": "k2_1_273378b50d.jpg",
+        "img_status": "ok",
+        "img_w": "1100",
+        "img_h": "401",
+        "img_bytes": "93498",
+        "img_signature": "a53a85122e606a04",
+        "brand_resolved_url": "https://www.k-village.co.kr/K2",
+        "extract_source": "hero_slider_container",
+        "confidence_score": "0.88",
+        "is_fallback": "0",
+        "is_primary_hero": "1",
+        "landing_title": "",
+        "landing_subtitle": "",
+        "landing_summary": "",
+        "landing_keywords": "",
+        "landing_category": "",
+        "landing_text_status": "exception"
+      }
+    },
+    {
+      "identity": "href:https://www.kolonsport.com/Special/251605",
+      "brand_key": "kolonsport",
+      "rank": "1",
+      "prev_rank": "1",
+      "subtype": "image_changed",
+      "subtypes": [
+        "image_changed"
+      ],
+      "diffs": {
+        "img_url": {
+          "prev": "https://images3.kolonmall.com/upload//toastPopup/4a734d66-7b2e-405c-8f0f-3337e3704444/8a8ce89f-0b5a-4f16-91a8-e082e4909b6c.jpg",
+          "curr": "https://images3.kolonmall.com/upload//toastPopup/4a734d66-7b2e-405c-8f0f-3337e3704444/ace64730-c88e-4258-a645-41f5c2dac891.jpg"
+        },
+        "img_local": {
+          "prev": "kolonsport_1_aba284be7c.jpg",
+          "curr": "kolonsport_1_4a76b7aeda.jpg"
+        },
+        "img_signature": {
+          "prev": "d50ce8da26d1b6d2",
+          "curr": "2cb2b5043efd4474"
+        }
+      },
+      "prev": {
+        "date": "2026-12-01",
+        "brand_key": "kolonsport",
+        "brand_name": "Kolon Sport",
+        "rank": "1",
+        "title": "메인 배너",
+        "href": "https://www.kolonsport.com/Special/251605",
+        "href_clean": "https://www.kolonsport.com/Special/251605",
+        "plan_start": "2026-11-26",
+        "plan_end": "2026-12-27",
+        "img_url": "https://images3.kolonmall.com/upload//toastPopup/4a734d66-7b2e-405c-8f0f-3337e3704444/8a8ce89f-0b5a-4f16-91a8-e082e4909b6c.jpg",
+        "img_local": "kolonsport_1_aba284be7c.jpg",
+        "img_status": "ok",
+        "img_w": "750",
+        "img_h": "500",
+        "img_bytes": "55792",
+        "img_signature": "d50ce8da26d1b6d2",
+        "brand_resolved_url": "https://www.kolonsport.com/",
+        "extract_source": "generic_fallback",
+        "confidence_score": "0.55",
+        "is_fallback": "1",
+        "is_primary_hero": "0",
+        "landing_title": "포근함을 나누는 기쁨 구매 금액별 최대 20만원 쿠폰 + 솟솟 아우터 20%",
+        "landing_subtitle": "변치 않는 상록수의 마음으로, 따뜻한 연말을 전합니다.",
+        "landing_summary": "코오롱스포츠",
+        "landing_keywords": "아우터",
+        "landing_category": "",
+        "landing_text_status": "ok"
+      },
+      "curr": {
+        "date": "2026-12-02",
+        "brand_key": "kolonsport",
+        "brand_name": "Kolon Sport",
+        "rank": "1",
+        "title": "메인 배너",
+        "href": "https://www.kolonsport.com/Special/251605",
+        "href_clean": "https://www.kolonsport.com/Special/251605",
+        "plan_start": "2026-11-26",
+        "plan_end": "2026-12-27",
+        "img_url": "https://images3.kolonmall.com/upload//toastPopup/4a734d66-7b2e-405c-8f0f-3337e3704444/ace64730-c88e-4258-a645-41f5c2dac891.jpg",
+        "img_local": "kolonsport_1_4a76b7aeda.jpg",
+        "img_status": "ok",
+        "img_w": "750",
+        "img_h": "500",
+        "img_bytes": "56687",
+        "img_signature": "2cb2b5043efd4474",
+        "brand_resolved_url": "https://www.kolonsport.com/",
+        "extract_source": "generic_fallback",
+        "confidence_score": "0.55",
+        "is_fallback": "1",
+        "is_primary_hero": "0",
+        "landing_title": "포근함을 나누는 기쁨 구매 금액별 최대 20만원 쿠폰 + 솟솟 아우터 20%",
+        "landing_subtitle": "변치 않는 상록수의 마음으로, 따뜻한 연말을 전합니다.",
+        "landing_summary": "코오롱스포츠",
+        "landing_keywords": "아우터",
+        "landing_category": "",
+        "landing_text_status": "ok"
+      }
+    },
+    {
+      "identity": "imgsig:6916167356378341",
+      "brand_key": "salomon",
+      "rank": "6",
+      "prev_rank": "6",
+      "subtype": "image_changed",
+      "subtypes": [
+        "image_changed"
+      ],
+      "diffs": {
+        "img_url": {
+          "prev": "https://salomon.co.kr/cdn/shop/files/PC_2880x1120_B__0063_2450x.jpg?v=1795481593",
+          "curr": "https://salomon.co.kr/cdn/shop/files/PC_2880x1120_B__0063_1512x.jpg?v=1795481593"
+        },
+        "img_local": {
+          "prev": "salomon_4_07daa1c520.jpg",
+          "curr": "salomon_4_13c4452a07.jpg"
+        },
+        "img_signature": {
+          "prev": "5c083294ad12e052",
+          "curr": "6916167356378341"
+        }
+      },
+      "prev": {
+        "date": "2026-12-01",
+        "brand_key": "salomon",
+        "brand_name": "Salomon",
+        "rank": "6",
+        "title": "메인 배너",
+        "href": "",
+        "href_clean": "",
+        "plan_start": "",
+        "plan_end": "",
+        "img_url": "https://salomon.co.kr/cdn/shop/files/PC_2880x1120_B__0063_2450x.jpg?v=1795481593",
+        "img_local": "salomon_4_07daa1c520.jpg",
+        "img_status": "cached",
+        "img_w": "1100",
+        "img_h": "427",
+        "img_bytes": "76432",
+        "img_signature": "5c083294ad12e052",
+        "brand_resolved_url": "https://salomon.co.kr/",
+        "extract_source": "generic_fallback",
+        "confidence_score": "0.55",
+        "is_fallback": "1",
+        "is_primary_hero": "0",
+        "landing_title": "",
+        "landing_subtitle": "",
+        "landing_summary": "",
+        "landing_keywords": "",
+        "landing_category": "",
+        "landing_text_status": "skipped"
+      },
+      "curr": {
+        "date": "2026-12-02",
+        "brand_key": "salomon",
+        "brand_name": "Salomon",
+        "rank": "6",
+        "title": "메인 배너",
+        "href": "",
+        "href_clean": "",
+        "plan_start": "",
+        "plan_end": "",
+        "img_url": "https://salomon.co.kr/cdn/shop/files/PC_2880x1120_B__0063_1512x.jpg?v=1795481593",
+        "img_local": "salomon_4_13c4452a07.jpg",
+        "img_status": "cached",
+        "img_w": "1100",
+        "img_h": "427",
+        "img_bytes": "73746",
+        "img_signature": "6916167356378341",
+        "brand_resolved_url": "https://salomon.co.kr/",
+        "extract_source": "generic_fallback",
+        "confidence_score": "0.55",
+        "is_fallback": "1",
+        "is_primary_hero": "0",
+        "landing_title": "",
+        "landing_subtitle": "",
+        "landing_summary": "",
+        "landing_keywords": "",
+        "landing_category": "",
+        "landing_text_status": "skipped"
+      }
+    },
+    {
+      "identity": "href:https://salomon.co.kr/collections/winter-trail",
+      "brand_key": "salomon",
+      "rank": "10",
+      "prev_rank": "10",
+      "subtype": "image_changed",
+      "subtypes": [
+        "image_changed",
+        "link_changed"
+      ],
+      "diffs": {
+        "href_clean": {
+          "prev": "https://salomon.co.kr/collections/26fw_ftw_holiday_capsule",
+          "curr": "https://salomon.co.kr/collections/winter-trail"
+        },
+        "img_url": {
+          "prev": "https://salomon.co.kr/cdn/shop/files/MO_4e67d436-c85e-45aa-9f43-6039e64ad334.jpg?v=1794967079",
+          "curr": "https://salomon.co.kr/cdn/shop/files/MO_750x1000_C__4038.jpg?v=1794967557"
+        },
+        "img_local": {
+          "prev": "salomon_11_429747dcb1.jpg",
+          "curr": "salomon_12_1683278f4f.jpg"
+        },
+        "img_signature": {
+          "prev": "4177e80581a6f7ee",
+          "curr": "7475eda8131a284e"
+        }
+      },
+      "prev": {
+        "date": "2026-12-01",
+        "brand_key": "salomon",
+        "brand_name": "Salomon",
+        "rank": "10",
+        "title": "image",
+        "href": "https://salomon.co.kr/collections/26fw_ftw_holiday_capsule",
+        "href_clean": "https://salomon.co.kr/collections/26fw_ftw_holiday_capsule",
+        "plan_start": "",
+        "plan_end": "",
+        "img_url": "https://salomon.co.kr/cdn/shop/files/MO_4e67d436-c85e-45aa-9f43-6039e64ad334.jpg?v=1794967079",
+        "img_local": "salomon_11_429747dcb1.jpg",
+        "img_status": "ok",
+        "img_w": "750",
+        "img_h": "1000",
+        "img_bytes": "161079",
+        "img_signature": "4177e80581a6f7ee",
+        "brand_resolved_url": "https://salomon.co.kr/",
+        "extract_source": "generic_fallback",
+        "confidence_score": "0.55",
+        "is_fallback": "1",
+        "is_primary_hero": "0",
+        "landing_title": "",
+        "landing_subtitle": "",
+        "landing_summary": "",
+        "landing_keywords": "",
+        "landing_category": "",
+        "landing_text_status": "skipped"
+      },
+      "curr": {
+        "date": "2026-12-02",
+        "brand_key": "salomon",
+        "brand_name": "Salomon",
+        "rank": "10",
+        "title": "image",
+        "href": "https://salomon.co.kr/collections/winter-trail",
+        "href_clean": "https://salomon.co.kr/collections/winter-trail",
+        "plan_start": "",
+        "plan_end": "",
+        "img_url": "https://salomon.co.kr/cdn/shop/files/MO_750x1000_C__4038.jpg?v=1794967557",
+        "img_local": "salomon_12_1683278f4f.jpg",
+        "img_status": "ok",
+        "img_w": "750",
+        "img_h": "1000",
+        "img_bytes": "137237",
+        "img_signature": "7475eda8131a284e",
+        "brand_resolved_url": "https://salomon.co.kr/",
+        "extract_source": "generic_fallback",
+        "confidence_score": "0.55",
+        "is_fallback": "1",
+        "is_primary_hero": "0",
+        "landing_title": "",
+        "landing_subtitle": "",
+        "landing_summary": "",
+        "landing_keywords": "",
+        "landing_category": "",
+        "landing_text_status": "skipped"
+      }
+    }
+  ]
+}
