@@ -229,15 +229,15 @@ jobs:
           python -c 'import json; from pathlib import Path; from PIL import Image; b=Path("reports/daily_digest"); o=json.loads((b/"data/weekly/END_2026-11-29.json").read_text()); assert o["mode"]=="weekly" and o["period"]=={"start":"2026-11-23","end":"2026-11-29"}; assert (b/"weekly/END_2026-11-29.html").stat().st_size>0; im=Image.open(b/"weekly/END_2026-11-29.png"); assert im.format=="PNG" and min(im.size)>0; im.verify()'
           python -u scripts/send_daily_email.py
 
-  send_today_existing_20261201:
-    if: ${{ github.event_name == 'push' && github.event.head_commit.message == 'Send existing November 30 digest with provisional warning' && github.run_attempt == 1 }}
+  send_today_existing_20261202:
+    if: ${{ github.event_name == 'push' && github.event.head_commit.message == 'Send existing December 1 digest and repair morning delivery' && github.run_attempt == 1 }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - name: Send existing verified-date report (no new query)
+      - name: Send existing December 1 report with inline PNG (no new query)
         env:
           SMTP_HOST: ${{ vars.SMTP_HOST }}
           SMTP_PORT: ${{ vars.SMTP_PORT }}
@@ -245,7 +245,7 @@ jobs:
           SMTP_PASS: ${{ secrets.SMTP_PASS }}
           DAILY_RECIPIENTS: ${{ vars.DAILY_RECIPIENTS }}
           HUB_URL: ${{ vars.HUB_URL }}
-          REPORT_DATE: "2026-11-30"
+          REPORT_DATE: "2026-12-01"
           REPORT_MODE: daily
           MODE_DAILY_ONLY: "true"
         run: |
@@ -253,10 +253,18 @@ jobs:
           pip install pillow
           python -m py_compile scripts/send_daily_email.py
           python -u scripts/send_daily_email.py
+          mkdir -p reports/daily_digest/delivery
+          touch reports/daily_digest/delivery/daily-2026-12-01.sent
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add reports/daily_digest/delivery/daily-2026-12-01.sent
+          git commit -m "Record successful December 1 digest delivery" || exit 0
+          git pull --rebase origin main
+          git push origin HEAD:main
 
   run:
     # One-time silent refresh for today; normal future refreshes use the schedule.
-    if: ${{ (github.event_name != 'push' || (github.event.head_commit.message != 'Fix scheduled digest mode and mail QA smoke test' && github.event.head_commit.message != 'Send existing November 30 digest with provisional warning')) && (github.event_name != 'workflow_dispatch' || inputs.recovery_only != 'true') && (github.event_name != 'push' || github.event.head_commit.message != 'Diagnose ETC and PDP rebuild Nov 13-14 no email') && (github.event_name != 'push' || github.event.head_commit.message != 'Send existing weekly END_2026-11-29 PNG once') }}
+    if: ${{ (github.event_name != 'push' || (github.event.head_commit.message != 'Fix scheduled digest mode and mail QA smoke test' && github.event.head_commit.message != 'Send existing December 1 digest and repair morning delivery')) && (github.event_name != 'workflow_dispatch' || inputs.recovery_only != 'true') && (github.event_name != 'push' || github.event.head_commit.message != 'Diagnose ETC and PDP rebuild Nov 13-14 no email') && (github.event_name != 'push' || github.event.head_commit.message != 'Send existing weekly END_2026-11-29 PNG once') }}
     runs-on: ubuntu-latest
     env:
       FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: "true"
@@ -296,7 +304,7 @@ jobs:
           fi
           # Afternoon schedule refreshes HTML/PNG/JSON but never emails the team.
           # On-demand "daily_hub_only" also rebuilds without email.
-          if [ "$DAILY_HUB_ONLY" = "true" ] || { [ "${{ github.event_name }}" = "push" ] && [ "${{ github.event.head_commit.message }}" != "Recover 2026-11-14 Daily Digest and email" ] && [ "${{ github.event.head_commit.message }}" != "Recover 2026-11-18 Daily Digest and send verified PNG email" ]; } || { [ "${{ github.event_name }}" = "schedule" ] && [ "${{ github.event.schedule }}" = "0 5 * * *" ]; }; then
+          if [ "$DAILY_HUB_ONLY" = "true" ] || { [ "${{ github.event_name }}" = "push" ] && [ "${{ github.event.head_commit.message }}" != "Recover 2026-11-14 Daily Digest and email" ] && [ "${{ github.event.head_commit.message }}" != "Recover 2026-11-18 Daily Digest and send verified PNG email" ]; } || { [ "${{ github.event_name }}" = "schedule" ] && [ "${{ github.event.schedule }}" = "0 5 * * *" ] && [ "$(TZ=Asia/Seoul date +%H)" -ge 12 ]; }; then
             echo "send_daily_email=false" >> "$GITHUB_OUTPUT"
           else
             echo "send_daily_email=true" >> "$GITHUB_OUTPUT"
@@ -423,7 +431,7 @@ jobs:
           echo "daily_start=$daily_start" >> "$GITHUB_OUTPUT"
           # The 14:00 rerun always refreshes YESTERDAY's daily report,
           # including Sundays reviewed on Monday. Keep Monday morning weekly.
-          if { [ "${{ github.event_name }}" = "schedule" ] && [ "${{ github.event.schedule }}" = "0 5 * * *" ]; } || { [ "${{ github.event_name }}" = "push" ] && [ "${{ steps.modes.outputs.send_daily_email }}" != "true" ]; }; then
+          if { [ "${{ github.event_name }}" = "schedule" ] && [ "${{ steps.modes.outputs.send_daily_email }}" != "true" ]; } || { [ "${{ github.event_name }}" = "push" ] && [ "${{ steps.modes.outputs.send_daily_email }}" != "true" ]; }; then
             echo "digest_mode=daily" >> "$GITHUB_OUTPUT"
           elif [ "$(TZ=Asia/Seoul date '+%u')" = "1" ]; then
             echo "digest_mode=weekly" >> "$GITHUB_OUTPUT"
@@ -718,7 +726,7 @@ jobs:
           retention-days: 7
 
       - name: Send Daily or Weekly Digest email
-        if: ${{ success() && steps.modes.outputs.run_daily == 'true' && steps.modes.outputs.send_daily_email == 'true' && !(github.event_name == 'schedule' && github.event.schedule == '0 5 * * *') }}
+        if: ${{ success() && steps.modes.outputs.run_daily == 'true' && steps.modes.outputs.send_daily_email == 'true' }}
         # Do not report a green workflow when the report mail actually fails.
         continue-on-error: false
         env:
@@ -756,6 +764,11 @@ jobs:
           # The Python sender adds the additional NaYeon.Kwak recipient without
           # changing the six existing recipients stored in DAILY_RECIPIENTS.
 
+          receipt="reports/daily_digest/delivery/${REPORT_MODE}-${REPORT_DATE}.sent"
+          if [ -f "$receipt" ]; then
+            echo "[INFO] Already accepted by SMTP for this report date; skipping duplicate"
+            exit 0
+          fi
           if [ -f "scripts/send_daily_email.py" ]; then
             python -u scripts/send_daily_email.py
           elif [ -f "send_daily_email.py" ]; then
@@ -764,6 +777,12 @@ jobs:
             echo "[ERROR] send_daily_email.py not found"
             exit 1
           fi
+          mkdir -p "$(dirname "$receipt")"
+          touch "$receipt"
+          git add "$receipt"
+          git commit -m "Record digest SMTP acceptance for ${REPORT_DATE}" || exit 0
+          git pull --rebase origin main
+          git push origin HEAD:main
 
       - name: Send combined PDP and Glink PNG test to Hugh only
         if: ${{ success() && github.event_name == 'push' && github.event.head_commit.message == 'Rebuild combined PDP and Glink paid test to Hugh only' && github.run_attempt == 1 }}
