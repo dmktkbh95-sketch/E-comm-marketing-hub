@@ -2,7 +2,7 @@
   "date": "2026-09-20",
   "selected_date": "2026-09-20",
   "loaded_date": "2026-09-20",
-  "latest_available_date": "2026-11-30",
+  "latest_available_date": "2026-12-01",
   "available_dates": [
     "2025-01-01",
     "2025-01-02",
@@ -702,7 +702,8 @@
     "2026-11-27",
     "2026-11-28",
     "2026-11-29",
-    "2026-11-30"
+    "2026-11-30",
+    "2026-12-01"
   ],
   "campaign_dates": [
     "2026-09-20"
@@ -3161,20 +3162,6 @@
       "year": "",
       "mmdd": "",
       "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_2",
-      "campaign": "KAKAO_alimtalk",
-      "term": "KAKAO_alimtalk_0623NEWMEMBERS_2",
-      "item_id": "C74AR5760555",
-      "item_name": "Helvetia II Printed Cropped Half Snap",
-      "items": 1,
-      "revenue": 119000.0
-    },
-    {
-      "date": "2026-09-20",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
       "channel": "EDM",
       "send_id": "Email_mkt",
       "campaign": "Email_mkt",
@@ -3183,6 +3170,20 @@
       "item_name": "Price Stream Shoulder Wallet",
       "items": 1,
       "revenue": 31200.0
+    },
+    {
+      "date": "2026-09-20",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "kakao_coupon_welcom",
+      "campaign": "(direct)",
+      "term": "kakao_coupon_welcom",
+      "item_id": "C74YM3679043",
+      "item_name": "River Point Down Jacket",
+      "items": 1,
+      "revenue": 271200.0
     },
     {
       "date": "2026-09-20",
@@ -3204,13 +3205,13 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "Birthday",
+      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_2",
       "campaign": "KAKAO_alimtalk",
-      "term": "Birthday",
-      "item_id": "C76PU7277357",
-      "item_name": "Byside Sacoche",
+      "term": "KAKAO_alimtalk_0623NEWMEMBERS_2",
+      "item_id": "C74AR5760555",
+      "item_name": "Helvetia II Printed Cropped Half Snap",
       "items": 1,
-      "revenue": 45000.0
+      "revenue": 119000.0
     },
     {
       "date": "2026-09-20",
@@ -3218,13 +3219,13 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "kakao_coupon_welcom",
-      "campaign": "(direct)",
-      "term": "kakao_coupon_welcom",
-      "item_id": "C74YM3679043",
-      "item_name": "River Point Down Jacket",
+      "send_id": "Birthday",
+      "campaign": "KAKAO_alimtalk",
+      "term": "Birthday",
+      "item_id": "C76PU7277357",
+      "item_name": "Byside Sacoche",
       "items": 1,
-      "revenue": 271200.0
+      "revenue": 45000.0
     }
   ],
   "product_users": [
@@ -3239,54 +3240,9 @@
       "term": "-",
       "item_id": "C75PU8697010",
       "item_name": "Price Stream Shoulder Wallet",
-      "user_id": "masked_ad23dd37ff18",
+      "user_id": "246952",
       "items": 1,
       "revenue": 31200.0
-    },
-    {
-      "date": "2026-09-20",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "PointDdayClosed",
-      "campaign": "KAKAO_alimtalk",
-      "term": "PointDdayClosed",
-      "item_id": "C74YM3679043",
-      "item_name": "River Point Down Jacket",
-      "user_id": "masked_280734ab2a23",
-      "items": 1,
-      "revenue": 271200.0
-    },
-    {
-      "date": "2026-09-20",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_2",
-      "campaign": "KAKAO_alimtalk",
-      "term": "KAKAO_alimtalk_0623NEWMEMBERS_2",
-      "item_id": "C74AR5760555",
-      "item_name": "Helvetia II Printed Cropped Half Snap",
-      "user_id": "masked_2e54f5b2db78",
-      "items": 1,
-      "revenue": 119000.0
-    },
-    {
-      "date": "2026-09-20",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "Birthday",
-      "campaign": "KAKAO_alimtalk",
-      "term": "Birthday",
-      "item_id": "C76PU7277357",
-      "item_name": "Byside Sacoche",
-      "user_id": "masked_9e9a45512113",
-      "items": 1,
-      "revenue": 45000.0
     },
     {
       "date": "2026-09-20",
@@ -3299,9 +3255,24 @@
       "term": "-",
       "item_id": "C64AE4742278",
       "item_name": "Sequoia Grove Printed Full Zip",
-      "user_id": "masked_0f0e618f19cc",
+      "user_id": "314094",
       "items": 1,
       "revenue": 59000.0
+    },
+    {
+      "date": "2026-09-20",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_2",
+      "campaign": "KAKAO_alimtalk",
+      "term": "KAKAO_alimtalk_0623NEWMEMBERS_2",
+      "item_id": "C74AR5760555",
+      "item_name": "Helvetia II Printed Cropped Half Snap",
+      "user_id": "314127",
+      "items": 1,
+      "revenue": 119000.0
     },
     {
       "date": "2026-09-20",
@@ -3314,9 +3285,39 @@
       "term": "kakao_coupon_welcom",
       "item_id": "C74YM3679043",
       "item_name": "River Point Down Jacket",
-      "user_id": "masked_5b487f0adc8d",
+      "user_id": "314082",
       "items": 1,
       "revenue": 271200.0
+    },
+    {
+      "date": "2026-09-20",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "PointDdayClosed",
+      "campaign": "KAKAO_alimtalk",
+      "term": "PointDdayClosed",
+      "item_id": "C74YM3679043",
+      "item_name": "River Point Down Jacket",
+      "user_id": "300191",
+      "items": 1,
+      "revenue": 271200.0
+    },
+    {
+      "date": "2026-09-20",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "Birthday",
+      "campaign": "KAKAO_alimtalk",
+      "term": "Birthday",
+      "item_id": "C76PU7277357",
+      "item_name": "Byside Sacoche",
+      "user_id": "312732",
+      "items": 1,
+      "revenue": 45000.0
     }
   ],
   "message_log": [
