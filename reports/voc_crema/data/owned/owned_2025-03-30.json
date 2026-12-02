@@ -2,7 +2,7 @@
   "date": "2025-03-30",
   "selected_date": "2025-03-30",
   "loaded_date": "2025-03-30",
-  "latest_available_date": "2026-11-29",
+  "latest_available_date": "2026-11-30",
   "available_dates": [
     "2025-01-01",
     "2025-01-02",
@@ -701,7 +701,8 @@
     "2026-11-26",
     "2026-11-27",
     "2026-11-28",
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
   ],
   "campaign_dates": [
     "2025-03-30"
@@ -1984,6 +1985,48 @@
   "products": [
     {
       "date": "2025-03-30",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MENU_0326_SPRINGHIKE",
+      "campaign": "KAKAO_CH_MENU_0326_SPRINGHIKE",
+      "term": "-",
+      "item_id": "C61YM3502010",
+      "item_name": "M’s Cow Mountain™ 2L Jacket",
+      "items": 1,
+      "revenue": 299000.0
+    },
+    {
+      "date": "2025-03-30",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MENU_0326_SPRINGHIKE",
+      "campaign": "KAKAO_CH_MENU_0326_SPRINGHIKE",
+      "term": "-",
+      "item_id": "C61AR0356272",
+      "item_name": "Silver Ridge™ 3.0 LS",
+      "items": 1,
+      "revenue": 89000.0
+    },
+    {
+      "date": "2025-03-30",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MENU_0326_SPRINGHIKE",
+      "campaign": "KAKAO_CH_MENU_0326_SPRINGHIKE",
+      "term": "-",
+      "item_id": "C65YU0657010",
+      "item_name": "Bay to Sweep™ Shade Booney",
+      "items": 1,
+      "revenue": 79000.0
+    },
+    {
+      "date": "2025-03-30",
       "year": "2025",
       "mmdd": "1024",
       "has_group_mmdd": true,
@@ -2012,34 +2055,6 @@
     },
     {
       "date": "2025-03-30",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MENU_0326_SPRINGHIKE",
-      "campaign": "KAKAO_CH_MENU_0326_SPRINGHIKE",
-      "term": "-",
-      "item_id": "C61YM3502010",
-      "item_name": "M’s Cow Mountain™ 2L Jacket",
-      "items": 1,
-      "revenue": 299000.0
-    },
-    {
-      "date": "2025-03-30",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MENU_0326_SPRINGHIKE",
-      "campaign": "KAKAO_CH_MENU_0326_SPRINGHIKE",
-      "term": "-",
-      "item_id": "C65YU0657010",
-      "item_name": "Bay to Sweep™ Shade Booney",
-      "items": 1,
-      "revenue": 79000.0
-    },
-    {
-      "date": "2025-03-30",
       "year": "2025",
       "mmdd": "0313",
       "has_group_mmdd": true,
@@ -2051,20 +2066,6 @@
       "item_name": "WOMENS SNOWFLAKEREPREVE® CREW",
       "items": 1,
       "revenue": 11000.0
-    },
-    {
-      "date": "2025-03-30",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MENU_0326_SPRINGHIKE",
-      "campaign": "KAKAO_CH_MENU_0326_SPRINGHIKE",
-      "term": "-",
-      "item_id": "C61AR0356272",
-      "item_name": "Silver Ridge™ 3.0 LS",
-      "items": 1,
-      "revenue": 89000.0
     }
   ],
   "product_users": [
@@ -2079,7 +2080,7 @@
       "term": "KAKAO_alimtalk_0623NEWMEMBERS_2",
       "item_id": "C65YU2555105",
       "item_name": "CHADWICK KNIT",
-      "user_id": "masked_a36d7c941aa2",
+      "user_id": "masked_77a90b212f1b",
       "items": 1,
       "revenue": 119000.0
     },
@@ -2092,24 +2093,9 @@
       "send_id": "KAKAO_CH_MENU_0326_SPRINGHIKE",
       "campaign": "KAKAO_CH_MENU_0326_SPRINGHIKE",
       "term": "-",
-      "item_id": "C65YU0657010",
-      "item_name": "Bay to Sweep™ Shade Booney",
-      "user_id": "masked_ea2e78036453",
-      "items": 1,
-      "revenue": 79000.0
-    },
-    {
-      "date": "2025-03-30",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MENU_0326_SPRINGHIKE",
-      "campaign": "KAKAO_CH_MENU_0326_SPRINGHIKE",
-      "term": "-",
       "item_id": "C61AR0356272",
       "item_name": "Silver Ridge™ 3.0 LS",
-      "user_id": "masked_ea0a044f2efa",
+      "user_id": "masked_bad5d1f4b418",
       "items": 1,
       "revenue": 89000.0
     },
@@ -2122,11 +2108,11 @@
       "send_id": "KAKAO_CH_MENU_0326_SPRINGHIKE",
       "campaign": "KAKAO_CH_MENU_0326_SPRINGHIKE",
       "term": "-",
-      "item_id": "C61YM3502010",
-      "item_name": "M’s Cow Mountain™ 2L Jacket",
-      "user_id": "masked_5d0635416428",
+      "item_id": "C65YU0657010",
+      "item_name": "Bay to Sweep™ Shade Booney",
+      "user_id": "masked_c8d700613a42",
       "items": 1,
-      "revenue": 299000.0
+      "revenue": 79000.0
     },
     {
       "date": "2025-03-30",
@@ -2139,9 +2125,24 @@
       "term": "-",
       "item_id": "C46RWS876039",
       "item_name": "WOMENS SNOWFLAKEREPREVE® CREW",
-      "user_id": "masked_a2c98525c4fe",
+      "user_id": "masked_de1f0a5a466e",
       "items": 1,
       "revenue": 11000.0
+    },
+    {
+      "date": "2025-03-30",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MENU_0326_SPRINGHIKE",
+      "campaign": "KAKAO_CH_MENU_0326_SPRINGHIKE",
+      "term": "-",
+      "item_id": "C61YM3502010",
+      "item_name": "M’s Cow Mountain™ 2L Jacket",
+      "user_id": "masked_48c1bdff0785",
+      "items": 1,
+      "revenue": 299000.0
     },
     {
       "date": "2025-03-30",
@@ -2154,7 +2155,7 @@
       "term": "-",
       "item_id": "C45CU7962010",
       "item_name": "Escape Thrive™ Cap",
-      "user_id": "masked_b3f5bb775145",
+      "user_id": "masked_fc0bdb98b503",
       "items": 1,
       "revenue": 19000.0
     }

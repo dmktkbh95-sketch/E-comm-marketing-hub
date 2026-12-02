@@ -2,7 +2,7 @@
   "date": "2025-03-10",
   "selected_date": "2025-03-10",
   "loaded_date": "2025-03-10",
-  "latest_available_date": "2026-11-29",
+  "latest_available_date": "2026-11-30",
   "available_dates": [
     "2025-01-01",
     "2025-01-02",
@@ -701,7 +701,8 @@
     "2026-11-26",
     "2026-11-27",
     "2026-11-28",
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
   ],
   "campaign_dates": [
     "2025-03-10"
@@ -2211,27 +2212,13 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "PointDdayClosed",
-      "campaign": "KAKAO_alimtalk",
-      "term": "PointDdayClosed",
-      "item_id": "C61YM6591397",
-      "item_name": "M’s 365 Mountain™ LS Crew",
-      "items": 1,
-      "revenue": 89000.0
-    },
-    {
-      "date": "2025-03-10",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_alimtalk",
-      "campaign": "KAKAO_alimtalk",
+      "send_id": "KAKAO_CH_MENU_0304_COUPONPACK",
+      "campaign": "KAKAO_CH_MENU_0304_COUPONPACK",
       "term": "-",
-      "item_id": "C65PU8663010",
-      "item_name": "Castle Rock™ 20L Backpack II",
+      "item_id": "C51WE4267011",
+      "item_name": "Painted Peak™ Wind Jacket",
       "items": 1,
-      "revenue": 89000.0
+      "revenue": 59000.0
     },
     {
       "date": "2025-03-10",
@@ -2246,6 +2233,20 @@
       "item_name": "Painted Peak™ Wind Jacket",
       "items": 1,
       "revenue": 59000.0
+    },
+    {
+      "date": "2025-03-10",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_alimtalk",
+      "campaign": "KAKAO_alimtalk",
+      "term": "-",
+      "item_id": "C65PU8663010",
+      "item_name": "Castle Rock™ 20L Backpack II",
+      "items": 1,
+      "revenue": 89000.0
     },
     {
       "date": "2025-03-10",
@@ -2281,13 +2282,13 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MENU_0304_COUPONPACK",
-      "campaign": "KAKAO_CH_MENU_0304_COUPONPACK",
-      "term": "-",
-      "item_id": "C51WE4267011",
-      "item_name": "Painted Peak™ Wind Jacket",
+      "send_id": "PointDdayClosed",
+      "campaign": "KAKAO_alimtalk",
+      "term": "PointDdayClosed",
+      "item_id": "C61YM6591397",
+      "item_name": "M’s 365 Mountain™ LS Crew",
       "items": 1,
-      "revenue": 59000.0
+      "revenue": 89000.0
     },
     {
       "date": "2025-03-10",
@@ -2307,6 +2308,21 @@
   "product_users": [
     {
       "date": "2025-03-10",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MENU_0304_COUPONPACK",
+      "campaign": "KAKAO_CH_MENU_0304_COUPONPACK",
+      "term": "-",
+      "item_id": "C52WE9484010",
+      "item_name": "Loop Trail™ II Windbreaker",
+      "user_id": "masked_f0d5fdb98b10",
+      "items": 1,
+      "revenue": 101000.0
+    },
+    {
+      "date": "2025-03-10",
       "year": "2025",
       "mmdd": "0516",
       "has_group_mmdd": true,
@@ -2316,39 +2332,9 @@
       "term": "-",
       "item_id": "C61YM6504102",
       "item_name": "M’s Cow Mountain™ Half Zip Up",
-      "user_id": "masked_20f835972360",
+      "user_id": "masked_554d356fada6",
       "items": 1,
       "revenue": 109000.0
-    },
-    {
-      "date": "2025-03-10",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_alimtalk",
-      "campaign": "KAKAO_alimtalk",
-      "term": "-",
-      "item_id": "C65PU8663010",
-      "item_name": "Castle Rock™ 20L Backpack II",
-      "user_id": "masked_9e093667f642",
-      "items": 1,
-      "revenue": 89000.0
-    },
-    {
-      "date": "2025-03-10",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MENU_0304_COUPONPACK",
-      "campaign": "KAKAO_CH_MENU_0304_COUPONPACK",
-      "term": "-",
-      "item_id": "C65CT9272364",
-      "item_name": "Provisions™ Ball Cap",
-      "user_id": "masked_c4a337adb190",
-      "items": 1,
-      "revenue": 35000.0
     },
     {
       "date": "2025-03-10",
@@ -2361,7 +2347,7 @@
       "term": "CoupounDdayClosed",
       "item_id": "C51WE4267011",
       "item_name": "Painted Peak™ Wind Jacket",
-      "user_id": "masked_65fb2fc08fca",
+      "user_id": "masked_38609d85dc96",
       "items": 1,
       "revenue": 59000.0
     },
@@ -2376,7 +2362,22 @@
       "term": "PointDdayClosed",
       "item_id": "C61YM6591397",
       "item_name": "M’s 365 Mountain™ LS Crew",
-      "user_id": "masked_3a2b8fac69ca",
+      "user_id": "masked_5ff6ab3e774d",
+      "items": 1,
+      "revenue": 89000.0
+    },
+    {
+      "date": "2025-03-10",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_alimtalk",
+      "campaign": "KAKAO_alimtalk",
+      "term": "-",
+      "item_id": "C65PU8663010",
+      "item_name": "Castle Rock™ 20L Backpack II",
+      "user_id": "masked_eb8ed3cf2258",
       "items": 1,
       "revenue": 89000.0
     },
@@ -2389,26 +2390,11 @@
       "send_id": "KAKAO_CH_MENU_0304_COUPONPACK",
       "campaign": "KAKAO_CH_MENU_0304_COUPONPACK",
       "term": "-",
-      "item_id": "C52WE9484010",
-      "item_name": "Loop Trail™ II Windbreaker",
-      "user_id": "masked_01aeb188fac1",
+      "item_id": "C65CT9272364",
+      "item_name": "Provisions™ Ball Cap",
+      "user_id": "masked_d6df46491f04",
       "items": 1,
-      "revenue": 101000.0
-    },
-    {
-      "date": "2025-03-10",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MENU_0304_COUPONPACK",
-      "campaign": "KAKAO_CH_MENU_0304_COUPONPACK",
-      "term": "-",
-      "item_id": "C51WE4267011",
-      "item_name": "Painted Peak™ Wind Jacket",
-      "user_id": "masked_01aeb188fac1",
-      "items": 1,
-      "revenue": 59000.0
+      "revenue": 35000.0
     },
     {
       "date": "2025-03-10",
@@ -2421,9 +2407,24 @@
       "term": "-",
       "item_id": "C62AJ3027010",
       "item_name": "M Seeker Legend™ Polo",
-      "user_id": "masked_20f835972360",
+      "user_id": "masked_554d356fada6",
       "items": 1,
       "revenue": 89000.0
+    },
+    {
+      "date": "2025-03-10",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MENU_0304_COUPONPACK",
+      "campaign": "KAKAO_CH_MENU_0304_COUPONPACK",
+      "term": "-",
+      "item_id": "C51WE4267011",
+      "item_name": "Painted Peak™ Wind Jacket",
+      "user_id": "masked_f0d5fdb98b10",
+      "items": 1,
+      "revenue": 59000.0
     }
   ],
   "message_log": [

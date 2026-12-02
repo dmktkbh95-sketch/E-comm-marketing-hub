@@ -2,7 +2,7 @@
   "date": "2025-05-25",
   "selected_date": "2025-05-25",
   "loaded_date": "2025-05-25",
-  "latest_available_date": "2026-11-29",
+  "latest_available_date": "2026-11-30",
   "available_dates": [
     "2025-01-01",
     "2025-01-02",
@@ -701,7 +701,8 @@
     "2026-11-26",
     "2026-11-27",
     "2026-11-28",
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
   ],
   "campaign_dates": [
     "2025-05-25"
@@ -1627,6 +1628,20 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MENU_0421_OFZI",
+      "campaign": "KAKAO_CH_MENU_0421_OFZI",
+      "term": "-",
+      "item_id": "C65PU2410010",
+      "item_name": "Price Stream™ Coin Case",
+      "items": 1,
+      "revenue": 13000.0
+    },
+    {
+      "date": "2025-05-25",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
       "send_id": "Birthday",
       "campaign": "KAKAO_alimtalk",
       "term": "Birthday",
@@ -1641,6 +1656,62 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
+      "send_id": "Birthday",
+      "campaign": "KAKAO_alimtalk",
+      "term": "Birthday",
+      "item_id": "C62YM3533659",
+      "item_name": "M’s Sun Lake™ Jacket",
+      "items": 1,
+      "revenue": 169000.0
+    },
+    {
+      "date": "2025-05-25",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_alimtalk",
+      "campaign": "KAKAO_alimtalk",
+      "term": "-",
+      "item_id": "C65BM8217091",
+      "item_name": "ESCAPE THRIVE™ TITANIUM™ MID OUTDRY™",
+      "items": 1,
+      "revenue": 188300.0
+    },
+    {
+      "date": "2025-05-25",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MENU_0421_OFZI",
+      "campaign": "KAKAO_CH_MENU_0421_OFZI",
+      "term": "-",
+      "item_id": "C52XM5671347",
+      "item_name": "Summerdry™ II Short",
+      "items": 1,
+      "revenue": 29000.0
+    },
+    {
+      "date": "2025-05-25",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "PointDdayClosed",
+      "campaign": "KAKAO_alimtalk",
+      "term": "PointDdayClosed",
+      "item_id": "C62YM6538023",
+      "item_name": "M’s Pines to Avenue™ Crew",
+      "items": 1,
+      "revenue": 69000.0
+    },
+    {
+      "date": "2025-05-25",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
       "send_id": "KAKAO_CH_MENU_0429_SEASONOFF",
       "campaign": "KAKAO_CH_MENU_0429_SEASONOFF",
       "term": "-",
@@ -1648,6 +1719,20 @@
       "item_name": "Great Smoky Garden™ Daypack",
       "items": 1,
       "revenue": 76300.0
+    },
+    {
+      "date": "2025-05-25",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MENU_0421_OFZI",
+      "campaign": "KAKAO_CH_MENU_0421_OFZI",
+      "term": "-",
+      "item_id": "C52AM9099011",
+      "item_name": "Painted Peak™ Knit SS Top",
+      "items": 1,
+      "revenue": 29000.0
     },
     {
       "date": "2025-05-25",
@@ -1662,49 +1747,9 @@
       "item_name": "Glacial Vista™ Long Sleeve Shirt",
       "items": 1,
       "revenue": 83300.0
-    },
-    {
-      "date": "2025-05-25",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MENU_0421_OFZI",
-      "campaign": "KAKAO_CH_MENU_0421_OFZI",
-      "term": "-",
-      "item_id": "C52AM9099011",
-      "item_name": "Painted Peak™ Knit SS Top",
-      "items": 1,
-      "revenue": 29000.0
-    },
-    {
-      "date": "2025-05-25",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_alimtalk",
-      "campaign": "KAKAO_alimtalk",
-      "term": "-",
-      "item_id": "C65BM8217091",
-      "item_name": "ESCAPE THRIVE™ TITANIUM™ MID OUTDRY™",
-      "items": 1,
-      "revenue": 188300.0
-    },
-    {
-      "date": "2025-05-25",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "Birthday",
-      "campaign": "KAKAO_alimtalk",
-      "term": "Birthday",
-      "item_id": "C62YM3533659",
-      "item_name": "M’s Sun Lake™ Jacket",
-      "items": 1,
-      "revenue": 169000.0
-    },
+    }
+  ],
+  "product_users": [
     {
       "date": "2025-05-25",
       "year": "",
@@ -1716,39 +1761,10 @@
       "term": "-",
       "item_id": "C65PU2410010",
       "item_name": "Price Stream™ Coin Case",
+      "user_id": "masked_1e88f2997e43",
       "items": 1,
       "revenue": 13000.0
     },
-    {
-      "date": "2025-05-25",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MENU_0421_OFZI",
-      "campaign": "KAKAO_CH_MENU_0421_OFZI",
-      "term": "-",
-      "item_id": "C52XM5671347",
-      "item_name": "Summerdry™ II Short",
-      "items": 1,
-      "revenue": 29000.0
-    },
-    {
-      "date": "2025-05-25",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "PointDdayClosed",
-      "campaign": "KAKAO_alimtalk",
-      "term": "PointDdayClosed",
-      "item_id": "C62YM6538023",
-      "item_name": "M’s Pines to Avenue™ Crew",
-      "items": 1,
-      "revenue": 69000.0
-    }
-  ],
-  "product_users": [
     {
       "date": "2025-05-25",
       "year": "",
@@ -1760,24 +1776,9 @@
       "term": "Birthday",
       "item_id": "C62XE3513492",
       "item_name": "Glacial Vista™ Graphic Tee",
-      "user_id": "masked_c4e1c6b7269f",
+      "user_id": "masked_36c76def90f7",
       "items": 1,
       "revenue": 59000.0
-    },
-    {
-      "date": "2025-05-25",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MENU_0421_OFZI",
-      "campaign": "KAKAO_CH_MENU_0421_OFZI",
-      "term": "-",
-      "item_id": "C52XM5671347",
-      "item_name": "Summerdry™ II Short",
-      "user_id": "masked_caf3f6e2f5ce",
-      "items": 1,
-      "revenue": 29000.0
     },
     {
       "date": "2025-05-25",
@@ -1790,9 +1791,24 @@
       "term": "PointDdayClosed",
       "item_id": "C62YM6538023",
       "item_name": "M’s Pines to Avenue™ Crew",
-      "user_id": "masked_c35041996d9a",
+      "user_id": "masked_923c79ea8484",
       "items": 1,
       "revenue": 69000.0
+    },
+    {
+      "date": "2025-05-25",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MENU_0421_OFZI",
+      "campaign": "KAKAO_CH_MENU_0421_OFZI",
+      "term": "-",
+      "item_id": "C52AM9099011",
+      "item_name": "Painted Peak™ Knit SS Top",
+      "user_id": "masked_1e88f2997e43",
+      "items": 1,
+      "revenue": 29000.0
     },
     {
       "date": "2025-05-25",
@@ -1805,7 +1821,7 @@
       "term": "Birthday",
       "item_id": "C62YM3533659",
       "item_name": "M’s Sun Lake™ Jacket",
-      "user_id": "masked_c4e1c6b7269f",
+      "user_id": "masked_36c76def90f7",
       "items": 1,
       "revenue": 169000.0
     },
@@ -1820,7 +1836,7 @@
       "term": "-",
       "item_id": "C65BM8217091",
       "item_name": "ESCAPE THRIVE™ TITANIUM™ MID OUTDRY™",
-      "user_id": "masked_c182513a678e",
+      "user_id": "masked_3c3893365c59",
       "items": 1,
       "revenue": 188300.0
     },
@@ -1833,9 +1849,9 @@
       "send_id": "KAKAO_CH_MENU_0421_OFZI",
       "campaign": "KAKAO_CH_MENU_0421_OFZI",
       "term": "-",
-      "item_id": "C52AM9099011",
-      "item_name": "Painted Peak™ Knit SS Top",
-      "user_id": "masked_caf3f6e2f5ce",
+      "item_id": "C52XM5671347",
+      "item_name": "Summerdry™ II Short",
+      "user_id": "masked_1e88f2997e43",
       "items": 1,
       "revenue": 29000.0
     },
@@ -1850,24 +1866,9 @@
       "term": "-",
       "item_id": "C65PU8727508",
       "item_name": "Great Smoky Garden™ Daypack",
-      "user_id": "masked_8670f66ecbc7",
+      "user_id": "masked_b119b06261e9",
       "items": 1,
       "revenue": 76300.0
-    },
-    {
-      "date": "2025-05-25",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MENU_0421_OFZI",
-      "campaign": "KAKAO_CH_MENU_0421_OFZI",
-      "term": "-",
-      "item_id": "C65PU2410010",
-      "item_name": "Price Stream™ Coin Case",
-      "user_id": "masked_caf3f6e2f5ce",
-      "items": 1,
-      "revenue": 13000.0
     },
     {
       "date": "2025-05-25",
@@ -1880,7 +1881,7 @@
       "term": "KAKAO_alimtalk_0623NEWMEMBERS_2",
       "item_id": "C61XE2738227",
       "item_name": "Glacial Vista™ Long Sleeve Shirt",
-      "user_id": "masked_596af866e786",
+      "user_id": "masked_848a6817ca3d",
       "items": 1,
       "revenue": 83300.0
     }

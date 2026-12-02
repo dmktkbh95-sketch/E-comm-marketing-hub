@@ -2,7 +2,7 @@
   "date": "2025-04-26",
   "selected_date": "2025-04-26",
   "loaded_date": "2025-04-26",
-  "latest_available_date": "2026-11-29",
+  "latest_available_date": "2026-11-30",
   "available_dates": [
     "2025-01-01",
     "2025-01-02",
@@ -701,7 +701,8 @@
     "2026-11-26",
     "2026-11-27",
     "2026-11-28",
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
   ],
   "campaign_dates": [
     "2025-04-26"
@@ -1908,17 +1909,17 @@
   "products": [
     {
       "date": "2025-04-26",
-      "year": "2025",
-      "mmdd": "0424",
-      "has_group_mmdd": true,
-      "channel": "LMS",
-      "send_id": "LMS_ECOM_0424_FamilyGift",
-      "campaign": "LMS_ECOM_0424_FamilyGift",
-      "term": "공용 스트림 미니 숄더백",
-      "item_id": "C65PU2410449",
-      "item_name": "Price Stream™ Coin Case",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_2",
+      "campaign": "KAKAO_alimtalk",
+      "term": "KAKAO_alimtalk_0623NEWMEMBERS_2",
+      "item_id": "C65YU0369010",
+      "item_name": "Bonre Forest™ 20L Packable Backpack",
       "items": 1,
-      "revenue": 13000.0
+      "revenue": 69000.0
     },
     {
       "date": "2025-04-26",
@@ -1936,17 +1937,17 @@
     },
     {
       "date": "2025-04-26",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MENU_0409_SALE",
-      "campaign": "KAKAO_CH_MENU_0409_SALE",
-      "term": "-",
-      "item_id": "C52AE9642011",
-      "item_name": "Ice Lake™ II SS Tee",
+      "year": "2025",
+      "mmdd": "0424",
+      "has_group_mmdd": true,
+      "channel": "LMS",
+      "send_id": "LMS_ECOM_0424_FamilyGift",
+      "campaign": "LMS_ECOM_0424_FamilyGift",
+      "term": "공용 스트림 미니 숄더백",
+      "item_id": "C55PU8701350",
+      "item_name": "Price Stream™ Shoulder Case",
       "items": 1,
-      "revenue": 35000.0
+      "revenue": 29000.0
     },
     {
       "date": "2025-04-26",
@@ -1957,10 +1958,10 @@
       "send_id": "KAKAO_CH_MENU_0409_SALE",
       "campaign": "KAKAO_CH_MENU_0409_SALE",
       "term": "-",
-      "item_id": "C51AE5878010",
-      "item_name": "Wanoga™ Lightweight Pant",
+      "item_id": "C45YU5523262",
+      "item_name": "HAWTHORNE™ RAIN ALT III WATERPROOF",
       "items": 1,
-      "revenue": 65000.0
+      "revenue": 69000.0
     },
     {
       "date": "2025-04-26",
@@ -1992,6 +1993,20 @@
     },
     {
       "date": "2025-04-26",
+      "year": "2025",
+      "mmdd": "0424",
+      "has_group_mmdd": true,
+      "channel": "LMS",
+      "send_id": "LMS_ECOM_0424_FamilyGift",
+      "campaign": "LMS_ECOM_0424_FamilyGift",
+      "term": "공용 스트림 미니 숄더백",
+      "item_id": "C65PU2410449",
+      "item_name": "Price Stream™ Coin Case",
+      "items": 1,
+      "revenue": 13000.0
+    },
+    {
+      "date": "2025-04-26",
       "year": "",
       "mmdd": "",
       "has_group_mmdd": false,
@@ -2013,24 +2028,10 @@
       "send_id": "KAKAO_CH_MENU_0409_SALE",
       "campaign": "KAKAO_CH_MENU_0409_SALE",
       "term": "-",
-      "item_id": "C45YU5523262",
-      "item_name": "HAWTHORNE™ RAIN ALT III WATERPROOF",
+      "item_id": "C51AE5878010",
+      "item_name": "Wanoga™ Lightweight Pant",
       "items": 1,
-      "revenue": 69000.0
-    },
-    {
-      "date": "2025-04-26",
-      "year": "2025",
-      "mmdd": "0424",
-      "has_group_mmdd": true,
-      "channel": "LMS",
-      "send_id": "LMS_ECOM_0424_FamilyGift",
-      "campaign": "LMS_ECOM_0424_FamilyGift",
-      "term": "공용 스트림 미니 숄더백",
-      "item_id": "C55PU8701350",
-      "item_name": "Price Stream™ Shoulder Case",
-      "items": 1,
-      "revenue": 29000.0
+      "revenue": 65000.0
     },
     {
       "date": "2025-04-26",
@@ -2052,13 +2053,13 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_2",
-      "campaign": "KAKAO_alimtalk",
-      "term": "KAKAO_alimtalk_0623NEWMEMBERS_2",
-      "item_id": "C65YU0369010",
-      "item_name": "Bonre Forest™ 20L Packable Backpack",
+      "send_id": "KAKAO_CH_MENU_0409_SALE",
+      "campaign": "KAKAO_CH_MENU_0409_SALE",
+      "term": "-",
+      "item_id": "C52AE9642011",
+      "item_name": "Ice Lake™ II SS Tee",
       "items": 1,
-      "revenue": 69000.0
+      "revenue": 35000.0
     }
   ],
   "product_users": [
@@ -2068,14 +2069,14 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MENU_0409_SALE",
-      "campaign": "KAKAO_CH_MENU_0409_SALE",
-      "term": "-",
-      "item_id": "C51AE5878010",
-      "item_name": "Wanoga™ Lightweight Pant",
-      "user_id": "masked_aa741308352f",
+      "send_id": "Birthday",
+      "campaign": "KAKAO_alimtalk",
+      "term": "Birthday",
+      "item_id": "C61YL8591221",
+      "item_name": "W’s 365 Mountain™ Cargo Pants",
+      "user_id": "masked_f56616a1667c",
       "items": 1,
-      "revenue": 65000.0
+      "revenue": 159000.0
     },
     {
       "date": "2025-04-26",
@@ -2088,7 +2089,7 @@
       "term": "KAKAO_alimtalk_0623NEWMEMBERS_2",
       "item_id": "C65YU0369010",
       "item_name": "Bonre Forest™ 20L Packable Backpack",
-      "user_id": "masked_57e2ada52e74",
+      "user_id": "masked_de586ac503ef",
       "items": 1,
       "revenue": 69000.0
     },
@@ -2103,39 +2104,9 @@
       "term": "-",
       "item_id": "C65YU0677278",
       "item_name": "Desor Bowl™ Bucket",
-      "user_id": "masked_0c73a68af4b6",
+      "user_id": "masked_2b15c353fa7d",
       "items": 1,
       "revenue": 55000.0
-    },
-    {
-      "date": "2025-04-26",
-      "year": "2025",
-      "mmdd": "0424",
-      "has_group_mmdd": true,
-      "channel": "LMS",
-      "send_id": "LMS_ECOM_0424_FamilyGift",
-      "campaign": "LMS_ECOM_0424_FamilyGift",
-      "term": "공용 스트림 미니 숄더백",
-      "item_id": "C65PU2410449",
-      "item_name": "Price Stream™ Coin Case",
-      "user_id": "masked_2abf7fedc6ab",
-      "items": 1,
-      "revenue": 13000.0
-    },
-    {
-      "date": "2025-04-26",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "Birthday",
-      "campaign": "KAKAO_alimtalk",
-      "term": "Birthday",
-      "item_id": "C61YL8591221",
-      "item_name": "W’s 365 Mountain™ Cargo Pants",
-      "user_id": "masked_fbdd2f22a86a",
-      "items": 1,
-      "revenue": 159000.0
     },
     {
       "date": "2025-04-26",
@@ -2148,7 +2119,7 @@
       "term": "-",
       "item_id": "C56CT9272023",
       "item_name": "Provisions™ Ball Cap",
-      "user_id": "masked_3adfcd17bcf7",
+      "user_id": "masked_a09316dd0377",
       "items": 1,
       "revenue": 35000.0
     },
@@ -2161,41 +2132,11 @@
       "send_id": "LMS_ECOM_0424_FamilyGift",
       "campaign": "LMS_ECOM_0424_FamilyGift",
       "term": "공용 스트림 미니 숄더백",
-      "item_id": "C55PU8701350",
-      "item_name": "Price Stream™ Shoulder Case",
-      "user_id": "masked_2abf7fedc6ab",
+      "item_id": "C65PU2410449",
+      "item_name": "Price Stream™ Coin Case",
+      "user_id": "masked_b55209b0d510",
       "items": 1,
-      "revenue": 29000.0
-    },
-    {
-      "date": "2025-04-26",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "kakao_coupon_welcom",
-      "campaign": "KAKAO_CH_event",
-      "term": "kakao_coupon_welcom",
-      "item_id": "C52XO3600010",
-      "item_name": "Bluestem™ Knee Pant",
-      "user_id": "masked_bfcceec14e86",
-      "items": 1,
-      "revenue": 53000.0
-    },
-    {
-      "date": "2025-04-26",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MENU_0409_SALE",
-      "campaign": "KAKAO_CH_MENU_0409_SALE",
-      "term": "-",
-      "item_id": "C45YU5523262",
-      "item_name": "HAWTHORNE™ RAIN ALT III WATERPROOF",
-      "user_id": "masked_c45c1f173c09",
-      "items": 1,
-      "revenue": 69000.0
+      "revenue": 13000.0
     },
     {
       "date": "2025-04-26",
@@ -2208,7 +2149,7 @@
       "term": "-",
       "item_id": "C52AE9642011",
       "item_name": "Ice Lake™ II SS Tee",
-      "user_id": "masked_5a50190712b5",
+      "user_id": "masked_e57ab2710b50",
       "items": 1,
       "revenue": 35000.0
     },
@@ -2221,11 +2162,71 @@
       "send_id": "KAKAO_CH_MENU_0409_SALE",
       "campaign": "KAKAO_CH_MENU_0409_SALE",
       "term": "-",
+      "item_id": "C45YU5523262",
+      "item_name": "HAWTHORNE™ RAIN ALT III WATERPROOF",
+      "user_id": "masked_cb3236c10e8f",
+      "items": 1,
+      "revenue": 69000.0
+    },
+    {
+      "date": "2025-04-26",
+      "year": "2025",
+      "mmdd": "0424",
+      "has_group_mmdd": true,
+      "channel": "LMS",
+      "send_id": "LMS_ECOM_0424_FamilyGift",
+      "campaign": "LMS_ECOM_0424_FamilyGift",
+      "term": "공용 스트림 미니 숄더백",
+      "item_id": "C55PU8701350",
+      "item_name": "Price Stream™ Shoulder Case",
+      "user_id": "masked_b55209b0d510",
+      "items": 1,
+      "revenue": 29000.0
+    },
+    {
+      "date": "2025-04-26",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MENU_0409_SALE",
+      "campaign": "KAKAO_CH_MENU_0409_SALE",
+      "term": "-",
       "item_id": "C52AE5590010",
       "item_name": "Cirque River™ LS Crew",
-      "user_id": "masked_aa741308352f",
+      "user_id": "masked_472c060264b0",
       "items": 1,
       "revenue": 41000.0
+    },
+    {
+      "date": "2025-04-26",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "kakao_coupon_welcom",
+      "campaign": "KAKAO_CH_event",
+      "term": "kakao_coupon_welcom",
+      "item_id": "C52XO3600010",
+      "item_name": "Bluestem™ Knee Pant",
+      "user_id": "masked_5fefc33c01ea",
+      "items": 1,
+      "revenue": 53000.0
+    },
+    {
+      "date": "2025-04-26",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MENU_0409_SALE",
+      "campaign": "KAKAO_CH_MENU_0409_SALE",
+      "term": "-",
+      "item_id": "C51AE5878010",
+      "item_name": "Wanoga™ Lightweight Pant",
+      "user_id": "masked_472c060264b0",
+      "items": 1,
+      "revenue": 65000.0
     }
   ],
   "message_log": [
