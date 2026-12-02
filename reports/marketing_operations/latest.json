@@ -1,7 +1,7 @@
 {
   "version": "3.0",
-  "report_date": "2026-11-28",
-  "generated_at_kst": "2026-11-29T17:50:08+09:00",
+  "report_date": "2026-12-02",
+  "generated_at_kst": "2026-12-03T07:36:23+09:00",
   "status": "PARTIAL",
   "executive": {
     "headline": "원천 복구 우선",
@@ -12,7 +12,7 @@
       "MSSQL_STOCK_ACCESS",
       "CHANNEL_QA"
     ],
-    "current_7d_status": "ready",
+    "current_7d_status": "incomplete",
     "actions_open": 19,
     "data_readiness": {
       "paid_cost": "stale",
@@ -23,174 +23,48 @@
     "decision": "복구 및 원천 정합성 확인이 최우선. Paid 예산 재배분이나 상품 예상 매출액은 데이터 검증 전 실행하지 않음."
   },
   "weekly": {
-    "period": "2026-11-22 ~ 2026-11-28",
-    "comparison_period": "2026-11-15 ~ 2026-11-21",
-    "status": "ready",
+    "period": "2026-11-26 ~ 2026-12-02",
+    "comparison_period": "2026-11-19 ~ 2026-11-25",
+    "status": "incomplete",
     "current": {
-      "status": "complete",
-      "missing_dates": [],
-      "total": {
-        "sessions": 148997.0,
-        "orders": 1557.0,
-        "revenue": 260626070.0,
-        "cvr": 0.010449874829694557
-      }
+      "status": "incomplete",
+      "missing_dates": [
+        "2026-11-29"
+      ],
+      "total": null
     },
     "previous": {
       "status": "complete",
       "missing_dates": [],
       "total": {
-        "sessions": 143178.0,
-        "orders": 1042.0,
-        "revenue": 159760406.0,
-        "cvr": 0.007277654388244004
+        "sessions": 182419.0,
+        "orders": 1714.0,
+        "revenue": 284524125.0,
+        "cvr": 0.009395951079657272
       }
     },
-    "wow_pct": {
-      "sessions": 4.06,
-      "orders": 49.42,
-      "revenue": 63.14,
-      "cvr": 43.59
-    },
+    "wow_pct": {},
     "yoy": {
-      "status": "ready",
-      "period": "2025-11-23 ~ 2025-11-29",
+      "status": "unavailable",
+      "period": "2025-11-27 ~ 2025-12-03",
       "alignment": "same_weekday_364_days",
-      "source": "ga4_bigquery_session_key_v1",
+      "source": null,
       "reference": {
-        "status": "complete",
-        "total": {
-          "sessions": 158695.0,
-          "orders": 1402.0,
-          "revenue": 230867015.0,
-          "cvr": 0.008834556854343237,
-          "aov": 164669.76818830243
-        }
+        "status": "incomplete",
+        "total": null
       },
-      "yoy_pct": {
-        "sessions": -6.11,
-        "orders": 11.06,
-        "revenue": 12.89,
-        "cvr": 18.28,
-        "aov": 1.65
-      },
-      "daily_comparison": [
-        {
-          "date": "2026-11-22",
-          "ly_date": "2025-11-23",
-          "current": {
-            "sessions": 26861.0,
-            "orders": 325.0,
-            "revenue": 48544799.0
-          },
-          "last_year": {
-            "sessions": 27023.0,
-            "orders": 221.0,
-            "revenue": 31057950.0
-          },
-          "revenue_yoy_pct": 56.3
-        },
-        {
-          "date": "2026-11-23",
-          "ly_date": "2025-11-24",
-          "current": {
-            "sessions": 25862.0,
-            "orders": 228.0,
-            "revenue": 39628523.0
-          },
-          "last_year": {
-            "sessions": 20056.0,
-            "orders": 179.0,
-            "revenue": 26133075.0
-          },
-          "revenue_yoy_pct": 51.64
-        },
-        {
-          "date": "2026-11-24",
-          "ly_date": "2025-11-25",
-          "current": {
-            "sessions": 27041.0,
-            "orders": 241.0,
-            "revenue": 48948456.0
-          },
-          "last_year": {
-            "sessions": 20256.0,
-            "orders": 187.0,
-            "revenue": 29218240.0
-          },
-          "revenue_yoy_pct": 67.53
-        },
-        {
-          "date": "2026-11-25",
-          "ly_date": "2025-11-26",
-          "current": {
-            "sessions": 22177.0,
-            "orders": 230.0,
-            "revenue": 39392151.0
-          },
-          "last_year": {
-            "sessions": 23166.0,
-            "orders": 188.0,
-            "revenue": 34346455.0
-          },
-          "revenue_yoy_pct": 14.69
-        },
-        {
-          "date": "2026-11-26",
-          "ly_date": "2025-11-27",
-          "current": {
-            "sessions": 15608.0,
-            "orders": 184.0,
-            "revenue": 26897164.0
-          },
-          "last_year": {
-            "sessions": 27782.0,
-            "orders": 246.0,
-            "revenue": 43244190.0
-          },
-          "revenue_yoy_pct": -37.8
-        },
-        {
-          "date": "2026-11-27",
-          "ly_date": "2025-11-28",
-          "current": {
-            "sessions": 14871.0,
-            "orders": 166.0,
-            "revenue": 28761608.0
-          },
-          "last_year": {
-            "sessions": 19804.0,
-            "orders": 180.0,
-            "revenue": 34743275.0
-          },
-          "revenue_yoy_pct": -17.22
-        },
-        {
-          "date": "2026-11-28",
-          "ly_date": "2025-11-29",
-          "current": {
-            "sessions": 16577.0,
-            "orders": 183.0,
-            "revenue": 28453369.0
-          },
-          "last_year": {
-            "sessions": 20608.0,
-            "orders": 201.0,
-            "revenue": 32123830.0
-          },
-          "revenue_yoy_pct": -11.43
-        }
-      ],
+      "yoy_pct": {},
+      "daily_comparison": [],
       "missing_dates": [],
-      "note": "전년 동일 요일 7일, 364일 오프셋. 동일 BigQuery 세션 정의·상품매출 합계가 아닌 구매매출 기준. 인과 관계는 해석하지 않습니다."
+      "note": "전년 동요일 7일의 동일 GA4 BigQuery 지표 검증 후에만 YoY를 표시합니다."
     },
     "caveat": "Daily KPI 합산 기준. 채널/CRM/PDP 품질 게이트와 별개이며 광고·CRM 기여도 아님"
   },
   "calendar": {
     "status": "available",
     "current_status": "records_present",
-    "yoy_window": "2025-11-23 ~ 2025-11-29",
-    "current_window": "2026-11-22 ~ 2026-11-28",
+    "yoy_window": "2025-11-27 ~ 2025-12-03",
+    "current_window": "2026-11-26 ~ 2026-12-02",
     "current": [
       {
         "date": "2026-11-20",
@@ -214,20 +88,6 @@
     ],
     "last_year_confirmed": [
       {
-        "date": "2025-11-21",
-        "end_date": "2025-11-23",
-        "kind": "event",
-        "channel": null,
-        "title": "Winter Festival 본행사",
-        "detail": "11/21~23 진행; 자사몰 이벤트·오프라인 쿠폰 안내",
-        "source": "W47 · 4~7p",
-        "origin": "marketing_calendar_2025",
-        "status": "confirmed",
-        "year": 2025,
-        "sent_count": null,
-        "sent_confirmed": null
-      },
-      {
         "date": "2025-11-27",
         "end_date": null,
         "kind": "message",
@@ -240,37 +100,37 @@
         "year": 2025,
         "sent_count": null,
         "sent_confirmed": null
-      }
-    ],
-    "last_year_planned": [
+      },
       {
-        "date": "2025-11-24",
+        "date": "2025-11-30",
         "end_date": null,
-        "kind": "message",
+        "kind": "event",
         "channel": null,
-        "title": "LMS · Winter Festival",
-        "detail": "캠페인 메시지 발송 예정 (발송 확인자료 없음)",
-        "source": "W47 · 3~4p",
+        "title": "무신사 타임세일 · Helvetia",
+        "detail": "861 컬러 타임세일 노출",
+        "source": "W49 · 11p",
         "origin": "marketing_calendar_2025",
-        "status": "planned",
+        "status": "confirmed",
         "year": 2025,
         "sent_count": null,
         "sent_confirmed": null
       },
       {
-        "date": "2025-11-24",
+        "date": "2025-12-02",
         "end_date": null,
-        "kind": "message",
-        "channel": "LMS",
-        "title": "윈터페스티벌 2차",
-        "detail": null,
-        "source": "트래픽현황 2026 · 2025 비교기준 57행",
-        "origin": "owned_message_2025",
-        "status": "planned",
+        "kind": "event",
+        "channel": null,
+        "title": "인플루언서 오가닉 콘텐츠",
+        "detail": "플리스 제품 착용 콘텐츠 노출, 861 컬러 당일 61개 판매 기록",
+        "source": "W49 · 11p",
+        "origin": "marketing_calendar_2025",
+        "status": "confirmed",
         "year": 2025,
         "sent_count": null,
-        "sent_confirmed": false
-      },
+        "sent_confirmed": null
+      }
+    ],
+    "last_year_planned": [
       {
         "date": "2025-11-27",
         "end_date": null,
@@ -308,7 +168,7 @@
       "online_confirmed": 0,
       "offline_confirmed": 1
     },
-    "reference_total": 6,
+    "reference_total": 5,
     "impact_diagnostics": {
       "status": "insufficient",
       "start_date": null,
@@ -330,13 +190,13 @@
       {
         "code": "C74WR9847309",
         "name": "Amaze Puff Hooded Jacket",
-        "sessions": 725,
-        "cart_rate_pct": 0.14,
+        "sessions": 759,
+        "cart_rate_pct": 0.13,
         "purchase_sessions": 0,
         "state": "MEASUREMENT_QA",
         "reason": "구매 이벤트와 어드민 상품코드 일치 여부 검증 필요",
         "verification": "동기간 GA4 purchase.item_id·view_item.item_id·어드민 상품별 주문을 먼저 대조",
-        "period": "2026-10-31 ~ 2026-11-29",
+        "period": "2026-11-04 ~ 2026-12-03",
         "stock_evidence": "unknown",
         "order_reconciliation": "blocked",
         "margin_evidence": "not_connected",
@@ -345,28 +205,13 @@
       {
         "code": "C75BM1935063",
         "name": "PFG PRO SPORT BOOT",
-        "sessions": 372,
+        "sessions": 366,
         "cart_rate_pct": 0.0,
         "purchase_sessions": 0,
         "state": "CRO_HYPOTHESIS",
         "reason": "PDP→Cart 이탈 후보. 유입 매체·재고·상세페이지 요인 검증 전",
         "verification": "동기간 재고·사이즈 품절·가격·프로모션과 유입 매체를 확인해야 원인 판단 가능",
-        "period": "2026-10-31 ~ 2026-11-29",
-        "stock_evidence": "unknown",
-        "order_reconciliation": "blocked",
-        "margin_evidence": "not_connected",
-        "revenue_opportunity_krw": null
-      },
-      {
-        "code": "C71WE8104491",
-        "name": "Cassiar Pro ODX Shell",
-        "sessions": 265,
-        "cart_rate_pct": 0.0,
-        "purchase_sessions": 0,
-        "state": "CRO_HYPOTHESIS",
-        "reason": "PDP→Cart 이탈 후보. 유입 매체·재고·상세페이지 요인 검증 전",
-        "verification": "동기간 재고·사이즈 품절·가격·프로모션과 유입 매체를 확인해야 원인 판단 가능",
-        "period": "2026-10-31 ~ 2026-11-29",
+        "period": "2026-11-04 ~ 2026-12-03",
         "stock_evidence": "unknown",
         "order_reconciliation": "blocked",
         "margin_evidence": "not_connected",
@@ -375,13 +220,28 @@
       {
         "code": "C74WE4490235",
         "name": "Sauvie Sky Quad Parka IC Jacket",
-        "sessions": 260,
+        "sessions": 265,
         "cart_rate_pct": 0.0,
         "purchase_sessions": 0,
         "state": "CRO_HYPOTHESIS",
         "reason": "PDP→Cart 이탈 후보. 유입 매체·재고·상세페이지 요인 검증 전",
         "verification": "동기간 재고·사이즈 품절·가격·프로모션과 유입 매체를 확인해야 원인 판단 가능",
-        "period": "2026-10-31 ~ 2026-11-29",
+        "period": "2026-11-04 ~ 2026-12-03",
+        "stock_evidence": "unknown",
+        "order_reconciliation": "blocked",
+        "margin_evidence": "not_connected",
+        "revenue_opportunity_krw": null
+      },
+      {
+        "code": "C71WE8104491",
+        "name": "Cassiar Pro ODX Shell",
+        "sessions": 254,
+        "cart_rate_pct": 0.0,
+        "purchase_sessions": 0,
+        "state": "CRO_HYPOTHESIS",
+        "reason": "PDP→Cart 이탈 후보. 유입 매체·재고·상세페이지 요인 검증 전",
+        "verification": "동기간 재고·사이즈 품절·가격·프로모션과 유입 매체를 확인해야 원인 판단 가능",
+        "period": "2026-11-04 ~ 2026-12-03",
         "stock_evidence": "unknown",
         "order_reconciliation": "blocked",
         "margin_evidence": "not_connected",
@@ -390,13 +250,13 @@
       {
         "code": "C73AR3742278",
         "name": "ROC Wide Leg Pant",
-        "sessions": 231,
+        "sessions": 225,
         "cart_rate_pct": 0.0,
         "purchase_sessions": 0,
         "state": "CRO_HYPOTHESIS",
         "reason": "PDP→Cart 이탈 후보. 유입 매체·재고·상세페이지 요인 검증 전",
         "verification": "동기간 재고·사이즈 품절·가격·프로모션과 유입 매체를 확인해야 원인 판단 가능",
-        "period": "2026-10-31 ~ 2026-11-29",
+        "period": "2026-11-04 ~ 2026-12-03",
         "stock_evidence": "unknown",
         "order_reconciliation": "blocked",
         "margin_evidence": "not_connected",
@@ -405,28 +265,28 @@
       {
         "code": "C76PU7257125",
         "name": "Birdree Lite Drawstring Backpack",
-        "sessions": 218,
+        "sessions": 214,
         "cart_rate_pct": 0.0,
         "purchase_sessions": 0,
         "state": "CRO_HYPOTHESIS",
         "reason": "PDP→Cart 이탈 후보. 유입 매체·재고·상세페이지 요인 검증 전",
         "verification": "동기간 재고·사이즈 품절·가격·프로모션과 유입 매체를 확인해야 원인 판단 가능",
-        "period": "2026-10-31 ~ 2026-11-29",
+        "period": "2026-11-04 ~ 2026-12-03",
         "stock_evidence": "unknown",
         "order_reconciliation": "blocked",
         "margin_evidence": "not_connected",
         "revenue_opportunity_krw": null
       },
       {
-        "code": "C73AR3173397",
-        "name": "ROC Tech Straight Leg Pant",
-        "sessions": 171,
+        "code": "C73FM3447445",
+        "name": "Bahama Elite LS Shirt",
+        "sessions": 158,
         "cart_rate_pct": 0.0,
         "purchase_sessions": 0,
         "state": "CRO_HYPOTHESIS",
         "reason": "PDP→Cart 이탈 후보. 유입 매체·재고·상세페이지 요인 검증 전",
         "verification": "동기간 재고·사이즈 품절·가격·프로모션과 유입 매체를 확인해야 원인 판단 가능",
-        "period": "2026-10-31 ~ 2026-11-29",
+        "period": "2026-11-04 ~ 2026-12-03",
         "stock_evidence": "unknown",
         "order_reconciliation": "blocked",
         "margin_evidence": "not_connected",
@@ -435,13 +295,13 @@
       {
         "code": "C73AR7506010",
         "name": "Loneridge Legging",
-        "sessions": 159,
+        "sessions": 155,
         "cart_rate_pct": 0.0,
         "purchase_sessions": 0,
         "state": "CRO_HYPOTHESIS",
         "reason": "PDP→Cart 이탈 후보. 유입 매체·재고·상세페이지 요인 검증 전",
         "verification": "동기간 재고·사이즈 품절·가격·프로모션과 유입 매체를 확인해야 원인 판단 가능",
-        "period": "2026-10-31 ~ 2026-11-29",
+        "period": "2026-11-04 ~ 2026-12-03",
         "stock_evidence": "unknown",
         "order_reconciliation": "blocked",
         "margin_evidence": "not_connected",
@@ -465,7 +325,7 @@
           "active": 5702,
           "avg_price_krw": 60795,
           "listed_sale_share_pct": 46.1,
-          "checkpoint_date": "2026-11-28",
+          "checkpoint_date": "2026-12-02",
           "status": "recent"
         },
         {
@@ -474,7 +334,7 @@
           "active": 5149,
           "avg_price_krw": 113699,
           "listed_sale_share_pct": 1.8,
-          "checkpoint_date": "2026-11-28",
+          "checkpoint_date": "2026-12-02",
           "status": "recent"
         },
         {
@@ -483,43 +343,43 @@
           "active": 3602,
           "avg_price_krw": 144729,
           "listed_sale_share_pct": 0.0,
-          "checkpoint_date": "2026-11-28",
+          "checkpoint_date": "2026-12-02",
           "status": "recent"
         },
         {
           "brand": "NEPA",
-          "products": 3229,
-          "active": 3222,
-          "avg_price_krw": 90204,
+          "products": 3265,
+          "active": 3258,
+          "avg_price_krw": 90815,
           "listed_sale_share_pct": 0.0,
-          "checkpoint_date": "2026-11-29",
+          "checkpoint_date": "2026-12-02",
           "status": "recent"
         },
         {
           "brand": "MILLET",
-          "products": 2288,
-          "active": 2288,
-          "avg_price_krw": 114847,
+          "products": 2295,
+          "active": 2295,
+          "avg_price_krw": 115323,
           "listed_sale_share_pct": 92.3,
-          "checkpoint_date": "2026-11-29",
+          "checkpoint_date": "2026-12-02",
           "status": "recent"
         },
         {
           "brand": "COLUMBIA",
-          "products": 1615,
+          "products": 1622,
           "active": 1326,
-          "avg_price_krw": 129973,
+          "avg_price_krw": 130712,
           "listed_sale_share_pct": 0.0,
-          "checkpoint_date": "2026-11-28",
+          "checkpoint_date": "2026-12-02",
           "status": "recent"
         },
         {
           "brand": "ARCTERYX",
-          "products": 668,
-          "active": 668,
+          "products": 670,
+          "active": 670,
           "avg_price_krw": 220000,
           "listed_sale_share_pct": 0.0,
-          "checkpoint_date": "2026-11-29",
+          "checkpoint_date": "2026-12-02",
           "status": "recent"
         }
       ],

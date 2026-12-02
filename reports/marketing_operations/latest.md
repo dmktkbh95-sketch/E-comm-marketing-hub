@@ -1,4 +1,4 @@
-# CSK Marketing Operations 3.0 — 2026-11-28
+# CSK Marketing Operations 3.0 — 2026-12-02
 
 **보고 상태: PARTIAL** · 원천 복구 우선
 
@@ -12,45 +12,43 @@
 - inventory: connection_error
 
 ## 7일 KPI (전주 완결 기간 비교)
-상태: **ready**
-기간: 2026-11-22 ~ 2026-11-28 / 비교: 2026-11-15 ~ 2026-11-21
-- 세션 148,997 · WoW +4.1%
-- 주문 1,557 · WoW +49.4%
-- 매출 ₩260,626,070 · WoW +63.1%
-- 구매 CVR 1.04% · 상대 WoW +43.6%
+상태: **incomplete**
+기간: 2026-11-26 ~ 2026-12-02 / 비교: 2026-11-19 ~ 2026-11-25
+- 7일 중 일별 KPI 누락/이상 존재. 기간 합계를 만들지 않음
+- 현재 기간 누락일: 2026-11-29
+- 비교 기간 누락일: 
 
 ## 마케팅 캘린더 (기간과 출처 확인)
-올해 2026-11-22 ~ 2026-11-28: records_present
-전년 동요일 대응 기간 2025-11-23 ~ 2025-11-29: available
+올해 2026-11-26 ~ 2026-12-02: records_present
+전년 동요일 대응 기간 2025-11-27 ~ 2025-12-03: available
 ### 전년 확인 활동
-- 2025-11-21 [event] Winter Festival 본행사 · W47 · 4~7p
 - 2025-11-27 [message] 카카오 · Winter Festival Last Weekend · W48 · 3p
+- 2025-11-30 [event] 무신사 타임세일 · Helvetia · W49 · 11p
+- 2025-12-02 [event] 인플루언서 오가닉 콘텐츠 · W49 · 11p
 ### 전년 계획만 확인된 활동 (실행 미확인)
-- 2025-11-24 LMS · Winter Festival
-- 2025-11-24 윈터페스티벌 2차
 - 2025-11-27 윈터페스티벌 라스트콜
 - 2025-11-28 카카오 · Winter Festival Last Call
 
 ## 상품/PDP 개선 검토
-- [MEASUREMENT_QA] Amaze Puff Hooded Jacket (C74WR9847309) · PDP 725 · Cart 0.14% · 구매 이벤트와 어드민 상품코드 일치 여부 검증 필요
-- [CRO_HYPOTHESIS] PFG PRO SPORT BOOT (C75BM1935063) · PDP 372 · Cart 0.00% · PDP→Cart 이탈 후보. 유입 매체·재고·상세페이지 요인 검증 전
-- [CRO_HYPOTHESIS] Cassiar Pro ODX Shell (C71WE8104491) · PDP 265 · Cart 0.00% · PDP→Cart 이탈 후보. 유입 매체·재고·상세페이지 요인 검증 전
-- [CRO_HYPOTHESIS] Sauvie Sky Quad Parka IC Jacket (C74WE4490235) · PDP 260 · Cart 0.00% · PDP→Cart 이탈 후보. 유입 매체·재고·상세페이지 요인 검증 전
-- [CRO_HYPOTHESIS] ROC Wide Leg Pant (C73AR3742278) · PDP 231 · Cart 0.00% · PDP→Cart 이탈 후보. 유입 매체·재고·상세페이지 요인 검증 전
-- [CRO_HYPOTHESIS] Birdree Lite Drawstring Backpack (C76PU7257125) · PDP 218 · Cart 0.00% · PDP→Cart 이탈 후보. 유입 매체·재고·상세페이지 요인 검증 전
-- [CRO_HYPOTHESIS] ROC Tech Straight Leg Pant (C73AR3173397) · PDP 171 · Cart 0.00% · PDP→Cart 이탈 후보. 유입 매체·재고·상세페이지 요인 검증 전
-- [CRO_HYPOTHESIS] Loneridge Legging (C73AR7506010) · PDP 159 · Cart 0.00% · PDP→Cart 이탈 후보. 유입 매체·재고·상세페이지 요인 검증 전
+- [MEASUREMENT_QA] Amaze Puff Hooded Jacket (C74WR9847309) · PDP 759 · Cart 0.13% · 구매 이벤트와 어드민 상품코드 일치 여부 검증 필요
+- [CRO_HYPOTHESIS] PFG PRO SPORT BOOT (C75BM1935063) · PDP 366 · Cart 0.00% · PDP→Cart 이탈 후보. 유입 매체·재고·상세페이지 요인 검증 전
+- [CRO_HYPOTHESIS] Sauvie Sky Quad Parka IC Jacket (C74WE4490235) · PDP 265 · Cart 0.00% · PDP→Cart 이탈 후보. 유입 매체·재고·상세페이지 요인 검증 전
+- [CRO_HYPOTHESIS] Cassiar Pro ODX Shell (C71WE8104491) · PDP 254 · Cart 0.00% · PDP→Cart 이탈 후보. 유입 매체·재고·상세페이지 요인 검증 전
+- [CRO_HYPOTHESIS] ROC Wide Leg Pant (C73AR3742278) · PDP 225 · Cart 0.00% · PDP→Cart 이탈 후보. 유입 매체·재고·상세페이지 요인 검증 전
+- [CRO_HYPOTHESIS] Birdree Lite Drawstring Backpack (C76PU7257125) · PDP 214 · Cart 0.00% · PDP→Cart 이탈 후보. 유입 매체·재고·상세페이지 요인 검증 전
+- [CRO_HYPOTHESIS] Bahama Elite LS Shirt (C73FM3447445) · PDP 158 · Cart 0.00% · PDP→Cart 이탈 후보. 유입 매체·재고·상세페이지 요인 검증 전
+- [CRO_HYPOTHESIS] Loneridge Legging (C73AR7506010) · PDP 155 · Cart 0.00% · PDP→Cart 이탈 후보. 유입 매체·재고·상세페이지 요인 검증 전
 
 ## 경쟁사 가격 참고 (동일 SKU 비교 불가)
 수집 상태: reference_fresh
 브랜드 평균 가격은 상품 구성·시즌·판매처가 달라 동일 SKU의 가격 차이를 증명하지 않음
-- DISCOVERY: 수집상품 5,702, 표기 평균가 ₩60,795, 할인 상품 비율 46.1% (수집일 2026-11-28, recent)
-- NEW_BALANCE: 수집상품 5,308, 표기 평균가 ₩113,699, 할인 상품 비율 1.8% (수집일 2026-11-28, recent)
-- THE_NORTH_FACE: 수집상품 3,631, 표기 평균가 ₩144,729, 할인 상품 비율 0.0% (수집일 2026-11-28, recent)
-- NEPA: 수집상품 3,229, 표기 평균가 ₩90,204, 할인 상품 비율 0.0% (수집일 2026-11-29, recent)
-- MILLET: 수집상품 2,288, 표기 평균가 ₩114,847, 할인 상품 비율 92.3% (수집일 2026-11-29, recent)
-- COLUMBIA: 수집상품 1,615, 표기 평균가 ₩129,973, 할인 상품 비율 0.0% (수집일 2026-11-28, recent)
-- ARCTERYX: 수집상품 668, 표기 평균가 ₩220,000, 할인 상품 비율 0.0% (수집일 2026-11-29, recent)
+- DISCOVERY: 수집상품 5,702, 표기 평균가 ₩60,795, 할인 상품 비율 46.1% (수집일 2026-12-02, recent)
+- NEW_BALANCE: 수집상품 5,308, 표기 평균가 ₩113,699, 할인 상품 비율 1.8% (수집일 2026-12-02, recent)
+- THE_NORTH_FACE: 수집상품 3,631, 표기 평균가 ₩144,729, 할인 상품 비율 0.0% (수집일 2026-12-02, recent)
+- NEPA: 수집상품 3,265, 표기 평균가 ₩90,815, 할인 상품 비율 0.0% (수집일 2026-12-02, recent)
+- MILLET: 수집상품 2,295, 표기 평균가 ₩115,323, 할인 상품 비율 92.3% (수집일 2026-12-02, recent)
+- COLUMBIA: 수집상품 1,622, 표기 평균가 ₩130,712, 할인 상품 비율 0.0% (수집일 2026-12-02, recent)
+- ARCTERYX: 수집상품 670, 표기 평균가 ₩220,000, 할인 상품 비율 0.0% (수집일 2026-12-02, recent)
 
 ## 신상품 7·14·30일
 상태: launch_registry_missing
