@@ -434,23 +434,35 @@ def main():
         if abs(sum(sessions(r) for r in snap if str(r.get("bucket", "")).lower() != "total") - total) / total > 0.01:
             raise RuntimeError("Channel session breakdown does not reconcile")
         return etc / total, sum(sessions(r) for r in leaves if unresolved(r.get("sub_channel"))) / paid
-    etc_share, paid_share = shares(quality_bundle)
-    print(f"[QA] Overall ETC={etc_share:.2%}; Paid unresolved={paid_share:.2%}", flush=True)
+    # Attribution diagnostics are advisory; never delay an exact-date PNG.
     warnings = []
-    if paid_share >= 0.05 or etc_share >= 0.15:
-        warnings.append("유입 채널 미분류 비중이 높아 채널별 수치는 잠정치입니다.")
-    prev_end = (date_end - timedelta(days=7)).strftime("%Y-%m-%d")
-    prev_stem = f"END_{prev_end}" if mode_weekly else prev_end
-    prev_path = f"reports/daily_digest/data/{report_folder}/{prev_stem}.json"
-    with open(prev_path, "r", encoding="utf-8") as previous_file:
-        previous = json.load(previous_file)
-    if previous.get("end_date") != prev_end or previous.get("mode") != report_folder:
-        raise RuntimeError("Comparison cache date/mode mismatch")
-    prev_etc, prev_paid = shares(previous)
-    for label, now, before in (("Overall ETC", etc_share, prev_etc), ("Paid unresolved", paid_share, prev_paid)):
-        if now >= 2 * before and now - before >= 0.02:
-            warnings.append(f"{label}: {before:.2%} → {now:.2%} (전주 대비 급증)")
-    missing_reason = (f"잠정 집계 / Provisional: 전체 ETC {etc_share:.2%}, Paid 미분류 {paid_share:.2%}. " + " ".join(warnings) + " 원천 갱신 후 정정될 수 있습니다.") if warnings else None
+    etc_share = paid_share = None
+    try:
+        etc_share, paid_share = shares(quality_bundle)
+        print(f"[QA] Overall ETC={etc_share:.2%}; Paid unresolved={paid_share:.2%}", flush=True)
+        if paid_share >= 0.05 or etc_share >= 0.15:
+            warnings.append("유입 채널 미분류 비중이 높아 채널별 수치는 잠정치입니다.")
+    except (RuntimeError, ValueError, KeyError, TypeError, ZeroDivisionError) as exc:
+        print(f"[WARN] Attribution QA: {exc}", flush=True)
+        warnings.append("채널 분류 정합성 검증 미완료: 채널별 수치는 잠정치입니다.")
+    try:
+        prev_end = (date_end - timedelta(days=7)).strftime("%Y-%m-%d")
+        prev_stem = f"END_{prev_end}" if mode_weekly else prev_end
+        prev_path = f"reports/daily_digest/data/{report_folder}/{prev_stem}.json"
+        with open(prev_path, "r", encoding="utf-8") as previous_file:
+            previous = json.load(previous_file)
+        if previous.get("end_date") != prev_end or previous.get("mode") != report_folder:
+            raise RuntimeError("Comparison cache date/mode mismatch")
+        prev_etc, prev_paid = shares(previous)
+        if etc_share is not None and paid_share is not None:
+            for label, now, before in (("Overall ETC", etc_share, prev_etc), ("Paid unresolved", paid_share, prev_paid)):
+                if now >= 2 * before and now - before >= 0.02:
+                    warnings.append(f"{label}: {before:.2%} → {now:.2%} (전주 대비 급증)")
+    except (OSError, RuntimeError, ValueError, KeyError, TypeError, ZeroDivisionError) as exc:
+        print(f"[WARN] Comparison QA: {exc}", flush=True)
+        warnings.append("전주 비교 검증 미완료.")
+    share_text = f"전체 ETC {etc_share:.2%}, Paid 미분류 {paid_share:.2%}. " if etc_share is not None and paid_share is not None else ""
+    missing_reason = ("잠정 집계 / Provisional: " + share_text + " ".join(warnings) + " 원천 갱신 후 정정될 수 있습니다.") if warnings else None
 
     if not html_report:
         missing_reason = f"{digest_type} report HTML 파일을 찾지 못했습니다. (expected: {html_path})"
