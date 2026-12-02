@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-01T09:37:42.619377+00:00",
+  "generated_at": "2026-12-02T16:27:43.864179+00:00",
   "scope": "KR public HTML and first-party script; no runtime send confirmation",
   "stages": [
     {
@@ -60,17 +60,41 @@
     {
       "brand": "TNF",
       "url": "https://www.thenorthfacekorea.co.kr/",
-      "pages": [],
+      "pages": [
+        "https://www.thenorthfacekorea.co.kr/",
+        "https://www.thenorthfacekorea.co.kr/event/view/eventlistnf/93003"
+      ],
       "scripts": [],
       "evidence": [],
-      "vendors": [],
-      "failures": [
+      "vendors": [
         {
+          "name": "GA4/GTM",
           "source": "https://www.thenorthfacekorea.co.kr/",
-          "reason": "robots HTTP 403"
+          "kind": "inline_script"
+        },
+        {
+          "name": "Groobee",
+          "source": "https://www.thenorthfacekorea.co.kr/",
+          "kind": "inline_script"
+        },
+        {
+          "name": "Meta Pixel",
+          "source": "https://www.thenorthfacekorea.co.kr/",
+          "kind": "inline_script"
+        },
+        {
+          "name": "CREMA",
+          "source": "https://www.thenorthfacekorea.co.kr/",
+          "kind": "inline_script"
+        },
+        {
+          "name": "Clarity",
+          "source": "https://www.thenorthfacekorea.co.kr/",
+          "kind": "inline_script"
         }
       ],
-      "status": "blocked_or_unavailable"
+      "failures": [],
+      "status": "scanned"
     },
     {
       "brand": "KOLON SPORT",
@@ -162,62 +186,9 @@
       "pages": [
         "https://www.discovery-expedition.com/"
       ],
-      "scripts": [
-        "https://www.discovery-expedition.com/_next/static/chunks/1641-98ec9b2b6ad4f372.js",
-        "https://www.discovery-expedition.com/_next/static/chunks/1670-a32d4b9092a7f96e.js",
-        "https://www.discovery-expedition.com/_next/static/chunks/282-e98c60ef58864d58.js",
-        "https://www.discovery-expedition.com/_next/static/chunks/3439-8789847f986c28cd.js",
-        "https://www.discovery-expedition.com/_next/static/chunks/7688-3f60cdfa5e2debc9.js",
-        "https://www.discovery-expedition.com/_next/static/chunks/8070-d8abda9e5fcd83a6.js",
-        "https://www.discovery-expedition.com/_next/static/chunks/framework-2f5b01d9e38e1db3.js",
-        "https://www.discovery-expedition.com/_next/static/chunks/main-07c43416ba73342c.js",
-        "https://www.discovery-expedition.com/_next/static/chunks/pages/_app-eb8ac614a3e8ca01.js",
-        "https://www.discovery-expedition.com/_next/static/chunks/pages/index-d094d287bcebaa4b.js",
-        "https://www.discovery-expedition.com/_next/static/chunks/polyfills-42372ed130431b0a.js",
-        "https://www.discovery-expedition.com/_next/static/chunks/webpack-f7e3c555069eadef.js"
-      ],
-      "evidence": [
-        {
-          "scenario": "welcome",
-          "kind": "external_script",
-          "source": "https://www.discovery-expedition.com/_next/static/chunks/3439-8789847f986c28cd.js",
-          "signal": "SIGN_UP",
-          "status": "technical_signal"
-        },
-        {
-          "scenario": "wishlist",
-          "kind": "external_script",
-          "source": "https://www.discovery-expedition.com/_next/static/chunks/3439-8789847f986c28cd.js",
-          "signal": "재입고 알림",
-          "status": "technical_signal"
-        },
-        {
-          "scenario": "welcome",
-          "kind": "external_script",
-          "source": "https://www.discovery-expedition.com/_next/static/chunks/pages/_app-eb8ac614a3e8ca01.js",
-          "signal": "회원가입",
-          "status": "technical_signal"
-        },
-        {
-          "scenario": "review",
-          "kind": "external_script",
-          "source": "https://www.discovery-expedition.com/_next/static/chunks/pages/_app-eb8ac614a3e8ca01.js",
-          "signal": "리뷰 작성",
-          "status": "technical_signal"
-        }
-      ],
-      "vendors": [
-        {
-          "name": "Kakao",
-          "source": "https://www.discovery-expedition.com/",
-          "kind": "script_reference"
-        },
-        {
-          "name": "Datarize",
-          "source": "https://www.discovery-expedition.com/",
-          "kind": "inline_script"
-        }
-      ],
+      "scripts": [],
+      "evidence": [],
+      "vendors": [],
       "failures": [],
       "status": "scanned"
     },
@@ -227,18 +198,11 @@
       "pages": [
         "https://salomon.co.kr/"
       ],
-      "scripts": [
-        "https://salomon.co.kr/cdn/shopifycloud/storefront/assets/storefront/load_feature-ed94c51f.js"
-      ],
+      "scripts": [],
       "evidence": [],
       "vendors": [
         {
           "name": "Shopify",
-          "source": "https://salomon.co.kr/",
-          "kind": "inline_script"
-        },
-        {
-          "name": "ChannelTalk",
           "source": "https://salomon.co.kr/",
           "kind": "inline_script"
         }
@@ -318,15 +282,7 @@
         "https://www.k-village.co.kr/k2"
       ],
       "scripts": [],
-      "evidence": [
-        {
-          "scenario": "welcome",
-          "kind": "visible_text",
-          "source": "https://www.k-village.co.kr/k2",
-          "signal": "회원가입",
-          "status": "public_clue"
-        }
-      ],
+      "evidence": [],
       "vendors": [
         {
           "name": "Airbridge",
@@ -501,28 +457,7 @@
         {
           "scenario": "welcome",
           "kind": "visible_text",
-          "source": "https://www.nplus.co.kr/customer/policy.asp",
-          "signal": "회원가입",
-          "status": "public_clue"
-        },
-        {
-          "scenario": "winback",
-          "kind": "visible_text",
-          "source": "https://www.nplus.co.kr/customer/policy.asp",
-          "signal": "휴면회원",
-          "status": "public_clue"
-        },
-        {
-          "scenario": "loyalty",
-          "kind": "visible_text",
-          "source": "https://www.nplus.co.kr/customer/policy.asp",
-          "signal": "마일리지 적립",
-          "status": "public_clue"
-        },
-        {
-          "scenario": "welcome",
-          "kind": "visible_text",
-          "source": "https://www.nplus.co.kr/customer/notice.asp",
+          "source": "https://www.nplus.co.kr/customer/faq.asp",
           "signal": "회원가입",
           "status": "public_clue"
         }
@@ -584,6 +519,13 @@
           "status": "public_clue"
         },
         {
+          "scenario": "repeat",
+          "kind": "inline_script",
+          "source": "https://arcteryx.co.kr/",
+          "signal": "재구매",
+          "status": "technical_signal"
+        },
+        {
           "scenario": "welcome",
           "kind": "visible_text",
           "source": "https://arcteryx.co.kr/board/faq",
@@ -591,6 +533,13 @@
           "status": "public_clue"
         },
         {
+          "scenario": "repeat",
+          "kind": "inline_script",
+          "source": "https://arcteryx.co.kr/board/faq",
+          "signal": "재구매",
+          "status": "technical_signal"
+        },
+        {
           "scenario": "welcome",
           "kind": "visible_text",
           "source": "https://arcteryx.co.kr/board/faq/delivery",
@@ -607,21 +556,35 @@
         {
           "scenario": "welcome",
           "kind": "visible_text",
-          "source": "https://arcteryx.co.kr/contents/terms",
+          "source": "https://arcteryx.co.kr/board/notice",
           "signal": "회원가입",
           "status": "public_clue"
         },
         {
           "scenario": "repeat",
           "kind": "inline_script",
-          "source": "https://arcteryx.co.kr/contents/terms",
+          "source": "https://arcteryx.co.kr/board/notice",
           "signal": "재구매",
           "status": "technical_signal"
+        },
+        {
+          "scenario": "welcome",
+          "kind": "visible_text",
+          "source": "https://arcteryx.co.kr/contents/terms",
+          "signal": "회원가입",
+          "status": "public_clue"
         },
         {
           "scenario": "welcome",
           "kind": "visible_text",
           "source": "https://arcteryx.co.kr/contents/privacy",
+          "signal": "회원가입",
+          "status": "public_clue"
+        },
+        {
+          "scenario": "welcome",
+          "kind": "visible_text",
+          "source": "https://arcteryx.co.kr/board/faq/product",
           "signal": "회원가입",
           "status": "public_clue"
         }
