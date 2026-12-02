@@ -1,22 +1,28 @@
-# CSK Marketing Intelligence 2.0 — 2026-12-01
+# CSK Marketing Intelligence 2.0 — 2026-12-02
 
-데이터 상태: **BLOCKED**
+데이터 상태: **PARTIAL**
 
 ## 주요 지표
+- 세션: 10,928 | 전주 -50.7% | 전년 -13.9%
+- 주문: 54 | 전주 -76.5% | 전년 -56.8%
+- 매출: 11,863,380 | 전주 -69.9% | 전년 -65.1%
+- 구매 CVR: 0 | 전주 -52.4% | 전년 -49.8%
 
 ## QA
-- MISSING_SOURCE (block): 기준일 Daily Digest JSON이 없거나 읽을 수 없습니다.
+- UNASSIGNED_TRAFFIC (block): ETC 25.7% — 미귀속 세션 상세 및 GA4 (not set)/(other) 점검 필요
+- PAID_NOT_VERIFIED (info): Paid 상세 성과와 매체별 ROAS 판단을 보류합니다.
+- ADMIN_UNAVAILABLE (info): 어드민 실적이 0으로 내려왔습니다. 실제 매출 0으로 단정하지 않습니다.
 
 ## PDP 상품 분석 (ready)
-- PDP 상품 분석 종료일 2026-12-02은 Daily Digest 기준일 2026-12-01과 다름. 별도 30일 관측으로만 사용하며 당일 매출 감소의 원인으로 단정하지 않음
+- PDP 상품 분석 종료일 2026-12-03은 Daily Digest 기준일 2026-12-02과 다름. 별도 30일 관측으로만 사용하며 당일 매출 감소의 원인으로 단정하지 않음
 - 상품 퍼널 지표는 30일 GA4 상품별 세션 기준. 재고/광고 원인 및 매출 하락 기여도를 직접 증명하지 않음
-- C74WR9847309 Amaze Puff Hooded Jacket: 733 세션 · ATC 0.1% · 구매 0.0%
-- C75BM1935063 PFG PRO SPORT BOOT: 367 세션 · ATC 0.0% · 구매 0.0%
-- C74WE4490235 Sauvie Sky Quad Parka IC Jacket: 261 세션 · ATC 0.0% · 구매 0.0%
-- C71WE8104491 Cassiar Pro ODX Shell: 256 세션 · ATC 0.0% · 구매 0.0%
-- C73AR3742278 ROC Wide Leg Pant: 230 세션 · ATC 0.0% · 구매 0.0%
-- C76PU7257125 Birdree Lite Drawstring Backpack: 212 세션 · ATC 0.0% · 구매 0.0%
-- C73AR3173397 ROC Tech Straight Leg Pant: 157 세션 · ATC 0.0% · 구매 0.0%
+- C74WR9847309 Amaze Puff Hooded Jacket: 759 세션 · ATC 0.1% · 구매 0.0%
+- C75BM1935063 PFG PRO SPORT BOOT: 366 세션 · ATC 0.0% · 구매 0.0%
+- C74WE4490235 Sauvie Sky Quad Parka IC Jacket: 265 세션 · ATC 0.0% · 구매 0.0%
+- C71WE8104491 Cassiar Pro ODX Shell: 254 세션 · ATC 0.0% · 구매 0.0%
+- C73AR3742278 ROC Wide Leg Pant: 225 세션 · ATC 0.0% · 구매 0.0%
+- C76PU7257125 Birdree Lite Drawstring Backpack: 214 세션 · ATC 0.0% · 구매 0.0%
+- C73FM3447445 Bahama Elite LS Shirt: 158 세션 · ATC 0.0% · 구매 0.0%
 - C73AR7506010 Loneridge Legging: 155 세션 · ATC 0.0% · 구매 0.0%
 
 ## 광고 대행사 점검 (blocked)
@@ -40,16 +46,16 @@
 - 등록된 개선 실험 없음
 
 ## 미해결 액션
-- [OPEN] P0 · PAID · 대행사 채널 귀속 데이터 우선 점검 (최근 관측 2026-12-01; 담당 데이터/퍼포먼스 대행사)
-- [OPEN] P0 · DATA · MSSQL 실재고 조회 접근 문제 해결 (최근 관측 2026-12-01; 담당 인프라/DBA 담당)
-- [OPEN] P0 · PAID · 광고비 원본 자동 수집 재개 (최근 관측 2026-12-01; 담당 퍼포먼스 대행사/매체 담당)
-- [OPEN] P0 · DATA · Amaze Puff Hooded Jacket 상품별 이벤트 정합성 검증 (최근 관측 2026-12-01; 담당 데이터/이커머스)
-- [OPEN] P0 · DATA · MSSQL → BigQuery 주문·CRM 적재 갱신 (최근 관측 2026-12-01; 담당 데이터 엔지니어/BigQuery 담당)
-- [OPEN] P1 · PRODUCT · Cassiar Pro ODX Shell 상세페이지 개선 검토 (최근 관측 2026-12-01; 담당 이커머스/MD)
-- [OPEN] P1 · PRODUCT · Sauvie Sky Quad Parka IC Jacket 상세페이지 개선 검토 (최근 관측 2026-12-01; 담당 이커머스/MD)
-- [OPEN] P1 · PRODUCT · PFG PRO SPORT BOOT 상세페이지 개선 검토 (최근 관측 2026-12-01; 담당 이커머스/MD)
-- [OPEN] P2 · CRM · CRM 세그먼트 집계 연동 (최근 관측 2026-12-01; 담당 CRM/데이터 담당)
-- [OPEN] P0 · DATA · 채널별 성과 분석 보류 (최근 관측 2026-11-28; 담당 데이터/GA4 담당)
+- [OPEN] P0 · PAID · 대행사 채널 귀속 데이터 우선 점검 (최근 관측 2026-12-02; 담당 데이터/퍼포먼스 대행사)
+- [OPEN] P0 · DATA · 채널별 성과 분석 보류 (최근 관측 2026-12-02; 담당 데이터/GA4 담당)
+- [OPEN] P0 · DATA · MSSQL 실재고 조회 접근 문제 해결 (최근 관측 2026-12-02; 담당 인프라/DBA 담당)
+- [OPEN] P0 · PAID · 광고비 원본 자동 수집 재개 (최근 관측 2026-12-02; 담당 퍼포먼스 대행사/매체 담당)
+- [OPEN] P0 · DATA · Amaze Puff Hooded Jacket 상품별 이벤트 정합성 검증 (최근 관측 2026-12-02; 담당 데이터/이커머스)
+- [OPEN] P0 · DATA · MSSQL → BigQuery 주문·CRM 적재 갱신 (최근 관측 2026-12-02; 담당 데이터 엔지니어/BigQuery 담당)
+- [OPEN] P1 · PRODUCT · Cassiar Pro ODX Shell 상세페이지 개선 검토 (최근 관측 2026-12-02; 담당 이커머스/MD)
+- [OPEN] P1 · PRODUCT · Sauvie Sky Quad Parka IC Jacket 상세페이지 개선 검토 (최근 관측 2026-12-02; 담당 이커머스/MD)
+- [OPEN] P1 · PRODUCT · PFG PRO SPORT BOOT 상세페이지 개선 검토 (최근 관측 2026-12-02; 담당 이커머스/MD)
+- [OPEN] P2 · CRM · CRM 세그먼트 집계 연동 (최근 관측 2026-12-02; 담당 CRM/데이터 담당)
 - [OPEN] P0 · DATA · PDP 일별 조회 데이터 복구 (최근 관측 2026-11-14; 담당 데이터/BigQuery 담당)
 - [OPEN] P0 · DATA · CSC1938 Dually Mountain Outerchange 상품별 이벤트 정합성 검증 (최근 관측 2026-11-18; 담당 데이터/이커머스)
 - [OPEN] P0 · DATA · M`s MT.Hood Down Jacket 상품별 이벤트 정합성 검증 (최근 관측 2026-11-21; 담당 데이터/이커머스)
