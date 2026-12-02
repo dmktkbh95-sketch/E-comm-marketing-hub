@@ -9,10 +9,10 @@
     "MILLET",
     "SALOMON"
   ],
-  "owned_discount_pair_available": false,
+  "owned_discount_pair_available": true,
   "accessible_brands": 10,
   "accessible_pct": 90.91,
-  "collected_pages": 246,
+  "collected_pages": 248,
   "strict_candidate_brands": 4,
   "strict_candidate_pct": 36.36,
   "target_met_strict_candidate": false,
@@ -24,7 +24,7 @@
   "verified_success_pct": null,
   "verified_sample_count": null,
   "target_met_verified": null,
-  "checked_at_kst": "2026-12-01T19:00:30.815034+09:00",
+  "checked_at_kst": "2026-12-03T01:53:15.045479+09:00",
   "target": 11,
   "denominator": 11,
   "candidate_usable": 8,
@@ -33,18 +33,31 @@
   "brands": [
     {
       "brand": "TNF",
-      "pages": 36,
-      "promotion_pages": 18,
-      "price_pages": 33,
+      "pages": 33,
+      "promotion_pages": 12,
+      "price_pages": 31,
       "candidate_usable": true,
       "strict_candidate": true,
-      "dated_promotion_pages": 18,
+      "dated_promotion_pages": 12,
       "structured_price_pair_count": 0,
       "discount_candidate_count": 9,
       "verified_sample_count": null,
       "verified_correct_count": null,
       "verified_accuracy_pct": null,
-      "errors": [],
+      "errors": [
+        {
+          "url": "https://www.thenorthfacekorea.co.kr/",
+          "error": "robots HTTP 403"
+        },
+        {
+          "url": "https://www.thenorthfacekorea.co.kr/event/view/eventlistnf/85573",
+          "error": "robots HTTP 403"
+        },
+        {
+          "url": "https://www.thenorthfacekorea.co.kr/category/n/activity?sold_out=false&sort=SALES_COUNT_DESC",
+          "error": "robots HTTP 403"
+        }
+      ],
       "paired_discount_cards_count": 9,
       "structured_product_prices_count": 0
     },
@@ -57,7 +70,7 @@
       "strict_candidate": false,
       "dated_promotion_pages": 0,
       "structured_price_pair_count": 0,
-      "discount_candidate_count": 87,
+      "discount_candidate_count": 77,
       "verified_sample_count": null,
       "verified_correct_count": null,
       "verified_accuracy_pct": null,
@@ -71,7 +84,7 @@
           "error": "navigation failed HTTP 200"
         }
       ],
-      "paired_discount_cards_count": 87,
+      "paired_discount_cards_count": 77,
       "structured_product_prices_count": 0
     },
     {
@@ -103,24 +116,24 @@
       "price_pages": 13,
       "candidate_usable": true,
       "strict_candidate": true,
-      "dated_promotion_pages": 4,
+      "dated_promotion_pages": 5,
       "structured_price_pair_count": 0,
-      "discount_candidate_count": 7,
+      "discount_candidate_count": 14,
       "verified_sample_count": null,
       "verified_correct_count": null,
       "verified_accuracy_pct": null,
       "errors": [],
-      "paired_discount_cards_count": 7,
+      "paired_discount_cards_count": 14,
       "structured_product_prices_count": 0
     },
     {
       "brand": "NEPA",
       "pages": 36,
-      "promotion_pages": 23,
-      "price_pages": 25,
+      "promotion_pages": 24,
+      "price_pages": 26,
       "candidate_usable": true,
       "strict_candidate": false,
-      "dated_promotion_pages": 14,
+      "dated_promotion_pages": 16,
       "structured_price_pair_count": 0,
       "discount_candidate_count": 0,
       "verified_sample_count": null,
@@ -150,13 +163,13 @@
     {
       "brand": "EIDER",
       "pages": 24,
-      "promotion_pages": 15,
+      "promotion_pages": 14,
       "price_pages": 0,
       "candidate_usable": true,
       "strict_candidate": true,
-      "dated_promotion_pages": 13,
+      "dated_promotion_pages": 12,
       "structured_price_pair_count": 0,
-      "discount_candidate_count": 45,
+      "discount_candidate_count": 52,
       "verified_sample_count": null,
       "verified_correct_count": null,
       "verified_accuracy_pct": null,
@@ -166,7 +179,7 @@
           "error": "navigation failed HTTP 200"
         }
       ],
-      "paired_discount_cards_count": 45,
+      "paired_discount_cards_count": 52,
       "structured_product_prices_count": 0
     },
     {
@@ -193,14 +206,14 @@
     },
     {
       "brand": "SNOW PEAK",
-      "pages": 27,
+      "pages": 32,
       "promotion_pages": 2,
-      "price_pages": 19,
+      "price_pages": 24,
       "candidate_usable": true,
       "strict_candidate": false,
       "dated_promotion_pages": 0,
       "structured_price_pair_count": 0,
-      "discount_candidate_count": 25,
+      "discount_candidate_count": 20,
       "verified_sample_count": null,
       "verified_correct_count": null,
       "verified_accuracy_pct": null,
@@ -222,7 +235,7 @@
           "error": "robots disallowed path"
         }
       ],
-      "paired_discount_cards_count": 25,
+      "paired_discount_cards_count": 20,
       "structured_product_prices_count": 0
     },
     {
@@ -283,16 +296,28 @@
   ],
   "owned": {
     "brand": "COLUMBIA",
-    "pages": 35,
-    "promotion_pages": 34,
-    "price_pages": 29,
+    "pages": 33,
+    "promotion_pages": 31,
+    "price_pages": 27,
     "candidate_usable": true,
-    "strict_candidate": false,
-    "paired_discount_cards": [],
-    "dated_promotion_pages": 0,
+    "strict_candidate": true,
+    "paired_discount_cards": [
+      {
+        "name": "공용 다운 투 다크 트래퍼",
+        "url": "https://www.columbiakorea.co.kr/product/view.asp?pno=20808",
+        "image": "https://assetscdn49.styleship.com/assets/columbia/data/productimages/a/3/C66YM0696231.jpg",
+        "regular_price": 85000,
+        "sale_price": 51000,
+        "discount_pct": 40,
+        "evidence": "공용 다운 투 다크 트래퍼\n\n51,000원\n\n85,000원\n40%",
+        "status": "candidate_same_card",
+        "price_pair_method": "advertised_rate_check"
+      }
+    ],
+    "dated_promotion_pages": 1,
     "structured_product_prices": [],
     "structured_price_pair_count": 0,
-    "discount_candidate_count": 0,
+    "discount_candidate_count": 1,
     "verified_sample_count": null,
     "verified_correct_count": null,
     "verified_accuracy_pct": null,
@@ -300,12 +325,20 @@
       {
         "url": "https://www.columbiakorea.co.kr/event/240322/montrail1.asp",
         "error": "navigation failed HTTP 404"
+      },
+      {
+        "url": "https://www.columbiakorea.co.kr/product/view.asp?pno=19322",
+        "error": "navigation failed HTTP 200"
+      },
+      {
+        "url": "https://www.columbiakorea.co.kr/product/view.asp?pno=18774",
+        "error": "navigation failed HTTP 200"
       }
     ]
   },
   "note": "Candidate coverage only; human verification of dates and paired prices still required.",
-  "run_id": "46621938380",
-  "source_sha": "4cd4dd4f55b92383618887bc61d80a8300aee880",
+  "run_id": "46929299910",
+  "source_sha": "56cfa4ebbf6b58c6c2995b76dadc326e9f965951",
   "job_status": "failure",
-  "published_at": "2026-12-01T10:17:21.973395+00:00"
+  "published_at": "2026-12-02T17:08:53.897774+00:00"
 }

@@ -1,33 +1,33 @@
 {
-  "date": "2026-12-01",
-  "checked_at_kst": "2026-12-01T19:00:30.815034+09:00",
+  "date": "2026-12-03",
+  "checked_at_kst": "2026-12-03T01:53:15.045479+09:00",
   "brand": "COLUMBIA",
   "status": "partial",
-  "pages_checked": 35,
+  "pages_checked": 33,
   "assets": [
     {
       "local_image": "0b681b23a6531ab97014.png",
       "image": "https://assetscdn49.styleship.com/assets/columbia/data/event/261130_ski_list.jpg",
       "url": "https://www.columbiakorea.co.kr/event/261130/ski_collection.asp",
-      "title": "WHEN NATURE\nCOMES OUT\nSWINGING."
+      "title": "WHEN NATURE<BR>COMES OUT<BR>SWINGING. 배너 이미지"
     },
     {
       "local_image": "3f118ba5d238f0f60991.png",
       "image": "https://assetscdn49.styleship.com/assets/columbia/data/event/261123_winterboots_list.jpg",
       "url": "https://www.columbiakorea.co.kr/event/261123/winter_boots.asp",
-      "title": "WARM INSIDE\nTOUGH OUTSIDE"
+      "title": "WARM INSIDE<br>TOUGH OUTSIDE 배너 이미지"
     },
     {
       "local_image": "90230a69d4e9e26b2900.png",
       "image": "https://assetscdn49.styleship.com/assets/columbia/data/event/261112_OHIDOWN_LIST_1.jpg",
       "url": "https://www.columbiakorea.co.kr/event/261112/ohidown.asp",
-      "title": "REFLECT YOUR HEAT"
+      "title": "REFLECT YOUR HEAT 배너 이미지"
     },
     {
-      "local_image": "ce326cbf44b1e0e1e667.png",
-      "image": "https://assetscdn49.styleship.com/assets/columbia/data/event/261109_cap_list_dt.jpg",
-      "url": "https://www.columbiakorea.co.kr/event/261109/winter_acc.asp",
-      "title": "WARM TO<BR> THE CORE 배너 이미지"
+      "local_image": "afcad516e076ec8e7cbf.png",
+      "image": "https://assetscdn49.styleship.com/assets/columbia/data/banner/261203_mainbanner_dt.jpg",
+      "url": "https://www.columbiakorea.co.kr/event/261203/seasonoff.asp",
+      "title": "WINTER SEASON OFF"
     },
     {
       "local_image": "2d1dc73eef6ccf982eed.png",
@@ -48,16 +48,22 @@
       "title": "어둠이 깊어져도 빛나는 따뜻함"
     },
     {
-      "local_image": "9c5baa307446595f364f.png",
-      "image": "https://assetscdn49.styleship.com/assets/columbia/data/banner/261022_BUGABOO_mainbanner_dt_bg.jpg",
-      "url": "https://www.columbiakorea.co.kr/event/261116/bugaboo.asp",
-      "title": "BUGABOO™ IS BACK"
+      "local_image": "3db0bb5118cd464d4cdb.png",
+      "image": "https://assetscdn49.styleship.com/assets/columbia/data/event/261203_list.jpg",
+      "url": "https://www.columbiakorea.co.kr/event/261203/seasonoff.asp",
+      "title": "WINTER SEASON OFF 배너 이미지"
     },
     {
       "local_image": "89a650090e7370fbe8f1.png",
       "image": "https://assetscdn49.styleship.com/assets/columbia/data/event/261201_list.jpg",
       "url": "https://www.columbiakorea.co.kr/event/261201/new_members.asp",
       "title": "12월 신규회원 혜택"
+    },
+    {
+      "local_image": "ce326cbf44b1e0e1e667.png",
+      "image": "https://assetscdn49.styleship.com/assets/columbia/data/event/261109_cap_list_dt.jpg",
+      "url": "https://www.columbiakorea.co.kr/event/261109/winter_acc.asp",
+      "title": "WARM TO\nTHE CORE"
     },
     {
       "local_image": "8d067f6131ec8875a8e0.png",
@@ -75,7 +81,7 @@
       "local_image": "062a8e04df53ee71b569.png",
       "image": "https://assetscdn49.styleship.com/assets/columbia/data/event/261029_raffle_list.jpg",
       "url": "https://www.columbiakorea.co.kr/event/261105/raffle.asp",
-      "title": "GOLD DOTS,<BR>GOLDEN  LUCK 배너 이미지"
+      "title": "GOLD DOTS,\nGOLDEN LUCK"
     },
     {
       "local_image": "ff8a327961849bc4d416.png",
@@ -96,10 +102,10 @@
       "title": "FALL SEASON OFF"
     },
     {
-      "local_image": "8dc00fd852830177f9b7.png",
-      "image": "https://assetscdn49.styleship.com/assets/columbia/data/event/261101_list.jpg",
-      "url": "https://www.columbiakorea.co.kr/event/261101/new_members.asp",
-      "title": "11월 신규회원 혜택"
+      "local_image": "cd5abd1b81c10347c921.png",
+      "image": "https://assetscdn49.styleship.com/assets/columbia/data/event/261118_winter_Teaser_list.jpg",
+      "url": "https://www.columbiakorea.co.kr/event/261120/teaser.asp",
+      "title": "WINTER FESTIVAL\nTEASER"
     }
   ],
   "promotions": [
@@ -115,7 +121,8 @@
       "title": "EVENT | 컬럼비아 COLUMBIA",
       "url": "https://www.columbiakorea.co.kr/event/list.asp",
       "evidence": [
-        "Sale"
+        "Sale",
+        "끝나지 않은 겨울, 샙랜드 30% OFF"
       ],
       "date_mentions": []
     },
@@ -190,6 +197,14 @@
       "date_mentions": []
     },
     {
+      "title": "WINTER SEASON OFF UP TO 30% | 컬럼비아 COLUMBIA",
+      "url": "https://www.columbiakorea.co.kr/event/261203/seasonoff.asp",
+      "evidence": [
+        "Sale"
+      ],
+      "date_mentions": []
+    },
+    {
       "title": "WARM INSIDE TOUGH OUTSIDE | 컬럼비아 COLUMBIA",
       "url": "https://www.columbiakorea.co.kr/event/261123/winter_boots.asp",
       "evidence": [
@@ -200,14 +215,6 @@
     {
       "title": "REFLECT YOUR HEAT | 컬럼비아 COLUMBIA",
       "url": "https://www.columbiakorea.co.kr/event/261112/ohidown.asp",
-      "evidence": [
-        "Sale"
-      ],
-      "date_mentions": []
-    },
-    {
-      "title": "WARM TO THE CORE | 컬럼비아 COLUMBIA",
-      "url": "https://www.columbiakorea.co.kr/event/261109/winter_acc.asp",
       "evidence": [
         "Sale"
       ],
@@ -247,19 +254,18 @@
       "date_mentions": []
     },
     {
-      "title": "DIAL IN, MOVE ON | 컬럼비아 COLUMBIA",
-      "url": "https://www.columbiakorea.co.kr/event/261022_2/boa.asp",
+      "title": "WARM TO THE CORE | 컬럼비아 COLUMBIA",
+      "url": "https://www.columbiakorea.co.kr/event/261109/winter_acc.asp",
       "evidence": [
         "Sale"
       ],
       "date_mentions": []
     },
     {
-      "title": "ALL GAS, GREAT BRAKE | 컬럼비아 COLUMBIA",
-      "url": "https://www.columbiakorea.co.kr/event/260730/trail_run.asp",
+      "title": "DIAL IN, MOVE ON | 컬럼비아 COLUMBIA",
+      "url": "https://www.columbiakorea.co.kr/event/261022_2/boa.asp",
       "evidence": [
-        "Sale",
-        "쿠폰 모두 받기"
+        "Sale"
       ],
       "date_mentions": []
     },
@@ -289,81 +295,8 @@
       "date_mentions": []
     },
     {
-      "title": "WELCOME, NEW MEMBER | 컬럼비아 COLUMBIA",
-      "url": "https://www.columbiakorea.co.kr/event/view.asp?en=1108",
-      "evidence": [
-        "Sale"
-      ],
-      "date_mentions": []
-    },
-    {
-      "title": "WHEN NATURE COMES OUT SWINGING | 컬럼비아 COLUMBIA",
-      "url": "https://www.columbiakorea.co.kr/event/view.asp?en=1105",
-      "evidence": [
-        "Sale"
-      ],
-      "date_mentions": []
-    },
-    {
-      "title": "WARM INSIDE TOUGH OUTSIDE | 컬럼비아 COLUMBIA",
-      "url": "https://www.columbiakorea.co.kr/event/view.asp?en=1104",
-      "evidence": [
-        "Sale"
-      ],
-      "date_mentions": []
-    },
-    {
-      "title": "REFLECT YOUR HEAT | 컬럼비아 COLUMBIA",
-      "url": "https://www.columbiakorea.co.kr/event/view.asp?en=1101",
-      "evidence": [
-        "Sale"
-      ],
-      "date_mentions": []
-    },
-    {
-      "title": "BUGABOO™ IS BACK | 컬럼비아 COLUMBIA",
-      "url": "https://www.columbiakorea.co.kr/event/view.asp?en=1100",
-      "evidence": [
-        "Sale"
-      ],
-      "date_mentions": []
-    },
-    {
-      "title": "WARM TO THE CORE | 컬럼비아 COLUMBIA",
-      "url": "https://www.columbiakorea.co.kr/event/view.asp?en=1099",
-      "evidence": [
-        "Sale"
-      ],
-      "date_mentions": []
-    },
-    {
-      "title": "CURATOR'S REVIEW | 컬럼비아 COLUMBIA",
-      "url": "https://www.columbiakorea.co.kr/event/view.asp?en=1097",
-      "evidence": [
-        "Sale",
-        "쿠폰 모두 받기"
-      ],
-      "date_mentions": []
-    },
-    {
-      "title": "WILDLY SOFT. AMAZE COLLECTION | 컬럼비아 COLUMBIA",
-      "url": "https://www.columbiakorea.co.kr/event/view.asp?en=1095",
-      "evidence": [
-        "Sale"
-      ],
-      "date_mentions": []
-    },
-    {
-      "title": "극강 추위 반사 최강 한파 반사 | 컬럼비아 COLUMBIA",
-      "url": "https://www.columbiakorea.co.kr/event/view.asp?en=1094",
-      "evidence": [
-        "Sale"
-      ],
-      "date_mentions": []
-    },
-    {
-      "title": "DIAL IN, MOVE ON | 컬럼비아 COLUMBIA",
-      "url": "https://www.columbiakorea.co.kr/event/view.asp?en=1092",
+      "title": "ALL-DAY COMFORT | 컬럼비아 COLUMBIA",
+      "url": "https://www.columbiakorea.co.kr/event/261013/helvetia-solid.asp",
       "evidence": [
         "Sale"
       ],
@@ -376,13 +309,60 @@
         "Sale"
       ],
       "date_mentions": []
+    },
+    {
+      "title": "FALL SEASON OFF UP TO 30% | 컬럼비아 COLUMBIA",
+      "url": "https://www.columbiakorea.co.kr/event/261015/seasonoff.asp",
+      "evidence": [
+        "Sale"
+      ],
+      "date_mentions": []
+    },
+    {
+      "title": "GOLD DOTS, GOLDEN LUCK | 컬럼비아 COLUMBIA",
+      "url": "https://www.columbiakorea.co.kr/event/261105/raffle.asp",
+      "evidence": [
+        "Sale",
+        "10.29~11.4",
+        "11.5~11.11",
+        "11.12~11.18"
+      ],
+      "date_mentions": [
+        "10.29~11.4",
+        "11.5~11.11",
+        "11.12~11.18"
+      ]
+    },
+    {
+      "title": "SOFT FEEL. SERIOUS WARMTH | 컬럼비아 COLUMBIA",
+      "url": "https://www.columbiakorea.co.kr/event/261008/mtr_fleece.asp",
+      "evidence": [
+        "Sale"
+      ],
+      "date_mentions": []
+    },
+    {
+      "title": "CATCH THE LIGHT | 컬럼비아 COLUMBIA",
+      "url": "https://www.columbiakorea.co.kr/event/261008/catchthelight.asp",
+      "evidence": [
+        "Sale"
+      ],
+      "date_mentions": []
     }
   ],
   "errors": [
     {
       "url": "https://www.columbiakorea.co.kr/event/240322/montrail1.asp",
       "error": "navigation failed HTTP 404"
+    },
+    {
+      "url": "https://www.columbiakorea.co.kr/product/view.asp?pno=19322",
+      "error": "navigation failed HTTP 200"
+    },
+    {
+      "url": "https://www.columbiakorea.co.kr/product/view.asp?pno=18774",
+      "error": "navigation failed HTTP 200"
     }
   ],
-  "latest_attempt_pages": 35
+  "latest_attempt_pages": 33
 }
