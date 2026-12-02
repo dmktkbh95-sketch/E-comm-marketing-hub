@@ -1,16 +1,13 @@
 {
   "schema": 1,
-  "status": "weekly_total_mismatch",
-  "report_date": "2026-11-28",
-  "current_period": "2026-11-22 ~ 2026-11-28",
-  "previous_period": "2026-11-15 ~ 2026-11-21",
+  "status": "source_incomplete",
+  "report_date": "2026-12-02",
+  "current_period": "2026-11-26 ~ 2026-12-02",
+  "previous_period": "2026-11-19 ~ 2026-11-25",
   "channels": [],
   "quality": {
     "missing_dates": [],
-    "daily_channel_session_mismatch_dates": [],
-    "channel_session_comparable": true,
-    "scope": "14 complete daily GA4 aggregates, channel revenue and orders only if reconciled",
-    "failed_window": "current"
+    "daily_channel_session_mismatch_dates": []
   },
   "note": "Same-window channel revenue attribution; not channel causation or incremental lift."
 }

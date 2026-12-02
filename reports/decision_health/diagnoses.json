@@ -1,25 +1,25 @@
 {
   "schema": 1,
-  "report_date": "2026-11-30",
-  "period": "2026-11-22 ~ 2026-11-28",
+  "report_date": "2026-12-02",
+  "period": "2026-11-26 ~ 2026-12-02",
   "status": "partial",
   "method": "관측 사실, 산술 분해, 검증 전 가설 구분. 단순 동시 발생을 원인으로 선언하지 않음.",
   "finance": {
     "status": "source_required",
-    "period": "2026-11-22 ~ 2026-11-28",
-    "compare_period": "2026-11-15 ~ 2026-11-21",
-    "revenue": 260626070.0,
-    "revenue_prior": 159760406.0,
-    "revenue_pct": 63.14,
-    "orders": 1557.0,
-    "orders_prior": 1042.0,
-    "orders_pct": 49.42,
-    "sessions": 148997.0,
-    "sessions_prior": 143178.0,
-    "sessions_pct": 4.06,
-    "aov": 167389.9,
-    "aov_prior": 153320.93,
-    "aov_pct": 9.18,
+    "period": "2026-11-26 ~ 2026-12-02",
+    "compare_period": "2026-11-19 ~ 2026-11-25",
+    "revenue": null,
+    "revenue_prior": 284524125.0,
+    "revenue_pct": null,
+    "orders": null,
+    "orders_prior": 1714.0,
+    "orders_pct": null,
+    "sessions": null,
+    "sessions_prior": 182419.0,
+    "sessions_pct": null,
+    "aov": null,
+    "aov_prior": 166000.07,
+    "aov_pct": null,
     "order_effect_krw": null,
     "aov_effect_krw": null,
     "revenue_delta_krw": null,
@@ -28,7 +28,12 @@
   },
   "ga4_evidence": {
     "report_date": "2026-12-02",
-    "period": null,
+    "period": {
+      "previous_start": "2026-11-19",
+      "previous_end": "2026-11-25",
+      "current_start": "2026-11-26",
+      "current_end": "2026-12-02"
+    },
     "status": "ga4_measured",
     "cost": {
       "dry_run_bytes": 739995061,
@@ -36,10 +41,121 @@
       "maximum_bytes_billed_total": 1073741824,
       "dry_run_required": true
     },
-    "item_aov_bridge": null,
-    "sales_revenue_bridge": null,
-    "category_bridge": null,
-    "admin_reconciliation": null,
+    "item_aov_bridge": {
+      "items_per_order_previous": 1.479,
+      "items_per_order_current": 1.419,
+      "realized_item_price_previous": 127575.68,
+      "realized_item_price_current": 127667.63,
+      "item_aov_previous": 188725.81,
+      "item_aov_current": 181205.67,
+      "item_aov_delta": -7520.14,
+      "items_per_order_effect": -7653.41,
+      "realized_item_revenue_effect": 133.28,
+      "interpretation": "Arithmetic only: realized item revenue includes discount and SKU mix."
+    },
+    "sales_revenue_bridge": {
+      "qty_effect_krw": -150083064.61,
+      "realized_unit_revenue_effect_krw": 179499.61,
+      "item_to_purchase_gap_effect_krw": 18089587.0,
+      "prior_item_to_purchase_gap_krw": 38481040.0,
+      "current_item_to_purchase_gap_krw": 20391453.0,
+      "purchase_revenue_delta_krw": -131813978.0,
+      "prior_total_units": 2540,
+      "current_total_units": 1364,
+      "note": "Accounting identity, not proof of coupon/discount/refund causality."
+    },
+    "category_bridge": {
+      "category_mix_effect_per_item": -6500.38,
+      "within_category_effect_per_item": 6592.33,
+      "realized_item_price_delta": 91.96,
+      "rows": [
+        {
+          "category": "SALE",
+          "share_previous_pct": 63.19,
+          "share_current_pct": 58.21,
+          "mix_effect_per_item": -7418.11,
+          "within_category_effect_per_item": 6412.39
+        },
+        {
+          "category": "OUTER",
+          "share_previous_pct": 2.95,
+          "share_current_pct": 2.35,
+          "mix_effect_per_item": -2146.02,
+          "within_category_effect_per_item": -895.45
+        },
+        {
+          "category": "TOPS",
+          "share_previous_pct": 2.56,
+          "share_current_pct": 5.13,
+          "mix_effect_per_item": 1587.06,
+          "within_category_effect_per_item": -204.19
+        },
+        {
+          "category": "FLEECE",
+          "share_previous_pct": 13.03,
+          "share_current_pct": 13.86,
+          "mix_effect_per_item": 626.64,
+          "within_category_effect_per_item": 1700.26
+        },
+        {
+          "category": "Acc",
+          "share_previous_pct": 4.41,
+          "share_current_pct": 6.67,
+          "mix_effect_per_item": 607.96,
+          "within_category_effect_per_item": -639.43
+        },
+        {
+          "category": "FOOTWEAR",
+          "share_previous_pct": 4.13,
+          "share_current_pct": 4.47,
+          "mix_effect_per_item": 606.21,
+          "within_category_effect_per_item": 484.5
+        },
+        {
+          "category": "BAG",
+          "share_previous_pct": 1.93,
+          "share_current_pct": 1.76,
+          "mix_effect_per_item": -151.99,
+          "within_category_effect_per_item": -13.46
+        },
+        {
+          "category": "PANTS",
+          "share_previous_pct": 1.89,
+          "share_current_pct": 1.76,
+          "mix_effect_per_item": -117.51,
+          "within_category_effect_per_item": -209.83
+        },
+        {
+          "category": "SET-UP",
+          "share_previous_pct": 0.04,
+          "share_current_pct": 0.0,
+          "mix_effect_per_item": -58.66,
+          "within_category_effect_per_item": 0.0
+        },
+        {
+          "category": "CAP",
+          "share_previous_pct": 5.87,
+          "share_current_pct": 5.79,
+          "mix_effect_per_item": -35.95,
+          "within_category_effect_per_item": -42.46
+        }
+      ],
+      "caveat": "New/retired categories attributed to mix; within-category price contains discount and mix."
+    },
+    "admin_reconciliation": {
+      "comparable": false,
+      "periods": {
+        "current": {
+          "order_gap_pct": 38.28,
+          "revenue_gap_pct": 41.01
+        },
+        "previous": {
+          "order_gap_pct": 64.78,
+          "revenue_gap_pct": 78.74
+        }
+      },
+      "caveat": "GA4 event and administrative net revenue/order definitions can differ."
+    },
     "independent_admin_verified": false,
     "order_mart_metadata_accessible": true,
     "order_mart_coupon_column_exists": true,
@@ -70,10 +186,87 @@
     "order_mart_accessible": true,
     "coupon_column_present": true,
     "order_mart_last_modified": "2026-06-05T06:07:21.605000+00:00",
-    "order_mart_lag_days": 178,
-    "admin_mart_lag_days": 97
+    "order_mart_lag_days": 180,
+    "admin_mart_lag_days": 99
   },
   "problems": [
+    {
+      "id": "GA4_PURCHASE_COMPONENTS",
+      "priority": "P0",
+      "status": "observed_ga4_components",
+      "title": "구매 객단가의 수량·실현단가 기여도 측정",
+      "finding": "GA4 상품기준 주문당 수량 효과 -7,653원, 상품 실현단가 효과 +133원 · GA4 구매 이벤트 기준이며 기존 KPI와 정합성 추가 검증 필요",
+      "cause_component": "GA4 구매 상품의 주문당 수량 변화와 상품 평균 실현매출 변화는 산술적으로 분해 완료. 실현단가에는 할인, 상품구성, 정가 변화가 함께 포함됨.",
+      "cause_hypotheses": [
+        "쿠폰/할인 변화",
+        "SKU별 가격 변화",
+        "상품 구성 및 저가 상품 비중 변화"
+      ],
+      "hypothesis_status": "verified_component_unverified_causal",
+      "causal_confirmed": false,
+      "how_to_verify": "GA4 items 구조에 discount 필드가 없는 것을 확인. 관리자 주문상품마트의 쿠폰·프로모션·실결제가 원천을 조회하고 동일 SKU/주문 기준으로 비교하여 할인·상품 믹스를 분리",
+      "blocked_by": [
+        "독립 관리자 주문마트 연결/정합성 검증"
+      ],
+      "revenue_factors": {
+        "qty_effect_krw": -150083064.61,
+        "realized_price_effect_krw": 179499.61,
+        "unclassified_item_to_checkout_gap_effect_krw": 18089587.0,
+        "source": "GA4 item revenue and purchase revenue"
+      },
+      "category_mix": {
+        "mix_effect_per_item": -6500.38,
+        "within_category_effect_per_item": 6592.33,
+        "rows": [
+          {
+            "category": "SALE",
+            "share_previous_pct": 63.19,
+            "share_current_pct": 58.21,
+            "mix_effect_per_item": -7418.11,
+            "within_category_effect_per_item": 6412.39
+          },
+          {
+            "category": "OUTER",
+            "share_previous_pct": 2.95,
+            "share_current_pct": 2.35,
+            "mix_effect_per_item": -2146.02,
+            "within_category_effect_per_item": -895.45
+          },
+          {
+            "category": "TOPS",
+            "share_previous_pct": 2.56,
+            "share_current_pct": 5.13,
+            "mix_effect_per_item": 1587.06,
+            "within_category_effect_per_item": -204.19
+          },
+          {
+            "category": "FLEECE",
+            "share_previous_pct": 13.03,
+            "share_current_pct": 13.86,
+            "mix_effect_per_item": 626.64,
+            "within_category_effect_per_item": 1700.26
+          },
+          {
+            "category": "Acc",
+            "share_previous_pct": 4.41,
+            "share_current_pct": 6.67,
+            "mix_effect_per_item": 607.96,
+            "within_category_effect_per_item": -639.43
+          },
+          {
+            "category": "FOOTWEAR",
+            "share_previous_pct": 4.13,
+            "share_current_pct": 4.47,
+            "mix_effect_per_item": 606.21,
+            "within_category_effect_per_item": 484.5
+          }
+        ]
+      },
+      "sources": [
+        "reports/decision_health/ga4_purchase_diagnostics.json",
+        "reports/marketing_operations/latest.json"
+      ]
+    },
     {
       "id": "OWNED_CONTENT_BASELINE",
       "priority": "P0",
@@ -101,8 +294,8 @@
       "priority": "P0",
       "status": "source_error_confirmed",
       "title": "광고비·주문·CRM·재고 원천의 최신성이 부족함",
-      "finding": "paid_cost: stale / order_mart: stale / crm: stale / inventory: connection_error · 주문마트 178일, 관리자마트 97일 갱신 지연",
-      "cause_component": "주문상품마트 마지막 수정 2026-06-05T06:07:21.605000+00:00 (178일 지연); 관리자 일별마트 마지막 수정 2026-08-25T01:23:53.290000+00:00 (97일 지연). BigQuery 테이블 메타데이터로 직접 확인함.",
+      "finding": "paid_cost: stale / order_mart: stale / crm: stale / inventory: connection_error · 주문마트 180일, 관리자마트 99일 갱신 지연",
+      "cause_component": "주문상품마트 마지막 수정 2026-06-05T06:07:21.605000+00:00 (180일 지연); 관리자 일별마트 마지막 수정 2026-08-25T01:23:53.290000+00:00 (99일 지연). BigQuery 테이블 메타데이터로 직접 확인함.",
       "cause_hypotheses": [],
       "hypothesis_status": "confirmed_metadata_staleness",
       "causal_confirmed": false,
@@ -149,7 +342,57 @@
       "priority": "P1",
       "status": "observed_product_divergence",
       "title": "River Point Down Jacket · PDP와 구매 흐름 재점검",
-      "finding": "PDP 7일 -33.5%, GA4 판매수량 25 → 8개 (-68.0%)",
+      "finding": "PDP 7일 -60.3%, GA4 판매수량 27 → 3개 (-88.9%)",
+      "cause_component": "동일 정규화 상품명에서 7일 PDP·판매수량 변동을 관측함. 하락 추세의 원인은 미확정.",
+      "cause_hypotheses": [
+        "상세페이지 구매 전환 둔화",
+        "가격/프로모션 변화",
+        "상품 옵션별 재고·품절",
+        "유입 트래픽 품질 변화"
+      ],
+      "hypothesis_status": "observed_pattern_unverified_cause",
+      "causal_confirmed": false,
+      "how_to_verify": "해당 상품의 14일 view_item→add_to_cart→purchase 퍼널과 가격·품절·유입 매체를 같은 날짜/스타일코드로 비교",
+      "blocked_by": [
+        "상품별 유입/장바구니 전체 모집단",
+        "최신 옵션 재고"
+      ],
+      "sources": [
+        "reports/daily_intelligence/latest.json",
+        "reports/decision_health/ga4_purchase_diagnostics.json"
+      ]
+    },
+    {
+      "id": "PRODUCT_DIVERGENCE_1",
+      "priority": "P1",
+      "status": "observed_product_divergence",
+      "title": "M`s Columbia Rock Down Jacket · PDP와 구매 흐름 재점검",
+      "finding": "PDP 7일 -80.3%, GA4 판매수량 21 → 9개 (-57.1%)",
+      "cause_component": "동일 정규화 상품명에서 7일 PDP·판매수량 변동을 관측함. 하락 추세의 원인은 미확정.",
+      "cause_hypotheses": [
+        "상세페이지 구매 전환 둔화",
+        "가격/프로모션 변화",
+        "상품 옵션별 재고·품절",
+        "유입 트래픽 품질 변화"
+      ],
+      "hypothesis_status": "observed_pattern_unverified_cause",
+      "causal_confirmed": false,
+      "how_to_verify": "해당 상품의 14일 view_item→add_to_cart→purchase 퍼널과 가격·품절·유입 매체를 같은 날짜/스타일코드로 비교",
+      "blocked_by": [
+        "상품별 유입/장바구니 전체 모집단",
+        "최신 옵션 재고"
+      ],
+      "sources": [
+        "reports/daily_intelligence/latest.json",
+        "reports/decision_health/ga4_purchase_diagnostics.json"
+      ]
+    },
+    {
+      "id": "PRODUCT_DIVERGENCE_2",
+      "priority": "P1",
+      "status": "observed_product_divergence",
+      "title": "M`s MT.Hood Down Jacket · PDP와 구매 흐름 재점검",
+      "finding": "PDP 7일 -61.8%, GA4 판매수량 20 → 9개 (-55.0%)",
       "cause_component": "동일 정규화 상품명에서 7일 PDP·판매수량 변동을 관측함. 하락 추세의 원인은 미확정.",
       "cause_hypotheses": [
         "상세페이지 구매 전환 둔화",
@@ -395,14 +638,6 @@
         "start": "2026-09-23",
         "end": "2026-12-31",
         "url": "https://www.discovery-expedition.com/display/promotions/event/1716",
-        "date_status": "official_period"
-      },
-      {
-        "brand": "national_geographic",
-        "title": "BACKPACK EARLY BIRD · 백팩 얼리버드",
-        "start": "2026-11-12",
-        "end": "2026-11-24",
-        "url": "https://www.nstationmall.com/event/planning/1171",
         "date_status": "official_period"
       },
       {
