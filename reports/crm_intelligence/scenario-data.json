@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-02T16:27:43.864179+00:00",
+  "generated_at": "2026-12-03T20:47:02.182085+00:00",
   "scope": "KR public HTML and first-party script; no runtime send confirmation",
   "stages": [
     {
@@ -60,41 +60,17 @@
     {
       "brand": "TNF",
       "url": "https://www.thenorthfacekorea.co.kr/",
-      "pages": [
-        "https://www.thenorthfacekorea.co.kr/",
-        "https://www.thenorthfacekorea.co.kr/event/view/eventlistnf/93003"
-      ],
+      "pages": [],
       "scripts": [],
       "evidence": [],
-      "vendors": [
+      "vendors": [],
+      "failures": [
         {
-          "name": "GA4/GTM",
           "source": "https://www.thenorthfacekorea.co.kr/",
-          "kind": "inline_script"
-        },
-        {
-          "name": "Groobee",
-          "source": "https://www.thenorthfacekorea.co.kr/",
-          "kind": "inline_script"
-        },
-        {
-          "name": "Meta Pixel",
-          "source": "https://www.thenorthfacekorea.co.kr/",
-          "kind": "inline_script"
-        },
-        {
-          "name": "CREMA",
-          "source": "https://www.thenorthfacekorea.co.kr/",
-          "kind": "inline_script"
-        },
-        {
-          "name": "Clarity",
-          "source": "https://www.thenorthfacekorea.co.kr/",
-          "kind": "inline_script"
+          "reason": "robots HTTP 403"
         }
       ],
-      "failures": [],
-      "status": "scanned"
+      "status": "blocked_or_unavailable"
     },
     {
       "brand": "KOLON SPORT",
@@ -103,18 +79,18 @@
         "https://www.kolonmall.com/Brands/KOLONSPORT"
       ],
       "scripts": [
-        "https://www.kolonmall.com/_next/static/chunks/10011-122fcb636dc12afe.js",
+        "https://www.kolonmall.com/_next/static/chunks/10011-67e5754bcb960c84.js",
         "https://www.kolonmall.com/_next/static/chunks/13059-f3608115f224e3b9.js",
-        "https://www.kolonmall.com/_next/static/chunks/13871-2116dc6e015116bd.js",
+        "https://www.kolonmall.com/_next/static/chunks/13871-489dbf366918592d.js",
         "https://www.kolonmall.com/_next/static/chunks/14401-e809d4a02ab630b3.js",
         "https://www.kolonmall.com/_next/static/chunks/14724-ec5098f8b23b4736.js",
         "https://www.kolonmall.com/_next/static/chunks/14857-5859837ae5e68a3f.js",
         "https://www.kolonmall.com/_next/static/chunks/1528-f32350c4914156bc.js",
+        "https://www.kolonmall.com/_next/static/chunks/16807-2adc9b5980ac76dd.js",
         "https://www.kolonmall.com/_next/static/chunks/18978-e58acf7886612a44.js",
         "https://www.kolonmall.com/_next/static/chunks/1dd3208c-e6dc45e43d9ec41e.js",
         "https://www.kolonmall.com/_next/static/chunks/22047-3306ef585f58c631.js",
-        "https://www.kolonmall.com/_next/static/chunks/22147-71c77a3a14771d9b.js",
-        "https://www.kolonmall.com/_next/static/chunks/2254-30cbb5844b46943e.js"
+        "https://www.kolonmall.com/_next/static/chunks/22147-71c77a3a14771d9b.js"
       ],
       "evidence": [
         {
@@ -186,9 +162,55 @@
       "pages": [
         "https://www.discovery-expedition.com/"
       ],
-      "scripts": [],
-      "evidence": [],
-      "vendors": [],
+      "scripts": [
+        "https://www.discovery-expedition.com/_next/static/OeQil_nNsj13HAp9QsDOZ/_buildManifest.js",
+        "https://www.discovery-expedition.com/_next/static/OeQil_nNsj13HAp9QsDOZ/_ssgManifest.js",
+        "https://www.discovery-expedition.com/_next/static/chunks/1641-590980e056350403.js",
+        "https://www.discovery-expedition.com/_next/static/chunks/1670-0dbc845acedc0cbf.js",
+        "https://www.discovery-expedition.com/_next/static/chunks/282-e98c60ef58864d58.js",
+        "https://www.discovery-expedition.com/_next/static/chunks/3439-9e92594b6071c006.js",
+        "https://www.discovery-expedition.com/_next/static/chunks/7688-3f60cdfa5e2debc9.js",
+        "https://www.discovery-expedition.com/_next/static/chunks/8070-069e1f22ec3fb3d9.js",
+        "https://www.discovery-expedition.com/_next/static/chunks/framework-2f5b01d9e38e1db3.js",
+        "https://www.discovery-expedition.com/_next/static/chunks/main-50aa842c5397d346.js",
+        "https://www.discovery-expedition.com/_next/static/chunks/pages/_app-e2501ff4fab8c017.js",
+        "https://www.discovery-expedition.com/_next/static/chunks/pages/index-70173a4a171f0df4.js"
+      ],
+      "evidence": [
+        {
+          "scenario": "welcome",
+          "kind": "external_script",
+          "source": "https://www.discovery-expedition.com/_next/static/OeQil_nNsj13HAp9QsDOZ/_buildManifest.js",
+          "signal": "signup",
+          "status": "technical_signal"
+        },
+        {
+          "scenario": "welcome",
+          "kind": "external_script",
+          "source": "https://www.discovery-expedition.com/_next/static/chunks/3439-9e92594b6071c006.js",
+          "signal": "SIGN_UP",
+          "status": "technical_signal"
+        },
+        {
+          "scenario": "welcome",
+          "kind": "external_script",
+          "source": "https://www.discovery-expedition.com/_next/static/chunks/pages/_app-e2501ff4fab8c017.js",
+          "signal": "회원가입",
+          "status": "technical_signal"
+        }
+      ],
+      "vendors": [
+        {
+          "name": "Kakao",
+          "source": "https://www.discovery-expedition.com/",
+          "kind": "script_reference"
+        },
+        {
+          "name": "Datarize",
+          "source": "https://www.discovery-expedition.com/",
+          "kind": "inline_script"
+        }
+      ],
       "failures": [],
       "status": "scanned"
     },
@@ -282,7 +304,15 @@
         "https://www.k-village.co.kr/k2"
       ],
       "scripts": [],
-      "evidence": [],
+      "evidence": [
+        {
+          "scenario": "welcome",
+          "kind": "visible_text",
+          "source": "https://www.k-village.co.kr/k2",
+          "signal": "회원가입",
+          "status": "public_clue"
+        }
+      ],
       "vendors": [
         {
           "name": "Airbridge",
@@ -322,9 +352,7 @@
       "brand": "EIDER",
       "url": "https://www.k-village.co.kr/eider",
       "pages": [
-        "https://www.k-village.co.kr/eider",
-        "https://www.k-village.co.kr/policies/useTerms",
-        "https://www.k-village.co.kr/policies/privacy"
+        "https://www.k-village.co.kr/eider"
       ],
       "scripts": [],
       "evidence": [
@@ -333,27 +361,6 @@
           "kind": "visible_text",
           "source": "https://www.k-village.co.kr/eider",
           "signal": "회원가입",
-          "status": "public_clue"
-        },
-        {
-          "scenario": "welcome",
-          "kind": "visible_text",
-          "source": "https://www.k-village.co.kr/policies/useTerms",
-          "signal": "회원가입",
-          "status": "public_clue"
-        },
-        {
-          "scenario": "welcome",
-          "kind": "visible_text",
-          "source": "https://www.k-village.co.kr/policies/privacy",
-          "signal": "회원가입",
-          "status": "public_clue"
-        },
-        {
-          "scenario": "recommend",
-          "kind": "visible_text",
-          "source": "https://www.k-village.co.kr/policies/privacy",
-          "signal": "추천 상품",
           "status": "public_clue"
         }
       ],
@@ -402,7 +409,7 @@
         "https://www.nplus.co.kr/customer/policy.asp",
         "https://www.nplus.co.kr/customer/faq.asp",
         "https://www.nplus.co.kr/customer/notice.asp",
-        "https://www.nplus.co.kr/customer/membership2.asp"
+        "https://www.nplus.co.kr/customer/policy_ci.asp"
       ],
       "scripts": [
         "https://www.nplus.co.kr/pc/resource/js/pages/filter.js",
@@ -422,42 +429,28 @@
         {
           "scenario": "welcome",
           "kind": "visible_text",
-          "source": "https://www.nplus.co.kr/customer/membership.asp",
+          "source": "https://www.nplus.co.kr/customer/policy.asp",
           "signal": "회원가입",
           "status": "public_clue"
         },
         {
-          "scenario": "first_order",
+          "scenario": "winback",
           "kind": "visible_text",
-          "source": "https://www.nplus.co.kr/customer/membership.asp",
-          "signal": "첫구매",
-          "status": "public_clue"
-        },
-        {
-          "scenario": "coupon",
-          "kind": "visible_text",
-          "source": "https://www.nplus.co.kr/customer/membership.asp",
-          "signal": "쿠폰 유효기간",
-          "status": "public_clue"
-        },
-        {
-          "scenario": "review",
-          "kind": "visible_text",
-          "source": "https://www.nplus.co.kr/customer/membership.asp",
-          "signal": "구매 후",
+          "source": "https://www.nplus.co.kr/customer/policy.asp",
+          "signal": "휴면회원",
           "status": "public_clue"
         },
         {
           "scenario": "loyalty",
           "kind": "visible_text",
-          "source": "https://www.nplus.co.kr/customer/membership.asp",
-          "signal": "생일쿠폰",
+          "source": "https://www.nplus.co.kr/customer/policy.asp",
+          "signal": "마일리지 적립",
           "status": "public_clue"
         },
         {
           "scenario": "welcome",
           "kind": "visible_text",
-          "source": "https://www.nplus.co.kr/customer/faq.asp",
+          "source": "https://www.nplus.co.kr/customer/notice.asp",
           "signal": "회원가입",
           "status": "public_clue"
         }
@@ -519,25 +512,11 @@
           "status": "public_clue"
         },
         {
-          "scenario": "repeat",
-          "kind": "inline_script",
-          "source": "https://arcteryx.co.kr/",
-          "signal": "재구매",
-          "status": "technical_signal"
-        },
-        {
           "scenario": "welcome",
           "kind": "visible_text",
           "source": "https://arcteryx.co.kr/board/faq",
           "signal": "회원가입",
           "status": "public_clue"
-        },
-        {
-          "scenario": "repeat",
-          "kind": "inline_script",
-          "source": "https://arcteryx.co.kr/board/faq",
-          "signal": "재구매",
-          "status": "technical_signal"
         },
         {
           "scenario": "welcome",
