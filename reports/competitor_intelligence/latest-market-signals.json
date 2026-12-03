@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "checked_at_kst": "2026-12-03T01:53:15.045479+09:00",
-  "comparison_at": "2026-12-01T19:00:30.815034+09:00",
+  "checked_at_kst": "2026-12-04T06:03:53.311904+09:00",
+  "comparison_at": "2026-12-03T01:53:15.045479+09:00",
   "brands": [
     {
       "brand": "COLUMBIA",
-      "pages": 33
+      "pages": 13
     },
     {
       "brand": "TNF",
-      "pages": 33
+      "pages": 24
     },
     {
       "brand": "K2",
@@ -17,19 +17,19 @@
     },
     {
       "brand": "DISCOVERY",
-      "pages": 2
+      "pages": 27
     },
     {
       "brand": "BLACKYAK",
-      "pages": 36
+      "pages": 34
     },
     {
       "brand": "NEPA",
-      "pages": 36
+      "pages": 31
     },
     {
       "brand": "KOLON SPORT",
-      "pages": 36
+      "pages": 20
     },
     {
       "brand": "EIDER",
@@ -41,7 +41,7 @@
     },
     {
       "brand": "SNOW PEAK",
-      "pages": 32
+      "pages": 33
     },
     {
       "brand": "MILLET",
@@ -49,7 +49,7 @@
     },
     {
       "brand": "SALOMON",
-      "pages": 36
+      "pages": 28
     }
   ],
   "signals": [
@@ -65,7 +65,7 @@
       "brand": "COLUMBIA",
       "state": "previously_seen",
       "first_seen": "2026-11-25T13:20:27.170153+09:00",
-      "observed_at": "2026-12-03T01:53:15.045479+09:00"
+      "observed_at": "2026-12-04T06:03:53.311904+09:00"
     },
     {
       "kind": "issue",
@@ -77,7 +77,7 @@
       "brand": "COLUMBIA",
       "state": "previously_seen",
       "first_seen": "2026-11-25T13:20:27.170153+09:00",
-      "observed_at": "2026-12-03T01:53:15.045479+09:00"
+      "observed_at": "2026-12-04T06:03:53.311904+09:00"
     },
     {
       "kind": "issue",
@@ -89,43 +89,7 @@
       "brand": "COLUMBIA",
       "state": "previously_seen",
       "first_seen": "2026-11-25T13:20:27.170153+09:00",
-      "observed_at": "2026-12-03T01:53:15.045479+09:00"
-    },
-    {
-      "kind": "issue",
-      "category": "캠페인·프로모션",
-      "text": "WINTER FESTIVAL",
-      "numbers": [],
-      "source_url": "https://www.columbiakorea.co.kr/event/261105/raffle.asp",
-      "id": "1c043abec1cfc0c0c3ac",
-      "brand": "COLUMBIA",
-      "state": "newly_observed",
-      "first_seen": "2026-12-03T01:53:15.045479+09:00",
-      "observed_at": "2026-12-03T01:53:15.045479+09:00"
-    },
-    {
-      "kind": "issue",
-      "category": "캠페인·프로모션",
-      "text": "WINTER FESTIVAL<BR>TEASER 배너 이미지",
-      "numbers": [],
-      "source_url": "https://www.columbiakorea.co.kr/event/261120/teaser.asp",
-      "id": "6c60d265c459f174c579",
-      "brand": "COLUMBIA",
-      "state": "newly_observed",
-      "first_seen": "2026-12-03T01:53:15.045479+09:00",
-      "observed_at": "2026-12-03T01:53:15.045479+09:00"
-    },
-    {
-      "kind": "issue",
-      "category": "캠페인·프로모션",
-      "text": "WINTER FESTIVAL TEASER",
-      "numbers": [],
-      "source_url": "https://www.columbiakorea.co.kr/event/261120/teaser.asp",
-      "id": "cb9c2813bf208d678421",
-      "brand": "COLUMBIA",
-      "state": "newly_observed",
-      "first_seen": "2026-12-03T01:53:15.045479+09:00",
-      "observed_at": "2026-12-03T01:53:15.045479+09:00"
+      "observed_at": "2026-12-04T06:03:53.311904+09:00"
     },
     {
       "kind": "member",
@@ -137,7 +101,7 @@
       "brand": "TNF",
       "state": "previously_seen",
       "first_seen": "2026-11-19T08:17:30.112271+09:00",
-      "observed_at": "2026-12-03T01:53:15.045479+09:00"
+      "observed_at": "2026-12-04T06:03:53.311904+09:00"
     },
     {
       "kind": "member",
@@ -149,7 +113,7 @@
       "brand": "TNF",
       "state": "previously_seen",
       "first_seen": "2026-11-19T08:17:30.112271+09:00",
-      "observed_at": "2026-12-03T01:53:15.045479+09:00"
+      "observed_at": "2026-12-04T06:03:53.311904+09:00"
     },
     {
       "kind": "member",
@@ -161,7 +125,7 @@
       "brand": "TNF",
       "state": "previously_seen",
       "first_seen": "2026-11-19T08:17:30.112271+09:00",
-      "observed_at": "2026-12-03T01:53:15.045479+09:00"
+      "observed_at": "2026-12-04T06:03:53.311904+09:00"
     },
     {
       "kind": "member",
@@ -173,19 +137,7 @@
       "brand": "TNF",
       "state": "previously_seen",
       "first_seen": "2026-11-19T08:17:30.112271+09:00",
-      "observed_at": "2026-12-03T01:53:15.045479+09:00"
-    },
-    {
-      "kind": "issue",
-      "category": "캠페인·프로모션",
-      "text": "노스페이스 블랙프라이데이 2026",
-      "numbers": [],
-      "source_url": "https://image.thenorthfacekorea.co.kr/event/view/eventCategoryNF/93344",
-      "id": "3b857c21c567c3da4bff",
-      "brand": "TNF",
-      "state": "previously_seen",
-      "first_seen": "2026-11-19T08:17:30.112271+09:00",
-      "observed_at": "2026-12-03T01:53:15.045479+09:00"
+      "observed_at": "2026-12-04T06:03:53.311904+09:00"
     },
     {
       "kind": "member",
@@ -199,7 +151,7 @@
       "brand": "K2",
       "state": "previously_seen",
       "first_seen": "2026-11-18T21:30:51.043466+09:00",
-      "observed_at": "2026-12-03T01:53:15.045479+09:00"
+      "observed_at": "2026-12-04T06:03:53.311904+09:00"
     },
     {
       "kind": "member",
@@ -213,7 +165,7 @@
       "brand": "K2",
       "state": "previously_seen",
       "first_seen": "2026-11-18T21:30:51.043466+09:00",
-      "observed_at": "2026-12-03T01:53:15.045479+09:00"
+      "observed_at": "2026-12-04T06:03:53.311904+09:00"
     },
     {
       "kind": "member",
@@ -227,7 +179,7 @@
       "brand": "K2",
       "state": "previously_seen",
       "first_seen": "2026-11-18T21:30:51.043466+09:00",
-      "observed_at": "2026-12-03T01:53:15.045479+09:00"
+      "observed_at": "2026-12-04T06:03:53.311904+09:00"
     },
     {
       "kind": "member",
@@ -241,7 +193,7 @@
       "brand": "K2",
       "state": "previously_seen",
       "first_seen": "2026-11-18T21:30:51.043466+09:00",
-      "observed_at": "2026-12-03T01:53:15.045479+09:00"
+      "observed_at": "2026-12-04T06:03:53.311904+09:00"
     },
     {
       "kind": "member",
@@ -255,7 +207,7 @@
       "brand": "K2",
       "state": "previously_seen",
       "first_seen": "2026-11-18T21:30:51.043466+09:00",
-      "observed_at": "2026-12-03T01:53:15.045479+09:00"
+      "observed_at": "2026-12-04T06:03:53.311904+09:00"
     },
     {
       "kind": "member",
@@ -269,7 +221,7 @@
       "brand": "K2",
       "state": "previously_seen",
       "first_seen": "2026-11-18T21:30:51.043466+09:00",
-      "observed_at": "2026-12-03T01:53:15.045479+09:00"
+      "observed_at": "2026-12-04T06:03:53.311904+09:00"
     },
     {
       "kind": "member",
@@ -283,7 +235,7 @@
       "brand": "K2",
       "state": "previously_seen",
       "first_seen": "2026-11-18T21:30:51.043466+09:00",
-      "observed_at": "2026-12-03T01:53:15.045479+09:00"
+      "observed_at": "2026-12-04T06:03:53.311904+09:00"
     },
     {
       "kind": "member",
@@ -297,7 +249,7 @@
       "brand": "K2",
       "state": "previously_seen",
       "first_seen": "2026-11-18T21:30:51.043466+09:00",
-      "observed_at": "2026-12-03T01:53:15.045479+09:00"
+      "observed_at": "2026-12-04T06:03:53.311904+09:00"
     },
     {
       "kind": "member",
@@ -311,7 +263,7 @@
       "brand": "K2",
       "state": "previously_seen",
       "first_seen": "2026-11-18T21:30:51.043466+09:00",
-      "observed_at": "2026-12-03T01:53:15.045479+09:00"
+      "observed_at": "2026-12-04T06:03:53.311904+09:00"
     },
     {
       "kind": "member",
@@ -325,7 +277,7 @@
       "brand": "K2",
       "state": "previously_seen",
       "first_seen": "2026-11-18T21:30:51.043466+09:00",
-      "observed_at": "2026-12-03T01:53:15.045479+09:00"
+      "observed_at": "2026-12-04T06:03:53.311904+09:00"
     },
     {
       "kind": "member",
@@ -337,7 +289,7 @@
       "brand": "K2",
       "state": "previously_seen",
       "first_seen": "2026-11-18T21:30:51.043466+09:00",
-      "observed_at": "2026-12-03T01:53:15.045479+09:00"
+      "observed_at": "2026-12-04T06:03:53.311904+09:00"
     },
     {
       "kind": "member",
@@ -349,7 +301,7 @@
       "brand": "K2",
       "state": "previously_seen",
       "first_seen": "2026-11-18T21:30:51.043466+09:00",
-      "observed_at": "2026-12-03T01:53:15.045479+09:00"
+      "observed_at": "2026-12-04T06:03:53.311904+09:00"
     },
     {
       "kind": "member",
@@ -361,7 +313,7 @@
       "brand": "K2",
       "state": "previously_seen",
       "first_seen": "2026-11-18T21:30:51.043466+09:00",
-      "observed_at": "2026-12-03T01:53:15.045479+09:00"
+      "observed_at": "2026-12-04T06:03:53.311904+09:00"
     },
     {
       "kind": "member",
@@ -373,7 +325,7 @@
       "brand": "DISCOVERY",
       "state": "previously_seen",
       "first_seen": "2026-11-18T21:30:51.043466+09:00",
-      "observed_at": "2026-12-03T01:53:15.045479+09:00"
+      "observed_at": "2026-12-04T06:03:53.311904+09:00"
     },
     {
       "kind": "member",
@@ -385,7 +337,7 @@
       "brand": "DISCOVERY",
       "state": "previously_seen",
       "first_seen": "2026-11-18T21:30:51.043466+09:00",
-      "observed_at": "2026-12-03T01:53:15.045479+09:00"
+      "observed_at": "2026-12-04T06:03:53.311904+09:00"
     },
     {
       "kind": "member",
@@ -397,7 +349,7 @@
       "brand": "DISCOVERY",
       "state": "previously_seen",
       "first_seen": "2026-11-18T21:30:51.043466+09:00",
-      "observed_at": "2026-12-03T01:53:15.045479+09:00"
+      "observed_at": "2026-12-04T06:03:53.311904+09:00"
     },
     {
       "kind": "member",
@@ -409,7 +361,7 @@
       "brand": "DISCOVERY",
       "state": "previously_seen",
       "first_seen": "2026-11-19T11:40:26.484404+09:00",
-      "observed_at": "2026-12-03T01:53:15.045479+09:00"
+      "observed_at": "2026-12-04T06:03:53.311904+09:00"
     },
     {
       "kind": "issue",
@@ -421,7 +373,7 @@
       "brand": "BLACKYAK",
       "state": "previously_seen",
       "first_seen": "2026-11-24T14:23:30.053808+09:00",
-      "observed_at": "2026-12-03T01:53:15.045479+09:00"
+      "observed_at": "2026-12-04T06:03:53.311904+09:00"
     },
     {
       "kind": "issue",
@@ -433,7 +385,7 @@
       "brand": "BLACKYAK",
       "state": "previously_seen",
       "first_seen": "2026-11-24T14:23:30.053808+09:00",
-      "observed_at": "2026-12-03T01:53:15.045479+09:00"
+      "observed_at": "2026-12-04T06:03:53.311904+09:00"
     },
     {
       "kind": "issue",
@@ -445,7 +397,7 @@
       "brand": "BLACKYAK",
       "state": "previously_seen",
       "first_seen": "2026-11-24T14:23:30.053808+09:00",
-      "observed_at": "2026-12-03T01:53:15.045479+09:00"
+      "observed_at": "2026-12-04T06:03:53.311904+09:00"
     },
     {
       "kind": "issue",
@@ -457,7 +409,7 @@
       "brand": "BLACKYAK",
       "state": "previously_seen",
       "first_seen": "2026-11-24T14:23:30.053808+09:00",
-      "observed_at": "2026-12-03T01:53:15.045479+09:00"
+      "observed_at": "2026-12-04T06:03:53.311904+09:00"
     },
     {
       "kind": "issue",
@@ -469,7 +421,7 @@
       "brand": "BLACKYAK",
       "state": "previously_seen",
       "first_seen": "2026-11-24T14:23:30.053808+09:00",
-      "observed_at": "2026-12-03T01:53:15.045479+09:00"
+      "observed_at": "2026-12-04T06:03:53.311904+09:00"
     },
     {
       "kind": "member",
@@ -481,7 +433,7 @@
       "brand": "NEPA",
       "state": "previously_seen",
       "first_seen": "2026-11-18T21:30:51.043466+09:00",
-      "observed_at": "2026-12-03T01:53:15.045479+09:00"
+      "observed_at": "2026-12-04T06:03:53.311904+09:00"
     },
     {
       "kind": "member",
@@ -495,7 +447,7 @@
       "brand": "NEPA",
       "state": "previously_seen",
       "first_seen": "2026-11-18T21:30:51.043466+09:00",
-      "observed_at": "2026-12-03T01:53:15.045479+09:00"
+      "observed_at": "2026-12-04T06:03:53.311904+09:00"
     },
     {
       "kind": "member",
@@ -510,7 +462,7 @@
       "brand": "NEPA",
       "state": "previously_seen",
       "first_seen": "2026-11-18T21:30:51.043466+09:00",
-      "observed_at": "2026-12-03T01:53:15.045479+09:00"
+      "observed_at": "2026-12-04T06:03:53.311904+09:00"
     },
     {
       "kind": "member",
@@ -524,7 +476,7 @@
       "brand": "NEPA",
       "state": "previously_seen",
       "first_seen": "2026-11-18T21:30:51.043466+09:00",
-      "observed_at": "2026-12-03T01:53:15.045479+09:00"
+      "observed_at": "2026-12-04T06:03:53.311904+09:00"
     },
     {
       "kind": "member",
@@ -539,7 +491,7 @@
       "brand": "NEPA",
       "state": "previously_seen",
       "first_seen": "2026-11-18T21:30:51.043466+09:00",
-      "observed_at": "2026-12-03T01:53:15.045479+09:00"
+      "observed_at": "2026-12-04T06:03:53.311904+09:00"
     },
     {
       "kind": "member",
@@ -551,7 +503,7 @@
       "brand": "NEPA",
       "state": "previously_seen",
       "first_seen": "2026-11-18T21:30:51.043466+09:00",
-      "observed_at": "2026-12-03T01:53:15.045479+09:00"
+      "observed_at": "2026-12-04T06:03:53.311904+09:00"
     },
     {
       "kind": "member",
@@ -566,7 +518,7 @@
       "brand": "NEPA",
       "state": "previously_seen",
       "first_seen": "2026-11-18T21:30:51.043466+09:00",
-      "observed_at": "2026-12-03T01:53:15.045479+09:00"
+      "observed_at": "2026-12-04T06:03:53.311904+09:00"
     },
     {
       "kind": "member",
@@ -580,7 +532,7 @@
       "brand": "NEPA",
       "state": "previously_seen",
       "first_seen": "2026-11-18T21:30:51.043466+09:00",
-      "observed_at": "2026-12-03T01:53:15.045479+09:00"
+      "observed_at": "2026-12-04T06:03:53.311904+09:00"
     },
     {
       "kind": "member",
@@ -596,7 +548,7 @@
       "brand": "NEPA",
       "state": "previously_seen",
       "first_seen": "2026-11-18T21:30:51.043466+09:00",
-      "observed_at": "2026-12-03T01:53:15.045479+09:00"
+      "observed_at": "2026-12-04T06:03:53.311904+09:00"
     },
     {
       "kind": "member",
@@ -610,7 +562,7 @@
       "brand": "KOLON SPORT",
       "state": "previously_seen",
       "first_seen": "2026-11-24T00:55:52.215969+09:00",
-      "observed_at": "2026-12-03T01:53:15.045479+09:00"
+      "observed_at": "2026-12-04T06:03:53.311904+09:00"
     },
     {
       "kind": "member",
@@ -624,50 +576,7 @@
       "brand": "KOLON SPORT",
       "state": "previously_seen",
       "first_seen": "2026-11-24T00:55:52.215969+09:00",
-      "observed_at": "2026-12-03T01:53:15.045479+09:00"
-    },
-    {
-      "kind": "member",
-      "category": "앱 혜택",
-      "text": "코오롱몰이 처음이라면, 신규 가입 앱 설치하고 최대 20% 쿠폰 받아가세요!",
-      "numbers": [
-        "20%"
-      ],
-      "source_url": "https://www.kolonmall.com/Brands/4894/Event/ThisMonth",
-      "id": "24734f9a88289425f452",
-      "brand": "KOLON SPORT",
-      "state": "previously_seen",
-      "first_seen": "2026-12-01T19:00:30.815034+09:00",
-      "observed_at": "2026-12-03T01:53:15.045479+09:00"
-    },
-    {
-      "kind": "member",
-      "category": "앱 혜택",
-      "text": "코오롱몰이 처음이라면, 신규 가입 앱 설치하고 최대 20% 쿠폰 받아가세요! 15%",
-      "numbers": [
-        "20%",
-        "15%"
-      ],
-      "source_url": "https://www.kolonmall.com/Brands/4894/Event/ThisMonth",
-      "id": "4d6d8edf1b5cab38d049",
-      "brand": "KOLON SPORT",
-      "state": "previously_seen",
-      "first_seen": "2026-12-01T19:00:30.815034+09:00",
-      "observed_at": "2026-12-03T01:53:15.045479+09:00"
-    },
-    {
-      "kind": "member",
-      "category": "신규 가입",
-      "text": "회원가입 쿠폰, 최대 5만원 할인",
-      "numbers": [
-        "5만원"
-      ],
-      "source_url": "https://www.kolonmall.com/Brands/4894/Event/ThisMonth",
-      "id": "21cc3a2147a7fad75cc3",
-      "brand": "KOLON SPORT",
-      "state": "previously_seen",
-      "first_seen": "2026-12-01T19:00:30.815034+09:00",
-      "observed_at": "2026-12-03T01:53:15.045479+09:00"
+      "observed_at": "2026-12-04T06:03:53.311904+09:00"
     },
     {
       "kind": "member",
@@ -681,7 +590,7 @@
       "brand": "KOLON SPORT",
       "state": "previously_seen",
       "first_seen": "2026-12-01T19:00:30.815034+09:00",
-      "observed_at": "2026-12-03T01:53:15.045479+09:00"
+      "observed_at": "2026-12-04T06:03:53.311904+09:00"
     },
     {
       "kind": "member",
@@ -695,7 +604,7 @@
       "brand": "KOLON SPORT",
       "state": "previously_seen",
       "first_seen": "2026-12-01T19:00:30.815034+09:00",
-      "observed_at": "2026-12-03T01:53:15.045479+09:00"
+      "observed_at": "2026-12-04T06:03:53.311904+09:00"
     },
     {
       "kind": "member",
@@ -712,7 +621,7 @@
       "brand": "KOLON SPORT",
       "state": "previously_seen",
       "first_seen": "2026-12-01T19:00:30.815034+09:00",
-      "observed_at": "2026-12-03T01:53:15.045479+09:00"
+      "observed_at": "2026-12-04T06:03:53.311904+09:00"
     },
     {
       "kind": "member",
@@ -726,7 +635,7 @@
       "brand": "KOLON SPORT",
       "state": "previously_seen",
       "first_seen": "2026-12-01T19:00:30.815034+09:00",
-      "observed_at": "2026-12-03T01:53:15.045479+09:00"
+      "observed_at": "2026-12-04T06:03:53.311904+09:00"
     },
     {
       "kind": "member",
@@ -743,7 +652,7 @@
       "brand": "KOLON SPORT",
       "state": "previously_seen",
       "first_seen": "2026-12-01T19:00:30.815034+09:00",
-      "observed_at": "2026-12-03T01:53:15.045479+09:00"
+      "observed_at": "2026-12-04T06:03:53.311904+09:00"
     },
     {
       "kind": "member",
@@ -757,7 +666,7 @@
       "brand": "KOLON SPORT",
       "state": "previously_seen",
       "first_seen": "2026-12-01T19:00:30.815034+09:00",
-      "observed_at": "2026-12-03T01:53:15.045479+09:00"
+      "observed_at": "2026-12-04T06:03:53.311904+09:00"
     },
     {
       "kind": "member",
@@ -774,19 +683,7 @@
       "brand": "KOLON SPORT",
       "state": "previously_seen",
       "first_seen": "2026-12-01T19:00:30.815034+09:00",
-      "observed_at": "2026-12-03T01:53:15.045479+09:00"
-    },
-    {
-      "kind": "member",
-      "category": "첫 구매",
-      "text": "첫 구매 지원금 최대 8천 마일리지 받으세요.",
-      "numbers": [],
-      "source_url": "https://www.kolonmall.com/Brands/4894/Event/ThisMonth",
-      "id": "fa77ccc4d65470aa8a33",
-      "brand": "KOLON SPORT",
-      "state": "previously_seen",
-      "first_seen": "2026-12-01T19:00:30.815034+09:00",
-      "observed_at": "2026-12-03T01:53:15.045479+09:00"
+      "observed_at": "2026-12-04T06:03:53.311904+09:00"
     },
     {
       "kind": "member",
@@ -798,7 +695,79 @@
       "brand": "KOLON SPORT",
       "state": "previously_seen",
       "first_seen": "2026-12-01T19:00:30.815034+09:00",
-      "observed_at": "2026-12-03T01:53:15.045479+09:00"
+      "observed_at": "2026-12-04T06:03:53.311904+09:00"
+    },
+    {
+      "kind": "issue",
+      "category": "캠페인·프로모션",
+      "text": "KOLONSPORT OUTLET WINTER FESTIVAL",
+      "numbers": [],
+      "source_url": "https://www.kolonmall.com/Brands/KOLONSPORT/Special",
+      "id": "8895b4d60dc53ecfa30a",
+      "brand": "KOLON SPORT",
+      "state": "newly_observed",
+      "first_seen": "2026-12-04T06:03:53.311904+09:00",
+      "observed_at": "2026-12-04T06:03:53.311904+09:00"
+    },
+    {
+      "kind": "issue",
+      "category": "캠페인·프로모션",
+      "text": "S SPECIAL KOLONSPORT OUTLET WINTER FESTIVAL UP TO 40% OFF + 최대 20% 쿠폰 코오롱스포츠",
+      "numbers": [],
+      "source_url": "https://www.kolonmall.com/Brands/KOLONSPORT/Special/257558",
+      "id": "2f6fb2b81cf74a57c34c",
+      "brand": "KOLON SPORT",
+      "state": "newly_observed",
+      "first_seen": "2026-12-04T06:03:53.311904+09:00",
+      "observed_at": "2026-12-04T06:03:53.311904+09:00"
+    },
+    {
+      "kind": "issue",
+      "category": "캠페인·프로모션",
+      "text": "CREW MEMBERS ONLY WINTER FESTIVAL",
+      "numbers": [],
+      "source_url": "https://www.kolonmall.com/Brands/KOLONSPORT/Special/257517",
+      "id": "4a0a8141b09536cb978f",
+      "brand": "KOLON SPORT",
+      "state": "newly_observed",
+      "first_seen": "2026-12-04T06:03:53.311904+09:00",
+      "observed_at": "2026-12-04T06:03:53.311904+09:00"
+    },
+    {
+      "kind": "issue",
+      "category": "캠페인·프로모션",
+      "text": "le coq sportif golf WINTER FESTIVAL",
+      "numbers": [],
+      "source_url": "https://www.kolonmall.com/Brands/KOLONSPORT/Special/257517",
+      "id": "1fb14adeb557895ad0dc",
+      "brand": "KOLON SPORT",
+      "state": "newly_observed",
+      "first_seen": "2026-12-04T06:03:53.311904+09:00",
+      "observed_at": "2026-12-04T06:03:53.311904+09:00"
+    },
+    {
+      "kind": "issue",
+      "category": "캠페인·프로모션",
+      "text": "MUNSINGWEAR WINTER FESTIVAL",
+      "numbers": [],
+      "source_url": "https://www.kolonmall.com/Brands/KOLONSPORT/Special/257517",
+      "id": "8ef1d2649af72b3094e4",
+      "brand": "KOLON SPORT",
+      "state": "newly_observed",
+      "first_seen": "2026-12-04T06:03:53.311904+09:00",
+      "observed_at": "2026-12-04T06:03:53.311904+09:00"
+    },
+    {
+      "kind": "issue",
+      "category": "캠페인·프로모션",
+      "text": "CHALLENGER WINTER FESTIVAL",
+      "numbers": [],
+      "source_url": "https://www.kolonmall.com/Brands/KOLONSPORT/Special/257517",
+      "id": "a3e753014c3fdafd3b1d",
+      "brand": "KOLON SPORT",
+      "state": "newly_observed",
+      "first_seen": "2026-12-04T06:03:53.311904+09:00",
+      "observed_at": "2026-12-04T06:03:53.311904+09:00"
     },
     {
       "kind": "member",
@@ -812,7 +781,7 @@
       "brand": "EIDER",
       "state": "previously_seen",
       "first_seen": "2026-11-18T21:30:51.043466+09:00",
-      "observed_at": "2026-12-03T01:53:15.045479+09:00"
+      "observed_at": "2026-12-04T06:03:53.311904+09:00"
     },
     {
       "kind": "member",
@@ -826,7 +795,7 @@
       "brand": "EIDER",
       "state": "previously_seen",
       "first_seen": "2026-11-18T21:30:51.043466+09:00",
-      "observed_at": "2026-12-03T01:53:15.045479+09:00"
+      "observed_at": "2026-12-04T06:03:53.311904+09:00"
     },
     {
       "kind": "member",
@@ -840,7 +809,7 @@
       "brand": "EIDER",
       "state": "previously_seen",
       "first_seen": "2026-11-18T21:30:51.043466+09:00",
-      "observed_at": "2026-12-03T01:53:15.045479+09:00"
+      "observed_at": "2026-12-04T06:03:53.311904+09:00"
     },
     {
       "kind": "member",
@@ -854,7 +823,7 @@
       "brand": "EIDER",
       "state": "previously_seen",
       "first_seen": "2026-11-18T21:30:51.043466+09:00",
-      "observed_at": "2026-12-03T01:53:15.045479+09:00"
+      "observed_at": "2026-12-04T06:03:53.311904+09:00"
     },
     {
       "kind": "member",
@@ -868,7 +837,7 @@
       "brand": "EIDER",
       "state": "previously_seen",
       "first_seen": "2026-11-18T21:30:51.043466+09:00",
-      "observed_at": "2026-12-03T01:53:15.045479+09:00"
+      "observed_at": "2026-12-04T06:03:53.311904+09:00"
     },
     {
       "kind": "member",
@@ -882,7 +851,7 @@
       "brand": "EIDER",
       "state": "previously_seen",
       "first_seen": "2026-11-18T21:30:51.043466+09:00",
-      "observed_at": "2026-12-03T01:53:15.045479+09:00"
+      "observed_at": "2026-12-04T06:03:53.311904+09:00"
     },
     {
       "kind": "member",
@@ -894,7 +863,7 @@
       "brand": "EIDER",
       "state": "previously_seen",
       "first_seen": "2026-11-18T21:30:51.043466+09:00",
-      "observed_at": "2026-12-03T01:53:15.045479+09:00"
+      "observed_at": "2026-12-04T06:03:53.311904+09:00"
     },
     {
       "kind": "member",
@@ -906,7 +875,7 @@
       "brand": "EIDER",
       "state": "previously_seen",
       "first_seen": "2026-11-18T21:30:51.043466+09:00",
-      "observed_at": "2026-12-03T01:53:15.045479+09:00"
+      "observed_at": "2026-12-04T06:03:53.311904+09:00"
     },
     {
       "kind": "member",
@@ -918,7 +887,7 @@
       "brand": "EIDER",
       "state": "previously_seen",
       "first_seen": "2026-11-18T21:30:51.043466+09:00",
-      "observed_at": "2026-12-03T01:53:15.045479+09:00"
+      "observed_at": "2026-12-04T06:03:53.311904+09:00"
     },
     {
       "kind": "member",
@@ -930,7 +899,7 @@
       "brand": "NATIONAL GEOGRAPHIC",
       "state": "previously_seen",
       "first_seen": "2026-11-25T13:20:27.170153+09:00",
-      "observed_at": "2026-12-03T01:53:15.045479+09:00"
+      "observed_at": "2026-12-04T06:03:53.311904+09:00"
     },
     {
       "kind": "member",
@@ -942,7 +911,7 @@
       "brand": "NATIONAL GEOGRAPHIC",
       "state": "previously_seen",
       "first_seen": "2026-11-25T13:20:27.170153+09:00",
-      "observed_at": "2026-12-03T01:53:15.045479+09:00"
+      "observed_at": "2026-12-04T06:03:53.311904+09:00"
     },
     {
       "kind": "member",
@@ -954,7 +923,7 @@
       "brand": "NATIONAL GEOGRAPHIC",
       "state": "previously_seen",
       "first_seen": "2026-11-25T13:20:27.170153+09:00",
-      "observed_at": "2026-12-03T01:53:15.045479+09:00"
+      "observed_at": "2026-12-04T06:03:53.311904+09:00"
     },
     {
       "kind": "member",
@@ -966,7 +935,7 @@
       "brand": "NATIONAL GEOGRAPHIC",
       "state": "previously_seen",
       "first_seen": "2026-11-18T21:30:51.043466+09:00",
-      "observed_at": "2026-12-03T01:53:15.045479+09:00"
+      "observed_at": "2026-12-04T06:03:53.311904+09:00"
     },
     {
       "kind": "member",
@@ -980,7 +949,7 @@
       "brand": "NATIONAL GEOGRAPHIC",
       "state": "previously_seen",
       "first_seen": "2026-11-18T21:30:51.043466+09:00",
-      "observed_at": "2026-12-03T01:53:15.045479+09:00"
+      "observed_at": "2026-12-04T06:03:53.311904+09:00"
     },
     {
       "kind": "member",
@@ -994,7 +963,7 @@
       "brand": "NATIONAL GEOGRAPHIC",
       "state": "previously_seen",
       "first_seen": "2026-11-18T21:30:51.043466+09:00",
-      "observed_at": "2026-12-03T01:53:15.045479+09:00"
+      "observed_at": "2026-12-04T06:03:53.311904+09:00"
     },
     {
       "kind": "member",
@@ -1006,7 +975,7 @@
       "brand": "NATIONAL GEOGRAPHIC",
       "state": "previously_seen",
       "first_seen": "2026-11-18T21:30:51.043466+09:00",
-      "observed_at": "2026-12-03T01:53:15.045479+09:00"
+      "observed_at": "2026-12-04T06:03:53.311904+09:00"
     },
     {
       "kind": "member",
@@ -1021,7 +990,7 @@
       "brand": "NATIONAL GEOGRAPHIC",
       "state": "previously_seen",
       "first_seen": "2026-11-18T21:30:51.043466+09:00",
-      "observed_at": "2026-12-03T01:53:15.045479+09:00"
+      "observed_at": "2026-12-04T06:03:53.311904+09:00"
     },
     {
       "kind": "member",
@@ -1036,7 +1005,7 @@
       "brand": "NATIONAL GEOGRAPHIC",
       "state": "previously_seen",
       "first_seen": "2026-11-18T21:30:51.043466+09:00",
-      "observed_at": "2026-12-03T01:53:15.045479+09:00"
+      "observed_at": "2026-12-04T06:03:53.311904+09:00"
     },
     {
       "kind": "member",
@@ -1045,27 +1014,27 @@
       "numbers": [
         "1만원"
       ],
-      "source_url": "https://www.nstationmall.com/event/planning",
+      "source_url": "https://www.nstationmall.com/natgeo",
       "id": "d774f09025b5a75fbbd2",
       "brand": "NATIONAL GEOGRAPHIC",
       "state": "previously_seen",
       "first_seen": "2026-11-18T21:30:51.043466+09:00",
-      "observed_at": "2026-12-03T01:53:15.045479+09:00"
+      "observed_at": "2026-12-04T06:03:53.311904+09:00"
     },
     {
       "kind": "member",
       "category": "신규 가입",
-      "text": "신규가입 시 1만원 쿠폰 20%",
+      "text": "신규가입 시 1만원 쿠폰 30%",
       "numbers": [
         "1만원",
-        "20%"
+        "30%"
       ],
-      "source_url": "https://www.nstationmall.com/event/planning",
-      "id": "f5d53527866df124d803",
+      "source_url": "https://www.nstationmall.com/natgeo",
+      "id": "eb8de3a1fcb7563b0482",
       "brand": "NATIONAL GEOGRAPHIC",
-      "state": "previously_seen",
-      "first_seen": "2026-11-18T21:30:51.043466+09:00",
-      "observed_at": "2026-12-03T01:53:15.045479+09:00"
+      "state": "newly_observed",
+      "first_seen": "2026-12-04T06:03:53.311904+09:00",
+      "observed_at": "2026-12-04T06:03:53.311904+09:00"
     },
     {
       "kind": "member",
@@ -1079,7 +1048,7 @@
       "brand": "NATIONAL GEOGRAPHIC",
       "state": "previously_seen",
       "first_seen": "2026-11-18T21:30:51.043466+09:00",
-      "observed_at": "2026-12-03T01:53:15.045479+09:00"
+      "observed_at": "2026-12-04T06:03:53.311904+09:00"
     },
     {
       "kind": "member",
@@ -1093,7 +1062,7 @@
       "brand": "SALOMON",
       "state": "previously_seen",
       "first_seen": "2026-11-18T21:30:51.043466+09:00",
-      "observed_at": "2026-12-03T01:53:15.045479+09:00"
+      "observed_at": "2026-12-04T06:03:53.311904+09:00"
     },
     {
       "kind": "issue",
@@ -1105,7 +1074,7 @@
       "brand": "SALOMON",
       "state": "previously_seen",
       "first_seen": "2026-11-18T21:30:51.043466+09:00",
-      "observed_at": "2026-12-03T01:53:15.045479+09:00"
+      "observed_at": "2026-12-04T06:03:53.311904+09:00"
     },
     {
       "kind": "issue",
@@ -1117,7 +1086,7 @@
       "brand": "SALOMON",
       "state": "previously_seen",
       "first_seen": "2026-11-18T21:30:51.043466+09:00",
-      "observed_at": "2026-12-03T01:53:15.045479+09:00"
+      "observed_at": "2026-12-04T06:03:53.311904+09:00"
     },
     {
       "kind": "issue",
@@ -1129,7 +1098,7 @@
       "brand": "SALOMON",
       "state": "previously_seen",
       "first_seen": "2026-11-18T21:30:51.043466+09:00",
-      "observed_at": "2026-12-03T01:53:15.045479+09:00"
+      "observed_at": "2026-12-04T06:03:53.311904+09:00"
     },
     {
       "kind": "issue",
@@ -1141,7 +1110,7 @@
       "brand": "SALOMON",
       "state": "previously_seen",
       "first_seen": "2026-11-18T21:30:51.043466+09:00",
-      "observed_at": "2026-12-03T01:53:15.045479+09:00"
+      "observed_at": "2026-12-04T06:03:53.311904+09:00"
     },
     {
       "kind": "issue",
@@ -1153,7 +1122,7 @@
       "brand": "SALOMON",
       "state": "previously_seen",
       "first_seen": "2026-11-18T21:30:51.043466+09:00",
-      "observed_at": "2026-12-03T01:53:15.045479+09:00"
+      "observed_at": "2026-12-04T06:03:53.311904+09:00"
     },
     {
       "kind": "issue",
@@ -1165,7 +1134,7 @@
       "brand": "SALOMON",
       "state": "previously_seen",
       "first_seen": "2026-11-18T21:30:51.043466+09:00",
-      "observed_at": "2026-12-03T01:53:15.045479+09:00"
+      "observed_at": "2026-12-04T06:03:53.311904+09:00"
     }
   ],
   "note": "자동 수집 문구는 검증 후보. 금액·조건·게시일을 추정하지 않음. 첫 관측은 실제 시작일 아님. 미관측은 종료 아님."

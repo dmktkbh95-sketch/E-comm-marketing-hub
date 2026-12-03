@@ -12,7 +12,7 @@
   "owned_discount_pair_available": true,
   "accessible_brands": 10,
   "accessible_pct": 90.91,
-  "collected_pages": 248,
+  "collected_pages": 234,
   "strict_candidate_brands": 4,
   "strict_candidate_pct": 36.36,
   "target_met_strict_candidate": false,
@@ -24,7 +24,7 @@
   "verified_success_pct": null,
   "verified_sample_count": null,
   "target_met_verified": null,
-  "checked_at_kst": "2026-12-03T01:53:15.045479+09:00",
+  "checked_at_kst": "2026-12-04T06:03:53.311904+09:00",
   "target": 11,
   "denominator": 11,
   "candidate_usable": 8,
@@ -33,14 +33,14 @@
   "brands": [
     {
       "brand": "TNF",
-      "pages": 33,
-      "promotion_pages": 12,
-      "price_pages": 31,
+      "pages": 24,
+      "promotion_pages": 9,
+      "price_pages": 22,
       "candidate_usable": true,
       "strict_candidate": true,
-      "dated_promotion_pages": 12,
+      "dated_promotion_pages": 9,
       "structured_price_pair_count": 0,
-      "discount_candidate_count": 9,
+      "discount_candidate_count": 7,
       "verified_sample_count": null,
       "verified_correct_count": null,
       "verified_accuracy_pct": null,
@@ -58,7 +58,7 @@
           "error": "robots HTTP 403"
         }
       ],
-      "paired_discount_cards_count": 9,
+      "paired_discount_cards_count": 7,
       "structured_product_prices_count": 0
     },
     {
@@ -70,7 +70,7 @@
       "strict_candidate": false,
       "dated_promotion_pages": 0,
       "structured_price_pair_count": 0,
-      "discount_candidate_count": 77,
+      "discount_candidate_count": 84,
       "verified_sample_count": null,
       "verified_correct_count": null,
       "verified_accuracy_pct": null,
@@ -84,56 +84,51 @@
           "error": "navigation failed HTTP 200"
         }
       ],
-      "paired_discount_cards_count": 77,
+      "paired_discount_cards_count": 84,
       "structured_product_prices_count": 0
     },
     {
       "brand": "DISCOVERY",
-      "pages": 2,
-      "promotion_pages": 1,
-      "price_pages": 0,
-      "candidate_usable": false,
+      "pages": 27,
+      "promotion_pages": 16,
+      "price_pages": 10,
+      "candidate_usable": true,
       "strict_candidate": false,
-      "dated_promotion_pages": 1,
+      "dated_promotion_pages": 16,
       "structured_price_pair_count": 0,
       "discount_candidate_count": 0,
       "verified_sample_count": null,
       "verified_correct_count": null,
       "verified_accuracy_pct": null,
-      "errors": [
-        {
-          "url": "https://www.discovery-expedition.com/display/promotions/collection/1556",
-          "error": "HTTP 429; stop requests to origin for this run"
-        }
-      ],
+      "errors": [],
       "paired_discount_cards_count": 0,
-      "structured_product_prices_count": 0
+      "structured_product_prices_count": 97
     },
     {
       "brand": "BLACKYAK",
-      "pages": 36,
-      "promotion_pages": 28,
-      "price_pages": 13,
+      "pages": 34,
+      "promotion_pages": 26,
+      "price_pages": 11,
       "candidate_usable": true,
       "strict_candidate": true,
-      "dated_promotion_pages": 5,
+      "dated_promotion_pages": 4,
       "structured_price_pair_count": 0,
-      "discount_candidate_count": 14,
+      "discount_candidate_count": 10,
       "verified_sample_count": null,
       "verified_correct_count": null,
       "verified_accuracy_pct": null,
       "errors": [],
-      "paired_discount_cards_count": 14,
+      "paired_discount_cards_count": 10,
       "structured_product_prices_count": 0
     },
     {
       "brand": "NEPA",
-      "pages": 36,
-      "promotion_pages": 24,
-      "price_pages": 26,
+      "pages": 31,
+      "promotion_pages": 25,
+      "price_pages": 21,
       "candidate_usable": true,
       "strict_candidate": false,
-      "dated_promotion_pages": 16,
+      "dated_promotion_pages": 17,
       "structured_price_pair_count": 0,
       "discount_candidate_count": 0,
       "verified_sample_count": null,
@@ -145,31 +140,31 @@
     },
     {
       "brand": "KOLON SPORT",
-      "pages": 36,
-      "promotion_pages": 14,
-      "price_pages": 32,
+      "pages": 20,
+      "promotion_pages": 15,
+      "price_pages": 8,
       "candidate_usable": true,
       "strict_candidate": true,
-      "dated_promotion_pages": 14,
+      "dated_promotion_pages": 15,
       "structured_price_pair_count": 0,
-      "discount_candidate_count": 537,
+      "discount_candidate_count": 164,
       "verified_sample_count": null,
       "verified_correct_count": null,
       "verified_accuracy_pct": null,
       "errors": [],
-      "paired_discount_cards_count": 537,
-      "structured_product_prices_count": 3
+      "paired_discount_cards_count": 164,
+      "structured_product_prices_count": 0
     },
     {
       "brand": "EIDER",
       "pages": 24,
-      "promotion_pages": 14,
+      "promotion_pages": 15,
       "price_pages": 0,
       "candidate_usable": true,
       "strict_candidate": true,
-      "dated_promotion_pages": 12,
+      "dated_promotion_pages": 13,
       "structured_price_pair_count": 0,
-      "discount_candidate_count": 52,
+      "discount_candidate_count": 44,
       "verified_sample_count": null,
       "verified_correct_count": null,
       "verified_accuracy_pct": null,
@@ -179,7 +174,7 @@
           "error": "navigation failed HTTP 200"
         }
       ],
-      "paired_discount_cards_count": 52,
+      "paired_discount_cards_count": 44,
       "structured_product_prices_count": 0
     },
     {
@@ -206,14 +201,14 @@
     },
     {
       "brand": "SNOW PEAK",
-      "pages": 32,
+      "pages": 33,
       "promotion_pages": 2,
-      "price_pages": 24,
+      "price_pages": 25,
       "candidate_usable": true,
       "strict_candidate": false,
       "dated_promotion_pages": 0,
       "structured_price_pair_count": 0,
-      "discount_candidate_count": 20,
+      "discount_candidate_count": 22,
       "verified_sample_count": null,
       "verified_correct_count": null,
       "verified_accuracy_pct": null,
@@ -229,13 +224,9 @@
         {
           "url": "https://snowpeakstore.co.kr/goods/event_sale.php?sno=649",
           "error": "robots disallowed path"
-        },
-        {
-          "url": "https://snowpeakstore.co.kr/goods/event_sale.php?sno=663",
-          "error": "robots disallowed path"
         }
       ],
-      "paired_discount_cards_count": 20,
+      "paired_discount_cards_count": 22,
       "structured_product_prices_count": 0
     },
     {
@@ -278,10 +269,10 @@
     },
     {
       "brand": "SALOMON",
-      "pages": 36,
+      "pages": 28,
       "promotion_pages": 1,
-      "price_pages": 1,
-      "candidate_usable": true,
+      "price_pages": 0,
+      "candidate_usable": false,
       "strict_candidate": false,
       "dated_promotion_pages": 0,
       "structured_price_pair_count": 0,
@@ -291,17 +282,28 @@
       "verified_accuracy_pct": null,
       "errors": [],
       "paired_discount_cards_count": 0,
-      "structured_product_prices_count": 1
+      "structured_product_prices_count": 0
     }
   ],
   "owned": {
     "brand": "COLUMBIA",
-    "pages": 33,
-    "promotion_pages": 31,
-    "price_pages": 27,
+    "pages": 13,
+    "promotion_pages": 12,
+    "price_pages": 11,
     "candidate_usable": true,
-    "strict_candidate": true,
+    "strict_candidate": false,
     "paired_discount_cards": [
+      {
+        "name": "남성 익스페디셔니스트 피크 ODX 부츠",
+        "url": "https://www.columbiakorea.co.kr/product/view.asp?pno=20377",
+        "image": "https://assetscdn49.styleship.com/assets/columbia/data/productimages/a/3/C66BM2186010.jpg",
+        "regular_price": 259000,
+        "sale_price": 181300,
+        "discount_pct": 30,
+        "evidence": "남성 익스페디셔니스트 피크 ODX 부츠\n\n\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t181,300원\n\n\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t259,000원\n\n\t\t\t\t\t\t\t\t\t\t\t30%",
+        "status": "candidate_same_card",
+        "price_pair_method": "advertised_rate_check"
+      },
       {
         "name": "공용 다운 투 다크 트래퍼",
         "url": "https://www.columbiakorea.co.kr/product/view.asp?pno=20808",
@@ -314,31 +316,47 @@
         "price_pair_method": "advertised_rate_check"
       }
     ],
-    "dated_promotion_pages": 1,
+    "dated_promotion_pages": 0,
     "structured_product_prices": [],
     "structured_price_pair_count": 0,
-    "discount_candidate_count": 1,
+    "discount_candidate_count": 2,
     "verified_sample_count": null,
     "verified_correct_count": null,
     "verified_accuracy_pct": null,
     "errors": [
       {
+        "url": "https://www.columbiakorea.co.kr/event/261120/teaser.asp",
+        "error": "Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.columbiakorea.co.kr/event/261120/teaser.asp\", waiting until \"domcontentloaded\"\n"
+      },
+      {
+        "url": "https://www.columbiakorea.co.kr/event/261029/efw.asp",
+        "error": "Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.columbiakorea.co.kr/event/261029/efw.asp\", waiting until \"domcontentloaded\"\n"
+      },
+      {
+        "url": "https://www.columbiakorea.co.kr/event/260820/jonas.asp",
+        "error": "Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.columbiakorea.co.kr/event/260820/jonas.asp\", waiting until \"domcontentloaded\"\n"
+      },
+      {
         "url": "https://www.columbiakorea.co.kr/event/240322/montrail1.asp",
         "error": "navigation failed HTTP 404"
       },
       {
-        "url": "https://www.columbiakorea.co.kr/product/view.asp?pno=19322",
-        "error": "navigation failed HTTP 200"
+        "url": "https://www.columbiakorea.co.kr/event/261203/seasonoff.asp",
+        "error": "Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.columbiakorea.co.kr/event/261203/seasonoff.asp\", waiting until \"domcontentloaded\"\n"
       },
       {
-        "url": "https://www.columbiakorea.co.kr/product/view.asp?pno=18774",
-        "error": "navigation failed HTTP 200"
+        "url": "https://www.columbiakorea.co.kr/event/261123/winter_boots.asp",
+        "error": "Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.columbiakorea.co.kr/event/261123/winter_boots.asp\", waiting until \"domcontentloaded\"\n"
+      },
+      {
+        "url": "https://www.columbiakorea.co.kr/event/261013/helvetia-solid.asp",
+        "error": "Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.columbiakorea.co.kr/event/261013/helvetia-solid.asp\", waiting until \"domcontentloaded\"\n"
       }
     ]
   },
   "note": "Candidate coverage only; human verification of dates and paired prices still required.",
-  "run_id": "46929299910",
-  "source_sha": "56cfa4ebbf6b58c6c2995b76dadc326e9f965951",
+  "run_id": "47202292375",
+  "source_sha": "1da6f5f5feb8af3444ecc8a3681edcd325f8bb07",
   "job_status": "failure",
-  "published_at": "2026-12-02T17:08:53.897774+00:00"
+  "published_at": "2026-12-03T21:30:35.290786+00:00"
 }
