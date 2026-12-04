@@ -296,7 +296,7 @@ jobs:
             DAILY_HUB_ONLY="false"
           fi
 
-          echo "run_daily=true" >> "$GITHUB_OUTPUT"
+          df -h /; for p in /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL /opt/microsoft /usr/local/share/boost /usr/share/swift /usr/local/.ghcup; do sudo rm -rf "$p" || true; done; sudo docker image prune --all --force >/dev/null 2>&1 || true; sudo apt-get clean >/dev/null 2>&1 || true; df -h /; echo "run_daily=true" >> "$GITHUB_OUTPUT"
           if [ "${{ github.event_name }}" = "push" ] && [ "${{ github.event.head_commit.message }}" = "Recover weekly END_2026-11-29 once" ]; then
             echo "send_daily_email=true" >> "$GITHUB_OUTPUT"
             echo "debug=false" >> "$GITHUB_OUTPUT"
@@ -320,7 +320,7 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-          cache: "pip"
+          # pip cache off: 3.19 GB restore fills the runner disk (2026-12-04)
           cache-dependency-path: |
             requirements.txt
 
@@ -330,8 +330,8 @@ jobs:
           set -euo pipefail
           python -m pip install --upgrade pip
 
-          if [ -f requirements.txt ]; then
-            pip install -r requirements.txt
+          REQ=requirements.txt; if [ -f requirements-daily-digest.txt ]; then REQ=requirements-daily-digest.txt; fi; if [ -f "$REQ" ]; then
+            pip install -r "$REQ"
           else
             pip install \
               db-dtypes \
