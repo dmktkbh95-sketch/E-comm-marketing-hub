@@ -1,0 +1,23 @@
+# Daily Digest 전용 최소 의존성.
+# daily_digest_live_final.py / daily_digest_session_source.py /
+# scripts/render_daily_png.py / scripts/validate_daily_digest.py /
+# scripts/send_daily_email.py 가 실제로 import 하는 패키지만 담는다.
+# (scikit-learn, sentence-transformers(=torch+nvidia, 약 3~4GB), selenium,
+#  webdriver-manager, matplotlib, pyodbc, tqdm 은 이 워크플로에서 쓰지 않는다.)
+pandas
+numpy
+requests
+beautifulsoup4
+lxml
+html5lib
+python-dateutil
+pytz
+openpyxl
+google-analytics-data
+google-auth
+google-cloud-bigquery
+google-cloud-bigquery-storage
+db-dtypes
+pyarrow
+Pillow
+playwright
