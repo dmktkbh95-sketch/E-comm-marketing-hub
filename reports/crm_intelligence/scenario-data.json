@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-04T10:29:43.785962+00:00",
+  "generated_at": "2026-12-05T02:42:34.765589+00:00",
   "scope": "KR public HTML and first-party script; no runtime send confirmation",
   "stages": [
     {
@@ -62,45 +62,10 @@
       "url": "https://www.thenorthfacekorea.co.kr/",
       "pages": [
         "https://www.thenorthfacekorea.co.kr/",
-        "https://www.thenorthfacekorea.co.kr/event/view/eventlistnf/93003",
-        "https://www.thenorthfacekorea.co.kr/product/NJ1DS67N",
-        "https://www.thenorthfacekorea.co.kr/product/NJ1DS57K",
-        "https://www.thenorthfacekorea.co.kr/event/view/eventlistnf/93003",
-        "https://www.thenorthfacekorea.co.kr/event/view/eventlistnf/93003",
-        "https://www.thenorthfacekorea.co.kr/event/view/eventlistnf/93003",
         "https://www.thenorthfacekorea.co.kr/event/view/eventlistnf/93003"
       ],
       "scripts": [],
-      "evidence": [
-        {
-          "scenario": "welcome",
-          "kind": "visible_text",
-          "source": "https://www.thenorthfacekorea.co.kr/event/view/eventlistnf/93003",
-          "signal": "회원가입",
-          "status": "public_clue"
-        },
-        {
-          "scenario": "loyalty",
-          "kind": "visible_text",
-          "source": "https://www.thenorthfacekorea.co.kr/event/view/eventlistnf/93003",
-          "signal": "생일 쿠폰",
-          "status": "public_clue"
-        },
-        {
-          "scenario": "welcome",
-          "kind": "visible_text",
-          "source": "https://www.thenorthfacekorea.co.kr/product/NJ1DS57K",
-          "signal": "회원가입",
-          "status": "public_clue"
-        },
-        {
-          "scenario": "loyalty",
-          "kind": "visible_text",
-          "source": "https://www.thenorthfacekorea.co.kr/product/NJ1DS57K",
-          "signal": "마일리지 적립",
-          "status": "public_clue"
-        }
-      ],
+      "evidence": [],
       "vendors": [
         {
           "name": "GA4/GTM",
@@ -239,6 +204,13 @@
         {
           "scenario": "welcome",
           "kind": "external_script",
+          "source": "https://www.discovery-expedition.com/_next/static/OeQil_nNsj13HAp9QsDOZ/_buildManifest.js",
+          "signal": "signup",
+          "status": "technical_signal"
+        },
+        {
+          "scenario": "welcome",
+          "kind": "external_script",
           "source": "https://www.discovery-expedition.com/_next/static/chunks/3439-9e92594b6071c006.js",
           "signal": "SIGN_UP",
           "status": "technical_signal"
@@ -278,8 +250,8 @@
         },
         {
           "name": "CREMA",
-          "source": "https://www.discovery-expedition.com/",
-          "kind": "inline_script"
+          "source": "https://www.discovery-expedition.com/_next/static/chunks/1670-0dbc845acedc0cbf.js",
+          "kind": "external_script"
         }
       ],
       "failures": [],
@@ -289,66 +261,13 @@
       "brand": "SALOMON",
       "url": "https://salomon.co.kr/",
       "pages": [
-        "https://salomon.co.kr/",
-        "https://salomon.co.kr/pages/membership"
+        "https://salomon.co.kr/"
       ],
-      "scripts": [
-        "https://salomon.co.kr/cdn/shopifycloud/perf-kit/shopify-perf-kit-3.16.2.min.js",
-        "https://salomon.co.kr/cdn/shopifycloud/storefront/assets/storefront/load_feature-ed94c51f.js"
-      ],
-      "evidence": [
-        {
-          "scenario": "welcome",
-          "kind": "visible_text",
-          "source": "https://salomon.co.kr/",
-          "signal": "신규회원",
-          "status": "public_clue"
-        },
-        {
-          "scenario": "first_order",
-          "kind": "visible_text",
-          "source": "https://salomon.co.kr/",
-          "signal": "첫구매",
-          "status": "public_clue"
-        },
-        {
-          "scenario": "review",
-          "kind": "inline_script",
-          "source": "https://salomon.co.kr/",
-          "signal": "post_purchase",
-          "status": "technical_signal"
-        },
-        {
-          "scenario": "checkout",
-          "kind": "inline_script",
-          "source": "https://salomon.co.kr/",
-          "signal": "Checkout abandon",
-          "status": "technical_signal"
-        }
-      ],
+      "scripts": [],
+      "evidence": [],
       "vendors": [
         {
           "name": "Shopify",
-          "source": "https://salomon.co.kr/",
-          "kind": "inline_script"
-        },
-        {
-          "name": "ChannelTalk",
-          "source": "https://salomon.co.kr/",
-          "kind": "inline_script"
-        },
-        {
-          "name": "GA4/GTM",
-          "source": "https://salomon.co.kr/",
-          "kind": "inline_script"
-        },
-        {
-          "name": "Datarize",
-          "source": "https://salomon.co.kr/",
-          "kind": "script_reference"
-        },
-        {
-          "name": "Clarity",
           "source": "https://salomon.co.kr/",
           "kind": "inline_script"
         }
@@ -431,7 +350,9 @@
       "brand": "K2",
       "url": "https://www.k-village.co.kr/k2",
       "pages": [
-        "https://www.k-village.co.kr/k2"
+        "https://www.k-village.co.kr/k2",
+        "https://www.k-village.co.kr/policies/useTerms",
+        "https://www.k-village.co.kr/policies/privacy"
       ],
       "scripts": [],
       "evidence": [
@@ -440,6 +361,27 @@
           "kind": "visible_text",
           "source": "https://www.k-village.co.kr/k2",
           "signal": "회원가입",
+          "status": "public_clue"
+        },
+        {
+          "scenario": "welcome",
+          "kind": "visible_text",
+          "source": "https://www.k-village.co.kr/policies/useTerms",
+          "signal": "회원가입",
+          "status": "public_clue"
+        },
+        {
+          "scenario": "welcome",
+          "kind": "visible_text",
+          "source": "https://www.k-village.co.kr/policies/privacy",
+          "signal": "회원가입",
+          "status": "public_clue"
+        },
+        {
+          "scenario": "recommend",
+          "kind": "visible_text",
+          "source": "https://www.k-village.co.kr/policies/privacy",
+          "signal": "추천 상품",
           "status": "public_clue"
         }
       ],
@@ -627,6 +569,20 @@
           "source": "https://www.nplus.co.kr/customer/notice.asp",
           "signal": "회원가입",
           "status": "public_clue"
+        },
+        {
+          "scenario": "welcome",
+          "kind": "visible_text",
+          "source": "https://www.nplus.co.kr/customer/membership2.asp",
+          "signal": "회원가입",
+          "status": "public_clue"
+        },
+        {
+          "scenario": "loyalty",
+          "kind": "visible_text",
+          "source": "https://www.nplus.co.kr/customer/membership2.asp",
+          "signal": "마일리지 적립",
+          "status": "public_clue"
         }
       ],
       "vendors": [
@@ -686,25 +642,11 @@
           "status": "public_clue"
         },
         {
-          "scenario": "repeat",
-          "kind": "inline_script",
-          "source": "https://arcteryx.co.kr/",
-          "signal": "재구매",
-          "status": "technical_signal"
-        },
-        {
           "scenario": "welcome",
           "kind": "visible_text",
           "source": "https://arcteryx.co.kr/board/faq",
           "signal": "회원가입",
           "status": "public_clue"
-        },
-        {
-          "scenario": "repeat",
-          "kind": "inline_script",
-          "source": "https://arcteryx.co.kr/board/faq",
-          "signal": "재구매",
-          "status": "technical_signal"
         },
         {
           "scenario": "welcome",
@@ -712,6 +654,13 @@
           "source": "https://arcteryx.co.kr/board/faq/delivery",
           "signal": "회원가입",
           "status": "public_clue"
+        },
+        {
+          "scenario": "repeat",
+          "kind": "inline_script",
+          "source": "https://arcteryx.co.kr/board/faq/delivery",
+          "signal": "재구매",
+          "status": "technical_signal"
         },
         {
           "scenario": "welcome",
@@ -735,18 +684,18 @@
           "status": "public_clue"
         },
         {
+          "scenario": "repeat",
+          "kind": "inline_script",
+          "source": "https://arcteryx.co.kr/contents/terms",
+          "signal": "재구매",
+          "status": "technical_signal"
+        },
+        {
           "scenario": "welcome",
           "kind": "visible_text",
           "source": "https://arcteryx.co.kr/contents/privacy",
           "signal": "회원가입",
           "status": "public_clue"
-        },
-        {
-          "scenario": "repeat",
-          "kind": "inline_script",
-          "source": "https://arcteryx.co.kr/contents/privacy",
-          "signal": "재구매",
-          "status": "technical_signal"
         },
         {
           "scenario": "welcome",
@@ -1007,7 +956,7 @@
         },
         {
           "name": "Kakao",
-          "source": "https://www.columbiakorea.co.kr/customer/faq.asp",
+          "source": "https://www.columbiakorea.co.kr/about/notice.asp",
           "kind": "inline_script"
         }
       ],
