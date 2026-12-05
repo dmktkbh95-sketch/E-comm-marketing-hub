@@ -12,7 +12,7 @@
   "owned_discount_pair_available": true,
   "accessible_brands": 10,
   "accessible_pct": 90.91,
-  "collected_pages": 245,
+  "collected_pages": 240,
   "strict_candidate_brands": 4,
   "strict_candidate_pct": 36.36,
   "target_met_strict_candidate": false,
@@ -24,7 +24,7 @@
   "verified_success_pct": null,
   "verified_sample_count": null,
   "target_met_verified": null,
-  "checked_at_kst": "2026-12-04T19:43:13.737475+09:00",
+  "checked_at_kst": "2026-12-05T11:57:57.771374+09:00",
   "target": 11,
   "denominator": 11,
   "candidate_usable": 7,
@@ -33,9 +33,9 @@
   "brands": [
     {
       "brand": "TNF",
-      "pages": 32,
+      "pages": 30,
       "promotion_pages": 17,
-      "price_pages": 29,
+      "price_pages": 27,
       "candidate_usable": true,
       "strict_candidate": true,
       "dated_promotion_pages": 17,
@@ -76,12 +76,12 @@
     },
     {
       "brand": "DISCOVERY",
-      "pages": 3,
-      "promotion_pages": 2,
+      "pages": 5,
+      "promotion_pages": 4,
       "price_pages": 0,
       "candidate_usable": false,
       "strict_candidate": false,
-      "dated_promotion_pages": 2,
+      "dated_promotion_pages": 4,
       "structured_price_pair_count": 0,
       "discount_candidate_count": 0,
       "verified_sample_count": null,
@@ -89,12 +89,12 @@
       "verified_accuracy_pct": null,
       "errors": [
         {
-          "url": "https://www.discovery-expedition.com/display/promotions?type=EVENT&gf=F",
+          "url": "https://www.discovery-expedition.com/display/promotions/collection/705",
           "error": "HTTP 429; stop requests to origin for this run"
         }
       ],
       "paired_discount_cards_count": 0,
-      "structured_product_prices_count": 5
+      "structured_product_prices_count": 14
     },
     {
       "brand": "BLACKYAK",
@@ -115,9 +115,9 @@
     },
     {
       "brand": "NEPA",
-      "pages": 33,
+      "pages": 36,
       "promotion_pages": 25,
-      "price_pages": 23,
+      "price_pages": 26,
       "candidate_usable": true,
       "strict_candidate": false,
       "dated_promotion_pages": 17,
@@ -126,20 +126,7 @@
       "verified_sample_count": null,
       "verified_correct_count": null,
       "verified_accuracy_pct": null,
-      "errors": [
-        {
-          "url": "https://www.nplus.co.kr/product/best.asp?cno=200",
-          "error": "Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.nplus.co.kr/product/best.asp?cno=200\", waiting until \"domcontentloaded\"\n"
-        },
-        {
-          "url": "https://www.nplus.co.kr/product/best.asp?cno=620",
-          "error": "Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.nplus.co.kr/product/best.asp?cno=620\", waiting until \"domcontentloaded\"\n"
-        },
-        {
-          "url": "https://www.nplus.co.kr/product/best.asp?cno=640",
-          "error": "Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.nplus.co.kr/product/best.asp?cno=640\", waiting until \"domcontentloaded\"\n"
-        }
-      ],
+      "errors": [],
       "paired_discount_cards_count": 0,
       "structured_product_prices_count": 1
     },
@@ -147,17 +134,17 @@
       "brand": "KOLON SPORT",
       "pages": 35,
       "promotion_pages": 15,
-      "price_pages": 28,
+      "price_pages": 22,
       "candidate_usable": true,
       "strict_candidate": true,
       "dated_promotion_pages": 15,
       "structured_price_pair_count": 0,
-      "discount_candidate_count": 539,
+      "discount_candidate_count": 533,
       "verified_sample_count": null,
       "verified_correct_count": null,
       "verified_accuracy_pct": null,
       "errors": [],
-      "paired_discount_cards_count": 539,
+      "paired_discount_cards_count": 533,
       "structured_product_prices_count": 1
     },
     {
@@ -198,7 +185,7 @@
       "errors": [
         {
           "url": "https://www.naturestore.co.kr/",
-          "error": "robots HTTP 403"
+          "error": "robots ClientConnectorCertificateError"
         }
       ],
       "paired_discount_cards_count": 0,
@@ -206,14 +193,14 @@
     },
     {
       "brand": "SNOW PEAK",
-      "pages": 33,
+      "pages": 25,
       "promotion_pages": 2,
-      "price_pages": 25,
+      "price_pages": 17,
       "candidate_usable": true,
       "strict_candidate": false,
       "dated_promotion_pages": 0,
       "structured_price_pair_count": 0,
-      "discount_candidate_count": 22,
+      "discount_candidate_count": 20,
       "verified_sample_count": null,
       "verified_correct_count": null,
       "verified_accuracy_pct": null,
@@ -229,9 +216,13 @@
         {
           "url": "https://snowpeakstore.co.kr/goods/event_sale.php?sno=649",
           "error": "robots disallowed path"
+        },
+        {
+          "url": "https://m.snowpeakstore.co.kr/goods/goods_search.php?keyword=%EB%A8%B8%ED%94%8C%EB%9F%AC",
+          "error": "Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://m.snowpeakstore.co.kr/goods/goods_search.php?keyword=%EB%A8%B8%ED%94%8C%EB%9F%AC\", waiting until \"domcontentloaded\"\n"
         }
       ],
-      "paired_discount_cards_count": 22,
+      "paired_discount_cards_count": 20,
       "structured_product_prices_count": 0
     },
     {
@@ -292,11 +283,11 @@
   ],
   "owned": {
     "brand": "COLUMBIA",
-    "pages": 33,
-    "promotion_pages": 32,
-    "price_pages": 26,
+    "pages": 25,
+    "promotion_pages": 24,
+    "price_pages": 20,
     "candidate_usable": true,
-    "strict_candidate": true,
+    "strict_candidate": false,
     "paired_discount_cards": [
       {
         "name": "남성 익스페디셔니스트 피크 ODX 부츠",
@@ -308,44 +299,37 @@
         "evidence": "남성 익스페디셔니스트 피크 ODX 부츠\n\n\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t181,300원\n\n\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t259,000원\n\n\t\t\t\t\t\t\t\t\t\t\t30%",
         "status": "candidate_same_card",
         "price_pair_method": "advertised_rate_check"
-      },
-      {
-        "name": "공용 다운 투 다크 트래퍼",
-        "url": "https://www.columbiakorea.co.kr/product/view.asp?pno=20808",
-        "image": "https://assetscdn49.styleship.com/assets/columbia/data/productimages/a/3/C66YM0696231.jpg",
-        "regular_price": 85000,
-        "sale_price": 51000,
-        "discount_pct": 40,
-        "evidence": "공용 다운 투 다크 트래퍼\n\n51,000원\n\n85,000원\n40%",
-        "status": "candidate_same_card",
-        "price_pair_method": "advertised_rate_check"
       }
     ],
-    "dated_promotion_pages": 1,
+    "dated_promotion_pages": 0,
     "structured_product_prices": [],
     "structured_price_pair_count": 0,
-    "discount_candidate_count": 2,
+    "discount_candidate_count": 1,
     "verified_sample_count": null,
     "verified_correct_count": null,
     "verified_accuracy_pct": null,
     "errors": [
       {
+        "url": "https://www.columbiakorea.co.kr/event/261029/efw.asp",
+        "error": "Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.columbiakorea.co.kr/event/261029/efw.asp\", waiting until \"domcontentloaded\"\n"
+      },
+      {
         "url": "https://www.columbiakorea.co.kr/event/240322/montrail1.asp",
         "error": "navigation failed HTTP 404"
       },
       {
-        "url": "https://www.columbiakorea.co.kr/product/view.asp?pno=19322",
-        "error": "navigation failed HTTP 200"
+        "url": "https://www.columbiakorea.co.kr/event/261203/seasonoff.asp",
+        "error": "Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.columbiakorea.co.kr/event/261203/seasonoff.asp\", waiting until \"domcontentloaded\"\n"
       },
       {
-        "url": "https://www.columbiakorea.co.kr/product/view.asp?pno=18774",
-        "error": "navigation failed HTTP 200"
+        "url": "https://www.columbiakorea.co.kr/event/view.asp?en=1107",
+        "error": "Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.columbiakorea.co.kr/event/view.asp?en=1107\", waiting until \"domcontentloaded\"\n"
       }
     ]
   },
   "note": "Candidate coverage only; human verification of dates and paired prices still required.",
-  "run_id": "47318266160",
-  "source_sha": "c45cf3bf5033db4efe8e6da9e073634e43146ccf",
+  "run_id": "47470408388",
+  "source_sha": "afa5a0c8c80cc44be397f61921e9772e6f483574",
   "job_status": "failure",
-  "published_at": "2026-12-04T11:04:31.928992+00:00"
+  "published_at": "2026-12-05T03:19:29.052652+00:00"
 }
