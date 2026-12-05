@@ -1,16 +1,15 @@
 {
   "version": "3.0",
-  "report_date": "2026-12-02",
-  "generated_at_kst": "2026-12-03T07:47:04+09:00",
-  "status": "PARTIAL",
+  "report_date": "2026-12-04",
+  "generated_at_kst": "2026-12-05T17:56:05+09:00",
+  "status": "READY",
   "executive": {
     "headline": "원천 복구 우선",
-    "business_status": "PARTIAL",
+    "business_status": "READY",
     "priority_blockers": [
       "PAID_COST_FRESHNESS",
       "WAREHOUSE_ETL_FRESHNESS",
-      "MSSQL_STOCK_ACCESS",
-      "CHANNEL_QA"
+      "MSSQL_STOCK_ACCESS"
     ],
     "current_7d_status": "incomplete",
     "actions_open": 19,
@@ -23,8 +22,8 @@
     "decision": "복구 및 원천 정합성 확인이 최우선. Paid 예산 재배분이나 상품 예상 매출액은 데이터 검증 전 실행하지 않음."
   },
   "weekly": {
-    "period": "2026-11-26 ~ 2026-12-02",
-    "comparison_period": "2026-11-19 ~ 2026-11-25",
+    "period": "2026-11-28 ~ 2026-12-04",
+    "comparison_period": "2026-11-21 ~ 2026-11-27",
     "status": "incomplete",
     "current": {
       "status": "incomplete",
@@ -37,16 +36,16 @@
       "status": "complete",
       "missing_dates": [],
       "total": {
-        "sessions": 182419.0,
-        "orders": 1714.0,
-        "revenue": 284524125.0,
-        "cvr": 0.009395951079657272
+        "sessions": 158973.0,
+        "orders": 1612.0,
+        "revenue": 268659624.0,
+        "cvr": 0.010140086681386147
       }
     },
     "wow_pct": {},
     "yoy": {
       "status": "unavailable",
-      "period": "2025-11-27 ~ 2025-12-03",
+      "period": "2025-11-29 ~ 2025-12-05",
       "alignment": "same_weekday_364_days",
       "source": null,
       "reference": {
@@ -63,8 +62,8 @@
   "calendar": {
     "status": "available",
     "current_status": "records_present",
-    "yoy_window": "2025-11-27 ~ 2025-12-03",
-    "current_window": "2026-11-26 ~ 2026-12-02",
+    "yoy_window": "2025-11-29 ~ 2025-12-05",
+    "current_window": "2026-11-28 ~ 2026-12-04",
     "current": [
       {
         "date": "2026-11-20",
@@ -87,20 +86,6 @@
       }
     ],
     "last_year_confirmed": [
-      {
-        "date": "2025-11-27",
-        "end_date": null,
-        "kind": "message",
-        "channel": null,
-        "title": "카카오 · Winter Festival Last Weekend",
-        "detail": "발송 실적: 유입 8,997, 매출 1,120만원",
-        "source": "W48 · 3p",
-        "origin": "marketing_calendar_2025",
-        "status": "confirmed",
-        "year": 2025,
-        "sent_count": null,
-        "sent_confirmed": null
-      },
       {
         "date": "2025-11-30",
         "end_date": null,
@@ -128,38 +113,51 @@
         "year": 2025,
         "sent_count": null,
         "sent_confirmed": null
-      }
-    ],
-    "last_year_planned": [
-      {
-        "date": "2025-11-27",
-        "end_date": null,
-        "kind": "message",
-        "channel": "KAKAO",
-        "title": "윈터페스티벌 라스트콜",
-        "detail": null,
-        "source": "트래픽현황 2026 · 2025 비교기준 58행",
-        "origin": "owned_message_2025",
-        "status": "planned",
-        "year": 2025,
-        "sent_count": null,
-        "sent_confirmed": false
       },
       {
-        "date": "2025-11-28",
+        "date": "2025-12-04",
+        "end_date": null,
+        "kind": "message",
+        "channel": "EDM",
+        "title": "(광고) 컬럼비아 윈터 시즌 오프 UP T0 30%! 40만원 이상 구매 시 다운넥 증정!",
+        "detail": null,
+        "source": "트래픽현황 2026 · 2025 비교기준 72행",
+        "origin": "owned_message_2025",
+        "status": "confirmed",
+        "year": 2025,
+        "sent_count": 113051,
+        "sent_confirmed": true
+      },
+      {
+        "date": "2025-12-04",
+        "end_date": null,
+        "kind": "event",
+        "channel": null,
+        "title": "Winter Season Off",
+        "detail": "시즌 오프 프로모션 시작 (W49 성과 보고)",
+        "source": "W49 · 3~4p",
+        "origin": "marketing_calendar_2025",
+        "status": "confirmed",
+        "year": 2025,
+        "sent_count": null,
+        "sent_confirmed": null
+      },
+      {
+        "date": "2025-12-04",
         "end_date": null,
         "kind": "message",
         "channel": null,
-        "title": "카카오 · Winter Festival Last Call",
-        "detail": "종료 리마인드 계획에 기재 (11/27 실발송 기록과 별개)",
-        "source": "W47 · 3p, W46 · 9p",
+        "title": "카카오 · Winter Season Off",
+        "detail": "발송 실적: 유입 8,158, 매출 790만원",
+        "source": "W49 · 3p",
         "origin": "marketing_calendar_2025",
-        "status": "planned",
+        "status": "confirmed",
         "year": 2025,
         "sent_count": null,
         "sent_confirmed": null
       }
     ],
+    "last_year_planned": [],
     "interpretation": "일정/발송과 매출의 시간적 일치는 인과 효과나 순증분 매출의 증거가 아님",
     "current_source_summary": {
       "verified_campaigns": 1,
@@ -427,31 +425,9 @@
       "observed": "MSSQL 재고 접근 상태 connection_error",
       "next_step": "GitHub Actions 러너에서 허용 IP/VPN/DB 포트 1433과 읽기 전용 연결 진단",
       "unsafe_operation": "방화벽 임의 개방·관리자 자격 증명 공개·DB 원본 변경 금지"
-    },
-    {
-      "code": "CHANNEL_QA",
-      "priority": "P0",
-      "owner": "GA4/BigQuery 담당",
-      "observed": "채널 합산과 전체 세션 불일치, ETC 귀속 오류",
-      "next_step": "동일 세션 키/기간/귀속 규칙으로 재집계 후 ETC·Paid·Organic 중복 제거 확인",
-      "unsafe_operation": "채널 데이터 정상화 전 매체별 원인·성과 단정 금지"
     }
   ],
   "actions": [
-    {
-      "id": "AGENCY_ATTRIBUTION",
-      "title": "대행사 채널 귀속 데이터 우선 점검",
-      "owner": "데이터/퍼포먼스 대행사",
-      "priority": "P0",
-      "status": "OPEN"
-    },
-    {
-      "id": "CHANNEL_QA",
-      "title": "채널별 성과 분석 보류",
-      "owner": "데이터/GA4 담당",
-      "priority": "P0",
-      "status": "OPEN"
-    },
     {
       "id": "MSSQL_STOCK_ACCESS",
       "title": "MSSQL 실재고 조회 접근 문제 해결",
@@ -506,6 +482,20 @@
       "title": "CRM 세그먼트 집계 연동",
       "owner": "CRM/데이터 담당",
       "priority": "P2",
+      "status": "OPEN"
+    },
+    {
+      "id": "AGENCY_ATTRIBUTION",
+      "title": "대행사 채널 귀속 데이터 우선 점검",
+      "owner": "데이터/퍼포먼스 대행사",
+      "priority": "P0",
+      "status": "OPEN"
+    },
+    {
+      "id": "CHANNEL_QA",
+      "title": "채널별 성과 분석 보류",
+      "owner": "데이터/GA4 담당",
+      "priority": "P0",
       "status": "OPEN"
     },
     {

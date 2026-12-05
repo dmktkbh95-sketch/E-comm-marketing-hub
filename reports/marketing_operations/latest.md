@@ -1,6 +1,6 @@
-# CSK Marketing Operations 3.0 — 2026-12-02
+# CSK Marketing Operations 3.0 — 2026-12-04
 
-**보고 상태: PARTIAL** · 원천 복구 우선
+**보고 상태: READY** · 원천 복구 우선
 
 ## Executive Summary
 복구 및 원천 정합성 확인이 최우선. Paid 예산 재배분이나 상품 예상 매출액은 데이터 검증 전 실행하지 않음.
@@ -13,21 +13,20 @@
 
 ## 7일 KPI (전주 완결 기간 비교)
 상태: **incomplete**
-기간: 2026-11-26 ~ 2026-12-02 / 비교: 2026-11-19 ~ 2026-11-25
+기간: 2026-11-28 ~ 2026-12-04 / 비교: 2026-11-21 ~ 2026-11-27
 - 7일 중 일별 KPI 누락/이상 존재. 기간 합계를 만들지 않음
 - 현재 기간 누락일: 2026-11-29
 - 비교 기간 누락일: 
 
 ## 마케팅 캘린더 (기간과 출처 확인)
-올해 2026-11-26 ~ 2026-12-02: records_present
-전년 동요일 대응 기간 2025-11-27 ~ 2025-12-03: available
+올해 2026-11-28 ~ 2026-12-04: records_present
+전년 동요일 대응 기간 2025-11-29 ~ 2025-12-05: available
 ### 전년 확인 활동
-- 2025-11-27 [message] 카카오 · Winter Festival Last Weekend · W48 · 3p
 - 2025-11-30 [event] 무신사 타임세일 · Helvetia · W49 · 11p
 - 2025-12-02 [event] 인플루언서 오가닉 콘텐츠 · W49 · 11p
-### 전년 계획만 확인된 활동 (실행 미확인)
-- 2025-11-27 윈터페스티벌 라스트콜
-- 2025-11-28 카카오 · Winter Festival Last Call
+- 2025-12-04 [message] (광고) 컬럼비아 윈터 시즌 오프 UP T0 30%! 40만원 이상 구매 시 다운넥 증정! · 트래픽현황 2026 · 2025 비교기준 72행
+- 2025-12-04 [event] Winter Season Off · W49 · 3~4p
+- 2025-12-04 [message] 카카오 · Winter Season Off · W49 · 3p
 
 ## 상품/PDP 개선 검토
 - [MEASUREMENT_QA] Amaze Puff Hooded Jacket (C74WR9847309) · PDP 759 · Cart 0.13% · 구매 이벤트와 어드민 상품코드 일치 여부 검증 필요
@@ -66,7 +65,6 @@ Meta/Google 소재별 14일 노출·클릭 원본 미연결
 - **PAID_COST_FRESHNESS** [매체 담당/대행사]: 광고비 상태 stale, 최종 비용일 2026-04-06. 광고 매체별 원천 export/API 인증·적재 스케줄 복구, 일별 합계·통화/세금/캠페인 코드 대조
 - **WAREHOUSE_ETL_FRESHNESS** [데이터 엔지니어]: 주문 마트 stale, CRM stale. 원천/대상 수정시각·ETL 로그·삭제/덮어쓰기 모드 검토 후 증분 동기화 및 어드민 주문건수 대조
 - **MSSQL_STOCK_ACCESS** [인프라/DBA]: MSSQL 재고 접근 상태 connection_error. GitHub Actions 러너에서 허용 IP/VPN/DB 포트 1433과 읽기 전용 연결 진단
-- **CHANNEL_QA** [GA4/BigQuery 담당]: 채널 합산과 전체 세션 불일치, ETC 귀속 오류. 동일 세션 키/기간/귀속 규칙으로 재집계 후 ETC·Paid·Organic 중복 제거 확인
 
 ## CRM/캠페인 증분효과
 상태: awaiting_private_aggregates
