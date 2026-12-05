@@ -185531,6 +185531,57 @@
               "alt": ""
             }
           ]
+        },
+        {
+          "brand": "블랙야크",
+          "query": "블랙야크",
+          "status": "ok",
+          "status_label": "수집 성공",
+          "headline": "다이아퓨즈 다운자켓",
+          "main_copy": "강한 내구성과 뛰어난 경량성",
+          "sub_copy": "경험해보지 못한 고기능성 원단",
+          "tags": [
+            "남성 의류",
+            "여성 의류",
+            "신발",
+            "등산배낭"
+          ],
+          "cards": [
+            "스톤마스터",
+            "폴라텍 알파",
+            "방한화"
+          ],
+          "keyword_highlights": [
+            "남성 의류",
+            "여성 의류",
+            "신발",
+            "등산배낭",
+            "스톤마스터",
+            "폴라텍 알파"
+          ],
+          "collected_at": "2026-12-05 23:22:10",
+          "source": "https://search.naver.com/search.naver?query=%EB%B8%94%EB%9E%99%EC%95%BC%ED%81%AC",
+          "capture_path": "reports/daily_digest/data/powerlink_captures/블랙야크.png",
+          "capture_method": "playwright_element:desktop",
+          "hero_image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261120_282%2F179514825355628BKO_PNG%2F6affc9dd0d1bd7da8d29ce98.png&type=o&size=472x472&ttype=input&autoRotate=true",
+          "thumb_area_image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261120_282%2F179514825355628BKO_PNG%2F6affc9dd0d1bd7da8d29ce98.png&type=o&size=472x472&ttype=input&autoRotate=true",
+          "cards_detail": [
+            {
+              "name": "스톤마스터",
+              "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261130_188%2F1796020314325CDgHa_JPEG%2F6b0d185ab77f5ae316ea534e.jpg&type=o&size=232x152&ttype=input&autoRotate=true",
+              "alt": ""
+            },
+            {
+              "name": "폴라텍 알파",
+              "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261130_276%2F1796020314323OMbQ1_JPEG%2F6b0d185ab77f5ae316ea534c.jpg&type=o&size=232x152&ttype=input&autoRotate=true",
+              "alt": ""
+            },
+            {
+              "name": "방한화",
+              "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261130_268%2F1796020314324wl9wA_JPEG%2F6b0d185ab77f5ae316ea534d.jpg&type=o&size=232x152&ttype=input&autoRotate=true",
+              "alt": ""
+            }
+          ]
         }
       ],
       "아이더": [
@@ -185619,6 +185670,57 @@
           "capture_method": "playwright_element:desktop",
           "hero_image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261103_69%2F1793693339459FimRc_PNG%2F6ae9969b665bc71c453e793e.png&type=o&size=472x472&ttype=input&autoRotate=true",
           "thumb_area_image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261103_69%2F1793693339459FimRc_PNG%2F6ae9969b665bc71c453e793e.png&type=o&size=472x472&ttype=input&autoRotate=true",
+          "cards_detail": [
+            {
+              "name": "트리니티퀸",
+              "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261117_91%2F1794895142193rL1qK_PNG%2F6afbed26543678f8b80d8baf.png&type=o&size=232x152&ttype=input&autoRotate=true",
+              "alt": ""
+            },
+            {
+              "name": "솔라스피어",
+              "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261110_141%2F1794278780093q6xsM_PNG%2F6af2857cd29e289f129178ae.png&type=o&size=232x152&ttype=input&autoRotate=true",
+              "alt": ""
+            },
+            {
+              "name": "에어로스피어",
+              "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261110_104%2F1794278780095E8Kw2_PNG%2F6af2857cd29e289f129178b1.png&type=o&size=232x152&ttype=input&autoRotate=true",
+              "alt": ""
+            }
+          ]
+        },
+        {
+          "brand": "K2",
+          "query": "K2",
+          "status": "ok",
+          "status_label": "수집 성공",
+          "headline": "K2 씬에어 아토",
+          "main_copy": "씬다운에 더블챔버시스템으로",
+          "sub_copy": "더욱 완벽해진 씬에어",
+          "tags": [
+            "K2패딩",
+            "씬에어",
+            "플라이하이크",
+            "등산화"
+          ],
+          "cards": [
+            "트리니티퀸",
+            "솔라스피어",
+            "에어로스피어"
+          ],
+          "keyword_highlights": [
+            "K2패딩",
+            "씬에어",
+            "플라이하이크",
+            "등산화",
+            "트리니티퀸",
+            "솔라스피어"
+          ],
+          "collected_at": "2026-12-05 23:22:10",
+          "source": "https://search.naver.com/search.naver?query=K2",
+          "capture_path": "reports/daily_digest/data/powerlink_captures/K2.png",
+          "capture_method": "playwright_element:desktop",
+          "hero_image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261103_175%2F1793693635429t51xI_PNG%2F6ae997c3bbea66c1e50ecab0.png&type=o&size=472x472&ttype=input&autoRotate=true",
+          "thumb_area_image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261103_175%2F1793693635429t51xI_PNG%2F6ae997c3bbea66c1e50ecab0.png&type=o&size=472x472&ttype=input&autoRotate=true",
           "cards_detail": [
             {
               "name": "트리니티퀸",
@@ -185792,9 +185894,60 @@
               "alt": ""
             }
           ]
+        },
+        {
+          "brand": "네파",
+          "query": "네파",
+          "status": "ok",
+          "status_label": "수집 성공",
+          "headline": "네파 아르테",
+          "main_copy": "도시라는 야생에서도 자신있는",
+          "sub_copy": "아르테라면, 네버패닉",
+          "tags": [
+            "바람막이",
+            "신상 모아보기",
+            "등산화",
+            "신규혜택"
+          ],
+          "cards": [
+            "아르테 필드파카",
+            "아르테 럭스테크",
+            "프리미아 럭스"
+          ],
+          "keyword_highlights": [
+            "바람막이",
+            "신상 모아보기",
+            "등산화",
+            "신규혜택",
+            "아르테 필드파카",
+            "아르테 럭스테크"
+          ],
+          "collected_at": "2026-12-05 23:22:10",
+          "source": "https://search.naver.com/search.naver?query=%EB%84%A4%ED%8C%8C",
+          "capture_path": "reports/daily_digest/data/powerlink_captures/네파.png",
+          "capture_method": "playwright_element:desktop",
+          "hero_image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261103_29%2F17936759666561hVJj_JPEG%2F6ae952be379d9324cd4ee583.jpg&type=o&size=472x472&ttype=input&autoRotate=true",
+          "thumb_area_image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261103_29%2F17936759666561hVJj_JPEG%2F6ae952be379d9324cd4ee583.jpg&type=o&size=472x472&ttype=input&autoRotate=true",
+          "cards_detail": [
+            {
+              "name": "아르테 필드파카",
+              "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261103_287%2F1793675966658NoSI4_JPEG%2F6ae952be379d9324cd4ee585.jpg&type=o&size=232x152&ttype=input&autoRotate=true",
+              "alt": ""
+            },
+            {
+              "name": "아르테 럭스테크",
+              "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261127_94%2F1795763981457RHn0t_JPEG%2F6b092f0d6d4aaea50930cf66.jpg&type=o&size=232x152&ttype=input&autoRotate=true",
+              "alt": ""
+            },
+            {
+              "name": "프리미아 럭스",
+              "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261127_146%2F1795763903723XxwIh_JPEG%2F6b092ebf9591f5946124dc91.jpg&type=o&size=232x152&ttype=input&autoRotate=true",
+              "alt": ""
+            }
+          ]
         }
       ]
     }
   },
-  "updated_at": "2026-12-05 12:15:01"
+  "updated_at": "2026-12-05 23:29:35"
 }
