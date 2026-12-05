@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "status": "source_incomplete",
-  "report_date": "2026-12-02",
-  "current_period": "2026-11-26 ~ 2026-12-02",
-  "previous_period": "2026-11-19 ~ 2026-11-25",
+  "report_date": "2026-12-04",
+  "current_period": "2026-11-28 ~ 2026-12-04",
+  "previous_period": "2026-11-21 ~ 2026-11-27",
   "channels": [],
   "quality": {
     "missing_dates": [],
