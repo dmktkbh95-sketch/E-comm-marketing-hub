@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-05T02:42:34.765589+00:00",
+  "generated_at": "2026-12-06T01:56:24.829608+00:00",
   "scope": "KR public HTML and first-party script; no runtime send confirmation",
   "stages": [
     {
@@ -60,41 +60,17 @@
     {
       "brand": "TNF",
       "url": "https://www.thenorthfacekorea.co.kr/",
-      "pages": [
-        "https://www.thenorthfacekorea.co.kr/",
-        "https://www.thenorthfacekorea.co.kr/event/view/eventlistnf/93003"
-      ],
+      "pages": [],
       "scripts": [],
       "evidence": [],
-      "vendors": [
+      "vendors": [],
+      "failures": [
         {
-          "name": "GA4/GTM",
           "source": "https://www.thenorthfacekorea.co.kr/",
-          "kind": "inline_script"
-        },
-        {
-          "name": "Groobee",
-          "source": "https://www.thenorthfacekorea.co.kr/",
-          "kind": "inline_script"
-        },
-        {
-          "name": "Meta Pixel",
-          "source": "https://www.thenorthfacekorea.co.kr/",
-          "kind": "inline_script"
-        },
-        {
-          "name": "CREMA",
-          "source": "https://www.thenorthfacekorea.co.kr/",
-          "kind": "inline_script"
-        },
-        {
-          "name": "Clarity",
-          "source": "https://www.thenorthfacekorea.co.kr/",
-          "kind": "inline_script"
+          "reason": "robots HTTP 403"
         }
       ],
-      "failures": [],
-      "status": "scanned"
+      "status": "blocked_or_unavailable"
     },
     {
       "brand": "KOLON SPORT",
@@ -283,17 +259,11 @@
       ],
       "scripts": [
         "https://www.byn.kr/_skin/sw_kor_bcc/common_js/app_info.js",
-        "https://www.byn.kr/_skin/sw_kor_bcc/common_js/common.js",
-        "https://www.byn.kr/_skin/sw_kor_bcc/common_js/gnb_data.js",
-        "https://www.byn.kr/_skin/sw_kor_bcc/common_js/handlebars.js",
-        "https://www.byn.kr/_skin/sw_kor_bcc/common_js/handlebars_helper.js",
-        "https://www.byn.kr/_skin/sw_kor_bcc/common_js/swiper/swiper-bundle.min.js",
-        "https://www.byn.kr/_skin/sw_kor_bcc/common_js/swiper/swiper-helper.js",
-        "https://www.byn.kr/_skin/sw_kor_bcc/common_js/util.js",
         "https://www.byn.kr/_skin/sw_kor_bcc/script.js",
         "https://www.byn.kr/_skin/sw_kor_bcc/slick.min.js",
         "https://www.byn.kr/_skin/sw_kor_bcc/swiper.min.js",
-        "https://www.byn.kr/wm_engine_SW/_engine/common/jquery/jquery-1.11.3.min.js"
+        "https://www.byn.kr/wm_engine_SW/_engine/common/jquery/jquery-1.11.3.min.js",
+        "https://www.byn.kr/wm_engine_SW/_engine/common/jquery/jquery-ui-1.11.3.min.js"
       ],
       "evidence": [
         {
@@ -350,9 +320,7 @@
       "brand": "K2",
       "url": "https://www.k-village.co.kr/k2",
       "pages": [
-        "https://www.k-village.co.kr/k2",
-        "https://www.k-village.co.kr/policies/useTerms",
-        "https://www.k-village.co.kr/policies/privacy"
+        "https://www.k-village.co.kr/k2"
       ],
       "scripts": [],
       "evidence": [
@@ -361,27 +329,6 @@
           "kind": "visible_text",
           "source": "https://www.k-village.co.kr/k2",
           "signal": "회원가입",
-          "status": "public_clue"
-        },
-        {
-          "scenario": "welcome",
-          "kind": "visible_text",
-          "source": "https://www.k-village.co.kr/policies/useTerms",
-          "signal": "회원가입",
-          "status": "public_clue"
-        },
-        {
-          "scenario": "welcome",
-          "kind": "visible_text",
-          "source": "https://www.k-village.co.kr/policies/privacy",
-          "signal": "회원가입",
-          "status": "public_clue"
-        },
-        {
-          "scenario": "recommend",
-          "kind": "visible_text",
-          "source": "https://www.k-village.co.kr/policies/privacy",
-          "signal": "추천 상품",
           "status": "public_clue"
         }
       ],
@@ -424,9 +371,7 @@
       "brand": "EIDER",
       "url": "https://www.k-village.co.kr/eider",
       "pages": [
-        "https://www.k-village.co.kr/eider",
-        "https://www.k-village.co.kr/policies/useTerms",
-        "https://www.k-village.co.kr/policies/privacy"
+        "https://www.k-village.co.kr/eider"
       ],
       "scripts": [],
       "evidence": [
@@ -435,27 +380,6 @@
           "kind": "visible_text",
           "source": "https://www.k-village.co.kr/eider",
           "signal": "회원가입",
-          "status": "public_clue"
-        },
-        {
-          "scenario": "welcome",
-          "kind": "visible_text",
-          "source": "https://www.k-village.co.kr/policies/useTerms",
-          "signal": "회원가입",
-          "status": "public_clue"
-        },
-        {
-          "scenario": "welcome",
-          "kind": "visible_text",
-          "source": "https://www.k-village.co.kr/policies/privacy",
-          "signal": "회원가입",
-          "status": "public_clue"
-        },
-        {
-          "scenario": "recommend",
-          "kind": "visible_text",
-          "source": "https://www.k-village.co.kr/policies/privacy",
-          "signal": "추천 상품",
           "status": "public_clue"
         }
       ],
@@ -503,8 +427,7 @@
         "https://www.nplus.co.kr/customer/membership.asp",
         "https://www.nplus.co.kr/customer/policy.asp",
         "https://www.nplus.co.kr/customer/faq.asp",
-        "https://www.nplus.co.kr/customer/notice.asp",
-        "https://www.nplus.co.kr/customer/membership2.asp"
+        "https://www.nplus.co.kr/customer/notice.asp"
       ],
       "scripts": [
         "https://www.nplus.co.kr/pc/resource/js/pages/filter.js",
@@ -524,64 +447,8 @@
         {
           "scenario": "welcome",
           "kind": "visible_text",
-          "source": "https://www.nplus.co.kr/customer/membership.asp",
-          "signal": "회원가입",
-          "status": "public_clue"
-        },
-        {
-          "scenario": "first_order",
-          "kind": "visible_text",
-          "source": "https://www.nplus.co.kr/customer/membership.asp",
-          "signal": "첫구매",
-          "status": "public_clue"
-        },
-        {
-          "scenario": "coupon",
-          "kind": "visible_text",
-          "source": "https://www.nplus.co.kr/customer/membership.asp",
-          "signal": "쿠폰 유효기간",
-          "status": "public_clue"
-        },
-        {
-          "scenario": "review",
-          "kind": "visible_text",
-          "source": "https://www.nplus.co.kr/customer/membership.asp",
-          "signal": "구매 후",
-          "status": "public_clue"
-        },
-        {
-          "scenario": "loyalty",
-          "kind": "visible_text",
-          "source": "https://www.nplus.co.kr/customer/membership.asp",
-          "signal": "생일쿠폰",
-          "status": "public_clue"
-        },
-        {
-          "scenario": "welcome",
-          "kind": "visible_text",
-          "source": "https://www.nplus.co.kr/customer/faq.asp",
-          "signal": "회원가입",
-          "status": "public_clue"
-        },
-        {
-          "scenario": "welcome",
-          "kind": "visible_text",
           "source": "https://www.nplus.co.kr/customer/notice.asp",
           "signal": "회원가입",
-          "status": "public_clue"
-        },
-        {
-          "scenario": "welcome",
-          "kind": "visible_text",
-          "source": "https://www.nplus.co.kr/customer/membership2.asp",
-          "signal": "회원가입",
-          "status": "public_clue"
-        },
-        {
-          "scenario": "loyalty",
-          "kind": "visible_text",
-          "source": "https://www.nplus.co.kr/customer/membership2.asp",
-          "signal": "마일리지 적립",
           "status": "public_clue"
         }
       ],
@@ -608,7 +475,7 @@
         },
         {
           "name": "Criteo",
-          "source": "https://www.nplus.co.kr/main/main.asp",
+          "source": "https://www.nplus.co.kr/product/best.asp",
           "kind": "script_reference"
         }
       ],
@@ -627,9 +494,7 @@
         "https://arcteryx.co.kr/",
         "https://arcteryx.co.kr/board/faq",
         "https://arcteryx.co.kr/board/faq/delivery",
-        "https://arcteryx.co.kr/board/notice",
         "https://arcteryx.co.kr/contents/terms",
-        "https://arcteryx.co.kr/contents/privacy",
         "https://arcteryx.co.kr/board/faq/product"
       ],
       "scripts": [],
@@ -640,6 +505,13 @@
           "source": "https://arcteryx.co.kr/",
           "signal": "회원가입",
           "status": "public_clue"
+        },
+        {
+          "scenario": "repeat",
+          "kind": "inline_script",
+          "source": "https://arcteryx.co.kr/",
+          "signal": "재구매",
+          "status": "technical_signal"
         },
         {
           "scenario": "welcome",
@@ -656,44 +528,9 @@
           "status": "public_clue"
         },
         {
-          "scenario": "repeat",
-          "kind": "inline_script",
-          "source": "https://arcteryx.co.kr/board/faq/delivery",
-          "signal": "재구매",
-          "status": "technical_signal"
-        },
-        {
-          "scenario": "welcome",
-          "kind": "visible_text",
-          "source": "https://arcteryx.co.kr/board/notice",
-          "signal": "회원가입",
-          "status": "public_clue"
-        },
-        {
-          "scenario": "repeat",
-          "kind": "inline_script",
-          "source": "https://arcteryx.co.kr/board/notice",
-          "signal": "재구매",
-          "status": "technical_signal"
-        },
-        {
           "scenario": "welcome",
           "kind": "visible_text",
           "source": "https://arcteryx.co.kr/contents/terms",
-          "signal": "회원가입",
-          "status": "public_clue"
-        },
-        {
-          "scenario": "repeat",
-          "kind": "inline_script",
-          "source": "https://arcteryx.co.kr/contents/terms",
-          "signal": "재구매",
-          "status": "technical_signal"
-        },
-        {
-          "scenario": "welcome",
-          "kind": "visible_text",
-          "source": "https://arcteryx.co.kr/contents/privacy",
           "signal": "회원가입",
           "status": "public_clue"
         },
@@ -703,6 +540,13 @@
           "source": "https://arcteryx.co.kr/board/faq/product",
           "signal": "회원가입",
           "status": "public_clue"
+        },
+        {
+          "scenario": "repeat",
+          "kind": "inline_script",
+          "source": "https://arcteryx.co.kr/board/faq/product",
+          "signal": "재구매",
+          "status": "technical_signal"
         }
       ],
       "vendors": [
@@ -712,8 +556,17 @@
           "kind": "inline_script"
         }
       ],
-      "failures": [],
-      "status": "scanned"
+      "failures": [
+        {
+          "source": "https://arcteryx.co.kr/board/notice",
+          "reason": "ClientConnectorError"
+        },
+        {
+          "source": "https://arcteryx.co.kr/contents/privacy",
+          "reason": "ClientConnectorError"
+        }
+      ],
+      "status": "partial"
     },
     {
       "brand": "SNOW PEAK",
