@@ -1,7 +1,7 @@
 {
   "version": "3.0",
-  "report_date": "2026-12-04",
-  "generated_at_kst": "2026-12-05T18:09:17+09:00",
+  "report_date": "2026-12-05",
+  "generated_at_kst": "2026-12-06T17:41:56+09:00",
   "status": "READY",
   "executive": {
     "headline": "원천 복구 우선",
@@ -22,8 +22,8 @@
     "decision": "복구 및 원천 정합성 확인이 최우선. Paid 예산 재배분이나 상품 예상 매출액은 데이터 검증 전 실행하지 않음."
   },
   "weekly": {
-    "period": "2026-11-28 ~ 2026-12-04",
-    "comparison_period": "2026-11-21 ~ 2026-11-27",
+    "period": "2026-11-29 ~ 2026-12-05",
+    "comparison_period": "2026-11-22 ~ 2026-11-28",
     "status": "incomplete",
     "current": {
       "status": "incomplete",
@@ -36,16 +36,16 @@
       "status": "complete",
       "missing_dates": [],
       "total": {
-        "sessions": 158973.0,
-        "orders": 1612.0,
-        "revenue": 268659624.0,
-        "cvr": 0.010140086681386147
+        "sessions": 149002.0,
+        "orders": 1557.0,
+        "revenue": 260626070.0,
+        "cvr": 0.01044952416746084
       }
     },
     "wow_pct": {},
     "yoy": {
       "status": "unavailable",
-      "period": "2025-11-29 ~ 2025-12-05",
+      "period": "2025-11-30 ~ 2025-12-06",
       "alignment": "same_weekday_364_days",
       "source": null,
       "reference": {
@@ -62,8 +62,8 @@
   "calendar": {
     "status": "available",
     "current_status": "records_present",
-    "yoy_window": "2025-11-29 ~ 2025-12-05",
-    "current_window": "2026-11-28 ~ 2026-12-04",
+    "yoy_window": "2025-11-30 ~ 2025-12-06",
+    "current_window": "2026-11-29 ~ 2026-12-05",
     "current": [
       {
         "date": "2026-11-20",
