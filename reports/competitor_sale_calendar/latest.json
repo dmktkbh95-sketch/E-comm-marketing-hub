@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-07",
-  "generated_at_kst": "2026-12-07T13:36:05+09:00",
+  "as_of": "2026-12-08",
+  "generated_at_kst": "2026-12-08T07:06:29+09:00",
   "status": "stale",
   "freshness": {
     "last_snapshot": "2026-12-02",
-    "lag_days": 5,
-    "snapshot_days": 60,
+    "lag_days": 6,
+    "snapshot_days": 59,
     "lookback_days": 65
   },
   "counts": {
@@ -595,7 +595,7 @@
     }
   ],
   "provenance": {
-    "snapshots": 60,
+    "snapshots": 59,
     "registry_events": 12,
     "disclaimer": "관측일≠실제 세일 시작일. 종료일 확인이 안 된 세일은 미래일까지 칠하지 않습니다.",
     "discounts": "상품/브랜드별 할인율이 아닌 프로모션 홍보 문구만 반영할 수 있습니다.",
