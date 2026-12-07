@@ -1,10 +1,9 @@
 {
-  "discount_pair_brands": 6,
-  "discount_pair_coverage_pct": 54.55,
+  "discount_pair_brands": 7,
+  "discount_pair_coverage_pct": 63.64,
   "discount_pair_target_met": false,
   "discount_pair_missing_brands": [
     "DISCOVERY",
-    "NEPA",
     "NATIONAL GEOGRAPHIC",
     "MILLET",
     "SALOMON"
@@ -12,9 +11,9 @@
   "owned_discount_pair_available": true,
   "accessible_brands": 10,
   "accessible_pct": 90.91,
-  "collected_pages": 239,
-  "strict_candidate_brands": 4,
-  "strict_candidate_pct": 36.36,
+  "collected_pages": 252,
+  "strict_candidate_brands": 5,
+  "strict_candidate_pct": 45.45,
   "target_met_strict_candidate": false,
   "measurement_available": true,
   "structured_evidence_brands": 0,
@@ -24,7 +23,7 @@
   "verified_success_pct": null,
   "verified_sample_count": null,
   "target_met_verified": null,
-  "checked_at_kst": "2026-12-06T11:28:51.179493+09:00",
+  "checked_at_kst": "2026-12-07T11:41:34.949143+09:00",
   "target": 11,
   "denominator": 11,
   "candidate_usable": 8,
@@ -33,12 +32,12 @@
   "brands": [
     {
       "brand": "TNF",
-      "pages": 28,
-      "promotion_pages": 11,
-      "price_pages": 26,
+      "pages": 24,
+      "promotion_pages": 10,
+      "price_pages": 22,
       "candidate_usable": true,
       "strict_candidate": true,
-      "dated_promotion_pages": 11,
+      "dated_promotion_pages": 10,
       "structured_price_pair_count": 0,
       "discount_candidate_count": 24,
       "verified_sample_count": null,
@@ -89,34 +88,25 @@
     },
     {
       "brand": "DISCOVERY",
-      "pages": 9,
-      "promotion_pages": 8,
-      "price_pages": 1,
+      "pages": 30,
+      "promotion_pages": 15,
+      "price_pages": 14,
       "candidate_usable": true,
       "strict_candidate": false,
-      "dated_promotion_pages": 8,
+      "dated_promotion_pages": 15,
       "structured_price_pair_count": 0,
       "discount_candidate_count": 0,
       "verified_sample_count": null,
       "verified_correct_count": null,
       "verified_accuracy_pct": null,
-      "errors": [
-        {
-          "url": "https://www.discovery-expedition.com/",
-          "error": "Locator.inner_text: Timeout 8000ms exceeded.\nCall log:\n  - waiting for locator(\"body\")\n"
-        },
-        {
-          "url": "https://www.discovery-expedition.com/product-detail/DXSH3111N-BRS",
-          "error": "HTTP 429; stop requests to origin for this run"
-        }
-      ],
+      "errors": [],
       "paired_discount_cards_count": 0,
-      "structured_product_prices_count": 23
+      "structured_product_prices_count": 93
     },
     {
       "brand": "BLACKYAK",
       "pages": 36,
-      "promotion_pages": 28,
+      "promotion_pages": 27,
       "price_pages": 13,
       "candidate_usable": true,
       "strict_candidate": true,
@@ -132,36 +122,36 @@
     },
     {
       "brand": "NEPA",
-      "pages": 36,
-      "promotion_pages": 25,
-      "price_pages": 26,
+      "pages": 35,
+      "promotion_pages": 26,
+      "price_pages": 25,
       "candidate_usable": true,
-      "strict_candidate": false,
-      "dated_promotion_pages": 17,
+      "strict_candidate": true,
+      "dated_promotion_pages": 18,
       "structured_price_pair_count": 0,
-      "discount_candidate_count": 0,
+      "discount_candidate_count": 6,
       "verified_sample_count": null,
       "verified_correct_count": null,
       "verified_accuracy_pct": null,
       "errors": [],
-      "paired_discount_cards_count": 0,
+      "paired_discount_cards_count": 6,
       "structured_product_prices_count": 1
     },
     {
       "brand": "KOLON SPORT",
-      "pages": 25,
+      "pages": 24,
       "promotion_pages": 15,
-      "price_pages": 12,
+      "price_pages": 13,
       "candidate_usable": true,
       "strict_candidate": true,
       "dated_promotion_pages": 15,
       "structured_price_pair_count": 0,
-      "discount_candidate_count": 279,
+      "discount_candidate_count": 237,
       "verified_sample_count": null,
       "verified_correct_count": null,
       "verified_accuracy_pct": null,
       "errors": [],
-      "paired_discount_cards_count": 279,
+      "paired_discount_cards_count": 237,
       "structured_product_prices_count": 0
     },
     {
@@ -173,7 +163,7 @@
       "strict_candidate": true,
       "dated_promotion_pages": 13,
       "structured_price_pair_count": 0,
-      "discount_candidate_count": 45,
+      "discount_candidate_count": 44,
       "verified_sample_count": null,
       "verified_correct_count": null,
       "verified_accuracy_pct": null,
@@ -183,7 +173,7 @@
           "error": "navigation failed HTTP 200"
         }
       ],
-      "paired_discount_cards_count": 45,
+      "paired_discount_cards_count": 44,
       "structured_product_prices_count": 0
     },
     {
@@ -278,7 +268,7 @@
     },
     {
       "brand": "SALOMON",
-      "pages": 35,
+      "pages": 33,
       "promotion_pages": 1,
       "price_pages": 0,
       "candidate_usable": false,
@@ -296,16 +286,16 @@
   ],
   "owned": {
     "brand": "COLUMBIA",
-    "pages": 19,
-    "promotion_pages": 18,
-    "price_pages": 13,
+    "pages": 21,
+    "promotion_pages": 20,
+    "price_pages": 17,
     "candidate_usable": true,
     "strict_candidate": false,
     "paired_discount_cards": [
       {
         "name": "남성 익스페디셔니스트 피크 ODX 부츠",
         "url": "https://www.columbiakorea.co.kr/product/view.asp?pno=20377",
-        "image": "https://assetscdn49.styleship.com/assets/columbia/data/productimages/a/3/C66BM2186010.jpg",
+        "image": "",
         "regular_price": 259000,
         "sale_price": 181300,
         "discount_pct": 30,
@@ -323,26 +313,22 @@
     "verified_accuracy_pct": null,
     "errors": [
       {
-        "url": "https://www.columbiakorea.co.kr/event/261120/teaser.asp",
-        "error": "Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.columbiakorea.co.kr/event/261120/teaser.asp\", waiting until \"domcontentloaded\"\n"
-      },
-      {
-        "url": "https://www.columbiakorea.co.kr/event/260827/titanium.asp",
-        "error": "Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.columbiakorea.co.kr/event/260827/titanium.asp\", waiting until \"domcontentloaded\"\n"
-      },
-      {
         "url": "https://www.columbiakorea.co.kr/event/261029/efw.asp",
         "error": "Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.columbiakorea.co.kr/event/261029/efw.asp\", waiting until \"domcontentloaded\"\n"
       },
       {
         "url": "https://www.columbiakorea.co.kr/event/240322/montrail1.asp",
         "error": "navigation failed HTTP 404"
+      },
+      {
+        "url": "https://www.columbiakorea.co.kr/event/261123/winter_boots.asp",
+        "error": "Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.columbiakorea.co.kr/event/261123/winter_boots.asp\", waiting until \"domcontentloaded\"\n"
       }
     ]
   },
   "note": "Candidate coverage only; human verification of dates and paired prices still required.",
-  "run_id": "47598258281",
-  "source_sha": "ce0687d2de166250ffdf820f7a51ad3f150deba5",
+  "run_id": "47737157072",
+  "source_sha": "2bd62258aefb8f61834c3f382561f5f4cdae8440",
   "job_status": "failure",
-  "published_at": "2026-12-06T02:53:23.791603+00:00"
+  "published_at": "2026-12-07T03:08:20.735194+00:00"
 }
