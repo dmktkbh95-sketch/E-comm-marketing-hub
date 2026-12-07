@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-06T01:56:24.829608+00:00",
+  "generated_at": "2026-12-07T02:05:48.534295+00:00",
   "scope": "KR public HTML and first-party script; no runtime send confirmation",
   "stages": [
     {
@@ -162,74 +162,9 @@
       "pages": [
         "https://www.discovery-expedition.com/"
       ],
-      "scripts": [
-        "https://www.discovery-expedition.com/_next/static/OeQil_nNsj13HAp9QsDOZ/_buildManifest.js",
-        "https://www.discovery-expedition.com/_next/static/OeQil_nNsj13HAp9QsDOZ/_ssgManifest.js",
-        "https://www.discovery-expedition.com/_next/static/chunks/1641-590980e056350403.js",
-        "https://www.discovery-expedition.com/_next/static/chunks/1670-0dbc845acedc0cbf.js",
-        "https://www.discovery-expedition.com/_next/static/chunks/282-e98c60ef58864d58.js",
-        "https://www.discovery-expedition.com/_next/static/chunks/3439-9e92594b6071c006.js",
-        "https://www.discovery-expedition.com/_next/static/chunks/7688-3f60cdfa5e2debc9.js",
-        "https://www.discovery-expedition.com/_next/static/chunks/8070-069e1f22ec3fb3d9.js",
-        "https://www.discovery-expedition.com/_next/static/chunks/framework-2f5b01d9e38e1db3.js",
-        "https://www.discovery-expedition.com/_next/static/chunks/main-50aa842c5397d346.js",
-        "https://www.discovery-expedition.com/_next/static/chunks/pages/_app-e2501ff4fab8c017.js",
-        "https://www.discovery-expedition.com/_next/static/chunks/pages/index-70173a4a171f0df4.js"
-      ],
-      "evidence": [
-        {
-          "scenario": "welcome",
-          "kind": "external_script",
-          "source": "https://www.discovery-expedition.com/_next/static/OeQil_nNsj13HAp9QsDOZ/_buildManifest.js",
-          "signal": "signup",
-          "status": "technical_signal"
-        },
-        {
-          "scenario": "welcome",
-          "kind": "external_script",
-          "source": "https://www.discovery-expedition.com/_next/static/chunks/3439-9e92594b6071c006.js",
-          "signal": "SIGN_UP",
-          "status": "technical_signal"
-        },
-        {
-          "scenario": "wishlist",
-          "kind": "external_script",
-          "source": "https://www.discovery-expedition.com/_next/static/chunks/3439-9e92594b6071c006.js",
-          "signal": "재입고 알림",
-          "status": "technical_signal"
-        },
-        {
-          "scenario": "welcome",
-          "kind": "external_script",
-          "source": "https://www.discovery-expedition.com/_next/static/chunks/pages/_app-e2501ff4fab8c017.js",
-          "signal": "회원가입",
-          "status": "technical_signal"
-        },
-        {
-          "scenario": "review",
-          "kind": "external_script",
-          "source": "https://www.discovery-expedition.com/_next/static/chunks/pages/_app-e2501ff4fab8c017.js",
-          "signal": "리뷰 작성",
-          "status": "technical_signal"
-        }
-      ],
-      "vendors": [
-        {
-          "name": "Kakao",
-          "source": "https://www.discovery-expedition.com/",
-          "kind": "script_reference"
-        },
-        {
-          "name": "Datarize",
-          "source": "https://www.discovery-expedition.com/",
-          "kind": "inline_script"
-        },
-        {
-          "name": "CREMA",
-          "source": "https://www.discovery-expedition.com/_next/static/chunks/1670-0dbc845acedc0cbf.js",
-          "kind": "external_script"
-        }
-      ],
+      "scripts": [],
+      "evidence": [],
+      "vendors": [],
       "failures": [],
       "status": "scanned"
     },
@@ -374,15 +309,7 @@
         "https://www.k-village.co.kr/eider"
       ],
       "scripts": [],
-      "evidence": [
-        {
-          "scenario": "welcome",
-          "kind": "visible_text",
-          "source": "https://www.k-village.co.kr/eider",
-          "signal": "회원가입",
-          "status": "public_clue"
-        }
-      ],
+      "evidence": [],
       "vendors": [
         {
           "name": "Airbridge",
@@ -398,21 +325,6 @@
           "name": "GA4/GTM",
           "source": "https://www.k-village.co.kr/eider",
           "kind": "inline_script"
-        },
-        {
-          "name": "Criteo",
-          "source": "https://www.k-village.co.kr/eider",
-          "kind": "script_reference"
-        },
-        {
-          "name": "Kakao",
-          "source": "https://www.k-village.co.kr/eider",
-          "kind": "inline_script"
-        },
-        {
-          "name": "Groobee",
-          "source": "https://www.k-village.co.kr/eider",
-          "kind": "inline_script"
         }
       ],
       "failures": [],
@@ -422,36 +334,13 @@
       "brand": "NEPA",
       "url": "https://www.nplus.co.kr/main/main.asp",
       "pages": [
-        "https://www.nplus.co.kr/main/main.asp",
-        "https://www.nplus.co.kr/product/best.asp",
-        "https://www.nplus.co.kr/customer/membership.asp",
-        "https://www.nplus.co.kr/customer/policy.asp",
-        "https://www.nplus.co.kr/customer/faq.asp",
-        "https://www.nplus.co.kr/customer/notice.asp"
+        "https://www.nplus.co.kr/main/main.asp"
       ],
       "scripts": [
-        "https://www.nplus.co.kr/pc/resource/js/pages/filter.js",
         "https://www.nplus.co.kr/pc/resource/js/pages/popup.js",
-        "https://www.nplus.co.kr/pc/resource/js/pages/searchfilter.js",
-        "https://www.nplus.co.kr/resource/js/lib/greensock/TweenMax.min.js",
-        "https://www.nplus.co.kr/resource/js/lib/jquery-1.12.4.min.js",
-        "https://www.nplus.co.kr/resource/js/lib/matizResizeMap.1.0.0.min.js",
-        "https://www.nplus.co.kr/resource/js/lib/mighty.base.1.5.7.min.js",
-        "https://www.nplus.co.kr/resource/js/lib/mighty.sort.1.3.0.min.js",
-        "https://www.nplus.co.kr/resource/js/lib/modernizr.custom.js",
-        "https://www.nplus.co.kr/resource/js/lib/slick.min.js",
-        "https://www.nplus.co.kr/resource/js/lib/swiper-bundle.min.js",
-        "https://www.nplus.co.kr/resource/js/pages/customer.js"
+        "https://www.nplus.co.kr/resource/js/lib/jquery-1.12.4.min.js"
       ],
-      "evidence": [
-        {
-          "scenario": "welcome",
-          "kind": "visible_text",
-          "source": "https://www.nplus.co.kr/customer/notice.asp",
-          "signal": "회원가입",
-          "status": "public_clue"
-        }
-      ],
+      "evidence": [],
       "vendors": [
         {
           "name": "GA4/GTM",
@@ -472,20 +361,10 @@
           "name": "CREMA",
           "source": "https://www.nplus.co.kr/main/main.asp",
           "kind": "inline_script"
-        },
-        {
-          "name": "Criteo",
-          "source": "https://www.nplus.co.kr/product/best.asp",
-          "kind": "script_reference"
         }
       ],
-      "failures": [
-        {
-          "source": "https://www.nplus.co.kr/mo/product/gender.asp",
-          "reason": "HTTP 302"
-        }
-      ],
-      "status": "partial"
+      "failures": [],
+      "status": "scanned"
     },
     {
       "brand": "ARC'TERYX",
@@ -494,7 +373,9 @@
         "https://arcteryx.co.kr/",
         "https://arcteryx.co.kr/board/faq",
         "https://arcteryx.co.kr/board/faq/delivery",
+        "https://arcteryx.co.kr/board/notice",
         "https://arcteryx.co.kr/contents/terms",
+        "https://arcteryx.co.kr/contents/privacy",
         "https://arcteryx.co.kr/board/faq/product"
       ],
       "scripts": [],
@@ -521,9 +402,30 @@
           "status": "public_clue"
         },
         {
+          "scenario": "repeat",
+          "kind": "inline_script",
+          "source": "https://arcteryx.co.kr/board/faq",
+          "signal": "재구매",
+          "status": "technical_signal"
+        },
+        {
           "scenario": "welcome",
           "kind": "visible_text",
           "source": "https://arcteryx.co.kr/board/faq/delivery",
+          "signal": "회원가입",
+          "status": "public_clue"
+        },
+        {
+          "scenario": "repeat",
+          "kind": "inline_script",
+          "source": "https://arcteryx.co.kr/board/faq/delivery",
+          "signal": "재구매",
+          "status": "technical_signal"
+        },
+        {
+          "scenario": "welcome",
+          "kind": "visible_text",
+          "source": "https://arcteryx.co.kr/board/notice",
           "signal": "회원가입",
           "status": "public_clue"
         },
@@ -537,16 +439,23 @@
         {
           "scenario": "welcome",
           "kind": "visible_text",
-          "source": "https://arcteryx.co.kr/board/faq/product",
+          "source": "https://arcteryx.co.kr/contents/privacy",
           "signal": "회원가입",
           "status": "public_clue"
         },
         {
           "scenario": "repeat",
           "kind": "inline_script",
-          "source": "https://arcteryx.co.kr/board/faq/product",
+          "source": "https://arcteryx.co.kr/contents/privacy",
           "signal": "재구매",
           "status": "technical_signal"
+        },
+        {
+          "scenario": "welcome",
+          "kind": "visible_text",
+          "source": "https://arcteryx.co.kr/board/faq/product",
+          "signal": "회원가입",
+          "status": "public_clue"
         }
       ],
       "vendors": [
@@ -556,17 +465,8 @@
           "kind": "inline_script"
         }
       ],
-      "failures": [
-        {
-          "source": "https://arcteryx.co.kr/board/notice",
-          "reason": "ClientConnectorError"
-        },
-        {
-          "source": "https://arcteryx.co.kr/contents/privacy",
-          "reason": "ClientConnectorError"
-        }
-      ],
-      "status": "partial"
+      "failures": [],
+      "status": "scanned"
     },
     {
       "brand": "SNOW PEAK",
@@ -639,182 +539,17 @@
     {
       "brand": "COLUMBIA",
       "url": "https://www.columbiakorea.co.kr/main/main.asp",
-      "pages": [
-        "https://www.columbiakorea.co.kr/main/main.asp",
-        "https://www.columbiakorea.co.kr/customer/faq.asp",
-        "https://www.columbiakorea.co.kr/about/notice.asp",
-        "https://www.columbiakorea.co.kr/inside/benefit.asp",
-        "https://www.columbiakorea.co.kr/etc/privacy.asp",
-        "https://www.columbiakorea.co.kr/etc/offline.asp",
-        "https://www.columbiakorea.co.kr/customer/faq.asp",
-        "https://www.columbiakorea.co.kr/about/notice.asp"
-      ],
-      "scripts": [
-        "https://www.columbiakorea.co.kr/js/common/libs/easing-1.3.min.js",
-        "https://www.columbiakorea.co.kr/js/common/libs/greensock/TweenMax.min.js",
-        "https://www.columbiakorea.co.kr/js/common/libs/jquery.mCustomScrollbar.min.js",
-        "https://www.columbiakorea.co.kr/js/common/libs/sly.min.js",
-        "https://www.columbiakorea.co.kr/js/common/libs/swiper-bundle.min.js",
-        "https://www.columbiakorea.co.kr/js/common/styleship/matizResizeMap.1.0.0.min.js",
-        "https://www.columbiakorea.co.kr/js/common/styleship/mighty.base.1.5.7.min.js",
-        "https://www.columbiakorea.co.kr/js/common/styleship/mighty.sort.1.3.0.min.js",
-        "https://www.columbiakorea.co.kr/js/pages/pc/toggle.js"
-      ],
-      "evidence": [
+      "pages": [],
+      "scripts": [],
+      "evidence": [],
+      "vendors": [],
+      "failures": [
         {
-          "scenario": "welcome",
-          "kind": "visible_text",
           "source": "https://www.columbiakorea.co.kr/main/main.asp",
-          "signal": "회원가입",
-          "status": "public_clue"
-        },
-        {
-          "scenario": "welcome",
-          "kind": "inline_script",
-          "source": "https://www.columbiakorea.co.kr/main/main.asp",
-          "signal": "회원가입",
-          "status": "technical_signal"
-        },
-        {
-          "scenario": "welcome",
-          "kind": "visible_text",
-          "source": "https://www.columbiakorea.co.kr/customer/faq.asp",
-          "signal": "회원가입",
-          "status": "public_clue"
-        },
-        {
-          "scenario": "welcome",
-          "kind": "inline_script",
-          "source": "https://www.columbiakorea.co.kr/customer/faq.asp",
-          "signal": "회원가입",
-          "status": "technical_signal"
-        },
-        {
-          "scenario": "welcome",
-          "kind": "visible_text",
-          "source": "https://www.columbiakorea.co.kr/about/notice.asp",
-          "signal": "회원가입",
-          "status": "public_clue"
-        },
-        {
-          "scenario": "welcome",
-          "kind": "inline_script",
-          "source": "https://www.columbiakorea.co.kr/about/notice.asp",
-          "signal": "회원가입",
-          "status": "technical_signal"
-        },
-        {
-          "scenario": "welcome",
-          "kind": "visible_text",
-          "source": "https://www.columbiakorea.co.kr/inside/benefit.asp",
-          "signal": "회원가입",
-          "status": "public_clue"
-        },
-        {
-          "scenario": "coupon",
-          "kind": "visible_text",
-          "source": "https://www.columbiakorea.co.kr/inside/benefit.asp",
-          "signal": "쿠폰 유효기간",
-          "status": "public_clue"
-        },
-        {
-          "scenario": "welcome",
-          "kind": "inline_script",
-          "source": "https://www.columbiakorea.co.kr/inside/benefit.asp",
-          "signal": "회원가입",
-          "status": "technical_signal"
-        },
-        {
-          "scenario": "welcome",
-          "kind": "visible_text",
-          "source": "https://www.columbiakorea.co.kr/etc/privacy.asp",
-          "signal": "회원가입",
-          "status": "public_clue"
-        },
-        {
-          "scenario": "recommend",
-          "kind": "visible_text",
-          "source": "https://www.columbiakorea.co.kr/etc/privacy.asp",
-          "signal": "개인화 추천",
-          "status": "public_clue"
-        },
-        {
-          "scenario": "welcome",
-          "kind": "inline_script",
-          "source": "https://www.columbiakorea.co.kr/etc/privacy.asp",
-          "signal": "회원가입",
-          "status": "technical_signal"
-        },
-        {
-          "scenario": "welcome",
-          "kind": "visible_text",
-          "source": "https://www.columbiakorea.co.kr/etc/offline.asp",
-          "signal": "회원가입",
-          "status": "public_clue"
-        },
-        {
-          "scenario": "first_order",
-          "kind": "visible_text",
-          "source": "https://www.columbiakorea.co.kr/etc/offline.asp",
-          "signal": "첫 구매",
-          "status": "public_clue"
-        },
-        {
-          "scenario": "review",
-          "kind": "visible_text",
-          "source": "https://www.columbiakorea.co.kr/etc/offline.asp",
-          "signal": "구매 후",
-          "status": "public_clue"
-        },
-        {
-          "scenario": "loyalty",
-          "kind": "visible_text",
-          "source": "https://www.columbiakorea.co.kr/etc/offline.asp",
-          "signal": "마일리지 적립",
-          "status": "public_clue"
-        },
-        {
-          "scenario": "welcome",
-          "kind": "inline_script",
-          "source": "https://www.columbiakorea.co.kr/etc/offline.asp",
-          "signal": "회원가입",
-          "status": "technical_signal"
+          "reason": "TimeoutError"
         }
       ],
-      "vendors": [
-        {
-          "name": "GA4/GTM",
-          "source": "https://www.columbiakorea.co.kr/main/main.asp",
-          "kind": "inline_script"
-        },
-        {
-          "name": "Meta Pixel",
-          "source": "https://www.columbiakorea.co.kr/main/main.asp",
-          "kind": "inline_script"
-        },
-        {
-          "name": "CREMA",
-          "source": "https://www.columbiakorea.co.kr/main/main.asp",
-          "kind": "inline_script"
-        },
-        {
-          "name": "Clarity",
-          "source": "https://www.columbiakorea.co.kr/main/main.asp",
-          "kind": "inline_script"
-        },
-        {
-          "name": "Groobee",
-          "source": "https://www.columbiakorea.co.kr/main/main.asp",
-          "kind": "script_reference"
-        },
-        {
-          "name": "Kakao",
-          "source": "https://www.columbiakorea.co.kr/about/notice.asp",
-          "kind": "inline_script"
-        }
-      ],
-      "failures": [],
-      "status": "scanned"
+      "status": "blocked_or_unavailable"
     }
   ]
 }
