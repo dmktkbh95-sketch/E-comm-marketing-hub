@@ -1,23 +1,52 @@
 {
-  "date": "2026-12-06",
-  "status": "BLOCKED",
+  "date": "2026-12-07",
+  "status": "READY",
   "quality": {
-    "overall": false,
-    "channel": false,
-    "pdp": false,
-    "paid": false,
+    "overall": true,
+    "channel": true,
+    "pdp": true,
+    "paid": true,
     "issues": [
       {
-        "code": "MISSING_SOURCE",
-        "level": "block",
-        "message": "기준일 Daily Digest JSON이 없거나 읽을 수 없습니다."
+        "code": "ADMIN_UNAVAILABLE",
+        "level": "info",
+        "message": "어드민 실적이 0으로 내려왔습니다. 실제 매출 0으로 단정하지 않습니다."
       }
     ],
-    "etc_share": null,
-    "channel_gap": null,
-    "status": "BLOCKED"
+    "etc_share": 0.0037619441727484763,
+    "channel_gap": 0.0,
+    "status": "READY"
   },
-  "metrics": [],
+  "metrics": [
+    {
+      "name": "세션",
+      "key": "sessions",
+      "current": 13291.0,
+      "wow_pct": 14.765564286331067,
+      "yoy_pct": 5.29192743404896
+    },
+    {
+      "name": "주문",
+      "key": "orders",
+      "current": 114.0,
+      "wow_pct": 46.153846153846146,
+      "yoy_pct": -27.388535031847137
+    },
+    {
+      "name": "매출",
+      "key": "revenue",
+      "current": 16575340.0,
+      "wow_pct": 41.63712927295287,
+      "yoy_pct": -35.32394915766781
+    },
+    {
+      "name": "구매 CVR",
+      "key": "cvr",
+      "current": 0.008577232713866526,
+      "wow_pct": 27.349912896523378,
+      "yoy_pct": -31.037956339403085
+    }
+  ],
   "actions": [],
-  "note": "원본 도착 후 재집계해야 합니다."
+  "note": "데이터 미검증 영역의 원인 설명은 가설이며 광고 예산 조정은 자동 수행하지 않습니다. 매체 ROAS는 신뢰 가능한 비용 데이터 부재 시 계산하지 않습니다."
 }
