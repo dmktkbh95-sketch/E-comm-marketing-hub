@@ -1,7 +1,7 @@
 {
   "version": "3.0",
-  "report_date": "2026-12-05",
-  "generated_at_kst": "2026-12-06T17:56:16+09:00",
+  "report_date": "2026-12-07",
+  "generated_at_kst": "2026-12-08T20:46:49+09:00",
   "status": "READY",
   "executive": {
     "headline": "원천 복구 우선",
@@ -22,30 +22,27 @@
     "decision": "복구 및 원천 정합성 확인이 최우선. Paid 예산 재배분이나 상품 예상 매출액은 데이터 검증 전 실행하지 않음."
   },
   "weekly": {
-    "period": "2026-11-29 ~ 2026-12-05",
-    "comparison_period": "2026-11-22 ~ 2026-11-28",
+    "period": "2026-12-01 ~ 2026-12-07",
+    "comparison_period": "2026-11-24 ~ 2026-11-30",
     "status": "incomplete",
     "current": {
+      "status": "incomplete",
+      "missing_dates": [
+        "2026-12-06"
+      ],
+      "total": null
+    },
+    "previous": {
       "status": "incomplete",
       "missing_dates": [
         "2026-11-29"
       ],
       "total": null
     },
-    "previous": {
-      "status": "complete",
-      "missing_dates": [],
-      "total": {
-        "sessions": 149002.0,
-        "orders": 1557.0,
-        "revenue": 260626070.0,
-        "cvr": 0.01044952416746084
-      }
-    },
     "wow_pct": {},
     "yoy": {
       "status": "unavailable",
-      "period": "2025-11-30 ~ 2025-12-06",
+      "period": "2025-12-02 ~ 2025-12-08",
       "alignment": "same_weekday_364_days",
       "source": null,
       "reference": {
@@ -61,45 +58,11 @@
   },
   "calendar": {
     "status": "available",
-    "current_status": "records_present",
-    "yoy_window": "2025-11-30 ~ 2025-12-06",
-    "current_window": "2026-11-29 ~ 2026-12-05",
-    "current": [
-      {
-        "date": "2026-11-20",
-        "end_date": "2026-11-29",
-        "status": "confirmed",
-        "kind": "event",
-        "title": "WINTER FESTIVAL · 오프라인 매장",
-        "detail": "AK플라자 수원점 11/20~11/29 최대 40% 할인 · 공식몰과 별도 판매 채널",
-        "source": "https://static-m.akplaza.com/board/news/view?seq=31299&store=02",
-        "scope": "offline_partner",
-        "channel": "retail_store",
-        "date_basis": "official_partner_period",
-        "impact_hypothesis": "브랜드 관심 상승 또는 공식몰 구매의 오프라인 이동 가능. 자사몰 직접 기여는 미확인",
-        "impact_metrics": [
-          "공식몰 브랜드 검색 유입",
-          "Direct 세션",
-          "오프라인 판매 자료(미연결)"
-        ],
-        "year": 2026
-      }
-    ],
+    "current_status": "not_connected",
+    "yoy_window": "2025-12-02 ~ 2025-12-08",
+    "current_window": "2026-12-01 ~ 2026-12-07",
+    "current": [],
     "last_year_confirmed": [
-      {
-        "date": "2025-11-30",
-        "end_date": null,
-        "kind": "event",
-        "channel": null,
-        "title": "무신사 타임세일 · Helvetia",
-        "detail": "861 컬러 타임세일 노출",
-        "source": "W49 · 11p",
-        "origin": "marketing_calendar_2025",
-        "status": "confirmed",
-        "year": 2025,
-        "sent_count": null,
-        "sent_confirmed": null
-      },
       {
         "date": "2025-12-02",
         "end_date": null,
@@ -155,18 +118,47 @@
         "year": 2025,
         "sent_count": null,
         "sent_confirmed": null
+      },
+      {
+        "date": "2025-12-08",
+        "end_date": null,
+        "kind": "event",
+        "channel": null,
+        "title": "네이버 라이브 · 브랜드위크",
+        "detail": "네이버 라이브 커머스 진행 / 1시간 매출 약 1,100만원",
+        "source": "W50 · 4p, 9p",
+        "origin": "marketing_calendar_2025",
+        "status": "confirmed",
+        "year": 2025,
+        "sent_count": null,
+        "sent_confirmed": null
       }
     ],
-    "last_year_planned": [],
+    "last_year_planned": [
+      {
+        "date": "2025-12-08",
+        "end_date": null,
+        "kind": "event",
+        "channel": null,
+        "title": "Sapland 콘텐츠 Vol.2",
+        "detail": "일본 관련 콘텐츠 공유 일정",
+        "source": "W49 · 8p",
+        "origin": "marketing_calendar_2025",
+        "status": "planned",
+        "year": 2025,
+        "sent_count": null,
+        "sent_confirmed": null
+      }
+    ],
     "interpretation": "일정/발송과 매출의 시간적 일치는 인과 효과나 순증분 매출의 증거가 아님",
     "current_source_summary": {
-      "verified_campaigns": 1,
+      "verified_campaigns": 0,
       "observed_content": 0,
       "unverified_schedule": 0,
       "online_confirmed": 0,
-      "offline_confirmed": 1
+      "offline_confirmed": 0
     },
-    "reference_total": 5,
+    "reference_total": 6,
     "impact_diagnostics": {
       "status": "insufficient",
       "start_date": null,
@@ -183,130 +175,9 @@
     }
   },
   "products": {
-    "status": "diagnostics_only",
-    "items": [
-      {
-        "code": "C74WR9847309",
-        "name": "Amaze Puff Hooded Jacket",
-        "sessions": 759,
-        "cart_rate_pct": 0.13,
-        "purchase_sessions": 0,
-        "state": "MEASUREMENT_QA",
-        "reason": "구매 이벤트와 어드민 상품코드 일치 여부 검증 필요",
-        "verification": "동기간 GA4 purchase.item_id·view_item.item_id·어드민 상품별 주문을 먼저 대조",
-        "period": "2026-11-04 ~ 2026-12-03",
-        "stock_evidence": "unknown",
-        "order_reconciliation": "blocked",
-        "margin_evidence": "not_connected",
-        "revenue_opportunity_krw": null
-      },
-      {
-        "code": "C75BM1935063",
-        "name": "PFG PRO SPORT BOOT",
-        "sessions": 366,
-        "cart_rate_pct": 0.0,
-        "purchase_sessions": 0,
-        "state": "CRO_HYPOTHESIS",
-        "reason": "PDP→Cart 이탈 후보. 유입 매체·재고·상세페이지 요인 검증 전",
-        "verification": "동기간 재고·사이즈 품절·가격·프로모션과 유입 매체를 확인해야 원인 판단 가능",
-        "period": "2026-11-04 ~ 2026-12-03",
-        "stock_evidence": "unknown",
-        "order_reconciliation": "blocked",
-        "margin_evidence": "not_connected",
-        "revenue_opportunity_krw": null
-      },
-      {
-        "code": "C74WE4490235",
-        "name": "Sauvie Sky Quad Parka IC Jacket",
-        "sessions": 265,
-        "cart_rate_pct": 0.0,
-        "purchase_sessions": 0,
-        "state": "CRO_HYPOTHESIS",
-        "reason": "PDP→Cart 이탈 후보. 유입 매체·재고·상세페이지 요인 검증 전",
-        "verification": "동기간 재고·사이즈 품절·가격·프로모션과 유입 매체를 확인해야 원인 판단 가능",
-        "period": "2026-11-04 ~ 2026-12-03",
-        "stock_evidence": "unknown",
-        "order_reconciliation": "blocked",
-        "margin_evidence": "not_connected",
-        "revenue_opportunity_krw": null
-      },
-      {
-        "code": "C71WE8104491",
-        "name": "Cassiar Pro ODX Shell",
-        "sessions": 254,
-        "cart_rate_pct": 0.0,
-        "purchase_sessions": 0,
-        "state": "CRO_HYPOTHESIS",
-        "reason": "PDP→Cart 이탈 후보. 유입 매체·재고·상세페이지 요인 검증 전",
-        "verification": "동기간 재고·사이즈 품절·가격·프로모션과 유입 매체를 확인해야 원인 판단 가능",
-        "period": "2026-11-04 ~ 2026-12-03",
-        "stock_evidence": "unknown",
-        "order_reconciliation": "blocked",
-        "margin_evidence": "not_connected",
-        "revenue_opportunity_krw": null
-      },
-      {
-        "code": "C73AR3742278",
-        "name": "ROC Wide Leg Pant",
-        "sessions": 225,
-        "cart_rate_pct": 0.0,
-        "purchase_sessions": 0,
-        "state": "CRO_HYPOTHESIS",
-        "reason": "PDP→Cart 이탈 후보. 유입 매체·재고·상세페이지 요인 검증 전",
-        "verification": "동기간 재고·사이즈 품절·가격·프로모션과 유입 매체를 확인해야 원인 판단 가능",
-        "period": "2026-11-04 ~ 2026-12-03",
-        "stock_evidence": "unknown",
-        "order_reconciliation": "blocked",
-        "margin_evidence": "not_connected",
-        "revenue_opportunity_krw": null
-      },
-      {
-        "code": "C76PU7257125",
-        "name": "Birdree Lite Drawstring Backpack",
-        "sessions": 214,
-        "cart_rate_pct": 0.0,
-        "purchase_sessions": 0,
-        "state": "CRO_HYPOTHESIS",
-        "reason": "PDP→Cart 이탈 후보. 유입 매체·재고·상세페이지 요인 검증 전",
-        "verification": "동기간 재고·사이즈 품절·가격·프로모션과 유입 매체를 확인해야 원인 판단 가능",
-        "period": "2026-11-04 ~ 2026-12-03",
-        "stock_evidence": "unknown",
-        "order_reconciliation": "blocked",
-        "margin_evidence": "not_connected",
-        "revenue_opportunity_krw": null
-      },
-      {
-        "code": "C73FM3447445",
-        "name": "Bahama Elite LS Shirt",
-        "sessions": 158,
-        "cart_rate_pct": 0.0,
-        "purchase_sessions": 0,
-        "state": "CRO_HYPOTHESIS",
-        "reason": "PDP→Cart 이탈 후보. 유입 매체·재고·상세페이지 요인 검증 전",
-        "verification": "동기간 재고·사이즈 품절·가격·프로모션과 유입 매체를 확인해야 원인 판단 가능",
-        "period": "2026-11-04 ~ 2026-12-03",
-        "stock_evidence": "unknown",
-        "order_reconciliation": "blocked",
-        "margin_evidence": "not_connected",
-        "revenue_opportunity_krw": null
-      },
-      {
-        "code": "C73AR7506010",
-        "name": "Loneridge Legging",
-        "sessions": 155,
-        "cart_rate_pct": 0.0,
-        "purchase_sessions": 0,
-        "state": "CRO_HYPOTHESIS",
-        "reason": "PDP→Cart 이탈 후보. 유입 매체·재고·상세페이지 요인 검증 전",
-        "verification": "동기간 재고·사이즈 품절·가격·프로모션과 유입 매체를 확인해야 원인 판단 가능",
-        "period": "2026-11-04 ~ 2026-12-03",
-        "stock_evidence": "unknown",
-        "order_reconciliation": "blocked",
-        "margin_evidence": "not_connected",
-        "revenue_opportunity_krw": null
-      }
-    ],
-    "reason": "재고·마진·상품별 어드민 주문의 완전한 비교가 없어 잠재 매출액이나 광고비 증액은 산정하지 않음"
+    "status": "blocked",
+    "items": [],
+    "reason": "상품별 PDP 데이터 신선도/기간 검증 미통과"
   },
   "incrementality": {
     "status": "awaiting_private_aggregates",
@@ -315,7 +186,7 @@
   },
   "extensions": {
     "competitors": {
-      "status": "reference_fresh",
+      "status": "partial_reference",
       "brands": [
         {
           "brand": "DISCOVERY",
@@ -324,7 +195,7 @@
           "avg_price_krw": 60795,
           "listed_sale_share_pct": 46.1,
           "checkpoint_date": "2026-12-02",
-          "status": "recent"
+          "status": "stale"
         },
         {
           "brand": "NEW_BALANCE",
@@ -333,7 +204,7 @@
           "avg_price_krw": 113699,
           "listed_sale_share_pct": 1.8,
           "checkpoint_date": "2026-12-02",
-          "status": "recent"
+          "status": "stale"
         },
         {
           "brand": "THE_NORTH_FACE",
@@ -342,7 +213,7 @@
           "avg_price_krw": 144729,
           "listed_sale_share_pct": 0.0,
           "checkpoint_date": "2026-12-02",
-          "status": "recent"
+          "status": "stale"
         },
         {
           "brand": "NEPA",
@@ -351,7 +222,7 @@
           "avg_price_krw": 90815,
           "listed_sale_share_pct": 0.0,
           "checkpoint_date": "2026-12-02",
-          "status": "recent"
+          "status": "stale"
         },
         {
           "brand": "MILLET",
@@ -360,7 +231,7 @@
           "avg_price_krw": 115323,
           "listed_sale_share_pct": 92.3,
           "checkpoint_date": "2026-12-02",
-          "status": "recent"
+          "status": "stale"
         },
         {
           "brand": "COLUMBIA",
@@ -369,7 +240,7 @@
           "avg_price_krw": 130712,
           "listed_sale_share_pct": 0.0,
           "checkpoint_date": "2026-12-02",
-          "status": "recent"
+          "status": "stale"
         },
         {
           "brand": "ARCTERYX",
@@ -378,7 +249,7 @@
           "avg_price_krw": 220000,
           "listed_sale_share_pct": 0.0,
           "checkpoint_date": "2026-12-02",
-          "status": "recent"
+          "status": "stale"
         }
       ],
       "source": "reports/competitor_intel/brand_summary.csv",
@@ -443,38 +314,10 @@
       "status": "OPEN"
     },
     {
-      "id": "PRODUCT_C74WR9847309",
-      "title": "Amaze Puff Hooded Jacket 상품별 이벤트 정합성 검증",
-      "owner": "데이터/이커머스",
-      "priority": "P0",
-      "status": "OPEN"
-    },
-    {
       "id": "WAREHOUSE_ETL_FRESHNESS",
       "title": "MSSQL → BigQuery 주문·CRM 적재 갱신",
       "owner": "데이터 엔지니어/BigQuery 담당",
       "priority": "P0",
-      "status": "OPEN"
-    },
-    {
-      "id": "PRODUCT_C71WE8104491",
-      "title": "Cassiar Pro ODX Shell 상세페이지 개선 검토",
-      "owner": "이커머스/MD",
-      "priority": "P1",
-      "status": "OPEN"
-    },
-    {
-      "id": "PRODUCT_C74WE4490235",
-      "title": "Sauvie Sky Quad Parka IC Jacket 상세페이지 개선 검토",
-      "owner": "이커머스/MD",
-      "priority": "P1",
-      "status": "OPEN"
-    },
-    {
-      "id": "PRODUCT_C75BM1935063",
-      "title": "PFG PRO SPORT BOOT 상세페이지 개선 검토",
-      "owner": "이커머스/MD",
-      "priority": "P1",
       "status": "OPEN"
     },
     {
@@ -513,6 +356,13 @@
       "status": "OPEN"
     },
     {
+      "id": "PRODUCT_C74WR9847309",
+      "title": "Amaze Puff Hooded Jacket 상품별 이벤트 정합성 검증",
+      "owner": "데이터/이커머스",
+      "priority": "P0",
+      "status": "OPEN"
+    },
+    {
       "id": "PRODUCT_C74YM3674342",
       "title": "M`s MT.Hood Down Jacket 상품별 이벤트 정합성 검증",
       "owner": "데이터/이커머스",
@@ -527,8 +377,29 @@
       "status": "OPEN"
     },
     {
+      "id": "PRODUCT_C71WE8104491",
+      "title": "Cassiar Pro ODX Shell 상세페이지 개선 검토",
+      "owner": "이커머스/MD",
+      "priority": "P1",
+      "status": "OPEN"
+    },
+    {
       "id": "PRODUCT_C73AR3742278",
       "title": "ROC Wide Leg Pant 상세페이지 개선 검토",
+      "owner": "이커머스/MD",
+      "priority": "P1",
+      "status": "OPEN"
+    },
+    {
+      "id": "PRODUCT_C74WE4490235",
+      "title": "Sauvie Sky Quad Parka IC Jacket 상세페이지 개선 검토",
+      "owner": "이커머스/MD",
+      "priority": "P1",
+      "status": "OPEN"
+    },
+    {
+      "id": "PRODUCT_C75BM1935063",
+      "title": "PFG PRO SPORT BOOT 상세페이지 개선 검토",
       "owner": "이커머스/MD",
       "priority": "P1",
       "status": "OPEN"
