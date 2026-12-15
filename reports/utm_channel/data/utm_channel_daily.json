@@ -25773,7 +25773,7 @@
     "signups": 2,
     "signup_cvr": 40.0,
     "avg_signup_user_pv": 10.5,
-    "signup_to_buyers": 1,
+    "signup_to_buyers": 0,
     "buyers": 0,
     "buy_cvr": 0.0,
     "purchase_events": 0,
