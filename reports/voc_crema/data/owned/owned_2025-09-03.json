@@ -2,7 +2,7 @@
   "date": "2025-09-03",
   "selected_date": "2025-09-03",
   "loaded_date": "2025-09-03",
-  "latest_available_date": "2026-11-30",
+  "latest_available_date": "2026-12-14",
   "available_dates": [
     "2025-01-01",
     "2025-01-02",
@@ -702,7 +702,21 @@
     "2026-11-27",
     "2026-11-28",
     "2026-11-29",
-    "2026-11-30"
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-04",
+    "2026-12-05",
+    "2026-12-06",
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-12",
+    "2026-12-13",
+    "2026-12-14"
   ],
   "campaign_dates": [
     "2025-09-03"
@@ -1951,34 +1965,6 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "PointReminder",
-      "campaign": "KAKAO_alimtalk",
-      "term": "PointReminder",
-      "item_id": "C62XE2852053",
-      "item_name": "Bluestem™ II Knee Pant",
-      "items": 1,
-      "revenue": 71200.0
-    },
-    {
-      "date": "2025-09-03",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MENU_0828_BTS",
-      "campaign": "KAKAO_CH_MENU_0828_BTS",
-      "term": "-",
-      "item_id": "C56PU8734010",
-      "item_name": "Great Smoky Garden™ Mini Shoulder",
-      "items": 1,
-      "revenue": 29000.0
-    },
-    {
-      "date": "2025-09-03",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
       "send_id": "KAKAO_CH_MENU_0828_BTS",
       "campaign": "KAKAO_CH_MENU_0828_BTS",
       "term": "-",
@@ -2000,6 +1986,34 @@
       "item_name": "Price Stream™ Coin Case",
       "items": 1,
       "revenue": 13000.0
+    },
+    {
+      "date": "2025-09-03",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MENU_0828_BTS",
+      "campaign": "KAKAO_CH_MENU_0828_BTS",
+      "term": "-",
+      "item_id": "C56PU8734010",
+      "item_name": "Great Smoky Garden™ Mini Shoulder",
+      "items": 1,
+      "revenue": 29000.0
+    },
+    {
+      "date": "2025-09-03",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "PointReminder",
+      "campaign": "KAKAO_alimtalk",
+      "term": "PointReminder",
+      "item_id": "C62XE2852053",
+      "item_name": "Bluestem™ II Knee Pant",
+      "items": 1,
+      "revenue": 71200.0
     }
   ],
   "product_users": [
@@ -2009,27 +2023,12 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "PointReminder",
-      "campaign": "KAKAO_alimtalk",
-      "term": "PointReminder",
-      "item_id": "C62XE2852053",
-      "item_name": "Bluestem™ II Knee Pant",
-      "user_id": "masked_0a5d78e35e2f",
-      "items": 1,
-      "revenue": 71200.0
-    },
-    {
-      "date": "2025-09-03",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
       "send_id": "KAKAO_CH_MENU_0828_EFW_CHOO1",
       "campaign": "KAKAO_CH_MENU_0828_EFW_CHOO1",
       "term": "-",
       "item_id": "C66PU2410010",
       "item_name": "Price Stream™ Coin Case",
-      "user_id": "masked_4ee256dccb8a",
+      "user_id": "514049456.1731663453",
       "items": 1,
       "revenue": 13000.0
     },
@@ -2042,11 +2041,11 @@
       "send_id": "KAKAO_CH_MENU_0828_BTS",
       "campaign": "KAKAO_CH_MENU_0828_BTS",
       "term": "-",
-      "item_id": "C66PU8665888",
-      "item_name": "Panacea™ 25L Backpack",
-      "user_id": "masked_152ee32a73a8",
+      "item_id": "C56PU8734010",
+      "item_name": "Great Smoky Garden™ Mini Shoulder",
+      "user_id": "1652240895.1754557424",
       "items": 1,
-      "revenue": 62300.0
+      "revenue": 29000.0
     },
     {
       "date": "2025-09-03",
@@ -2057,11 +2056,26 @@
       "send_id": "KAKAO_CH_MENU_0828_BTS",
       "campaign": "KAKAO_CH_MENU_0828_BTS",
       "term": "-",
-      "item_id": "C56PU8734010",
-      "item_name": "Great Smoky Garden™ Mini Shoulder",
-      "user_id": "masked_152ee32a73a8",
+      "item_id": "C66PU8665888",
+      "item_name": "Panacea™ 25L Backpack",
+      "user_id": "1652240895.1754557424",
       "items": 1,
-      "revenue": 29000.0
+      "revenue": 62300.0
+    },
+    {
+      "date": "2025-09-03",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "PointReminder",
+      "campaign": "KAKAO_alimtalk",
+      "term": "PointReminder",
+      "item_id": "C62XE2852053",
+      "item_name": "Bluestem™ II Knee Pant",
+      "user_id": "773226237.1691719409",
+      "items": 1,
+      "revenue": 71200.0
     }
   ],
   "message_log": [
