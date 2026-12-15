@@ -1,5 +1,6 @@
 {
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
   "utm_channel": {
     "report_key": "utm_channel",
     "title": "UTM / Source-Medium Numeric Alerts",
@@ -140,6 +141,96 @@
     },
     "sessions": 139318,
     "buyers": 0
+>>>>>>> Stashed changes
+=======
+  "external_signal": {
+    "updated_at": "2026-12-16 02:43 KST",
+    "target_days": 7,
+    "dcinside": {
+      "posts_collected": 51,
+      "brands_active": 1,
+      "total_mentions": 2,
+      "week_posts": 51,
+      "week_mentions": 2,
+      "top5": [
+        {
+          "brand": "아크테릭스",
+          "posts_count": 2,
+          "title_hits": 1,
+          "comment_mentions": 0,
+          "total_mentions": 2
+        }
+      ]
+    },
+    "naver_cafe": {
+      "posts_collected": 190,
+      "brands_active": 15,
+      "total_mentions": 273,
+      "week_posts": 190,
+      "week_mentions": 273,
+      "top5": [
+        {
+          "brand": "호카",
+          "posts_count": 39,
+          "title_hits": 0,
+          "comment_mentions": 0,
+          "total_mentions": 57
+        },
+        {
+          "brand": "파타고니아",
+          "posts_count": 46,
+          "title_hits": 0,
+          "comment_mentions": 0,
+          "total_mentions": 56
+        },
+        {
+          "brand": "블랙야크",
+          "posts_count": 33,
+          "title_hits": 0,
+          "comment_mentions": 0,
+          "total_mentions": 34
+        },
+        {
+          "brand": "살로몬",
+          "posts_count": 23,
+          "title_hits": 0,
+          "comment_mentions": 0,
+          "total_mentions": 33
+        },
+        {
+          "brand": "아크테릭스",
+          "posts_count": 20,
+          "title_hits": 0,
+          "comment_mentions": 0,
+          "total_mentions": 25
+        }
+      ],
+      "warning": ""
+    },
+    "eomisae": {
+      "posts_collected": 22,
+      "brands_active": 2,
+      "total_mentions": 3,
+      "week_posts": 22,
+      "week_mentions": 3,
+      "top5": [
+        {
+          "brand": "블랙야크",
+          "posts_count": 1,
+          "title_hits": 1,
+          "comment_mentions": 0,
+          "total_mentions": 2
+        },
+        {
+          "brand": "아크테릭스",
+          "posts_count": 1,
+          "title_hits": 0,
+          "comment_mentions": 0,
+          "total_mentions": 1
+        }
+      ],
+      "warning": "어미새 자유게시판 page 2: HTTP 403; 어미새 패션게시판 page 2: HTTP 403"
+    }
 >>>>>>> Stashed changes
   }
 }
