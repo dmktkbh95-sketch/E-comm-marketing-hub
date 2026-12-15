@@ -130,6 +130,7 @@
       "meta": "reports/utm_channel/data/meta.json"
     }
   },
+<<<<<<< Updated upstream
   "member_funnel": {
     "title": "Member Funnel",
     "updated_at": "2026-12-15 21:50:19 KST",
@@ -139,5 +140,87 @@
     },
     "sessions": 139318,
     "buyers": 0
+=======
+  "external_signal": {
+    "updated_at": "2026-12-15 22:17 KST",
+    "target_days": 7,
+    "dcinside": {
+      "posts_collected": 29,
+      "brands_active": 0,
+      "total_mentions": 0,
+      "week_posts": 29,
+      "week_mentions": 0,
+      "top5": []
+    },
+    "naver_cafe": {
+      "posts_collected": 182,
+      "brands_active": 15,
+      "total_mentions": 260,
+      "week_posts": 182,
+      "week_mentions": 260,
+      "top5": [
+        {
+          "brand": "호카",
+          "posts_count": 39,
+          "title_hits": 0,
+          "comment_mentions": 0,
+          "total_mentions": 57
+        },
+        {
+          "brand": "파타고니아",
+          "posts_count": 41,
+          "title_hits": 0,
+          "comment_mentions": 0,
+          "total_mentions": 48
+        },
+        {
+          "brand": "블랙야크",
+          "posts_count": 33,
+          "title_hits": 0,
+          "comment_mentions": 0,
+          "total_mentions": 34
+        },
+        {
+          "brand": "살로몬",
+          "posts_count": 22,
+          "title_hits": 0,
+          "comment_mentions": 0,
+          "total_mentions": 31
+        },
+        {
+          "brand": "아크테릭스",
+          "posts_count": 19,
+          "title_hits": 0,
+          "comment_mentions": 0,
+          "total_mentions": 23
+        }
+      ],
+      "warning": ""
+    },
+    "eomisae": {
+      "posts_collected": 20,
+      "brands_active": 2,
+      "total_mentions": 3,
+      "week_posts": 20,
+      "week_mentions": 3,
+      "top5": [
+        {
+          "brand": "블랙야크",
+          "posts_count": 1,
+          "title_hits": 1,
+          "comment_mentions": 0,
+          "total_mentions": 2
+        },
+        {
+          "brand": "아크테릭스",
+          "posts_count": 1,
+          "title_hits": 0,
+          "comment_mentions": 0,
+          "total_mentions": 1
+        }
+      ],
+      "warning": "어미새 자유게시판 page 2: HTTP 403; 어미새 패션게시판 page 2: HTTP 403"
+    }
+>>>>>>> Stashed changes
   }
 }
