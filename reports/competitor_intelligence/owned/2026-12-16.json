@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-16",
+  "checked_at_kst": "2026-12-16T07:40:17.033827+09:00",
+  "brand": "COLUMBIA",
+  "status": "partial",
+  "pages_checked": 1,
+  "assets": [
+    {
+      "local_image": "ea35b69920cdb6a644ab.png",
+      "image": "https://assetscdn49.styleship.com/assets/columbia/data/event/261214_holiday_list.jpg",
+      "url": "https://www.columbiakorea.co.kr/event/261214/holiday_gift.asp",
+      "title": "GIFTS FOR<br>EVERY ADVENTURE 배너 이미지"
+    },
+    {
+      "local_image": "7d665a20f134b277015e.png",
+      "image": "https://assetscdn49.styleship.com/assets/columbia/data/event/261209_Starwars_Teaser_list.jpg",
+      "url": "https://www.columbiakorea.co.kr/event/261218/starwars_teaser.asp",
+      "title": "THE CASSIAN™<BR>ANDOR  COLLECTION 배너 이미지"
+    },
+    {
+      "local_image": "3db0bb5118cd464d4cdb.png",
+      "image": "https://assetscdn49.styleship.com/assets/columbia/data/event/261203_list.jpg",
+      "url": "https://www.columbiakorea.co.kr/event/261203/seasonoff.asp",
+      "title": "WINTER SEASON OFF 배너 이미지"
+    },
+    {
+      "local_image": "0b681b23a6531ab97014.png",
+      "image": "https://assetscdn49.styleship.com/assets/columbia/data/event/261130_ski_list.jpg",
+      "url": "https://www.columbiakorea.co.kr/event/261130/ski_collection.asp",
+      "title": "WHEN NATURE<BR>COMES OUT<BR>SWINGING. 배너 이미지"
+    }
+  ],
+  "promotions": [],
+  "errors": [
+    {
+      "url": "https://www.columbiakorea.co.kr/main/main.asp",
+      "error": "Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.columbiakorea.co.kr/main/main.asp\", waiting until \"domcontentloaded\"\n"
+    },
+    {
+      "url": "https://www.columbiakorea.co.kr/event/261101/new_members.asp",
+      "error": "Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.columbiakorea.co.kr/event/261101/new_members.asp\", waiting until \"domcontentloaded\"\n"
+    },
+    {
+      "url": "https://www.columbiakorea.co.kr/event/list.asp",
+      "error": "Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.columbiakorea.co.kr/event/list.asp\", waiting until \"domcontentloaded\"\n"
+    },
+    {
+      "url": "https://www.columbiakorea.co.kr/event/261120/teaser.asp",
+      "error": "Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.columbiakorea.co.kr/event/261120/teaser.asp\", waiting until \"domcontentloaded\"\n"
+    },
+    {
+      "url": "https://www.columbiakorea.co.kr/product/view.asp?pno=19322",
+      "error": "navigation failed HTTP 200"
+    },
+    {
+      "url": "https://www.columbiakorea.co.kr/product/view.asp?pno=18774",
+      "error": "navigation failed HTTP 200"
+    },
+    {
+      "url": "https://www.columbiakorea.co.kr/event/view.asp?en=820",
+      "error": "Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.columbiakorea.co.kr/event/view.asp?en=820\", waiting until \"domcontentloaded\"\n"
+    },
+    {
+      "url": "https://www.columbiakorea.co.kr/event/260827/titanium.asp",
+      "error": "Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.columbiakorea.co.kr/event/260827/titanium.asp\", waiting until \"domcontentloaded\"\n"
+    },
+    {
+      "url": "https://www.columbiakorea.co.kr/event/261029/efw.asp",
+      "error": "Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.columbiakorea.co.kr/event/261029/efw.asp\", waiting until \"domcontentloaded\"\n"
+    },
+    {
+      "url": "https://www.columbiakorea.co.kr/event/261130/ski_collection.asp",
+      "error": "Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.columbiakorea.co.kr/event/261130/ski_collection.asp\", waiting until \"domcontentloaded\"\n"
+    },
+    {
+      "url": "https://www.columbiakorea.co.kr/event/260917/hike365.asp",
+      "error": "Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.columbiakorea.co.kr/event/260917/hike365.asp\", waiting until \"domcontentloaded\"\n"
+    },
+    {
+      "url": "https://www.columbiakorea.co.kr/event/260924/heritage.asp",
+      "error": "Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.columbiakorea.co.kr/event/260924/heritage.asp\", waiting until \"domcontentloaded\"\n"
+    },
+    {
+      "url": "https://www.columbiakorea.co.kr/event/260820/jonas.asp",
+      "error": "Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.columbiakorea.co.kr/event/260820/jonas.asp\", waiting until \"domcontentloaded\"\n"
+    },
+    {
+      "url": "https://www.columbiakorea.co.kr/event/240322/montrail1.asp",
+      "error": "Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.columbiakorea.co.kr/event/240322/montrail1.asp\", waiting until \"domcontentloaded\"\n"
+    },
+    {
+      "url": "https://www.columbiakorea.co.kr/event/261214/holiday_gift.asp",
+      "error": "Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.columbiakorea.co.kr/event/261214/holiday_gift.asp\", waiting until \"domcontentloaded\"\n"
+    }
+  ],
+  "latest_attempt_pages": 1
+}
