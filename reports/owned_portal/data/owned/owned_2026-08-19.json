@@ -2,7 +2,7 @@
   "date": "2026-08-19",
   "selected_date": "2026-08-19",
   "loaded_date": "2026-08-19",
-  "latest_available_date": "2026-12-01",
+  "latest_available_date": "2026-12-14",
   "available_dates": [
     "2025-01-01",
     "2025-01-02",
@@ -703,7 +703,20 @@
     "2026-11-28",
     "2026-11-29",
     "2026-11-30",
-    "2026-12-01"
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-04",
+    "2026-12-05",
+    "2026-12-06",
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-12",
+    "2026-12-13",
+    "2026-12-14"
   ],
   "campaign_dates": [
     "2026-08-19"
@@ -2783,13 +2796,27 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "KAKO_CH_MESSAGE_0817_SUMMERCLEARANCE",
-      "campaign": "KAKO_CH_MESSAGE_0817_SUMMERCLEARANCE",
-      "term": "-",
-      "item_id": "C76YU0154010",
-      "item_name": "HAZY JOURNEY II WATERPROOF",
+      "send_id": "Birthday",
+      "campaign": "KAKAO_alimtalk",
+      "term": "Birthday",
+      "item_id": "C75CU0294278",
+      "item_name": "Coolhead Zero II Cachalot",
       "items": 1,
-      "revenue": 119200.0
+      "revenue": 59000.0
+    },
+    {
+      "date": "2026-08-19",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "Birthday",
+      "campaign": "KAKAO_alimtalk",
+      "term": "Birthday",
+      "item_id": "C72XE5716012",
+      "item_name": "Lake Arrowhead Graphic SS",
+      "items": 1,
+      "revenue": 41300.0
     },
     {
       "date": "2026-08-19",
@@ -2811,13 +2838,13 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "Birthday",
-      "campaign": "KAKAO_alimtalk",
-      "term": "Birthday",
-      "item_id": "C75CU0294278",
-      "item_name": "Coolhead Zero II Cachalot",
+      "send_id": "KAKO_CH_MESSAGE_0817_SUMMERCLEARANCE",
+      "campaign": "KAKO_CH_MESSAGE_0817_SUMMERCLEARANCE",
+      "term": "-",
+      "item_id": "C76YU0154010",
+      "item_name": "HAZY JOURNEY II WATERPROOF",
       "items": 1,
-      "revenue": 59000.0
+      "revenue": 119200.0
     },
     {
       "date": "2026-08-19",
@@ -2832,20 +2859,6 @@
       "item_name": "Bonre Forest 20L Packable Backpack",
       "items": 1,
       "revenue": 69000.0
-    },
-    {
-      "date": "2026-08-19",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "Birthday",
-      "campaign": "KAKAO_alimtalk",
-      "term": "Birthday",
-      "item_id": "C72XE5716012",
-      "item_name": "Lake Arrowhead Graphic SS",
-      "items": 1,
-      "revenue": 41300.0
     }
   ],
   "product_users": [
@@ -2858,9 +2871,24 @@
       "send_id": "Birthday",
       "campaign": "KAKAO_alimtalk",
       "term": "Birthday",
+      "item_id": "C75CU0294278",
+      "item_name": "Coolhead Zero II Cachalot",
+      "user_id": "311080",
+      "items": 1,
+      "revenue": 59000.0
+    },
+    {
+      "date": "2026-08-19",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "Birthday",
+      "campaign": "KAKAO_alimtalk",
+      "term": "Birthday",
       "item_id": "C72XE5716012",
       "item_name": "Lake Arrowhead Graphic SS",
-      "user_id": "masked_43ac94d9ec95",
+      "user_id": "257048",
       "items": 1,
       "revenue": 41300.0
     },
@@ -2875,24 +2903,9 @@
       "term": "-",
       "item_id": "C72XE8500379",
       "item_name": "Alder Creek Short Sleeve Tee",
-      "user_id": "masked_791df6336e06",
+      "user_id": "229600",
       "items": 1,
       "revenue": 55200.0
-    },
-    {
-      "date": "2026-08-19",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "Birthday",
-      "campaign": "KAKAO_alimtalk",
-      "term": "Birthday",
-      "item_id": "C75YU0369257",
-      "item_name": "Bonre Forest 20L Packable Backpack",
-      "user_id": "masked_0340b458f795",
-      "items": 1,
-      "revenue": 69000.0
     },
     {
       "date": "2026-08-19",
@@ -2905,24 +2918,9 @@
       "term": "-",
       "item_id": "C72PG8784125",
       "item_name": "Despair Bay Graphic SS Tee",
-      "user_id": "masked_992ca218b32c",
+      "user_id": "310084",
       "items": 1,
       "revenue": 55200.0
-    },
-    {
-      "date": "2026-08-19",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "Birthday",
-      "campaign": "KAKAO_alimtalk",
-      "term": "Birthday",
-      "item_id": "C75CU0294278",
-      "item_name": "Coolhead Zero II Cachalot",
-      "user_id": "masked_5eb127360d1c",
-      "items": 1,
-      "revenue": 59000.0
     },
     {
       "date": "2026-08-19",
@@ -2935,9 +2933,24 @@
       "term": "-",
       "item_id": "C76YU0154010",
       "item_name": "HAZY JOURNEY II WATERPROOF",
-      "user_id": "masked_a08610b6cb6e",
+      "user_id": "283674",
       "items": 1,
       "revenue": 119200.0
+    },
+    {
+      "date": "2026-08-19",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "Birthday",
+      "campaign": "KAKAO_alimtalk",
+      "term": "Birthday",
+      "item_id": "C75YU0369257",
+      "item_name": "Bonre Forest 20L Packable Backpack",
+      "user_id": "311407",
+      "items": 1,
+      "revenue": 69000.0
     }
   ],
   "message_log": [
