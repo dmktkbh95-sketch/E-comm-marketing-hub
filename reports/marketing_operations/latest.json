@@ -1,18 +1,19 @@
 {
   "version": "3.0",
-  "report_date": "2026-12-07",
-  "generated_at_kst": "2026-12-08T20:53:22+09:00",
-  "status": "READY",
+  "report_date": "2026-12-15",
+  "generated_at_kst": "2026-12-16T10:59:09+09:00",
+  "status": "PARTIAL",
   "executive": {
     "headline": "원천 복구 우선",
-    "business_status": "READY",
+    "business_status": "PARTIAL",
     "priority_blockers": [
       "PAID_COST_FRESHNESS",
       "WAREHOUSE_ETL_FRESHNESS",
-      "MSSQL_STOCK_ACCESS"
+      "MSSQL_STOCK_ACCESS",
+      "CHANNEL_QA"
     ],
     "current_7d_status": "incomplete",
-    "actions_open": 19,
+    "actions_open": 23,
     "data_readiness": {
       "paid_cost": "stale",
       "order_mart": "stale",
@@ -22,27 +23,32 @@
     "decision": "복구 및 원천 정합성 확인이 최우선. Paid 예산 재배분이나 상품 예상 매출액은 데이터 검증 전 실행하지 않음."
   },
   "weekly": {
-    "period": "2026-12-01 ~ 2026-12-07",
-    "comparison_period": "2026-11-24 ~ 2026-11-30",
+    "period": "2026-12-09 ~ 2026-12-15",
+    "comparison_period": "2026-12-02 ~ 2026-12-08",
     "status": "incomplete",
     "current": {
       "status": "incomplete",
       "missing_dates": [
-        "2026-12-06"
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-12",
+        "2026-12-13"
       ],
       "total": null
     },
     "previous": {
       "status": "incomplete",
       "missing_dates": [
-        "2026-11-29"
+        "2026-12-06",
+        "2026-12-08"
       ],
       "total": null
     },
     "wow_pct": {},
     "yoy": {
       "status": "unavailable",
-      "period": "2025-12-02 ~ 2025-12-08",
+      "period": "2025-12-10 ~ 2025-12-16",
       "alignment": "same_weekday_364_days",
       "source": null,
       "reference": {
@@ -59,46 +65,46 @@
   "calendar": {
     "status": "available",
     "current_status": "not_connected",
-    "yoy_window": "2025-12-02 ~ 2025-12-08",
-    "current_window": "2026-12-01 ~ 2026-12-07",
+    "yoy_window": "2025-12-10 ~ 2025-12-16",
+    "current_window": "2026-12-09 ~ 2026-12-15",
     "current": [],
     "last_year_confirmed": [
       {
-        "date": "2025-12-02",
-        "end_date": null,
-        "kind": "event",
-        "channel": null,
-        "title": "인플루언서 오가닉 콘텐츠",
-        "detail": "플리스 제품 착용 콘텐츠 노출, 861 컬러 당일 61개 판매 기록",
-        "source": "W49 · 11p",
-        "origin": "marketing_calendar_2025",
-        "status": "confirmed",
-        "year": 2025,
-        "sent_count": null,
-        "sent_confirmed": null
-      },
-      {
-        "date": "2025-12-04",
+        "date": "2025-12-11",
         "end_date": null,
         "kind": "message",
-        "channel": "EDM",
-        "title": "(광고) 컬럼비아 윈터 시즌 오프 UP T0 30%! 40만원 이상 구매 시 다운넥 증정!",
+        "channel": "LMS",
+        "title": "윈터 시즌오프",
         "detail": null,
-        "source": "트래픽현황 2026 · 2025 비교기준 72행",
+        "source": "트래픽현황 2026 · 2025 비교기준 61행",
         "origin": "owned_message_2025",
         "status": "confirmed",
         "year": 2025,
-        "sent_count": 113051,
+        "sent_count": 28848,
         "sent_confirmed": true
       },
       {
-        "date": "2025-12-04",
+        "date": "2025-12-12",
+        "end_date": null,
+        "kind": "message",
+        "channel": "EDM",
+        "title": "(광고) 컬럼비아 스타워즈 The endor™ collection OPEN!",
+        "detail": null,
+        "source": "트래픽현황 2026 · 2025 비교기준 73행",
+        "origin": "owned_message_2025",
+        "status": "confirmed",
+        "year": 2025,
+        "sent_count": 113775,
+        "sent_confirmed": true
+      },
+      {
+        "date": "2025-12-12",
         "end_date": null,
         "kind": "event",
         "channel": null,
-        "title": "Winter Season Off",
-        "detail": "시즌 오프 프로모션 시작 (W49 성과 보고)",
-        "source": "W49 · 3~4p",
+        "title": "Star Wars 컬렉션 론칭",
+        "detail": "자사몰 런칭 및 메인 빅배너 노출",
+        "source": "W50 · 4p, 13p",
         "origin": "marketing_calendar_2025",
         "status": "confirmed",
         "year": 2025,
@@ -106,13 +112,27 @@
         "sent_confirmed": null
       },
       {
-        "date": "2025-12-04",
+        "date": "2025-12-12",
+        "end_date": null,
+        "kind": "message",
+        "channel": "KAKAO",
+        "title": "스타워즈 ENDOR COLLECTION",
+        "detail": null,
+        "source": "트래픽현황 2026 · 2025 비교기준 60행",
+        "origin": "owned_message_2025",
+        "status": "confirmed",
+        "year": 2025,
+        "sent_count": 101382,
+        "sent_confirmed": true
+      },
+      {
+        "date": "2025-12-12",
         "end_date": null,
         "kind": "message",
         "channel": null,
-        "title": "카카오 · Winter Season Off",
-        "detail": "발송 실적: 유입 8,158, 매출 790만원",
-        "source": "W49 · 3p",
+        "title": "카카오 · Star Wars Collection",
+        "detail": "발송 실적: 유입 5,143, 매출 340만원",
+        "source": "W50 · 3p",
         "origin": "marketing_calendar_2025",
         "status": "confirmed",
         "year": 2025,
@@ -120,36 +140,77 @@
         "sent_confirmed": null
       },
       {
-        "date": "2025-12-08",
+        "date": "2025-12-13",
         "end_date": null,
-        "kind": "event",
+        "kind": "message",
         "channel": null,
-        "title": "네이버 라이브 · 브랜드위크",
-        "detail": "네이버 라이브 커머스 진행 / 1시간 매출 약 1,100만원",
-        "source": "W50 · 4p, 9p",
+        "title": "LMS · Winter Season Off",
+        "detail": "발송 실적: 유입 1,984, 매출 210만원",
+        "source": "W50 · 3p",
         "origin": "marketing_calendar_2025",
         "status": "confirmed",
         "year": 2025,
         "sent_count": null,
         "sent_confirmed": null
-      }
-    ],
-    "last_year_planned": [
+      },
       {
-        "date": "2025-12-08",
+        "date": "2025-12-15",
         "end_date": null,
+        "kind": "message",
+        "channel": "EDM",
+        "title": "(광고) 연말 선물 고민 끝! 최대 55% 할인 & 무료반품까지",
+        "detail": null,
+        "source": "트래픽현황 2026 · 2025 비교기준 74행",
+        "origin": "owned_message_2025",
+        "status": "confirmed",
+        "year": 2025,
+        "sent_count": 114033,
+        "sent_confirmed": true
+      },
+      {
+        "date": "2025-12-15",
+        "end_date": "2025-12-28",
         "kind": "event",
         "channel": null,
-        "title": "Sapland 콘텐츠 Vol.2",
-        "detail": "일본 관련 콘텐츠 공유 일정",
-        "source": "W49 · 8p",
+        "title": "Holiday Gift 추천 기획전",
+        "detail": "12/15~12/28, 20만원 이상 리유저블백·무료 반품 혜택",
+        "source": "W50 · 8p",
         "origin": "marketing_calendar_2025",
-        "status": "planned",
+        "status": "confirmed",
         "year": 2025,
         "sent_count": null,
         "sent_confirmed": null
+      },
+      {
+        "date": "2025-12-15",
+        "end_date": null,
+        "kind": "message",
+        "channel": null,
+        "title": "LMS · Holiday Gift",
+        "detail": "발송 실적: 유입 5,361, 매출 480만원",
+        "source": "W51 · 3p",
+        "origin": "marketing_calendar_2025",
+        "status": "confirmed",
+        "year": 2025,
+        "sent_count": null,
+        "sent_confirmed": null
+      },
+      {
+        "date": "2025-12-15",
+        "end_date": null,
+        "kind": "message",
+        "channel": "LMS",
+        "title": "홀리데이",
+        "detail": null,
+        "source": "트래픽현황 2026 · 2025 비교기준 62행",
+        "origin": "owned_message_2025",
+        "status": "confirmed",
+        "year": 2025,
+        "sent_count": 44935,
+        "sent_confirmed": true
       }
     ],
+    "last_year_planned": [],
     "interpretation": "일정/발송과 매출의 시간적 일치는 인과 효과나 순증분 매출의 증거가 아님",
     "current_source_summary": {
       "verified_campaigns": 0,
@@ -158,7 +219,7 @@
       "online_confirmed": 0,
       "offline_confirmed": 0
     },
-    "reference_total": 6,
+    "reference_total": 10,
     "impact_diagnostics": {
       "status": "insufficient",
       "start_date": null,
@@ -175,9 +236,130 @@
     }
   },
   "products": {
-    "status": "blocked",
-    "items": [],
-    "reason": "상품별 PDP 데이터 신선도/기간 검증 미통과"
+    "status": "diagnostics_only",
+    "items": [
+      {
+        "code": "C74XM4557494",
+        "name": "Captain Cassian Jedha Parka 10Y",
+        "sessions": 867,
+        "cart_rate_pct": 0.0,
+        "purchase_sessions": 0,
+        "state": "MEASUREMENT_QA",
+        "reason": "구매 이벤트와 어드민 상품코드 일치 여부 검증 필요",
+        "verification": "동기간 GA4 purchase.item_id·view_item.item_id·어드민 상품별 주문을 먼저 대조",
+        "period": "2026-11-17 ~ 2026-12-16",
+        "stock_evidence": "unknown",
+        "order_reconciliation": "blocked",
+        "margin_evidence": "not_connected",
+        "revenue_opportunity_krw": null
+      },
+      {
+        "code": "C75YU0154191",
+        "name": "HAZY JOURNEY II WATERPROOF",
+        "sessions": 854,
+        "cart_rate_pct": 0.12,
+        "purchase_sessions": 0,
+        "state": "MEASUREMENT_QA",
+        "reason": "구매 이벤트와 어드민 상품코드 일치 여부 검증 필요",
+        "verification": "동기간 GA4 purchase.item_id·view_item.item_id·어드민 상품별 주문을 먼저 대조",
+        "period": "2026-11-17 ~ 2026-12-16",
+        "stock_evidence": "unknown",
+        "order_reconciliation": "blocked",
+        "margin_evidence": "not_connected",
+        "revenue_opportunity_krw": null
+      },
+      {
+        "code": "C74XM8790206",
+        "name": "Cassian Yavin 4 Jacket",
+        "sessions": 741,
+        "cart_rate_pct": 0.0,
+        "purchase_sessions": 0,
+        "state": "MEASUREMENT_QA",
+        "reason": "구매 이벤트와 어드민 상품코드 일치 여부 검증 필요",
+        "verification": "동기간 GA4 purchase.item_id·view_item.item_id·어드민 상품별 주문을 먼저 대조",
+        "period": "2026-11-17 ~ 2026-12-16",
+        "stock_evidence": "unknown",
+        "order_reconciliation": "blocked",
+        "margin_evidence": "not_connected",
+        "revenue_opportunity_krw": null
+      },
+      {
+        "code": "C74XM4634093",
+        "name": "Cassian Ring of Kafrene Jacket",
+        "sessions": 740,
+        "cart_rate_pct": 0.0,
+        "purchase_sessions": 0,
+        "state": "MEASUREMENT_QA",
+        "reason": "구매 이벤트와 어드민 상품코드 일치 여부 검증 필요",
+        "verification": "동기간 GA4 purchase.item_id·view_item.item_id·어드민 상품별 주문을 먼저 대조",
+        "period": "2026-11-17 ~ 2026-12-16",
+        "stock_evidence": "unknown",
+        "order_reconciliation": "blocked",
+        "margin_evidence": "not_connected",
+        "revenue_opportunity_krw": null
+      },
+      {
+        "code": "C74XM5342439",
+        "name": "Cassian Eadu Flight Vest",
+        "sessions": 734,
+        "cart_rate_pct": 0.0,
+        "purchase_sessions": 0,
+        "state": "MEASUREMENT_QA",
+        "reason": "구매 이벤트와 어드민 상품코드 일치 여부 검증 필요",
+        "verification": "동기간 GA4 purchase.item_id·view_item.item_id·어드민 상품별 주문을 먼저 대조",
+        "period": "2026-11-17 ~ 2026-12-16",
+        "stock_evidence": "unknown",
+        "order_reconciliation": "blocked",
+        "margin_evidence": "not_connected",
+        "revenue_opportunity_krw": null
+      },
+      {
+        "code": "C74XM2920030",
+        "name": "Cassian Coruscant Jacket",
+        "sessions": 685,
+        "cart_rate_pct": 0.0,
+        "purchase_sessions": 0,
+        "state": "MEASUREMENT_QA",
+        "reason": "구매 이벤트와 어드민 상품코드 일치 여부 검증 필요",
+        "verification": "동기간 GA4 purchase.item_id·view_item.item_id·어드민 상품별 주문을 먼저 대조",
+        "period": "2026-11-17 ~ 2026-12-16",
+        "stock_evidence": "unknown",
+        "order_reconciliation": "blocked",
+        "margin_evidence": "not_connected",
+        "revenue_opportunity_krw": null
+      },
+      {
+        "code": "C74XM9937093",
+        "name": "Cassian Pullover",
+        "sessions": 545,
+        "cart_rate_pct": 0.0,
+        "purchase_sessions": 0,
+        "state": "MEASUREMENT_QA",
+        "reason": "구매 이벤트와 어드민 상품코드 일치 여부 검증 필요",
+        "verification": "동기간 GA4 purchase.item_id·view_item.item_id·어드민 상품별 주문을 먼저 대조",
+        "period": "2026-11-17 ~ 2026-12-16",
+        "stock_evidence": "unknown",
+        "order_reconciliation": "blocked",
+        "margin_evidence": "not_connected",
+        "revenue_opportunity_krw": null
+      },
+      {
+        "code": "C74XM9985266",
+        "name": "Cassian Morlana One Jacket",
+        "sessions": 508,
+        "cart_rate_pct": 0.0,
+        "purchase_sessions": 0,
+        "state": "MEASUREMENT_QA",
+        "reason": "구매 이벤트와 어드민 상품코드 일치 여부 검증 필요",
+        "verification": "동기간 GA4 purchase.item_id·view_item.item_id·어드민 상품별 주문을 먼저 대조",
+        "period": "2026-11-17 ~ 2026-12-16",
+        "stock_evidence": "unknown",
+        "order_reconciliation": "blocked",
+        "margin_evidence": "not_connected",
+        "revenue_opportunity_krw": null
+      }
+    ],
+    "reason": "재고·마진·상품별 어드민 주문의 완전한 비교가 없어 잠재 매출액이나 광고비 증액은 산정하지 않음"
   },
   "incrementality": {
     "status": "awaiting_private_aggregates",
@@ -186,16 +368,16 @@
   },
   "extensions": {
     "competitors": {
-      "status": "partial_reference",
+      "status": "reference_fresh",
       "brands": [
         {
           "brand": "DISCOVERY",
-          "products": 5702,
-          "active": 5702,
-          "avg_price_krw": 60795,
-          "listed_sale_share_pct": 46.1,
-          "checkpoint_date": "2026-12-02",
-          "status": "stale"
+          "products": 5743,
+          "active": 5743,
+          "avg_price_krw": 60979,
+          "listed_sale_share_pct": 46.2,
+          "checkpoint_date": "2026-12-15",
+          "status": "recent"
         },
         {
           "brand": "NEW_BALANCE",
@@ -203,8 +385,8 @@
           "active": 5149,
           "avg_price_krw": 113699,
           "listed_sale_share_pct": 1.8,
-          "checkpoint_date": "2026-12-02",
-          "status": "stale"
+          "checkpoint_date": "2026-12-15",
+          "status": "recent"
         },
         {
           "brand": "THE_NORTH_FACE",
@@ -212,44 +394,44 @@
           "active": 3602,
           "avg_price_krw": 144729,
           "listed_sale_share_pct": 0.0,
-          "checkpoint_date": "2026-12-02",
-          "status": "stale"
+          "checkpoint_date": "2026-12-15",
+          "status": "recent"
         },
         {
           "brand": "NEPA",
-          "products": 3265,
-          "active": 3258,
-          "avg_price_krw": 90815,
+          "products": 3295,
+          "active": 3285,
+          "avg_price_krw": 91965,
           "listed_sale_share_pct": 0.0,
-          "checkpoint_date": "2026-12-02",
-          "status": "stale"
+          "checkpoint_date": "2026-12-15",
+          "status": "recent"
         },
         {
           "brand": "MILLET",
-          "products": 2295,
-          "active": 2295,
-          "avg_price_krw": 115323,
-          "listed_sale_share_pct": 92.3,
-          "checkpoint_date": "2026-12-02",
-          "status": "stale"
+          "products": 2342,
+          "active": 2342,
+          "avg_price_krw": 116940,
+          "listed_sale_share_pct": 92.4,
+          "checkpoint_date": "2026-12-15",
+          "status": "recent"
         },
         {
           "brand": "COLUMBIA",
-          "products": 1622,
-          "active": 1326,
-          "avg_price_krw": 130712,
+          "products": 1642,
+          "active": 1340,
+          "avg_price_krw": 132588,
           "listed_sale_share_pct": 0.0,
-          "checkpoint_date": "2026-12-02",
-          "status": "stale"
+          "checkpoint_date": "2026-12-15",
+          "status": "recent"
         },
         {
           "brand": "ARCTERYX",
-          "products": 670,
-          "active": 670,
+          "products": 673,
+          "active": 673,
           "avg_price_krw": 220000,
           "listed_sale_share_pct": 0.0,
-          "checkpoint_date": "2026-12-02",
-          "status": "stale"
+          "checkpoint_date": "2026-12-15",
+          "status": "recent"
         }
       ],
       "source": "reports/competitor_intel/brand_summary.csv",
@@ -296,9 +478,31 @@
       "observed": "MSSQL 재고 접근 상태 connection_error",
       "next_step": "GitHub Actions 러너에서 허용 IP/VPN/DB 포트 1433과 읽기 전용 연결 진단",
       "unsafe_operation": "방화벽 임의 개방·관리자 자격 증명 공개·DB 원본 변경 금지"
+    },
+    {
+      "code": "CHANNEL_QA",
+      "priority": "P0",
+      "owner": "GA4/BigQuery 담당",
+      "observed": "채널 합산과 전체 세션 불일치, ETC 귀속 오류",
+      "next_step": "동일 세션 키/기간/귀속 규칙으로 재집계 후 ETC·Paid·Organic 중복 제거 확인",
+      "unsafe_operation": "채널 데이터 정상화 전 매체별 원인·성과 단정 금지"
     }
   ],
   "actions": [
+    {
+      "id": "AGENCY_ATTRIBUTION",
+      "title": "대행사 채널 귀속 데이터 우선 점검",
+      "owner": "데이터/퍼포먼스 대행사",
+      "priority": "P0",
+      "status": "OPEN"
+    },
+    {
+      "id": "CHANNEL_QA",
+      "title": "채널별 성과 분석 보류",
+      "owner": "데이터/GA4 담당",
+      "priority": "P0",
+      "status": "OPEN"
+    },
     {
       "id": "MSSQL_STOCK_ACCESS",
       "title": "MSSQL 실재고 조회 접근 문제 해결",
@@ -314,6 +518,34 @@
       "status": "OPEN"
     },
     {
+      "id": "PRODUCT_C74XM4557494",
+      "title": "Captain Cassian Jedha Parka 10Y 상품별 이벤트 정합성 검증",
+      "owner": "데이터/이커머스",
+      "priority": "P0",
+      "status": "OPEN"
+    },
+    {
+      "id": "PRODUCT_C74XM4634093",
+      "title": "Cassian Ring of Kafrene Jacket 상품별 이벤트 정합성 검증",
+      "owner": "데이터/이커머스",
+      "priority": "P0",
+      "status": "OPEN"
+    },
+    {
+      "id": "PRODUCT_C74XM8790206",
+      "title": "Cassian Yavin 4 Jacket 상품별 이벤트 정합성 검증",
+      "owner": "데이터/이커머스",
+      "priority": "P0",
+      "status": "OPEN"
+    },
+    {
+      "id": "PRODUCT_C75YU0154191",
+      "title": "HAZY JOURNEY II WATERPROOF 상품별 이벤트 정합성 검증",
+      "owner": "데이터/이커머스",
+      "priority": "P0",
+      "status": "OPEN"
+    },
+    {
       "id": "WAREHOUSE_ETL_FRESHNESS",
       "title": "MSSQL → BigQuery 주문·CRM 적재 갱신",
       "owner": "데이터 엔지니어/BigQuery 담당",
@@ -325,20 +557,6 @@
       "title": "CRM 세그먼트 집계 연동",
       "owner": "CRM/데이터 담당",
       "priority": "P2",
-      "status": "OPEN"
-    },
-    {
-      "id": "AGENCY_ATTRIBUTION",
-      "title": "대행사 채널 귀속 데이터 우선 점검",
-      "owner": "데이터/퍼포먼스 대행사",
-      "priority": "P0",
-      "status": "OPEN"
-    },
-    {
-      "id": "CHANNEL_QA",
-      "title": "채널별 성과 분석 보류",
-      "owner": "데이터/GA4 담당",
-      "priority": "P0",
       "status": "OPEN"
     },
     {
