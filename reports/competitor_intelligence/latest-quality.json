@@ -9,10 +9,10 @@
     "MILLET",
     "SALOMON"
   ],
-  "owned_discount_pair_available": false,
-  "accessible_brands": 9,
-  "accessible_pct": 81.82,
-  "collected_pages": 216,
+  "owned_discount_pair_available": true,
+  "accessible_brands": 10,
+  "accessible_pct": 90.91,
+  "collected_pages": 206,
   "strict_candidate_brands": 4,
   "strict_candidate_pct": 36.36,
   "target_met_strict_candidate": false,
@@ -24,7 +24,7 @@
   "verified_success_pct": null,
   "verified_sample_count": null,
   "target_met_verified": null,
-  "checked_at_kst": "2026-12-16T07:40:17.033827+09:00",
+  "checked_at_kst": "2026-12-17T06:57:55.447282+09:00",
   "target": 11,
   "denominator": 11,
   "candidate_usable": 6,
@@ -57,7 +57,7 @@
       "strict_candidate": false,
       "dated_promotion_pages": 0,
       "structured_price_pair_count": 0,
-      "discount_candidate_count": 78,
+      "discount_candidate_count": 80,
       "verified_sample_count": null,
       "verified_correct_count": null,
       "verified_accuracy_pct": null,
@@ -71,7 +71,7 @@
           "error": "navigation failed HTTP 200"
         }
       ],
-      "paired_discount_cards_count": 78,
+      "paired_discount_cards_count": 80,
       "structured_product_prices_count": 0
     },
     {
@@ -98,9 +98,9 @@
     },
     {
       "brand": "BLACKYAK",
-      "pages": 36,
+      "pages": 25,
       "promotion_pages": 0,
-      "price_pages": 20,
+      "price_pages": 10,
       "candidate_usable": false,
       "strict_candidate": false,
       "dated_promotion_pages": 0,
@@ -109,7 +109,24 @@
       "verified_sample_count": null,
       "verified_correct_count": null,
       "verified_accuracy_pct": null,
-      "errors": [],
+      "errors": [
+        {
+          "url": "https://www.byn.kr/blackyak/shop/detail.php?pno=B6B6898FC35E971153AF26A60558BB8D&rURL=https%3A%2F%2Fwww.byn.kr%2Fshop%2Fbig_section.php%3Fhta_brand%3Dblackyak%26cno1%3D1612&ctype=1&cno1=1612",
+          "error": "Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.byn.kr/blackyak/shop/detail.php?pno=B6B6898FC35E971153AF26A60558BB8D&rURL=https%3A%2F%2Fwww.byn.kr%2Fshop%2Fbig_section.php%3Fhta_brand%3Dblackyak%26cno1%3D1612&ctype=1&cno1=1612\", waiting until \"domcontentloaded\"\n"
+        },
+        {
+          "url": "https://www.byn.kr/blackyak/shop/detail.php?pno=549C5A7673E36671A74FFBA405036141&rURL=https%3A%2F%2Fwww.byn.kr%2Fshop%2Fbig_section.php%3Fhta_brand%3Dblackyak%26cno1%3D1612&ctype=1&cno1=1612",
+          "error": "Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.byn.kr/blackyak/shop/detail.php?pno=549C5A7673E36671A74FFBA405036141&rURL=https%3A%2F%2Fwww.byn.kr%2Fshop%2Fbig_section.php%3Fhta_brand%3Dblackyak%26cno1%3D1612&ctype=1&cno1=1612\", waiting until \"domcontentloaded\"\n"
+        },
+        {
+          "url": "https://www.byn.kr/blackyak/shop/detail.php?pno=E196865B9ABDB3178259863D38134FBA&rURL=https%3A%2F%2Fwww.byn.kr%2Fshop%2Fbig_section.php%3Fhta_brand%3Dblackyak%26cno1%3D1612&ctype=1&cno1=1612",
+          "error": "Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.byn.kr/blackyak/shop/detail.php?pno=E196865B9ABDB3178259863D38134FBA&rURL=https%3A%2F%2Fwww.byn.kr%2Fshop%2Fbig_section.php%3Fhta_brand%3Dblackyak%26cno1%3D1612&ctype=1&cno1=1612\", waiting until \"domcontentloaded\"\n"
+        },
+        {
+          "url": "https://www.byn.kr/blackyak/shop/detail.php?pno=DBAD507087059FCDBF1F3F10F21E1D9B&rURL=https%3A%2F%2Fwww.byn.kr%2Fshop%2Fbig_section.php%3Fhta_brand%3Dblackyak%26cno1%3D1612&ctype=1&cno1=1612",
+          "error": "Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.byn.kr/blackyak/shop/detail.php?pno=DBAD507087059FCDBF1F3F10F21E1D9B&rURL=https%3A%2F%2Fwww.byn.kr%2Fshop%2Fbig_section.php%3Fhta_brand%3Dblackyak%26cno1%3D1612&ctype=1&cno1=1612\", waiting until \"domcontentloaded\"\n"
+        }
+      ],
       "paired_discount_cards_count": 0,
       "structured_product_prices_count": 0
     },
@@ -132,20 +149,25 @@
     },
     {
       "brand": "KOLON SPORT",
-      "pages": 36,
-      "promotion_pages": 13,
+      "pages": 35,
+      "promotion_pages": 11,
       "price_pages": 32,
       "candidate_usable": true,
       "strict_candidate": true,
-      "dated_promotion_pages": 13,
+      "dated_promotion_pages": 11,
       "structured_price_pair_count": 0,
       "discount_candidate_count": 566,
       "verified_sample_count": null,
       "verified_correct_count": null,
       "verified_accuracy_pct": null,
-      "errors": [],
+      "errors": [
+        {
+          "url": "https://www.kolonsport.com/Event",
+          "error": "Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.kolonsport.com/Event\", waiting until \"domcontentloaded\"\n"
+        }
+      ],
       "paired_discount_cards_count": 566,
-      "structured_product_prices_count": 4
+      "structured_product_prices_count": 5
     },
     {
       "brand": "EIDER",
@@ -261,7 +283,7 @@
     },
     {
       "brand": "SALOMON",
-      "pages": 0,
+      "pages": 2,
       "promotion_pages": 0,
       "price_pages": 0,
       "candidate_usable": false,
@@ -274,44 +296,36 @@
       "verified_accuracy_pct": null,
       "errors": [
         {
-          "url": "https://salomon.co.kr/",
-          "error": "navigation failed HTTP 503"
-        },
-        {
-          "url": "https://salomon.co.kr/pages/event-page-v2",
-          "error": "navigation failed HTTP 503"
+          "url": "https://salomon.co.kr/collections/raffle-event",
+          "error": "navigation failed HTTP 200"
         },
         {
           "url": "https://salomon.co.kr/collections/launch-calendar",
-          "error": "navigation failed HTTP 503"
-        },
-        {
-          "url": "https://salomon.co.kr/collections/raffle-event",
-          "error": "navigation failed HTTP 503"
+          "error": "navigation failed HTTP 200"
         },
         {
           "url": "https://salomon.co.kr/collections/gnb-new-arrivals-all",
-          "error": "navigation failed HTTP 503"
+          "error": "navigation failed HTTP 200"
         },
         {
           "url": "https://salomon.co.kr/collections/sal_activities_hiking_acc_bag_backpack",
-          "error": "navigation failed HTTP 503"
+          "error": "navigation failed HTTP 200"
         },
         {
           "url": "https://salomon.co.kr/pages/membership",
-          "error": "navigation failed HTTP 503"
-        },
-        {
-          "url": "https://salomon.co.kr/pages/faq",
-          "error": "navigation failed HTTP 503"
+          "error": "navigation failed HTTP 200"
         },
         {
           "url": "https://salomon.co.kr/pages/notice-1",
-          "error": "navigation failed HTTP 503"
+          "error": "navigation failed HTTP 200"
+        },
+        {
+          "url": "https://salomon.co.kr/pages/faq",
+          "error": "navigation failed HTTP 200"
         },
         {
           "url": "https://salomon.co.kr/blogs/salomon-blog",
-          "error": "navigation failed HTTP 503"
+          "error": "navigation failed HTTP 200"
         }
       ],
       "paired_discount_cards_count": 0,
@@ -320,85 +334,68 @@
   ],
   "owned": {
     "brand": "COLUMBIA",
-    "pages": 1,
-    "promotion_pages": 0,
-    "price_pages": 1,
-    "candidate_usable": false,
+    "pages": 21,
+    "promotion_pages": 20,
+    "price_pages": 16,
+    "candidate_usable": true,
     "strict_candidate": false,
-    "paired_discount_cards": [],
+    "paired_discount_cards": [
+      {
+        "name": "남성 익스페디셔니스트 피크 ODX 부츠",
+        "url": "https://www.columbiakorea.co.kr/product/view.asp?pno=20377",
+        "image": "https://assetscdn49.styleship.com/assets/columbia/data/productimages/a/3/C66BM2186010.jpg",
+        "regular_price": 259000,
+        "sale_price": 181300,
+        "discount_pct": 30,
+        "evidence": "남성 익스페디셔니스트 피크 ODX 부츠\n\n\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t181,300원\n\n\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t259,000원\n\n\t\t\t\t\t\t\t\t\t\t\t30%",
+        "status": "candidate_same_card",
+        "price_pair_method": "advertised_rate_check"
+      },
+      {
+        "name": "공용 다운 투 다크 트래퍼",
+        "url": "https://www.columbiakorea.co.kr/product/view.asp?pno=20808",
+        "image": "https://assetscdn49.styleship.com/assets/columbia/data/productimages/a/3/C66YM0696231.jpg",
+        "regular_price": 85000,
+        "sale_price": 42500,
+        "discount_pct": 50,
+        "evidence": "공용 다운 투 다크 트래퍼\n\n42,500원\n\n85,000원\n50%",
+        "status": "candidate_same_card",
+        "price_pair_method": "advertised_rate_check"
+      }
+    ],
     "dated_promotion_pages": 0,
     "structured_product_prices": [],
     "structured_price_pair_count": 0,
-    "discount_candidate_count": 0,
+    "discount_candidate_count": 2,
     "verified_sample_count": null,
     "verified_correct_count": null,
     "verified_accuracy_pct": null,
     "errors": [
       {
-        "url": "https://www.columbiakorea.co.kr/main/main.asp",
-        "error": "Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.columbiakorea.co.kr/main/main.asp\", waiting until \"domcontentloaded\"\n"
-      },
-      {
-        "url": "https://www.columbiakorea.co.kr/event/261101/new_members.asp",
-        "error": "Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.columbiakorea.co.kr/event/261101/new_members.asp\", waiting until \"domcontentloaded\"\n"
-      },
-      {
-        "url": "https://www.columbiakorea.co.kr/event/list.asp",
-        "error": "Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.columbiakorea.co.kr/event/list.asp\", waiting until \"domcontentloaded\"\n"
-      },
-      {
         "url": "https://www.columbiakorea.co.kr/event/261120/teaser.asp",
         "error": "Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.columbiakorea.co.kr/event/261120/teaser.asp\", waiting until \"domcontentloaded\"\n"
       },
       {
-        "url": "https://www.columbiakorea.co.kr/product/view.asp?pno=19322",
-        "error": "navigation failed HTTP 200"
-      },
-      {
-        "url": "https://www.columbiakorea.co.kr/product/view.asp?pno=18774",
-        "error": "navigation failed HTTP 200"
-      },
-      {
-        "url": "https://www.columbiakorea.co.kr/event/view.asp?en=820",
-        "error": "Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.columbiakorea.co.kr/event/view.asp?en=820\", waiting until \"domcontentloaded\"\n"
-      },
-      {
-        "url": "https://www.columbiakorea.co.kr/event/260827/titanium.asp",
-        "error": "Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.columbiakorea.co.kr/event/260827/titanium.asp\", waiting until \"domcontentloaded\"\n"
-      },
-      {
-        "url": "https://www.columbiakorea.co.kr/event/261029/efw.asp",
-        "error": "Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.columbiakorea.co.kr/event/261029/efw.asp\", waiting until \"domcontentloaded\"\n"
-      },
-      {
-        "url": "https://www.columbiakorea.co.kr/event/261130/ski_collection.asp",
-        "error": "Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.columbiakorea.co.kr/event/261130/ski_collection.asp\", waiting until \"domcontentloaded\"\n"
-      },
-      {
-        "url": "https://www.columbiakorea.co.kr/event/260917/hike365.asp",
-        "error": "Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.columbiakorea.co.kr/event/260917/hike365.asp\", waiting until \"domcontentloaded\"\n"
-      },
-      {
-        "url": "https://www.columbiakorea.co.kr/event/260924/heritage.asp",
-        "error": "Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.columbiakorea.co.kr/event/260924/heritage.asp\", waiting until \"domcontentloaded\"\n"
-      },
-      {
-        "url": "https://www.columbiakorea.co.kr/event/260820/jonas.asp",
-        "error": "Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.columbiakorea.co.kr/event/260820/jonas.asp\", waiting until \"domcontentloaded\"\n"
-      },
-      {
         "url": "https://www.columbiakorea.co.kr/event/240322/montrail1.asp",
-        "error": "Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.columbiakorea.co.kr/event/240322/montrail1.asp\", waiting until \"domcontentloaded\"\n"
+        "error": "navigation failed HTTP 404"
       },
       {
         "url": "https://www.columbiakorea.co.kr/event/261214/holiday_gift.asp",
         "error": "Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.columbiakorea.co.kr/event/261214/holiday_gift.asp\", waiting until \"domcontentloaded\"\n"
+      },
+      {
+        "url": "https://www.columbiakorea.co.kr/event/261203/feelthefleece.asp",
+        "error": "Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.columbiakorea.co.kr/event/261203/feelthefleece.asp\", waiting until \"domcontentloaded\"\n"
+      },
+      {
+        "url": "https://www.columbiakorea.co.kr/event/260325/ambassador.asp",
+        "error": "Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.columbiakorea.co.kr/event/260325/ambassador.asp\", waiting until \"domcontentloaded\"\n"
       }
     ]
   },
   "note": "Candidate coverage only; human verification of dates and paired prices still required.",
-  "run_id": "49665322970",
-  "source_sha": "8fe5941f9442566658dce6e78369d145a5691378",
+  "run_id": "49914828076",
+  "source_sha": "1549d6f7fbc678cbb70b609891b8e51978f53384",
   "job_status": "failure",
-  "published_at": "2026-12-15T22:57:34.228696+00:00"
+  "published_at": "2026-12-16T22:16:04.939142+00:00"
 }
