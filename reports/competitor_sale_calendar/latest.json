@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-15",
-  "generated_at_kst": "2026-12-15T19:21:43+09:00",
-  "status": "stale",
+  "as_of": "2026-12-16",
+  "generated_at_kst": "2026-12-16T09:40:30+09:00",
+  "status": "fresh",
   "freshness": {
-    "last_snapshot": "2026-12-02",
-    "lag_days": 13,
-    "snapshot_days": 53,
+    "last_snapshot": "2026-12-16",
+    "lag_days": 0,
+    "snapshot_days": 54,
     "lookback_days": 65
   },
   "counts": {
-    "events": 22,
+    "events": 23,
     "owned_captured_events": 0,
     "dated_periods": 12,
-    "observed_only": 9,
+    "observed_only": 10,
     "verified_starts": 1
   },
   "brands": [
@@ -137,7 +137,9 @@
       "end_date": null,
       "date_status": "observed_only",
       "observed_on": [
-        "2026-12-02"
+        "2026-12-02",
+        "2026-12-15",
+        "2026-12-16"
       ],
       "benefit": null,
       "source_url": null,
@@ -145,7 +147,7 @@
       "channel": "공식몰 배너",
       "note": "해당 수집일에 할인 문구가 포착됨. 실제 행사 시작/종료일은 확인되지 않음",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-16"
     },
     {
       "id": "blackyak-fw-old-stock-20260910",
@@ -272,6 +274,27 @@
           "benefit": null
         }
       ]
+    },
+    {
+      "id": "observed-32744665bb7f",
+      "brand": "discovery",
+      "brand_name": "Discovery Expedition",
+      "title": "액티브한 겨울을 위한 특별한 혜택 12.11-1.6, 윈터 홀리데이 15% 쿠폰",
+      "kind": "observed_banner",
+      "start_date": null,
+      "end_date": null,
+      "date_status": "observed_only",
+      "observed_on": [
+        "2026-12-15",
+        "2026-12-16"
+      ],
+      "benefit": null,
+      "source_url": "https://www.discovery-expedition.com/display/promotions/collection/2059?gf=A",
+      "source_type": "hero_banner_csv",
+      "channel": "공식몰 배너",
+      "note": "해당 수집일에 할인 문구가 포착됨. 실제 행사 시작/종료일은 확인되지 않음",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-16"
     },
     {
       "id": "discovery-login-coupon-20260923",
@@ -510,7 +533,9 @@
         "2026-11-29",
         "2026-11-30",
         "2026-12-01",
-        "2026-12-02"
+        "2026-12-02",
+        "2026-12-15",
+        "2026-12-16"
       ],
       "benefit": "최대 9만원 할인",
       "source_url": "https://www.snowpeakstore.co.kr/goods/event_sale.php?sno=691",
@@ -518,7 +543,7 @@
       "channel": "공식몰 배너",
       "note": "해당 수집일에 할인 문구가 포착됨. 실제 행사 시작/종료일은 확인되지 않음",
       "first_seen": "2026-10-28",
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-16"
     },
     {
       "id": "snowpeak-down-instant-20261022",
@@ -595,7 +620,7 @@
     }
   ],
   "provenance": {
-    "snapshots": 53,
+    "snapshots": 54,
     "registry_events": 12,
     "disclaimer": "관측일≠실제 세일 시작일. 종료일 확인이 안 된 세일은 미래일까지 칠하지 않습니다.",
     "discounts": "상품/브랜드별 할인율이 아닌 프로모션 홍보 문구만 반영할 수 있습니다.",
