@@ -2,7 +2,7 @@
   "date": "2025-02-19",
   "selected_date": "2025-02-19",
   "loaded_date": "2025-02-19",
-  "latest_available_date": "2026-12-14",
+  "latest_available_date": "2026-12-15",
   "available_dates": [
     "2025-01-01",
     "2025-01-02",
@@ -716,7 +716,8 @@
     "2026-12-11",
     "2026-12-12",
     "2026-12-13",
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-15"
   ],
   "campaign_dates": [
     "2025-02-19"
@@ -2112,13 +2113,27 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "Birthday",
+      "send_id": "KAKAO_alimtalk",
       "campaign": "KAKAO_alimtalk",
-      "term": "Birthday",
-      "item_id": "C65PU8701010",
-      "item_name": "Price Stream™ Shoulder Case",
+      "term": "-",
+      "item_id": "C65YU0366010",
+      "item_name": "REDWOOD™30 N.PLUS BACKPACK",
       "items": 1,
-      "revenue": 29000.0
+      "revenue": 149000.0
+    },
+    {
+      "date": "2025-02-19",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
+      "campaign": "KAKAO_alimtalk",
+      "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
+      "item_id": "C54YL3486010",
+      "item_name": "Ws Anne Road™ Down Jacket",
+      "items": 1,
+      "revenue": 175200.0
     },
     {
       "date": "2025-02-19",
@@ -2140,13 +2155,13 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "KAKAO_alimtalk",
+      "send_id": "Birthday",
       "campaign": "KAKAO_alimtalk",
-      "term": "-",
-      "item_id": "C65YU0366010",
-      "item_name": "REDWOOD™30 N.PLUS BACKPACK",
+      "term": "Birthday",
+      "item_id": "C65PU8701010",
+      "item_name": "Price Stream™ Shoulder Case",
       "items": 1,
-      "revenue": 149000.0
+      "revenue": 29000.0
     },
     {
       "date": "2025-02-19",
@@ -2161,20 +2176,6 @@
       "item_name": "Brea Falls™ Cotton Ripstop Pant",
       "items": 1,
       "revenue": 76300.0
-    },
-    {
-      "date": "2025-02-19",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
-      "campaign": "KAKAO_alimtalk",
-      "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
-      "item_id": "C54YL3486010",
-      "item_name": "Ws Anne Road™ Down Jacket",
-      "items": 1,
-      "revenue": 175200.0
     }
   ],
   "product_users": [
@@ -2184,14 +2185,44 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
+      "send_id": "KAKAO_alimtalk",
       "campaign": "KAKAO_alimtalk",
-      "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
-      "item_id": "C54YL3486010",
-      "item_name": "Ws Anne Road™ Down Jacket",
-      "user_id": "masked_f3d717c354eb",
+      "term": "-",
+      "item_id": "C65YU0366010",
+      "item_name": "REDWOOD™30 N.PLUS BACKPACK",
+      "user_id": "masked_62be87a51e8b",
       "items": 1,
-      "revenue": 175200.0
+      "revenue": 149000.0
+    },
+    {
+      "date": "2025-02-19",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_alimtalk",
+      "campaign": "KAKAO_alimtalk",
+      "term": "-",
+      "item_id": "C53AR4742397",
+      "item_name": "Brea Falls™ Cotton Ripstop Pant",
+      "user_id": "masked_2fc10ffd7ca2",
+      "items": 1,
+      "revenue": 76300.0
+    },
+    {
+      "date": "2025-02-19",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "Birthday",
+      "campaign": "KAKAO_alimtalk",
+      "term": "Birthday",
+      "item_id": "C65PU8701010",
+      "item_name": "Price Stream™ Shoulder Case",
+      "user_id": "masked_00ec0ca43673",
+      "items": 1,
+      "revenue": 29000.0
     },
     {
       "date": "2025-02-19",
@@ -2204,7 +2235,7 @@
       "term": "-",
       "item_id": "C46RUS001010",
       "item_name": "18 oz SS Coffee Vacuum Bottle",
-      "user_id": "masked_02b20232f283",
+      "user_id": "masked_5c457cb130e3",
       "items": 1,
       "revenue": 29000.0
     },
@@ -2214,29 +2245,14 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "Birthday",
+      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
       "campaign": "KAKAO_alimtalk",
-      "term": "Birthday",
-      "item_id": "C65PU8701010",
-      "item_name": "Price Stream™ Shoulder Case",
-      "user_id": "masked_846ce70f9c6d",
+      "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
+      "item_id": "C54YL3486010",
+      "item_name": "Ws Anne Road™ Down Jacket",
+      "user_id": "masked_04921776857f",
       "items": 1,
-      "revenue": 29000.0
-    },
-    {
-      "date": "2025-02-19",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_alimtalk",
-      "campaign": "KAKAO_alimtalk",
-      "term": "-",
-      "item_id": "C65YU0366010",
-      "item_name": "REDWOOD™30 N.PLUS BACKPACK",
-      "user_id": "masked_6cba22f227b6",
-      "items": 1,
-      "revenue": 149000.0
+      "revenue": 175200.0
     },
     {
       "date": "2025-02-19",
@@ -2249,24 +2265,9 @@
       "term": "Birthday",
       "item_id": "C55BM0378012",
       "item_name": "KONOS™ TRS OUTDRY™",
-      "user_id": "masked_637df0a0da95",
+      "user_id": "masked_e639685b7c48",
       "items": 1,
       "revenue": 132300.0
-    },
-    {
-      "date": "2025-02-19",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_alimtalk",
-      "campaign": "KAKAO_alimtalk",
-      "term": "-",
-      "item_id": "C53AR4742397",
-      "item_name": "Brea Falls™ Cotton Ripstop Pant",
-      "user_id": "masked_2002fc64d492",
-      "items": 1,
-      "revenue": 76300.0
     }
   ],
   "message_log": [

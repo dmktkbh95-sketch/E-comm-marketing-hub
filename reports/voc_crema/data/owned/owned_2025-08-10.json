@@ -2,7 +2,7 @@
   "date": "2025-08-10",
   "selected_date": "2025-08-10",
   "loaded_date": "2025-08-10",
-  "latest_available_date": "2026-12-14",
+  "latest_available_date": "2026-12-15",
   "available_dates": [
     "2025-01-01",
     "2025-01-02",
@@ -716,7 +716,8 @@
     "2026-12-11",
     "2026-12-12",
     "2026-12-13",
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-15"
   ],
   "campaign_dates": [
     "2025-08-10"
@@ -1832,34 +1833,6 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "PointDdayClosed",
-      "campaign": "KAKAO_alimtalk",
-      "term": "PointDdayClosed",
-      "item_id": "C65YU9708345",
-      "item_name": "Creek to Point™ Bandana",
-      "items": 1,
-      "revenue": 10500.0
-    },
-    {
-      "date": "2025-08-10",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
-      "campaign": "KAKAO_alimtalk",
-      "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
-      "item_id": "C66YU0369287",
-      "item_name": "Bonre Forest™ 20L Packable Backpack",
-      "items": 1,
-      "revenue": 69000.0
-    },
-    {
-      "date": "2025-08-10",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
       "send_id": "KAKAO_alimtalk_pointreview",
       "campaign": "KAKAO_alimtalk",
       "term": "KAKAO_alimtalk_pointreview",
@@ -1905,10 +1878,38 @@
       "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
       "campaign": "KAKAO_alimtalk",
       "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
+      "item_id": "C66YU0369287",
+      "item_name": "Bonre Forest™ 20L Packable Backpack",
+      "items": 1,
+      "revenue": 69000.0
+    },
+    {
+      "date": "2025-08-10",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
+      "campaign": "KAKAO_alimtalk",
+      "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
       "item_id": "C65YU0649028",
       "item_name": "Enjoy 365™ Cap",
       "items": 1,
       "revenue": 59000.0
+    },
+    {
+      "date": "2025-08-10",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "PointDdayClosed",
+      "campaign": "KAKAO_alimtalk",
+      "term": "PointDdayClosed",
+      "item_id": "C65YU9708345",
+      "item_name": "Creek to Point™ Bandana",
+      "items": 1,
+      "revenue": 10500.0
     }
   ],
   "product_users": [
@@ -1918,14 +1919,14 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "KAKAO_alimtalk_pointreview",
-      "campaign": "KAKAO_alimtalk",
-      "term": "KAKAO_alimtalk_pointreview",
-      "item_id": "C62YM6537191",
-      "item_name": "M’s Cove to Avenue™ OFZ ICE+ Crew",
-      "user_id": "masked_973f1c6524e6",
+      "send_id": "KAKAO_CH_MENU_0808_SEASONOFF",
+      "campaign": "KAKAO_CH_MENU_0808_SEASONOFF",
+      "term": "-",
+      "item_id": "C65BM0944081",
+      "item_name": "TERRASTRIDE™ SLR",
+      "user_id": "masked_86e3f147141d",
       "items": 1,
-      "revenue": 55300.0
+      "revenue": 83300.0
     },
     {
       "date": "2025-08-10",
@@ -1933,14 +1934,14 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MENU_0808_SEASONOFF",
-      "campaign": "KAKAO_CH_MENU_0808_SEASONOFF",
-      "term": "-",
-      "item_id": "C65BM0944081",
-      "item_name": "TERRASTRIDE™ SLR",
-      "user_id": "masked_775444a35a4a",
+      "send_id": "KAKAO_alimtalk_pointreview",
+      "campaign": "KAKAO_alimtalk",
+      "term": "KAKAO_alimtalk_pointreview",
+      "item_id": "C62YM6537191",
+      "item_name": "M’s Cove to Avenue™ OFZ ICE+ Crew",
+      "user_id": "masked_7a5044c6bf85",
       "items": 1,
-      "revenue": 83300.0
+      "revenue": 55300.0
     },
     {
       "date": "2025-08-10",
@@ -1953,7 +1954,7 @@
       "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
       "item_id": "C66YU0369287",
       "item_name": "Bonre Forest™ 20L Packable Backpack",
-      "user_id": "masked_6de4513bd555",
+      "user_id": "masked_06eb855fac36",
       "items": 1,
       "revenue": 69000.0
     },
@@ -1966,9 +1967,24 @@
       "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
       "campaign": "KAKAO_alimtalk",
       "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
+      "item_id": "C65YU0649028",
+      "item_name": "Enjoy 365™ Cap",
+      "user_id": "masked_4a5171e99431",
+      "items": 1,
+      "revenue": 59000.0
+    },
+    {
+      "date": "2025-08-10",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
+      "campaign": "KAKAO_alimtalk",
+      "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
       "item_id": "C66YU0369397",
       "item_name": "Bonre Forest™ 20L Packable Backpack",
-      "user_id": "masked_6de4513bd555",
+      "user_id": "masked_06eb855fac36",
       "items": 1,
       "revenue": 69000.0
     },
@@ -1983,24 +1999,9 @@
       "term": "PointDdayClosed",
       "item_id": "C65YU9708345",
       "item_name": "Creek to Point™ Bandana",
-      "user_id": "masked_df410f15718c",
+      "user_id": "masked_2c74050f9f91",
       "items": 1,
       "revenue": 10500.0
-    },
-    {
-      "date": "2025-08-10",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
-      "campaign": "KAKAO_alimtalk",
-      "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
-      "item_id": "C65YU0649028",
-      "item_name": "Enjoy 365™ Cap",
-      "user_id": "masked_b98c4b0af643",
-      "items": 1,
-      "revenue": 59000.0
     }
   ],
   "message_log": [

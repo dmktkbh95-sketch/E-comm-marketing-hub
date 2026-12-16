@@ -2,7 +2,7 @@
   "date": "2025-08-18",
   "selected_date": "2025-08-18",
   "loaded_date": "2025-08-18",
-  "latest_available_date": "2026-12-14",
+  "latest_available_date": "2026-12-15",
   "available_dates": [
     "2025-01-01",
     "2025-01-02",
@@ -716,7 +716,8 @@
     "2026-12-11",
     "2026-12-12",
     "2026-12-13",
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-15"
   ],
   "campaign_dates": [
     "2025-08-18"
@@ -1695,20 +1696,6 @@
   "products": [
     {
       "date": "2025-08-18",
-      "year": "2025",
-      "mmdd": "0725",
-      "has_group_mmdd": true,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_CH_Message_0725_Escape",
-      "campaign": "KAKAO_CH_Message_0725_Escape",
-      "term": "-",
-      "item_id": "C62YM6538023",
-      "item_name": "M’s Pines to Avenue™ Crew",
-      "items": 1,
-      "revenue": 55200.0
-    },
-    {
-      "date": "2025-08-18",
       "year": "",
       "mmdd": "",
       "has_group_mmdd": false,
@@ -1730,10 +1717,38 @@
       "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
       "campaign": "KAKAO_alimtalk",
       "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
-      "item_id": "C55YU0618491",
-      "item_name": "Bay Sweep Isle™ Bucket",
+      "item_id": "C65PU8666010",
+      "item_name": "Panacea™ Hip bag",
       "items": 1,
-      "revenue": 29000.0
+      "revenue": 34300.0
+    },
+    {
+      "date": "2025-08-18",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MENU_0707_COOLINGTSHIRTS",
+      "campaign": "KAKAO_CH_MENU_0707_COOLINGTSHIRTS",
+      "term": "-",
+      "item_id": "C65BM7249010",
+      "item_name": "TERRASTRIDE™ ARO",
+      "items": 1,
+      "revenue": 90300.0
+    },
+    {
+      "date": "2025-08-18",
+      "year": "2025",
+      "mmdd": "0725",
+      "has_group_mmdd": true,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_Message_0725_Escape",
+      "campaign": "KAKAO_CH_Message_0725_Escape",
+      "term": "-",
+      "item_id": "C62YM6538023",
+      "item_name": "M’s Pines to Avenue™ Crew",
+      "items": 1,
+      "revenue": 55200.0
     },
     {
       "date": "2025-08-18",
@@ -1755,41 +1770,13 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MENU_0707_COOLINGTSHIRTS",
-      "campaign": "KAKAO_CH_MENU_0707_COOLINGTSHIRTS",
-      "term": "-",
-      "item_id": "C65BM7249010",
-      "item_name": "TERRASTRIDE™ ARO",
-      "items": 1,
-      "revenue": 90300.0
-    },
-    {
-      "date": "2025-08-18",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
       "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
       "campaign": "KAKAO_alimtalk",
       "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
-      "item_id": "C55YU0618271",
+      "item_id": "C55YU0618491",
       "item_name": "Bay Sweep Isle™ Bucket",
       "items": 1,
       "revenue": 29000.0
-    },
-    {
-      "date": "2025-08-18",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
-      "campaign": "KAKAO_alimtalk",
-      "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
-      "item_id": "C65PU8666010",
-      "item_name": "Panacea™ Hip bag",
-      "items": 1,
-      "revenue": 34300.0
     },
     {
       "date": "2025-08-18",
@@ -1804,41 +1791,25 @@
       "item_name": "Castle Rock™ 20L Backpack II",
       "items": 1,
       "revenue": 89000.0
+    },
+    {
+      "date": "2025-08-18",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
+      "campaign": "KAKAO_alimtalk",
+      "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
+      "item_id": "C55YU0618271",
+      "item_name": "Bay Sweep Isle™ Bucket",
+      "items": 1,
+      "revenue": 29000.0
     }
   ],
   "product_users": [
     {
       "date": "2025-08-18",
-      "year": "2025",
-      "mmdd": "0725",
-      "has_group_mmdd": true,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_CH_Message_0725_Escape",
-      "campaign": "KAKAO_CH_Message_0725_Escape",
-      "term": "-",
-      "item_id": "C62YM6538023",
-      "item_name": "M’s Pines to Avenue™ Crew",
-      "user_id": "masked_2d09ef814b9c",
-      "items": 1,
-      "revenue": 55200.0
-    },
-    {
-      "date": "2025-08-18",
-      "year": "2025",
-      "mmdd": "0807",
-      "has_group_mmdd": true,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MESSAGE_0807_BTS",
-      "campaign": "KAKAO_CH_MESSAGE_0807_BTS",
-      "term": "-",
-      "item_id": "C56PU8733010",
-      "item_name": "Great Smoky Gardern™ Hip Bag",
-      "user_id": "masked_7eca9d307a3b",
-      "items": 1,
-      "revenue": 39000.0
-    },
-    {
-      "date": "2025-08-18",
       "year": "",
       "mmdd": "",
       "has_group_mmdd": false,
@@ -1848,24 +1819,24 @@
       "term": "-",
       "item_id": "C65BM7249010",
       "item_name": "TERRASTRIDE™ ARO",
-      "user_id": "masked_b188200da718",
+      "user_id": "masked_d02b125419c0",
       "items": 1,
       "revenue": 90300.0
     },
     {
       "date": "2025-08-18",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
+      "year": "2025",
+      "mmdd": "0725",
+      "has_group_mmdd": true,
       "channel": "KAKAO",
-      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
-      "campaign": "KAKAO_alimtalk",
-      "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
-      "item_id": "C66PU8663010",
-      "item_name": "Castle Rock™ 20L Backpack II",
-      "user_id": "masked_f96bb6401b93",
+      "send_id": "KAKAO_CH_Message_0725_Escape",
+      "campaign": "KAKAO_CH_Message_0725_Escape",
+      "term": "-",
+      "item_id": "C62YM6538023",
+      "item_name": "M’s Pines to Avenue™ Crew",
+      "user_id": "masked_e67d592d04bb",
       "items": 1,
-      "revenue": 89000.0
+      "revenue": 55200.0
     },
     {
       "date": "2025-08-18",
@@ -1878,7 +1849,7 @@
       "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
       "item_id": "C65PU8666010",
       "item_name": "Panacea™ Hip bag",
-      "user_id": "masked_225372dbb534",
+      "user_id": "masked_97ee6ba06358",
       "items": 1,
       "revenue": 34300.0
     },
@@ -1891,9 +1862,39 @@
       "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
       "campaign": "KAKAO_alimtalk",
       "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
-      "item_id": "C55YU0618491",
+      "item_id": "C66PU8663010",
+      "item_name": "Castle Rock™ 20L Backpack II",
+      "user_id": "masked_fcb3692355cc",
+      "items": 1,
+      "revenue": 89000.0
+    },
+    {
+      "date": "2025-08-18",
+      "year": "2025",
+      "mmdd": "0807",
+      "has_group_mmdd": true,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MESSAGE_0807_BTS",
+      "campaign": "KAKAO_CH_MESSAGE_0807_BTS",
+      "term": "-",
+      "item_id": "C56PU8733010",
+      "item_name": "Great Smoky Gardern™ Hip Bag",
+      "user_id": "masked_fdbbb90e42f2",
+      "items": 1,
+      "revenue": 39000.0
+    },
+    {
+      "date": "2025-08-18",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
+      "campaign": "KAKAO_alimtalk",
+      "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
+      "item_id": "C55YU0618271",
       "item_name": "Bay Sweep Isle™ Bucket",
-      "user_id": "masked_df6315071361",
+      "user_id": "masked_b22db9ff6f4a",
       "items": 1,
       "revenue": 29000.0
     },
@@ -1908,7 +1909,7 @@
       "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
       "item_id": "C55YU5270469",
       "item_name": "HAWTHORNE™ RAIN LO OMNI-TECH™",
-      "user_id": "masked_0459ed25cb5f",
+      "user_id": "masked_7a62ca3a6ef5",
       "items": 1,
       "revenue": 83000.0
     },
@@ -1921,9 +1922,9 @@
       "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
       "campaign": "KAKAO_alimtalk",
       "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
-      "item_id": "C55YU0618271",
+      "item_id": "C55YU0618491",
       "item_name": "Bay Sweep Isle™ Bucket",
-      "user_id": "masked_df6315071361",
+      "user_id": "masked_b22db9ff6f4a",
       "items": 1,
       "revenue": 29000.0
     }
