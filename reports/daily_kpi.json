@@ -1,25 +1,25 @@
 {
-  "date": "2026-12-14",
-  "sessions": 16205,
-  "orders": 190,
-  "revenue": 29938555.0,
-  "cvr": 0.011724776303609998,
-  "signups": 160,
+  "date": "2026-12-15",
+  "sessions": 9898,
+  "orders": 139,
+  "revenue": 20438280.0,
+  "cvr": 0.014043241058799758,
+  "signups": 123,
   "wow": {
-    "sessions": 0.2192461063877812,
-    "orders": 0.6666666666666666,
-    "revenue": 0.8062106116676943,
-    "signups": -0.006211180124223602,
-    "cvr_pp": 0.003147543589743472
+    "sessions": null,
+    "orders": null,
+    "revenue": null,
+    "signups": null,
+    "cvr_pp": null
   },
   "yoy": {
-    "sessions": -0.10902793050362877,
-    "orders": -0.2607003891050584,
-    "revenue": -0.10965947146226976,
-    "signups": 0.10344827586206896,
-    "cvr_pp": -0.002405419429840629
+    "sessions": -0.27772913018096906,
+    "orders": -0.25268817204301075,
+    "revenue": -0.305542502278952,
+    "signups": -0.15172413793103448,
+    "cvr_pp": 0.0004705615491675339
   },
-  "updated": "2026.12.15 (Tue) 21:54 KST",
-  "source": "/home/runner/work/E-comm-marketing-hub/E-comm-marketing-hub/reports/daily_digest/data/daily/2026-12-14.json",
+  "updated": "2026.12.16 (Wed) 10:58 KST",
+  "source": "/home/runner/work/E-comm-marketing-hub/E-comm-marketing-hub/reports/daily_digest/data/daily/2026-12-15.json",
   "logic_version": "2026-04-08-kpi-direct-total-v2"
 }
