@@ -130,6 +130,7 @@
       "meta": "reports/utm_channel/data/meta.json"
     }
   },
+<<<<<<< Updated upstream
   "member_funnel": {
     "title": "Member Funnel",
     "updated_at": "2026-12-17 01:48:04 KST",
@@ -139,5 +140,102 @@
     },
     "sessions": 139318,
     "buyers": 0
+=======
+  "external_signal": {
+    "updated_at": "2026-12-17 01:56 KST",
+    "target_days": 7,
+    "dcinside": {
+      "posts_collected": 69,
+      "brands_active": 2,
+      "total_mentions": 3,
+      "week_posts": 69,
+      "week_mentions": 3,
+      "top5": [
+        {
+          "brand": "아크테릭스",
+          "posts_count": 2,
+          "title_hits": 1,
+          "comment_mentions": 0,
+          "total_mentions": 2
+        },
+        {
+          "brand": "K2",
+          "posts_count": 1,
+          "title_hits": 0,
+          "comment_mentions": 0,
+          "total_mentions": 1
+        }
+      ]
+    },
+    "naver_cafe": {
+      "posts_collected": 216,
+      "brands_active": 15,
+      "total_mentions": 305,
+      "week_posts": 216,
+      "week_mentions": 305,
+      "top5": [
+        {
+          "brand": "파타고니아",
+          "posts_count": 50,
+          "title_hits": 0,
+          "comment_mentions": 0,
+          "total_mentions": 60
+        },
+        {
+          "brand": "호카",
+          "posts_count": 40,
+          "title_hits": 0,
+          "comment_mentions": 0,
+          "total_mentions": 58
+        },
+        {
+          "brand": "살로몬",
+          "posts_count": 27,
+          "title_hits": 0,
+          "comment_mentions": 0,
+          "total_mentions": 37
+        },
+        {
+          "brand": "블랙야크",
+          "posts_count": 34,
+          "title_hits": 0,
+          "comment_mentions": 0,
+          "total_mentions": 35
+        },
+        {
+          "brand": "아크테릭스",
+          "posts_count": 27,
+          "title_hits": 0,
+          "comment_mentions": 0,
+          "total_mentions": 32
+        }
+      ],
+      "warning": ""
+    },
+    "eomisae": {
+      "posts_collected": 36,
+      "brands_active": 2,
+      "total_mentions": 3,
+      "week_posts": 36,
+      "week_mentions": 3,
+      "top5": [
+        {
+          "brand": "블랙야크",
+          "posts_count": 1,
+          "title_hits": 1,
+          "comment_mentions": 0,
+          "total_mentions": 2
+        },
+        {
+          "brand": "아크테릭스",
+          "posts_count": 1,
+          "title_hits": 0,
+          "comment_mentions": 0,
+          "total_mentions": 1
+        }
+      ],
+      "warning": "어미새 자유게시판 page 2: HTTP 403; 어미새 패션게시판 page 2: HTTP 403"
+    }
+>>>>>>> Stashed changes
   }
 }
