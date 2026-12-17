@@ -1,0 +1,259 @@
+{
+  "count": 25,
+  "items": [
+    {
+      "brand_key": "salomon",
+      "brand_name": "Salomon",
+      "date": "2026-12-15",
+      "events": 10,
+      "changed": 10,
+      "added": 0,
+      "removed": 0,
+      "last_title": "신제품"
+    },
+    {
+      "brand_key": "millet",
+      "brand_name": "Millet",
+      "date": "2026-12-18",
+      "events": 9,
+      "changed": 8,
+      "added": 1,
+      "removed": 0,
+      "last_title": "MILLET DRYNAMIC ITEM"
+    },
+    {
+      "brand_key": "discovery",
+      "brand_name": "Discovery Expedition",
+      "date": "2026-12-15",
+      "events": 8,
+      "changed": 7,
+      "added": 1,
+      "removed": 0,
+      "last_title": "액티브한 겨울을 위한 특별한 혜택 12.11-1.6, 윈터 홀리데이 15% 쿠폰"
+    },
+    {
+      "brand_key": "millet",
+      "brand_name": "Millet",
+      "date": "2026-12-15",
+      "events": 8,
+      "changed": 7,
+      "added": 1,
+      "removed": 0,
+      "last_title": "MILLET DRYNAMIC ITEM"
+    },
+    {
+      "brand_key": "snowpeak",
+      "brand_name": "Snow Peak",
+      "date": "2026-12-17",
+      "events": 8,
+      "changed": 7,
+      "added": 0,
+      "removed": 1,
+      "last_title": "시티캠퍼 여성 부클넥 헤비 다운 자켓 Choco Brown"
+    },
+    {
+      "brand_key": "snowpeak",
+      "brand_name": "Snow Peak",
+      "date": "2026-12-15",
+      "events": 13,
+      "changed": 6,
+      "added": 3,
+      "removed": 4,
+      "last_title": "시티캠퍼 여성 부클넥 헤비 다운 자켓 Choco Brown"
+    },
+    {
+      "brand_key": "kolonsport",
+      "brand_name": "Kolon Sport",
+      "date": "2026-12-15",
+      "events": 12,
+      "changed": 6,
+      "added": 4,
+      "removed": 2,
+      "last_title": "겨울의 옷차림에 자연스럽게"
+    },
+    {
+      "brand_key": "snowpeak",
+      "brand_name": "Snow Peak",
+      "date": "2026-12-18",
+      "events": 11,
+      "changed": 6,
+      "added": 3,
+      "removed": 2,
+      "last_title": "시티캠퍼 여성 부클넥 헤비 다운 자켓 Choco Brown"
+    },
+    {
+      "brand_key": "montbell",
+      "brand_name": "Montbell",
+      "date": "2026-12-15",
+      "events": 7,
+      "changed": 6,
+      "added": 1,
+      "removed": 0,
+      "last_title": "메인 배너"
+    },
+    {
+      "brand_key": "discovery",
+      "brand_name": "Discovery Expedition",
+      "date": "2026-12-16",
+      "events": 5,
+      "changed": 4,
+      "added": 0,
+      "removed": 1,
+      "last_title": "액티브한 겨울을 위한 특별한 혜택 12.11-1.6, 윈터 홀리데이 15% 쿠폰"
+    },
+    {
+      "brand_key": "blackyak",
+      "brand_name": "Black Yak",
+      "date": "2026-12-15",
+      "events": 7,
+      "changed": 3,
+      "added": 2,
+      "removed": 2,
+      "last_title": "2026 ISPO AWARDS 수상기념 15%가격인하 + 10% 쿠폰"
+    },
+    {
+      "brand_key": "k2",
+      "brand_name": "K2",
+      "date": "2026-12-15",
+      "events": 3,
+      "changed": 3,
+      "added": 0,
+      "removed": 0,
+      "last_title": "프리미엄 유러피안 발열 구스다운 K2 에어로스피어 제로"
+    },
+    {
+      "brand_key": "kolonsport",
+      "brand_name": "Kolon Sport",
+      "date": "2026-12-16",
+      "events": 3,
+      "changed": 2,
+      "added": 0,
+      "removed": 1,
+      "last_title": "겨울의 옷차림에 자연스럽게"
+    },
+    {
+      "brand_key": "discovery",
+      "brand_name": "Discovery Expedition",
+      "date": "2026-12-18",
+      "events": 2,
+      "changed": 2,
+      "added": 0,
+      "removed": 0,
+      "last_title": "액티브한 겨울을 위한 특별한 혜택 12.11-1.6, 윈터 홀리데이 15% 쿠폰"
+    },
+    {
+      "brand_key": "discovery",
+      "brand_name": "Discovery Expedition",
+      "date": "2026-12-17",
+      "events": 3,
+      "changed": 1,
+      "added": 1,
+      "removed": 1,
+      "last_title": "액티브한 겨울을 위한 특별한 혜택 12.11-1.6, 윈터 홀리데이 15% 쿠폰"
+    },
+    {
+      "brand_key": "salomon",
+      "brand_name": "Salomon",
+      "date": "2026-12-18",
+      "events": 3,
+      "changed": 1,
+      "added": 1,
+      "removed": 1,
+      "last_title": "신제품"
+    },
+    {
+      "brand_key": "salomon",
+      "brand_name": "Salomon",
+      "date": "2026-12-17",
+      "events": 16,
+      "changed": 0,
+      "added": 16,
+      "removed": 0,
+      "last_title": "신제품"
+    },
+    {
+      "brand_key": "salomon",
+      "brand_name": "Salomon",
+      "date": "2026-12-16",
+      "events": 10,
+      "changed": 0,
+      "added": 0,
+      "removed": 10,
+      "last_title": "신제품"
+    },
+    {
+      "brand_key": "kolonsport",
+      "brand_name": "Kolon Sport",
+      "date": "2026-12-17",
+      "events": 9,
+      "changed": 0,
+      "added": 0,
+      "removed": 9,
+      "last_title": "겨울의 옷차림에 자연스럽게"
+    },
+    {
+      "brand_key": "kolonsport",
+      "brand_name": "Kolon Sport",
+      "date": "2026-12-18",
+      "events": 8,
+      "changed": 0,
+      "added": 8,
+      "removed": 0,
+      "last_title": "겨울의 옷차림에 자연스럽게"
+    },
+    {
+      "brand_key": "montbell",
+      "brand_name": "Montbell",
+      "date": "2026-12-17",
+      "events": 8,
+      "changed": 0,
+      "added": 0,
+      "removed": 8,
+      "last_title": "메인 배너"
+    },
+    {
+      "brand_key": "montbell",
+      "brand_name": "Montbell",
+      "date": "2026-12-18",
+      "events": 8,
+      "changed": 0,
+      "added": 8,
+      "removed": 0,
+      "last_title": "메인 배너"
+    },
+    {
+      "brand_key": "tnf",
+      "brand_name": "The North Face",
+      "date": "2026-12-17",
+      "events": 5,
+      "changed": 0,
+      "added": 5,
+      "removed": 0,
+      "last_title": "LET THEM PLAY, ALL WINTER 마음껏 뛰어놀 겨울, 스타일도 따뜻하게"
+    },
+    {
+      "brand_key": "tnf",
+      "brand_name": "The North Face",
+      "date": "2026-12-18",
+      "events": 5,
+      "changed": 0,
+      "added": 0,
+      "removed": 5,
+      "last_title": "LET THEM PLAY, ALL WINTER 마음껏 뛰어놀 겨울, 스타일도 따뜻하게"
+    },
+    {
+      "brand_key": "arcteryx",
+      "brand_name": "Arc'teryx",
+      "date": "2026-12-15",
+      "events": 2,
+      "changed": 0,
+      "added": 1,
+      "removed": 1,
+      "last_title": "UNCOMPROMISING OUTERWEAR"
+    }
+  ],
+  "thresholds": {
+    "events": 2,
+    "changed": 2
+  }
+}
