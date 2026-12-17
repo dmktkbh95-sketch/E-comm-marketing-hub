@@ -1,11 +1,11 @@
-# CSK Marketing Intelligence — 2026-12-15
+# CSK Marketing Intelligence — 2026-12-16
 검증 상태: PARTIAL
 
 ## KPI (전주 동요일 / 전년 동요일)
-- 세션: 9,898 | WoW -8.4% | YoY -26.7%
-- 주문: 139 | WoW +46.3% | YoY -25.3%
-- 매출: 20,438,280원 | WoW +52.6% | YoY -30.6%
-- 구매 CVR: 1.40% | WoW +59.8% | YoY +2.0%
+- 세션: 10,308 | WoW -6.7% | YoY -11.1%
+- 주문: 108 | WoW +12.5% | YoY -26.5%
+- 매출: 16,133,280원 | WoW +21.5% | YoY -44.3%
+- 구매 CVR: 1.05% | WoW +20.6% | YoY -17.3%
 
 ## 데이터 품질
 - [BLOCK] ETC 28.4% — 미귀속 세션 상세 및 GA4 (not set)/(other) 점검 필요
@@ -22,4 +22,4 @@
 
 데이터 미검증 영역의 원인 설명은 가설이며 광고 예산 조정은 자동 수행하지 않습니다. 매체 ROAS는 신뢰 가능한 비용 데이터 부재 시 계산하지 않습니다.
 
-원본: reports/daily_digest/data/daily/2026-12-15.json
+원본: reports/daily_digest/data/daily/2026-12-16.json
