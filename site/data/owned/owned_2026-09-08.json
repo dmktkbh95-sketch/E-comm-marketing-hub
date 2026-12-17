@@ -2,7 +2,7 @@
   "date": "2026-09-08",
   "selected_date": "2026-09-08",
   "loaded_date": "2026-09-08",
-  "latest_available_date": "2026-12-15",
+  "latest_available_date": "2026-12-16",
   "available_dates": [
     "2025-01-01",
     "2025-01-02",
@@ -717,7 +717,8 @@
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
   ],
   "campaign_dates": [
     "2026-09-08"
@@ -3577,31 +3578,17 @@
   "products": [
     {
       "date": "2026-09-08",
-      "year": "2026",
-      "mmdd": "0908",
-      "has_group_mmdd": true,
-      "channel": "EDM",
-      "send_id": "0908_ROC_PANTS",
-      "campaign": "0908_ROC_PANTS",
-      "term": "MAIN",
-      "item_id": "C63AE5846010",
-      "item_name": "ROC Tech 5 Pocket Pant",
-      "items": 1,
-      "revenue": 65000.0
-    },
-    {
-      "date": "2026-09-08",
-      "year": "2026",
-      "mmdd": "0828",
-      "has_group_mmdd": true,
-      "channel": "EDM",
-      "send_id": "0828_ROC_PANTS",
-      "campaign": "0828_ROC_PANTS",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MENU_0211_NEW_MEN",
+      "campaign": "KAKAO_CH_MENU_0211_NEW_MEN",
       "term": "-",
-      "item_id": "C76YU0154273",
-      "item_name": "HAZY JOURNEY II WATERPROOF",
+      "item_id": "C66PU8732445",
+      "item_name": "Great Smoky Garden Body bag",
       "items": 1,
-      "revenue": 119200.0
+      "revenue": 35000.0
     },
     {
       "date": "2026-09-08",
@@ -3625,6 +3612,20 @@
       "channel": "EDM",
       "send_id": "0908_ROC_PANTS",
       "campaign": "0908_ROC_PANTS",
+      "term": "MAIN",
+      "item_id": "C63AE5846010",
+      "item_name": "ROC Tech 5 Pocket Pant",
+      "items": 1,
+      "revenue": 65000.0
+    },
+    {
+      "date": "2026-09-08",
+      "year": "2026",
+      "mmdd": "0908",
+      "has_group_mmdd": true,
+      "channel": "EDM",
+      "send_id": "0908_ROC_PANTS",
+      "campaign": "0908_ROC_PANTS",
       "term": "CARGO_PANTS",
       "item_id": "C63AE5846010",
       "item_name": "ROC Tech 5 Pocket Pant",
@@ -3633,34 +3634,34 @@
     },
     {
       "date": "2026-09-08",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MENU_0211_NEW_MEN",
-      "campaign": "KAKAO_CH_MENU_0211_NEW_MEN",
+      "year": "2026",
+      "mmdd": "0828",
+      "has_group_mmdd": true,
+      "channel": "EDM",
+      "send_id": "0828_ROC_PANTS",
+      "campaign": "0828_ROC_PANTS",
       "term": "-",
-      "item_id": "C66PU8732445",
-      "item_name": "Great Smoky Garden Body bag",
+      "item_id": "C76YU0154273",
+      "item_name": "HAZY JOURNEY II WATERPROOF",
       "items": 1,
-      "revenue": 35000.0
+      "revenue": 119200.0
     }
   ],
   "product_users": [
     {
       "date": "2026-09-08",
       "year": "2026",
-      "mmdd": "0908",
+      "mmdd": "0828",
       "has_group_mmdd": true,
       "channel": "EDM",
-      "send_id": "0908_ROC_PANTS",
-      "campaign": "0908_ROC_PANTS",
-      "term": "MAIN",
-      "item_id": "C63AE5846010",
-      "item_name": "ROC Tech 5 Pocket Pant",
-      "user_id": "masked_cf92e1095248",
+      "send_id": "0828_ROC_PANTS",
+      "campaign": "0828_ROC_PANTS",
+      "term": "-",
+      "item_id": "C76YU0154273",
+      "item_name": "HAZY JOURNEY II WATERPROOF",
+      "user_id": "232520",
       "items": 1,
-      "revenue": 65000.0
+      "revenue": 119200.0
     },
     {
       "date": "2026-09-08",
@@ -3673,7 +3674,7 @@
       "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
       "item_id": "C74YM3679841",
       "item_name": "River Point Down Jacket",
-      "user_id": "masked_49c452f96df9",
+      "user_id": "312852",
       "items": 1,
       "revenue": 271200.0
     },
@@ -3685,27 +3686,12 @@
       "channel": "EDM",
       "send_id": "0908_ROC_PANTS",
       "campaign": "0908_ROC_PANTS",
-      "term": "CARGO_PANTS",
+      "term": "MAIN",
       "item_id": "C63AE5846010",
       "item_name": "ROC Tech 5 Pocket Pant",
-      "user_id": "masked_10d4fcff5b75",
+      "user_id": "234250",
       "items": 1,
       "revenue": 65000.0
-    },
-    {
-      "date": "2026-09-08",
-      "year": "2026",
-      "mmdd": "0828",
-      "has_group_mmdd": true,
-      "channel": "EDM",
-      "send_id": "0828_ROC_PANTS",
-      "campaign": "0828_ROC_PANTS",
-      "term": "-",
-      "item_id": "C76YU0154273",
-      "item_name": "HAZY JOURNEY II WATERPROOF",
-      "user_id": "masked_3628d76113be",
-      "items": 1,
-      "revenue": 119200.0
     },
     {
       "date": "2026-09-08",
@@ -3718,9 +3704,24 @@
       "term": "-",
       "item_id": "C66PU8732445",
       "item_name": "Great Smoky Garden Body bag",
-      "user_id": "masked_b6a1b5e0c16a",
+      "user_id": "312666",
       "items": 1,
       "revenue": 35000.0
+    },
+    {
+      "date": "2026-09-08",
+      "year": "2026",
+      "mmdd": "0908",
+      "has_group_mmdd": true,
+      "channel": "EDM",
+      "send_id": "0908_ROC_PANTS",
+      "campaign": "0908_ROC_PANTS",
+      "term": "CARGO_PANTS",
+      "item_id": "C63AE5846010",
+      "item_name": "ROC Tech 5 Pocket Pant",
+      "user_id": "36462",
+      "items": 1,
+      "revenue": 65000.0
     }
   ],
   "message_log": [
