@@ -1,12 +1,12 @@
-# CSK Marketing Intelligence 2.0 — 2026-12-15
+# CSK Marketing Intelligence 2.0 — 2026-12-16
 
 데이터 상태: **PARTIAL**
 
 ## 주요 지표
-- 세션: 9,898 | 전주 -8.4% | 전년 -26.7%
-- 주문: 139 | 전주 +46.3% | 전년 -25.3%
-- 매출: 20,438,280 | 전주 +52.6% | 전년 -30.6%
-- 구매 CVR: 0 | 전주 +59.8% | 전년 +2.0%
+- 세션: 10,308 | 전주 -6.7% | 전년 -11.1%
+- 주문: 108 | 전주 +12.5% | 전년 -26.5%
+- 매출: 16,133,280 | 전주 +21.5% | 전년 -44.3%
+- 구매 CVR: 0 | 전주 +20.6% | 전년 -17.3%
 
 ## QA
 - UNASSIGNED_TRAFFIC (block): ETC 28.4% — 미귀속 세션 상세 및 GA4 (not set)/(other) 점검 필요
@@ -14,16 +14,16 @@
 - ADMIN_UNAVAILABLE (info): 어드민 실적이 0으로 내려왔습니다. 실제 매출 0으로 단정하지 않습니다.
 
 ## PDP 상품 분석 (ready)
-- PDP 상품 분석 종료일 2026-12-16은 Daily Digest 기준일 2026-12-15과 다름. 별도 30일 관측으로만 사용하며 당일 매출 감소의 원인으로 단정하지 않음
+- PDP 상품 분석 종료일 2026-12-17은 Daily Digest 기준일 2026-12-16과 다름. 별도 30일 관측으로만 사용하며 당일 매출 감소의 원인으로 단정하지 않음
 - 상품 퍼널 지표는 30일 GA4 상품별 세션 기준. 재고/광고 원인 및 매출 하락 기여도를 직접 증명하지 않음
-- C74XM4557494 Captain Cassian Jedha Parka 10Y: 867 세션 · ATC 0.0% · 구매 0.0%
-- C75YU0154191 HAZY JOURNEY II WATERPROOF: 854 세션 · ATC 0.1% · 구매 0.0%
-- C74XM8790206 Cassian Yavin 4 Jacket: 741 세션 · ATC 0.0% · 구매 0.0%
-- C74XM4634093 Cassian Ring of Kafrene Jacket: 740 세션 · ATC 0.0% · 구매 0.0%
-- C74XM5342439 Cassian Eadu Flight Vest: 734 세션 · ATC 0.0% · 구매 0.0%
-- C74XM2920030 Cassian Coruscant Jacket: 685 세션 · ATC 0.0% · 구매 0.0%
-- C74XM9937093 Cassian Pullover: 545 세션 · ATC 0.0% · 구매 0.0%
-- C74XM9985266 Cassian Morlana One Jacket: 508 세션 · ATC 0.0% · 구매 0.0%
+- C74XM8790206 Cassian Yavin 4 Jacket: 898 세션 · ATC 0.0% · 구매 0.0%
+- C75YU0154191 HAZY JOURNEY II WATERPROOF: 852 세션 · ATC 0.1% · 구매 0.0%
+- C74XM9937093 Cassian Pullover: 643 세션 · ATC 0.0% · 구매 0.0%
+- C75BM1935063 PFG PRO SPORT BOOT: 446 세션 · ATC 0.0% · 구매 0.0%
+- C74XM8060117 Cassian Long Sleeve Shirt: 436 세션 · ATC 0.0% · 구매 0.0%
+- C73AE2740278 Superior Summit Grid Full Zip M: 240 세션 · ATC 0.0% · 구매 0.0%
+- C73AR3742011 ROC Wide Leg Pant: 183 세션 · ATC 0.0% · 구매 0.0%
+- C71XR6553525 Clearmont Heights Rain Jacket: 176 세션 · ATC 0.0% · 구매 0.0%
 
 ## 광고 대행사 점검 (blocked)
 - GA4 공통: ETC/(not set)/(other) 비중과 Paid Ad/전체 세션 합계부터 복구해 주세요. 검증 전에는 매체별 ROAS로 예산 조정하지 않겠습니다.
@@ -46,25 +46,26 @@
 - 등록된 개선 실험 없음
 
 ## 미해결 액션
-- [OPEN] P0 · PAID · 대행사 채널 귀속 데이터 우선 점검 (최근 관측 2026-12-15; 담당 데이터/퍼포먼스 대행사)
-- [OPEN] P0 · DATA · 채널별 성과 분석 보류 (최근 관측 2026-12-15; 담당 데이터/GA4 담당)
-- [OPEN] P0 · DATA · MSSQL 실재고 조회 접근 문제 해결 (최근 관측 2026-12-15; 담당 인프라/DBA 담당)
-- [OPEN] P0 · PAID · 광고비 원본 자동 수집 재개 (최근 관측 2026-12-15; 담당 퍼포먼스 대행사/매체 담당)
-- [OPEN] P0 · DATA · Captain Cassian Jedha Parka 10Y 상품별 이벤트 정합성 검증 (최근 관측 2026-12-15; 담당 데이터/이커머스)
-- [OPEN] P0 · DATA · Cassian Ring of Kafrene Jacket 상품별 이벤트 정합성 검증 (최근 관측 2026-12-15; 담당 데이터/이커머스)
-- [OPEN] P0 · DATA · Cassian Yavin 4 Jacket 상품별 이벤트 정합성 검증 (최근 관측 2026-12-15; 담당 데이터/이커머스)
-- [OPEN] P0 · DATA · HAZY JOURNEY II WATERPROOF 상품별 이벤트 정합성 검증 (최근 관측 2026-12-15; 담당 데이터/이커머스)
-- [OPEN] P0 · DATA · MSSQL → BigQuery 주문·CRM 적재 갱신 (최근 관측 2026-12-15; 담당 데이터 엔지니어/BigQuery 담당)
-- [OPEN] P2 · CRM · CRM 세그먼트 집계 연동 (최근 관측 2026-12-15; 담당 CRM/데이터 담당)
+- [OPEN] P0 · PAID · 대행사 채널 귀속 데이터 우선 점검 (최근 관측 2026-12-16; 담당 데이터/퍼포먼스 대행사)
+- [OPEN] P0 · DATA · 채널별 성과 분석 보류 (최근 관측 2026-12-16; 담당 데이터/GA4 담당)
+- [OPEN] P0 · DATA · MSSQL 실재고 조회 접근 문제 해결 (최근 관측 2026-12-16; 담당 인프라/DBA 담당)
+- [OPEN] P0 · PAID · 광고비 원본 자동 수집 재개 (최근 관측 2026-12-16; 담당 퍼포먼스 대행사/매체 담당)
+- [OPEN] P0 · DATA · Cassian Yavin 4 Jacket 상품별 이벤트 정합성 검증 (최근 관측 2026-12-16; 담당 데이터/이커머스)
+- [OPEN] P0 · DATA · Cassian Pullover 상품별 이벤트 정합성 검증 (최근 관측 2026-12-16; 담당 데이터/이커머스)
+- [OPEN] P0 · DATA · HAZY JOURNEY II WATERPROOF 상품별 이벤트 정합성 검증 (최근 관측 2026-12-16; 담당 데이터/이커머스)
+- [OPEN] P0 · DATA · MSSQL → BigQuery 주문·CRM 적재 갱신 (최근 관측 2026-12-16; 담당 데이터 엔지니어/BigQuery 담당)
+- [OPEN] P1 · PRODUCT · PFG PRO SPORT BOOT 상세페이지 개선 검토 (최근 관측 2026-12-16; 담당 이커머스/MD)
+- [OPEN] P2 · CRM · CRM 세그먼트 집계 연동 (최근 관측 2026-12-16; 담당 CRM/데이터 담당)
 - [OPEN] P0 · DATA · PDP 일별 조회 데이터 복구 (최근 관측 2026-11-14; 담당 데이터/BigQuery 담당)
 - [OPEN] P0 · DATA · CSC1938 Dually Mountain Outerchange 상품별 이벤트 정합성 검증 (최근 관측 2026-11-18; 담당 데이터/이커머스)
 - [OPEN] P0 · DATA · Amaze Puff Hooded Jacket 상품별 이벤트 정합성 검증 (최근 관측 2026-12-06; 담당 데이터/이커머스)
+- [OPEN] P0 · DATA · Captain Cassian Jedha Parka 10Y 상품별 이벤트 정합성 검증 (최근 관측 2026-12-15; 담당 데이터/이커머스)
+- [OPEN] P0 · DATA · Cassian Ring of Kafrene Jacket 상품별 이벤트 정합성 검증 (최근 관측 2026-12-15; 담당 데이터/이커머스)
 - [OPEN] P0 · DATA · M`s MT.Hood Down Jacket 상품별 이벤트 정합성 검증 (최근 관측 2026-11-21; 담당 데이터/이커머스)
 - [OPEN] P1 · COMMERCE · 유입 대비 구매 전환 급락 (최근 관측 2026-11-14; 담당 이커머스/분석 담당)
 - [OPEN] P1 · PRODUCT · Cassiar Pro ODX Shell 상세페이지 개선 검토 (최근 관측 2026-12-06; 담당 이커머스/MD)
 - [OPEN] P1 · PRODUCT · ROC Wide Leg Pant 상세페이지 개선 검토 (최근 관측 2026-11-25; 담당 이커머스/MD)
 - [OPEN] P1 · PRODUCT · Sauvie Sky Quad Parka IC Jacket 상세페이지 개선 검토 (최근 관측 2026-12-06; 담당 이커머스/MD)
-- [OPEN] P1 · PRODUCT · PFG PRO SPORT BOOT 상세페이지 개선 검토 (최근 관측 2026-12-06; 담당 이커머스/MD)
 - [OPEN] P1 · PRODUCT · SNOWTROT PEAK ODX 상세페이지 개선 검토 (최근 관측 2026-11-15; 담당 이커머스/MD)
 - [OPEN] P1 · PRODUCT · Birdree Lite Drawstring Backpack 상세페이지 개선 검토 (최근 관측 2026-11-22; 담당 이커머스/MD)
 - [OPEN] P1 · PRODUCT · Birdree Lite Drawstring Backpack 상세페이지 개선 검토 (최근 관측 2026-11-24; 담당 이커머스/MD)
