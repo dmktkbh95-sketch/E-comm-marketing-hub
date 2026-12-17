@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "report_date": "2026-12-15",
-  "period": "2026-12-09 ~ 2026-12-15",
+  "report_date": "2026-12-16",
+  "period": "2026-12-10 ~ 2026-12-16",
   "status": "partial",
   "method": "관측 사실, 산술 분해, 검증 전 가설 구분. 단순 동시 발생을 원인으로 선언하지 않음.",
   "finance": {
     "status": "source_required",
-    "period": "2026-12-09 ~ 2026-12-15",
-    "compare_period": "2026-12-02 ~ 2026-12-08",
+    "period": "2026-12-10 ~ 2026-12-16",
+    "compare_period": "2026-12-03 ~ 2026-12-09",
     "revenue": null,
     "revenue_prior": null,
     "revenue_pct": null,
@@ -70,8 +70,8 @@
     "order_mart_accessible": true,
     "coupon_column_present": true,
     "order_mart_last_modified": "2026-06-05T06:07:21.605000+00:00",
-    "order_mart_lag_days": 193,
-    "admin_mart_lag_days": 112
+    "order_mart_lag_days": 194,
+    "admin_mart_lag_days": 113
   },
   "problems": [
     {
@@ -124,8 +124,8 @@
       "priority": "P0",
       "status": "source_error_confirmed",
       "title": "광고비·주문·CRM·재고 원천의 최신성이 부족함",
-      "finding": "paid_cost: stale / order_mart: stale / crm: stale / inventory: connection_error · 주문마트 193일, 관리자마트 112일 갱신 지연",
-      "cause_component": "주문상품마트 마지막 수정 2026-06-05T06:07:21.605000+00:00 (193일 지연); 관리자 일별마트 마지막 수정 2026-08-25T01:23:53.290000+00:00 (112일 지연). BigQuery 테이블 메타데이터로 직접 확인함.",
+      "finding": "paid_cost: stale / order_mart: stale / crm: stale / inventory: connection_error · 주문마트 194일, 관리자마트 113일 갱신 지연",
+      "cause_component": "주문상품마트 마지막 수정 2026-06-05T06:07:21.605000+00:00 (194일 지연); 관리자 일별마트 마지막 수정 2026-08-25T01:23:53.290000+00:00 (113일 지연). BigQuery 테이블 메타데이터로 직접 확인함.",
       "cause_hypotheses": [],
       "hypothesis_status": "confirmed_metadata_staleness",
       "causal_confirmed": false,
@@ -252,7 +252,7 @@
         "pages_checked_this_run": 0,
         "run_status": "not_scheduled",
         "error_types": {
-          "navigation_race": 10
+          "navigation_race": 8
         },
         "policy_or_access_blockers": [],
         "next_step": "미관측 공식 URL부터 순차 점검하고 기존 관측 자료 중복 제거"
