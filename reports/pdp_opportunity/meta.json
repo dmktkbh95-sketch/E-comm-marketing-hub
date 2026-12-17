@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-16T10:51:39.038376+09:00",
-  "data_start": "2026-11-17",
-  "data_end": "2026-12-16",
+  "generated_at": "2026-12-17T10:45:30.813090+09:00",
+  "data_start": "2026-11-18",
+  "data_end": "2026-12-17",
   "status": "live",
-  "row_count": 835,
+  "row_count": 839,
   "diagnostics": {
     "lookback_days": 30,
     "minimum_sessions": 5,
-    "raw_product_rows": 835,
+    "raw_product_rows": 839,
     "message": "OK"
   }
 }
