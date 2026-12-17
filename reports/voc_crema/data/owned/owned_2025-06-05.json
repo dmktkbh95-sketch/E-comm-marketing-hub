@@ -2,7 +2,7 @@
   "date": "2025-06-05",
   "selected_date": "2025-06-05",
   "loaded_date": "2025-06-05",
-  "latest_available_date": "2026-12-15",
+  "latest_available_date": "2026-12-16",
   "available_dates": [
     "2025-01-01",
     "2025-01-02",
@@ -717,7 +717,8 @@
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
   ],
   "campaign_dates": [
     "2025-06-05"
@@ -1867,17 +1868,17 @@
   "products": [
     {
       "date": "2025-06-05",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
+      "year": "2025",
+      "mmdd": "0506",
+      "has_group_mmdd": true,
       "channel": "KAKAO",
-      "send_id": "kakao_coupon_welcom",
-      "campaign": "KAKAO_CH_event",
-      "term": "kakao_coupon_welcom",
-      "item_id": "C56PU8697350",
-      "item_name": "Price Stream™ Shoulder Wallet",
+      "send_id": "KAKAO_CH_MESSAGE_0506_SEASONOFF",
+      "campaign": "KAKAO_CH_MESSAGE_0506_SEASONOFF",
+      "term": "-",
+      "item_id": "C52AE8827292",
+      "item_name": "North Passage™ II Graphic SS Tee",
       "items": 1,
-      "revenue": 39000.0
+      "revenue": 29000.0
     },
     {
       "date": "2025-06-05",
@@ -1895,17 +1896,17 @@
     },
     {
       "date": "2025-06-05",
-      "year": "2025",
-      "mmdd": "0506",
-      "has_group_mmdd": true,
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MESSAGE_0506_SEASONOFF",
-      "campaign": "KAKAO_CH_MESSAGE_0506_SEASONOFF",
-      "term": "-",
-      "item_id": "C52AE8827292",
-      "item_name": "North Passage™ II Graphic SS Tee",
+      "send_id": "kakao_coupon_welcom",
+      "campaign": "KAKAO_CH_event",
+      "term": "kakao_coupon_welcom",
+      "item_id": "C56PU8697350",
+      "item_name": "Price Stream™ Shoulder Wallet",
       "items": 1,
-      "revenue": 29000.0
+      "revenue": 39000.0
     },
     {
       "date": "2025-06-05",
@@ -1925,21 +1926,6 @@
   "product_users": [
     {
       "date": "2025-06-05",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "kakao_coupon_welcom",
-      "campaign": "KAKAO_CH_event",
-      "term": "kakao_coupon_welcom",
-      "item_id": "C45YU5529100",
-      "item_name": "HAWTHORNE™ RAIN LO III WATERPROOF",
-      "user_id": "masked_e48e7c4f319b",
-      "items": 1,
-      "revenue": 49000.0
-    },
-    {
-      "date": "2025-06-05",
       "year": "2025",
       "mmdd": "0506",
       "has_group_mmdd": true,
@@ -1949,7 +1935,7 @@
       "term": "-",
       "item_id": "C52AE8827292",
       "item_name": "North Passage™ II Graphic SS Tee",
-      "user_id": "masked_ab8562cfcc7d",
+      "user_id": "masked_03429d896453",
       "items": 1,
       "revenue": 29000.0
     },
@@ -1964,7 +1950,7 @@
       "term": "-",
       "item_id": "C45YU5529100",
       "item_name": "HAWTHORNE™ RAIN LO III WATERPROOF",
-      "user_id": "masked_8b24fa4d2b1a",
+      "user_id": "masked_3aa6debb7ff5",
       "items": 1,
       "revenue": 49000.0
     },
@@ -1979,9 +1965,24 @@
       "term": "kakao_coupon_welcom",
       "item_id": "C56PU8697350",
       "item_name": "Price Stream™ Shoulder Wallet",
-      "user_id": "masked_e48e7c4f319b",
+      "user_id": "masked_f1a098ee3765",
       "items": 1,
       "revenue": 39000.0
+    },
+    {
+      "date": "2025-06-05",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "kakao_coupon_welcom",
+      "campaign": "KAKAO_CH_event",
+      "term": "kakao_coupon_welcom",
+      "item_id": "C45YU5529100",
+      "item_name": "HAWTHORNE™ RAIN LO III WATERPROOF",
+      "user_id": "masked_f1a098ee3765",
+      "items": 1,
+      "revenue": 49000.0
     }
   ],
   "message_log": [

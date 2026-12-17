@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-17T01:45:25.323383+09:00",
+  "updated_at": "2026-12-18T01:50:14.346516+09:00",
   "mode": "daily",
-  "start": "2026-12-16",
-  "end": "2026-12-16",
+  "start": "2026-12-17",
+  "end": "2026-12-17",
   "chunk_days": 1,
-  "total_added": 13,
+  "total_added": 35,
   "total_skipped_dup": 0,
-  "total_master_rows": 6790,
+  "total_master_rows": 6825,
   "failed_chunks": 0,
   "incomplete": false,
   "budget_hit": false,
@@ -14,10 +14,10 @@
   "progress_file": "",
   "chunks": [
     {
-      "chunk": "2026-12-16~2026-12-16",
+      "chunk": "2026-12-17~2026-12-17",
       "ok": true,
-      "rows_in_chunk": 13,
-      "added": 13,
+      "rows_in_chunk": 35,
+      "added": 35,
       "skipped_dup": 0,
       "products": 606,
       "sample_stats": [

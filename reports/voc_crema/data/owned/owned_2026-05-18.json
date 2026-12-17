@@ -2,7 +2,7 @@
   "date": "2026-05-18",
   "selected_date": "2026-05-18",
   "loaded_date": "2026-05-18",
-  "latest_available_date": "2026-12-15",
+  "latest_available_date": "2026-12-16",
   "available_dates": [
     "2025-01-01",
     "2025-01-02",
@@ -717,7 +717,8 @@
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
   ],
   "campaign_dates": [
     "2026-05-18"
@@ -3064,48 +3065,6 @@
   "products": [
     {
       "date": "2026-05-18",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "PointDdayClosed",
-      "campaign": "KAKAO_alimtalk",
-      "term": "PointDdayClosed",
-      "item_id": "C75YU0511100",
-      "item_name": "Cass Rim™ Neck Gaiter",
-      "items": 1,
-      "revenue": 39000.0
-    },
-    {
-      "date": "2026-05-18",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "PointDdayClosed",
-      "campaign": "KAKAO_alimtalk",
-      "term": "PointDdayClosed",
-      "item_id": "C75YU9612375",
-      "item_name": "Leon Dash mid Socks",
-      "items": 1,
-      "revenue": 15000.0
-    },
-    {
-      "date": "2026-05-18",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MENU_0211_NEW_MEN",
-      "campaign": "KAKAO_CH_MENU_0211_NEW_MEN",
-      "term": "-",
-      "item_id": "C75BM4131012",
-      "item_name": "PEAKFREAK RUSH™ MID OUTDRY™",
-      "items": 1,
-      "revenue": 167200.0
-    },
-    {
-      "date": "2026-05-18",
       "year": "2026",
       "mmdd": "0507",
       "has_group_mmdd": true,
@@ -3127,10 +3086,10 @@
       "send_id": "PointDdayClosed",
       "campaign": "KAKAO_alimtalk",
       "term": "PointDdayClosed",
-      "item_id": "C71YM6611375",
-      "item_name": "M’s Pines to Avenue L/S Crew",
+      "item_id": "C75YU9612375",
+      "item_name": "Leon Dash mid Socks",
       "items": 1,
-      "revenue": 69300.0
+      "revenue": 15000.0
     },
     {
       "date": "2026-05-18",
@@ -3141,24 +3100,10 @@
       "send_id": "PointDdayClosed",
       "campaign": "KAKAO_alimtalk",
       "term": "PointDdayClosed",
-      "item_id": "C71YM6611023",
-      "item_name": "M’s Pines to Avenue L/S Crew",
+      "item_id": "C75YU0511100",
+      "item_name": "Cass Rim™ Neck Gaiter",
       "items": 1,
-      "revenue": 69300.0
-    },
-    {
-      "date": "2026-05-18",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MENU_0416_SEASONOFF",
-      "campaign": "KAKAO_CH_MENU_0416_SEASONOFF",
-      "term": "-",
-      "item_id": "C75BK0998096",
-      "item_name": "CRESTWOOD™ MID WATERPROOF WIDE",
-      "items": 1,
-      "revenue": 127200.0
+      "revenue": 39000.0
     },
     {
       "date": "2026-05-18",
@@ -3183,10 +3128,38 @@
       "send_id": "PointDdayClosed",
       "campaign": "KAKAO_alimtalk",
       "term": "PointDdayClosed",
-      "item_id": "C71YM7592063",
-      "item_name": "M’s 365 Mountain II Shirts Jacket",
+      "item_id": "C71YM6611375",
+      "item_name": "M’s Pines to Avenue L/S Crew",
       "items": 1,
-      "revenue": 199000.0
+      "revenue": 69300.0
+    },
+    {
+      "date": "2026-05-18",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "PointDdayClosed",
+      "campaign": "KAKAO_alimtalk",
+      "term": "PointDdayClosed",
+      "item_id": "C72XE1652449",
+      "item_name": "Reed Island Short",
+      "items": 1,
+      "revenue": 59000.0
+    },
+    {
+      "date": "2026-05-18",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MENU_0416_SEASONOFF",
+      "campaign": "KAKAO_CH_MENU_0416_SEASONOFF",
+      "term": "-",
+      "item_id": "C75BK0998096",
+      "item_name": "CRESTWOOD™ MID WATERPROOF WIDE",
+      "items": 1,
+      "revenue": 127200.0
     },
     {
       "date": "2026-05-18",
@@ -3201,6 +3174,34 @@
       "item_name": "Joseph Park Wide Pant",
       "items": 1,
       "revenue": 159000.0
+    },
+    {
+      "date": "2026-05-18",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MENU_0211_NEW_MEN",
+      "campaign": "KAKAO_CH_MENU_0211_NEW_MEN",
+      "term": "-",
+      "item_id": "C75BM4131012",
+      "item_name": "PEAKFREAK RUSH™ MID OUTDRY™",
+      "items": 1,
+      "revenue": 167200.0
+    },
+    {
+      "date": "2026-05-18",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "PointDdayClosed",
+      "campaign": "KAKAO_alimtalk",
+      "term": "PointDdayClosed",
+      "item_id": "C71YM7592063",
+      "item_name": "M’s 365 Mountain II Shirts Jacket",
+      "items": 1,
+      "revenue": 199000.0
     },
     {
       "date": "2026-05-18",
@@ -3225,10 +3226,10 @@
       "send_id": "PointDdayClosed",
       "campaign": "KAKAO_alimtalk",
       "term": "PointDdayClosed",
-      "item_id": "C72XE1652449",
-      "item_name": "Reed Island Short",
+      "item_id": "C71YM6611023",
+      "item_name": "M’s Pines to Avenue L/S Crew",
       "items": 1,
-      "revenue": 59000.0
+      "revenue": 69300.0
     }
   ],
   "product_users": [
@@ -3243,7 +3244,7 @@
       "term": "PointDdayClosed",
       "item_id": "C71YM7592063",
       "item_name": "M’s 365 Mountain II Shirts Jacket",
-      "user_id": "masked_44bbde540640",
+      "user_id": "masked_2523f9df380f",
       "items": 1,
       "revenue": 199000.0
     },
@@ -3256,11 +3257,11 @@
       "send_id": "PointDdayClosed",
       "campaign": "KAKAO_alimtalk",
       "term": "PointDdayClosed",
-      "item_id": "C71YM6611375",
-      "item_name": "M’s Pines to Avenue L/S Crew",
-      "user_id": "masked_44bbde540640",
+      "item_id": "C71PG5085469",
+      "item_name": "Joseph Park Wide Pant",
+      "user_id": "masked_2523f9df380f",
       "items": 1,
-      "revenue": 69300.0
+      "revenue": 159000.0
     },
     {
       "date": "2026-05-18",
@@ -3273,7 +3274,7 @@
       "term": "PointDdayClosed",
       "item_id": "C72PG7093370",
       "item_name": "Stuck Brook Graphic S/S Tee",
-      "user_id": "masked_11b94aec89ec",
+      "user_id": "masked_37cb3679c49d",
       "items": 1,
       "revenue": 69000.0
     },
@@ -3283,72 +3284,12 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MENU_0211_NEW_MEN",
-      "campaign": "KAKAO_CH_MENU_0211_NEW_MEN",
-      "term": "-",
-      "item_id": "C75BM4131012",
-      "item_name": "PEAKFREAK RUSH™ MID OUTDRY™",
-      "user_id": "masked_e165906e40fa",
-      "items": 1,
-      "revenue": 167200.0
-    },
-    {
-      "date": "2026-05-18",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "CoupounDdayClosed",
-      "campaign": "KAKAO_alimtalk",
-      "term": "CoupounDdayClosed",
-      "item_id": "C55YM8908292",
-      "item_name": "THRIVE™ REVIVE SHANDAL",
-      "user_id": "masked_6446cc578507",
-      "items": 1,
-      "revenue": 149000.0
-    },
-    {
-      "date": "2026-05-18",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
       "send_id": "PointDdayClosed",
       "campaign": "KAKAO_alimtalk",
       "term": "PointDdayClosed",
-      "item_id": "C75YU0511100",
-      "item_name": "Cass Rim™ Neck Gaiter",
-      "user_id": "masked_44bbde540640",
-      "items": 1,
-      "revenue": 39000.0
-    },
-    {
-      "date": "2026-05-18",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "PointDdayClosed",
-      "campaign": "KAKAO_alimtalk",
-      "term": "PointDdayClosed",
-      "item_id": "C75YU9612375",
-      "item_name": "Leon Dash mid Socks",
-      "user_id": "masked_44bbde540640",
-      "items": 1,
-      "revenue": 15000.0
-    },
-    {
-      "date": "2026-05-18",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "PointDdayClosed",
-      "campaign": "KAKAO_alimtalk",
-      "term": "PointDdayClosed",
-      "item_id": "C71YM6611023",
+      "item_id": "C71YM6611375",
       "item_name": "M’s Pines to Avenue L/S Crew",
-      "user_id": "masked_44bbde540640",
+      "user_id": "masked_2523f9df380f",
       "items": 1,
       "revenue": 69300.0
     },
@@ -3361,11 +3302,11 @@
       "send_id": "PointDdayClosed",
       "campaign": "KAKAO_alimtalk",
       "term": "PointDdayClosed",
-      "item_id": "C71PG5085469",
-      "item_name": "Joseph Park Wide Pant",
-      "user_id": "masked_44bbde540640",
+      "item_id": "C75YU9612375",
+      "item_name": "Leon Dash mid Socks",
+      "user_id": "masked_2523f9df380f",
       "items": 1,
-      "revenue": 159000.0
+      "revenue": 15000.0
     },
     {
       "date": "2026-05-18",
@@ -3378,7 +3319,7 @@
       "term": "-",
       "item_id": "C75BK0998096",
       "item_name": "CRESTWOOD™ MID WATERPROOF WIDE",
-      "user_id": "masked_c0441fa2e638",
+      "user_id": "masked_288ea22da4b6",
       "items": 1,
       "revenue": 127200.0
     },
@@ -3388,14 +3329,29 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "PointDdayClosed",
+      "send_id": "CoupounDdayClosed",
       "campaign": "KAKAO_alimtalk",
-      "term": "PointDdayClosed",
-      "item_id": "C72XE1652449",
-      "item_name": "Reed Island Short",
-      "user_id": "masked_44bbde540640",
+      "term": "CoupounDdayClosed",
+      "item_id": "C55YM8908292",
+      "item_name": "THRIVE™ REVIVE SHANDAL",
+      "user_id": "masked_3aa225be3bd6",
       "items": 1,
-      "revenue": 59000.0
+      "revenue": 149000.0
+    },
+    {
+      "date": "2026-05-18",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MENU_0211_NEW_MEN",
+      "campaign": "KAKAO_CH_MENU_0211_NEW_MEN",
+      "term": "-",
+      "item_id": "C75BM4131012",
+      "item_name": "PEAKFREAK RUSH™ MID OUTDRY™",
+      "user_id": "masked_1180eed0f1c7",
+      "items": 1,
+      "revenue": 167200.0
     },
     {
       "date": "2026-05-18",
@@ -3408,9 +3364,54 @@
       "term": "-",
       "item_id": "C72AR0863010",
       "item_name": "Chill Creek Cargo Pant",
-      "user_id": "masked_8ecfa570c175",
+      "user_id": "masked_ba38455b9595",
       "items": 1,
       "revenue": 119000.0
+    },
+    {
+      "date": "2026-05-18",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "PointDdayClosed",
+      "campaign": "KAKAO_alimtalk",
+      "term": "PointDdayClosed",
+      "item_id": "C72XE1652449",
+      "item_name": "Reed Island Short",
+      "user_id": "masked_2523f9df380f",
+      "items": 1,
+      "revenue": 59000.0
+    },
+    {
+      "date": "2026-05-18",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "PointDdayClosed",
+      "campaign": "KAKAO_alimtalk",
+      "term": "PointDdayClosed",
+      "item_id": "C75YU0511100",
+      "item_name": "Cass Rim™ Neck Gaiter",
+      "user_id": "masked_2523f9df380f",
+      "items": 1,
+      "revenue": 39000.0
+    },
+    {
+      "date": "2026-05-18",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "PointDdayClosed",
+      "campaign": "KAKAO_alimtalk",
+      "term": "PointDdayClosed",
+      "item_id": "C71YM6611023",
+      "item_name": "M’s Pines to Avenue L/S Crew",
+      "user_id": "masked_2523f9df380f",
+      "items": 1,
+      "revenue": 69300.0
     }
   ],
   "message_log": [

@@ -2,7 +2,7 @@
   "date": "2025-10-16",
   "selected_date": "2025-10-16",
   "loaded_date": "2025-10-16",
-  "latest_available_date": "2026-12-15",
+  "latest_available_date": "2026-12-16",
   "available_dates": [
     "2025-01-01",
     "2025-01-02",
@@ -717,7 +717,8 @@
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
   ],
   "campaign_dates": [
     "2025-10-16"
@@ -2194,27 +2195,13 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "KAKAO_alimtalk",
-      "campaign": "KAKAO_alimtalk",
-      "term": "-",
-      "item_id": "C66YU0154023",
-      "item_name": "HAZY JOURNEY II WATERPROOF",
+      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
+      "campaign": "(direct)",
+      "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
+      "item_id": "C64XM5107100",
+      "item_name": "M ColumbiaㅣDISNEY Half Snap",
       "items": 1,
-      "revenue": 149000.0
-    },
-    {
-      "date": "2025-10-16",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "Restock",
-      "campaign": "KAKAO_alimtalk",
-      "term": "Restock",
-      "item_id": "C64AE4498461",
-      "item_name": "Helvetia II Printed Half Snap Fleece",
-      "items": 1,
-      "revenue": 89000.0
+      "revenue": 119000.0
     },
     {
       "date": "2025-10-16",
@@ -2239,10 +2226,10 @@
       "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
       "campaign": "(direct)",
       "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
-      "item_id": "C64XM5107100",
-      "item_name": "M ColumbiaㅣDISNEY Half Snap",
+      "item_id": "C64AE4498461",
+      "item_name": "Helvetia II Printed Half Snap Fleece",
       "items": 1,
-      "revenue": 119000.0
+      "revenue": 89000.0
     },
     {
       "date": "2025-10-16",
@@ -2250,13 +2237,13 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
-      "campaign": "(direct)",
-      "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
-      "item_id": "C64AE4498461",
-      "item_name": "Helvetia II Printed Half Snap Fleece",
+      "send_id": "KAKAO_alimtalk",
+      "campaign": "KAKAO_alimtalk",
+      "term": "-",
+      "item_id": "C66YU0154023",
+      "item_name": "HAZY JOURNEY II WATERPROOF",
       "items": 1,
-      "revenue": 89000.0
+      "revenue": 149000.0
     },
     {
       "date": "2025-10-16",
@@ -2277,14 +2264,14 @@
       "year": "",
       "mmdd": "",
       "has_group_mmdd": false,
-      "channel": "EDM",
-      "send_id": "Email_Birthday",
-      "campaign": "Email_mkt",
-      "term": "Email_Birthday",
-      "item_id": "C65BI5371241",
-      "item_name": "CRESTWOOD MID WATERPROOF",
+      "channel": "KAKAO",
+      "send_id": "Restock",
+      "campaign": "KAKAO_alimtalk",
+      "term": "Restock",
+      "item_id": "C64AE4498461",
+      "item_name": "Helvetia II Printed Half Snap Fleece",
       "items": 1,
-      "revenue": 111300.0
+      "revenue": 89000.0
     },
     {
       "date": "2025-10-16",
@@ -2299,6 +2286,20 @@
       "item_name": "PFG PRO SPORT BOOT",
       "items": 1,
       "revenue": 135200.0
+    },
+    {
+      "date": "2025-10-16",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "EDM",
+      "send_id": "Email_Birthday",
+      "campaign": "Email_mkt",
+      "term": "Email_Birthday",
+      "item_id": "C65BI5371241",
+      "item_name": "CRESTWOOD MID WATERPROOF",
+      "items": 1,
+      "revenue": 111300.0
     }
   ],
   "product_users": [
@@ -2313,24 +2314,9 @@
       "term": "Email_Birthday",
       "item_id": "C65BI5371241",
       "item_name": "CRESTWOOD MID WATERPROOF",
-      "user_id": "masked_a990085158cd",
+      "user_id": "masked_ffc3c1f9a140",
       "items": 1,
       "revenue": 111300.0
-    },
-    {
-      "date": "2025-10-16",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_2",
-      "campaign": "KAKAO_alimtalk",
-      "term": "KAKAO_alimtalk_0623NEWMEMBERS_2",
-      "item_id": "C66PU2434010",
-      "item_name": "Price Stream Mini Wallet",
-      "user_id": "masked_4e409b3e0ba6",
-      "items": 1,
-      "revenue": 15000.0
     },
     {
       "date": "2025-10-16",
@@ -2343,24 +2329,9 @@
       "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
       "item_id": "C64AE4498461",
       "item_name": "Helvetia II Printed Half Snap Fleece",
-      "user_id": "masked_aafdd69c1db4",
+      "user_id": "masked_ccf5c542c75a",
       "items": 1,
       "revenue": 89000.0
-    },
-    {
-      "date": "2025-10-16",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
-      "campaign": "(direct)",
-      "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
-      "item_id": "C65BM1935010",
-      "item_name": "PFG PRO SPORT BOOT",
-      "user_id": "masked_aafdd69c1db4",
-      "items": 1,
-      "revenue": 135200.0
     },
     {
       "date": "2025-10-16",
@@ -2373,7 +2344,7 @@
       "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
       "item_id": "C64XM5107100",
       "item_name": "M ColumbiaㅣDISNEY Half Snap",
-      "user_id": "masked_aafdd69c1db4",
+      "user_id": "masked_ccf5c542c75a",
       "items": 1,
       "revenue": 119000.0
     },
@@ -2383,29 +2354,14 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "Restock",
+      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_2",
       "campaign": "KAKAO_alimtalk",
-      "term": "Restock",
-      "item_id": "C64AE4498461",
-      "item_name": "Helvetia II Printed Half Snap Fleece",
-      "user_id": "masked_b879125094ce",
+      "term": "KAKAO_alimtalk_0623NEWMEMBERS_2",
+      "item_id": "C66PU2434010",
+      "item_name": "Price Stream Mini Wallet",
+      "user_id": "masked_5c3489d38a58",
       "items": 1,
-      "revenue": 89000.0
-    },
-    {
-      "date": "2025-10-16",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "EDM",
-      "send_id": "컬럼비아",
-      "campaign": "Email_mkt",
-      "term": "컬럼비아",
-      "item_id": "C66PU8809010",
-      "item_name": "Price Stream Padded Shoulder",
-      "user_id": "masked_117c5d6e99f8",
-      "items": 1,
-      "revenue": 35000.0
+      "revenue": 15000.0
     },
     {
       "date": "2025-10-16",
@@ -2418,9 +2374,54 @@
       "term": "-",
       "item_id": "C66YU0154023",
       "item_name": "HAZY JOURNEY II WATERPROOF",
-      "user_id": "masked_54b15096f2e9",
+      "user_id": "masked_428c4ab7a85a",
       "items": 1,
       "revenue": 149000.0
+    },
+    {
+      "date": "2025-10-16",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
+      "campaign": "(direct)",
+      "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
+      "item_id": "C65BM1935010",
+      "item_name": "PFG PRO SPORT BOOT",
+      "user_id": "masked_ccf5c542c75a",
+      "items": 1,
+      "revenue": 135200.0
+    },
+    {
+      "date": "2025-10-16",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "EDM",
+      "send_id": "컬럼비아",
+      "campaign": "Email_mkt",
+      "term": "컬럼비아",
+      "item_id": "C66PU8809010",
+      "item_name": "Price Stream Padded Shoulder",
+      "user_id": "masked_917b8c3a7ece",
+      "items": 1,
+      "revenue": 35000.0
+    },
+    {
+      "date": "2025-10-16",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "Restock",
+      "campaign": "KAKAO_alimtalk",
+      "term": "Restock",
+      "item_id": "C64AE4498461",
+      "item_name": "Helvetia II Printed Half Snap Fleece",
+      "user_id": "masked_31707e703fd9",
+      "items": 1,
+      "revenue": 89000.0
     }
   ],
   "message_log": [
