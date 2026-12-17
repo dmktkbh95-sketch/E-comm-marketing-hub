@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-16T21:22:02.285120+00:00",
+  "generated_at": "2026-12-17T21:18:30.818103+00:00",
   "scope": "KR public HTML and first-party script; no runtime send confirmation",
   "stages": [
     {
@@ -83,12 +83,12 @@
         "https://www.kolonmall.com/_next/static/chunks/13059-78115011d294f9dd.js",
         "https://www.kolonmall.com/_next/static/chunks/13871-489dbf366918592d.js",
         "https://www.kolonmall.com/_next/static/chunks/14401-e809d4a02ab630b3.js",
-        "https://www.kolonmall.com/_next/static/chunks/14724-c40d81f6047d4dd0.js",
-        "https://www.kolonmall.com/_next/static/chunks/14857-a1bc90d8501b93ff.js",
+        "https://www.kolonmall.com/_next/static/chunks/14724-d485e2dc4d59e5f4.js",
+        "https://www.kolonmall.com/_next/static/chunks/14857-dae7dd704994a7da.js",
         "https://www.kolonmall.com/_next/static/chunks/1528-f32350c4914156bc.js",
         "https://www.kolonmall.com/_next/static/chunks/1652-88941fda30981f90.js",
-        "https://www.kolonmall.com/_next/static/chunks/16807-2adc9b5980ac76dd.js",
-        "https://www.kolonmall.com/_next/static/chunks/18978-e58acf7886612a44.js",
+        "https://www.kolonmall.com/_next/static/chunks/16807-cb9c4372a850c8ba.js",
+        "https://www.kolonmall.com/_next/static/chunks/18978-bb6486985a074666.js",
         "https://www.kolonmall.com/_next/static/chunks/1dd3208c-e6dc45e43d9ec41e.js",
         "https://www.kolonmall.com/_next/static/chunks/22047-3306ef585f58c631.js"
       ],
@@ -124,14 +124,14 @@
         {
           "scenario": "welcome",
           "kind": "external_script",
-          "source": "https://www.kolonmall.com/_next/static/chunks/14724-c40d81f6047d4dd0.js",
+          "source": "https://www.kolonmall.com/_next/static/chunks/14724-d485e2dc4d59e5f4.js",
           "signal": "Registration",
           "status": "technical_signal"
         },
         {
           "scenario": "first_order",
           "kind": "external_script",
-          "source": "https://www.kolonmall.com/_next/static/chunks/14724-c40d81f6047d4dd0.js",
+          "source": "https://www.kolonmall.com/_next/static/chunks/14724-d485e2dc4d59e5f4.js",
           "signal": "First_order",
           "status": "technical_signal"
         }
@@ -149,7 +149,7 @@
         },
         {
           "name": "GA4/GTM",
-          "source": "https://www.kolonmall.com/_next/static/chunks/14724-c40d81f6047d4dd0.js",
+          "source": "https://www.kolonmall.com/_next/static/chunks/14724-d485e2dc4d59e5f4.js",
           "kind": "external_script"
         }
       ],
@@ -162,62 +162,9 @@
       "pages": [
         "https://www.discovery-expedition.com/"
       ],
-      "scripts": [
-        "https://www.discovery-expedition.com/_next/static/chunks/1641-590980e056350403.js",
-        "https://www.discovery-expedition.com/_next/static/chunks/1670-7fa862d4d2799d56.js",
-        "https://www.discovery-expedition.com/_next/static/chunks/282-e98c60ef58864d58.js",
-        "https://www.discovery-expedition.com/_next/static/chunks/3439-9120400926f3f880.js",
-        "https://www.discovery-expedition.com/_next/static/chunks/7688-f9029e5dd92e2236.js",
-        "https://www.discovery-expedition.com/_next/static/chunks/8070-069e1f22ec3fb3d9.js",
-        "https://www.discovery-expedition.com/_next/static/chunks/framework-2f5b01d9e38e1db3.js",
-        "https://www.discovery-expedition.com/_next/static/chunks/main-323da8ecab1b5ff4.js",
-        "https://www.discovery-expedition.com/_next/static/chunks/pages/_app-497102684d688c7d.js",
-        "https://www.discovery-expedition.com/_next/static/chunks/pages/index-330ee99841b58f3a.js",
-        "https://www.discovery-expedition.com/_next/static/chunks/polyfills-42372ed130431b0a.js",
-        "https://www.discovery-expedition.com/_next/static/chunks/webpack-069da579d0db9904.js"
-      ],
-      "evidence": [
-        {
-          "scenario": "welcome",
-          "kind": "external_script",
-          "source": "https://www.discovery-expedition.com/_next/static/chunks/3439-9120400926f3f880.js",
-          "signal": "SIGN_UP",
-          "status": "technical_signal"
-        },
-        {
-          "scenario": "wishlist",
-          "kind": "external_script",
-          "source": "https://www.discovery-expedition.com/_next/static/chunks/3439-9120400926f3f880.js",
-          "signal": "재입고 알림",
-          "status": "technical_signal"
-        },
-        {
-          "scenario": "welcome",
-          "kind": "external_script",
-          "source": "https://www.discovery-expedition.com/_next/static/chunks/pages/_app-497102684d688c7d.js",
-          "signal": "회원가입",
-          "status": "technical_signal"
-        },
-        {
-          "scenario": "review",
-          "kind": "external_script",
-          "source": "https://www.discovery-expedition.com/_next/static/chunks/pages/_app-497102684d688c7d.js",
-          "signal": "리뷰 작성",
-          "status": "technical_signal"
-        }
-      ],
-      "vendors": [
-        {
-          "name": "Kakao",
-          "source": "https://www.discovery-expedition.com/",
-          "kind": "script_reference"
-        },
-        {
-          "name": "Datarize",
-          "source": "https://www.discovery-expedition.com/",
-          "kind": "inline_script"
-        }
-      ],
+      "scripts": [],
+      "evidence": [],
+      "vendors": [],
       "failures": [],
       "status": "scanned"
     },
@@ -250,6 +197,13 @@
           "kind": "visible_text",
           "source": "https://salomon.co.kr/",
           "signal": "첫 구매",
+          "status": "public_clue"
+        },
+        {
+          "scenario": "wishlist",
+          "kind": "visible_text",
+          "source": "https://salomon.co.kr/",
+          "signal": "관심상품",
           "status": "public_clue"
         }
       ],
@@ -444,8 +398,7 @@
         "https://www.nplus.co.kr/customer/membership.asp",
         "https://www.nplus.co.kr/customer/policy.asp",
         "https://www.nplus.co.kr/customer/faq.asp",
-        "https://www.nplus.co.kr/customer/notice.asp",
-        "https://www.nplus.co.kr/customer/policy_ci.asp"
+        "https://www.nplus.co.kr/customer/notice.asp"
       ],
       "scripts": [
         "https://www.nplus.co.kr/pc/resource/js/pages/filter.js",
@@ -465,22 +418,8 @@
         {
           "scenario": "welcome",
           "kind": "visible_text",
-          "source": "https://www.nplus.co.kr/customer/policy.asp",
+          "source": "https://www.nplus.co.kr/customer/faq.asp",
           "signal": "회원가입",
-          "status": "public_clue"
-        },
-        {
-          "scenario": "winback",
-          "kind": "visible_text",
-          "source": "https://www.nplus.co.kr/customer/policy.asp",
-          "signal": "휴면회원",
-          "status": "public_clue"
-        },
-        {
-          "scenario": "loyalty",
-          "kind": "visible_text",
-          "source": "https://www.nplus.co.kr/customer/policy.asp",
-          "signal": "마일리지 적립",
           "status": "public_clue"
         },
         {
@@ -514,7 +453,7 @@
         },
         {
           "name": "Criteo",
-          "source": "https://www.nplus.co.kr/main/main.asp",
+          "source": "https://www.nplus.co.kr/product/best.asp",
           "kind": "script_reference"
         }
       ],
@@ -562,9 +501,16 @@
           "status": "public_clue"
         },
         {
+          "scenario": "welcome",
+          "kind": "visible_text",
+          "source": "https://arcteryx.co.kr/board/notice",
+          "signal": "회원가입",
+          "status": "public_clue"
+        },
+        {
           "scenario": "repeat",
           "kind": "inline_script",
-          "source": "https://arcteryx.co.kr/board/faq/delivery",
+          "source": "https://arcteryx.co.kr/board/notice",
           "signal": "재구매",
           "status": "technical_signal"
         },
@@ -574,6 +520,13 @@
           "source": "https://arcteryx.co.kr/contents/terms",
           "signal": "회원가입",
           "status": "public_clue"
+        },
+        {
+          "scenario": "repeat",
+          "kind": "inline_script",
+          "source": "https://arcteryx.co.kr/contents/terms",
+          "signal": "재구매",
+          "status": "technical_signal"
         },
         {
           "scenario": "welcome",
