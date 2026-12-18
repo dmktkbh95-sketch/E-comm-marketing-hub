@@ -2301,5 +2301,23 @@
     "landing_category": "하이킹",
     "landing_text_status": "ok",
     "checked_at": "2026-12-17T20:32:49.194524Z"
+  },
+  "https://salomon.co.kr/content/content.php?cont=salomon_renewal": {
+    "plan_start": "2026-12-16",
+    "plan_end": "2027-01-15",
+    "landing_title": "A NEW ERA FOR SALOMON DIGITAL BASECAMP",
+    "landing_subtitle": "BENEFIT 1",
+    "landing_summary": "프랑스 알프스 기반 마운틴 스포츠 라이프스타일 브랜드 살로몬, 하이킹부터 트레일러닝, 로드러닝, 스포츠스타일까지 공식 온라인스토어에서 만나보세요",
+    "landing_keywords": [
+      "신발",
+      "다운",
+      "패딩",
+      "자켓",
+      "플리스",
+      "팬츠"
+    ],
+    "landing_category": "러닝",
+    "landing_text_status": "ok",
+    "checked_at": "2026-12-18T17:55:48.241993Z"
   }
 }
