@@ -12,7 +12,7 @@
   "owned_discount_pair_available": true,
   "accessible_brands": 10,
   "accessible_pct": 90.91,
-  "collected_pages": 215,
+  "collected_pages": 206,
   "strict_candidate_brands": 4,
   "strict_candidate_pct": 36.36,
   "target_met_strict_candidate": false,
@@ -24,7 +24,7 @@
   "verified_success_pct": null,
   "verified_sample_count": null,
   "target_met_verified": null,
-  "checked_at_kst": "2026-12-18T06:55:34.496566+09:00",
+  "checked_at_kst": "2026-12-19T06:54:06.102431+09:00",
   "target": 11,
   "denominator": 11,
   "candidate_usable": 6,
@@ -33,32 +33,19 @@
   "brands": [
     {
       "brand": "TNF",
-      "pages": 33,
-      "promotion_pages": 10,
-      "price_pages": 31,
+      "pages": 36,
+      "promotion_pages": 17,
+      "price_pages": 33,
       "candidate_usable": true,
       "strict_candidate": true,
-      "dated_promotion_pages": 10,
+      "dated_promotion_pages": 17,
       "structured_price_pair_count": 0,
-      "discount_candidate_count": 17,
+      "discount_candidate_count": 26,
       "verified_sample_count": null,
       "verified_correct_count": null,
       "verified_accuracy_pct": null,
-      "errors": [
-        {
-          "url": "https://www.thenorthfacekorea.co.kr/",
-          "error": "robots HTTP 403"
-        },
-        {
-          "url": "https://www.thenorthfacekorea.co.kr/event/view/eventlistnf/85573",
-          "error": "robots HTTP 403"
-        },
-        {
-          "url": "https://www.thenorthfacekorea.co.kr/category/n/activity?sold_out=false&sort=SALES_COUNT_DESC",
-          "error": "robots HTTP 403"
-        }
-      ],
-      "paired_discount_cards_count": 17,
+      "errors": [],
+      "paired_discount_cards_count": 26,
       "structured_product_prices_count": 0
     },
     {
@@ -70,21 +57,21 @@
       "strict_candidate": false,
       "dated_promotion_pages": 0,
       "structured_price_pair_count": 0,
-      "discount_candidate_count": 79,
+      "discount_candidate_count": 77,
       "verified_sample_count": null,
       "verified_correct_count": null,
       "verified_accuracy_pct": null,
       "errors": [
         {
           "url": "https://www.k2.co.kr/",
-          "error": "robots ClientConnectorCertificateError"
+          "error": "empty document"
         },
         {
           "url": "https://www.k-village.co.kr/eventDetail?eventNo=1096",
           "error": "navigation failed HTTP 200"
         }
       ],
-      "paired_discount_cards_count": 79,
+      "paired_discount_cards_count": 77,
       "structured_product_prices_count": 0
     },
     {
@@ -111,9 +98,9 @@
     },
     {
       "brand": "BLACKYAK",
-      "pages": 36,
+      "pages": 25,
       "promotion_pages": 0,
-      "price_pages": 20,
+      "price_pages": 10,
       "candidate_usable": false,
       "strict_candidate": false,
       "dated_promotion_pages": 0,
@@ -122,7 +109,24 @@
       "verified_sample_count": null,
       "verified_correct_count": null,
       "verified_accuracy_pct": null,
-      "errors": [],
+      "errors": [
+        {
+          "url": "https://www.byn.kr/blackyak/shop/detail.php?pno=65666FB67EB93A76F6F9422B46943C50&rURL=https%3A%2F%2Fwww.byn.kr%2Fshop%2Fbig_section.php%3Fhta_brand%3Dblackyak%26cno1%3D1612&ctype=1&cno1=1612",
+          "error": "Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.byn.kr/blackyak/shop/detail.php?pno=65666FB67EB93A76F6F9422B46943C50&rURL=https%3A%2F%2Fwww.byn.kr%2Fshop%2Fbig_section.php%3Fhta_brand%3Dblackyak%26cno1%3D1612&ctype=1&cno1=1612\", waiting until \"domcontentloaded\"\n"
+        },
+        {
+          "url": "https://www.byn.kr/blackyak/shop/detail.php?pno=60ACF4751963420390FC8F2CF2F3705F&rURL=https%3A%2F%2Fwww.byn.kr%2Fshop%2Fbig_section.php%3Fhta_brand%3Dblackyak%26cno1%3D1612&ctype=1&cno1=1612",
+          "error": "Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.byn.kr/blackyak/shop/detail.php?pno=60ACF4751963420390FC8F2CF2F3705F&rURL=https%3A%2F%2Fwww.byn.kr%2Fshop%2Fbig_section.php%3Fhta_brand%3Dblackyak%26cno1%3D1612&ctype=1&cno1=1612\", waiting until \"domcontentloaded\"\n"
+        },
+        {
+          "url": "https://www.byn.kr/blackyak/shop/detail.php?pno=B6B6898FC35E971153AF26A60558BB8D&rURL=https%3A%2F%2Fwww.byn.kr%2Fshop%2Fbig_section.php%3Fhta_brand%3Dblackyak%26cno1%3D1612&ctype=1&cno1=1612",
+          "error": "Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.byn.kr/blackyak/shop/detail.php?pno=B6B6898FC35E971153AF26A60558BB8D&rURL=https%3A%2F%2Fwww.byn.kr%2Fshop%2Fbig_section.php%3Fhta_brand%3Dblackyak%26cno1%3D1612&ctype=1&cno1=1612\", waiting until \"domcontentloaded\"\n"
+        },
+        {
+          "url": "https://www.byn.kr/blackyak/shop/detail.php?pno=41B2B0D58D94EB0485213F31F0BAA0D5&rURL=https%3A%2F%2Fwww.byn.kr%2Fshop%2Fbig_section.php%3Fhta_brand%3Dblackyak%26cno1%3D1612&ctype=1&cno1=1612",
+          "error": "Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.byn.kr/blackyak/shop/detail.php?pno=41B2B0D58D94EB0485213F31F0BAA0D5&rURL=https%3A%2F%2Fwww.byn.kr%2Fshop%2Fbig_section.php%3Fhta_brand%3Dblackyak%26cno1%3D1612&ctype=1&cno1=1612\", waiting until \"domcontentloaded\"\n"
+        }
+      ],
       "paired_discount_cards_count": 0,
       "structured_product_prices_count": 0
     },
@@ -145,20 +149,25 @@
     },
     {
       "brand": "KOLON SPORT",
-      "pages": 36,
-      "promotion_pages": 11,
-      "price_pages": 31,
+      "pages": 35,
+      "promotion_pages": 9,
+      "price_pages": 32,
       "candidate_usable": true,
       "strict_candidate": true,
-      "dated_promotion_pages": 11,
+      "dated_promotion_pages": 9,
       "structured_price_pair_count": 0,
-      "discount_candidate_count": 563,
+      "discount_candidate_count": 616,
       "verified_sample_count": null,
       "verified_correct_count": null,
       "verified_accuracy_pct": null,
-      "errors": [],
-      "paired_discount_cards_count": 563,
-      "structured_product_prices_count": 6
+      "errors": [
+        {
+          "url": "https://www.kolonsport.com/Event",
+          "error": "Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.kolonsport.com/Event\", waiting until \"domcontentloaded\"\n"
+        }
+      ],
+      "paired_discount_cards_count": 616,
+      "structured_product_prices_count": 7
     },
     {
       "brand": "EIDER",
@@ -325,11 +334,11 @@
   ],
   "owned": {
     "brand": "COLUMBIA",
-    "pages": 33,
-    "promotion_pages": 32,
-    "price_pages": 28,
+    "pages": 35,
+    "promotion_pages": 34,
+    "price_pages": 30,
     "candidate_usable": true,
-    "strict_candidate": true,
+    "strict_candidate": false,
     "paired_discount_cards": [
       {
         "name": "남성 익스페디셔니스트 피크 ODX 부츠",
@@ -343,7 +352,7 @@
         "price_pair_method": "advertised_rate_check"
       }
     ],
-    "dated_promotion_pages": 1,
+    "dated_promotion_pages": 0,
     "structured_product_prices": [],
     "structured_price_pair_count": 0,
     "discount_candidate_count": 1,
@@ -354,20 +363,12 @@
       {
         "url": "https://www.columbiakorea.co.kr/event/240322/montrail1.asp",
         "error": "navigation failed HTTP 404"
-      },
-      {
-        "url": "https://www.columbiakorea.co.kr/product/view.asp?pno=19322",
-        "error": "navigation failed HTTP 200"
-      },
-      {
-        "url": "https://www.columbiakorea.co.kr/product/view.asp?pno=18774",
-        "error": "navigation failed HTTP 200"
       }
     ]
   },
   "note": "Candidate coverage only; human verification of dates and paired prices still required.",
-  "run_id": "50166815375",
-  "source_sha": "17642650c7e8e12d7f0405e3d08d13f1979f6580",
+  "run_id": "50396029167",
+  "source_sha": "b35dbf337e86432f3e475634e6e091ac7d874ccb",
   "job_status": "failure",
-  "published_at": "2026-12-17T22:11:42.053203+00:00"
+  "published_at": "2026-12-18T22:10:03.612966+00:00"
 }
