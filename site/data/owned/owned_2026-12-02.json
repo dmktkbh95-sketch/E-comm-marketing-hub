@@ -3241,13 +3241,27 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
-      "campaign": "naversa_pc",
-      "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
-      "item_id": "C76CT9272342",
-      "item_name": "Provisions Ball Cap",
+      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_2",
+      "campaign": "KAKAO_alimtalk",
+      "term": "KAKAO_alimtalk_0623NEWMEMBERS_2",
+      "item_id": "C66YU0368010",
+      "item_name": "DUGLAS PASS 30 BACKPACK",
       "items": 1,
-      "revenue": 35000.0
+      "revenue": 104300.0
+    },
+    {
+      "date": "2026-12-02",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "PointReminder",
+      "campaign": "KAKAO_alimtalk",
+      "term": "PointReminder",
+      "item_id": "C76BK2938010",
+      "item_name": "SNOWTROT SHORTY WIDE",
+      "items": 1,
+      "revenue": 139000.0
     },
     {
       "date": "2026-12-02",
@@ -3269,45 +3283,16 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "PointReminder",
-      "campaign": "KAKAO_alimtalk",
-      "term": "PointReminder",
-      "item_id": "C76BK2938010",
-      "item_name": "SNOWTROT SHORTY WIDE",
+      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
+      "campaign": "naversa_pc",
+      "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
+      "item_id": "C76CT9272342",
+      "item_name": "Provisions Ball Cap",
       "items": 1,
-      "revenue": 139000.0
-    },
-    {
-      "date": "2026-12-02",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_2",
-      "campaign": "KAKAO_alimtalk",
-      "term": "KAKAO_alimtalk_0623NEWMEMBERS_2",
-      "item_id": "C66YU0368010",
-      "item_name": "DUGLAS PASS 30 BACKPACK",
-      "items": 1,
-      "revenue": 104300.0
+      "revenue": 35000.0
     }
   ],
   "product_users": [
-    {
-      "date": "2026-12-02",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_2",
-      "campaign": "KAKAO_alimtalk",
-      "term": "KAKAO_alimtalk_0623NEWMEMBERS_2",
-      "item_id": "C66YU0368010",
-      "item_name": "DUGLAS PASS 30 BACKPACK",
-      "user_id": "325601",
-      "items": 1,
-      "revenue": 104300.0
-    },
     {
       "date": "2026-12-02",
       "year": "",
@@ -3322,6 +3307,21 @@
       "user_id": "325224",
       "items": 1,
       "revenue": 139000.0
+    },
+    {
+      "date": "2026-12-02",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_2",
+      "campaign": "KAKAO_alimtalk",
+      "term": "KAKAO_alimtalk_0623NEWMEMBERS_2",
+      "item_id": "C66YU0368010",
+      "item_name": "DUGLAS PASS 30 BACKPACK",
+      "user_id": "325601",
+      "items": 1,
+      "revenue": 104300.0
     },
     {
       "date": "2026-12-02",
