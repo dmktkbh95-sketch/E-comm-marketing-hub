@@ -2,7 +2,7 @@
   "date": "2025-01-05",
   "selected_date": "2025-01-05",
   "loaded_date": "2025-01-05",
-  "latest_available_date": "2026-12-16",
+  "latest_available_date": "2026-12-17",
   "available_dates": [
     "2025-01-01",
     "2025-01-02",
@@ -718,7 +718,8 @@
     "2026-12-13",
     "2026-12-14",
     "2026-12-15",
-    "2026-12-16"
+    "2026-12-16",
+    "2026-12-17"
   ],
   "campaign_dates": [
     "2025-01-05"
@@ -1929,6 +1930,34 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
+      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
+      "campaign": "KAKAO_alimtalk",
+      "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
+      "item_id": "C54YL3481010",
+      "item_name": "Ws Cherry Crest™ Down Jacket",
+      "items": 1,
+      "revenue": 263200.0
+    },
+    {
+      "date": "2025-01-05",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MENU_1024_NEW_MEN",
+      "campaign": "KAKAO_CH_MENU_1024_NEW_MEN",
+      "term": "-",
+      "item_id": "C54YM8487010",
+      "item_name": "Ms Lottery Ridge™ Lining Jogger Pants",
+      "items": 1,
+      "revenue": 125300.0
+    },
+    {
+      "date": "2025-01-05",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
       "send_id": "KAKAO_CH_MENU_1202_WINTERSEASONOFF",
       "campaign": "KAKAO_CH_MENU_1202_WINTERSEASONOFF",
       "term": "-",
@@ -1936,6 +1965,62 @@
       "item_name": "Ws Fawn Peak™ Hoodie",
       "items": 1,
       "revenue": 76300.0
+    },
+    {
+      "date": "2025-01-05",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
+      "campaign": "KAKAO_alimtalk",
+      "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
+      "item_id": "C56YU2743327",
+      "item_name": "YELLOWTAIL™ SHORTY WP OH",
+      "items": 1,
+      "revenue": 97300.0
+    },
+    {
+      "date": "2025-01-05",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
+      "campaign": "KAKAO_alimtalk",
+      "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
+      "item_id": "C56YM0696027",
+      "item_name": "Dawn-to-Dark™Ⅱ TRAPPER",
+      "items": 1,
+      "revenue": 68000.0
+    },
+    {
+      "date": "2025-01-05",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
+      "campaign": "KAKAO_alimtalk",
+      "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
+      "item_id": "C56BM0225010",
+      "item_name": "FACET™ 75 EQUINOX™",
+      "items": 1,
+      "revenue": 139300.0
+    },
+    {
+      "date": "2025-01-05",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "LMS",
+      "send_id": "LMS_ECOM",
+      "campaign": "LMS_ECOM",
+      "term": "-",
+      "item_id": "C56YU0678439",
+      "item_name": "FRIO HIKE™ CAP",
+      "items": 1,
+      "revenue": 43200.0
     },
     {
       "date": "2025-01-05",
@@ -1950,7 +2035,9 @@
       "item_name": "Ms Valley to Pass™ Down Jacket",
       "items": 1,
       "revenue": 321300.0
-    },
+    }
+  ],
+  "product_users": [
     {
       "date": "2025-01-05",
       "year": "",
@@ -1962,6 +2049,7 @@
       "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
       "item_id": "C56YU2743327",
       "item_name": "YELLOWTAIL™ SHORTY WP OH",
+      "user_id": "1003351488.1736039207",
       "items": 1,
       "revenue": 97300.0
     },
@@ -1974,111 +2062,9 @@
       "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
       "campaign": "KAKAO_alimtalk",
       "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
-      "item_id": "C56YM0696027",
-      "item_name": "Dawn-to-Dark™Ⅱ TRAPPER",
-      "items": 1,
-      "revenue": 68000.0
-    },
-    {
-      "date": "2025-01-05",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "LMS",
-      "send_id": "LMS_ECOM",
-      "campaign": "LMS_ECOM",
-      "term": "-",
-      "item_id": "C56YU0678439",
-      "item_name": "FRIO HIKE™ CAP",
-      "items": 1,
-      "revenue": 43200.0
-    },
-    {
-      "date": "2025-01-05",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
-      "campaign": "KAKAO_alimtalk",
-      "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
-      "item_id": "C54YL3481010",
-      "item_name": "Ws Cherry Crest™ Down Jacket",
-      "items": 1,
-      "revenue": 263200.0
-    },
-    {
-      "date": "2025-01-05",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
-      "campaign": "KAKAO_alimtalk",
-      "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
       "item_id": "C56BM0225010",
       "item_name": "FACET™ 75 EQUINOX™",
-      "items": 1,
-      "revenue": 139300.0
-    },
-    {
-      "date": "2025-01-05",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MENU_1024_NEW_MEN",
-      "campaign": "KAKAO_CH_MENU_1024_NEW_MEN",
-      "term": "-",
-      "item_id": "C54YM8487010",
-      "item_name": "Ms Lottery Ridge™ Lining Jogger Pants",
-      "items": 1,
-      "revenue": 125300.0
-    }
-  ],
-  "product_users": [
-    {
-      "date": "2025-01-05",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MENU_1024_NEW_MEN",
-      "campaign": "KAKAO_CH_MENU_1024_NEW_MEN",
-      "term": "-",
-      "item_id": "C54YM8487010",
-      "item_name": "Ms Lottery Ridge™ Lining Jogger Pants",
-      "user_id": "masked_a9ade56b733b",
-      "items": 1,
-      "revenue": 125300.0
-    },
-    {
-      "date": "2025-01-05",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
-      "campaign": "KAKAO_alimtalk",
-      "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
-      "item_id": "C56YM0696027",
-      "item_name": "Dawn-to-Dark™Ⅱ TRAPPER",
-      "user_id": "masked_13bb9dd91609",
-      "items": 1,
-      "revenue": 68000.0
-    },
-    {
-      "date": "2025-01-05",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
-      "campaign": "KAKAO_alimtalk",
-      "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
-      "item_id": "C56BM0225010",
-      "item_name": "FACET™ 75 EQUINOX™",
-      "user_id": "masked_312fdfa77f03",
+      "user_id": "1872408618.1736059636",
       "items": 1,
       "revenue": 139300.0
     },
@@ -2093,7 +2079,7 @@
       "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
       "item_id": "C54YL3481010",
       "item_name": "Ws Cherry Crest™ Down Jacket",
-      "user_id": "masked_be1db134daf5",
+      "user_id": "1293211584.1736066307",
       "items": 1,
       "revenue": 263200.0
     },
@@ -2108,9 +2094,24 @@
       "term": "-",
       "item_id": "C54YL6485039",
       "item_name": "Ws Fawn Peak™ Hoodie",
-      "user_id": "masked_d82f72467252",
+      "user_id": "1377780309.1735194922",
       "items": 1,
       "revenue": 76300.0
+    },
+    {
+      "date": "2025-01-05",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MENU_1024_NEW_MEN",
+      "campaign": "KAKAO_CH_MENU_1024_NEW_MEN",
+      "term": "-",
+      "item_id": "C54YM8487010",
+      "item_name": "Ms Lottery Ridge™ Lining Jogger Pants",
+      "user_id": "149538716.1736039551",
+      "items": 1,
+      "revenue": 125300.0
     },
     {
       "date": "2025-01-05",
@@ -2123,7 +2124,7 @@
       "term": "-",
       "item_id": "C56YU0678439",
       "item_name": "FRIO HIKE™ CAP",
-      "user_id": "masked_54b09f3672da",
+      "user_id": "970594612.1699584044",
       "items": 1,
       "revenue": 43200.0
     },
@@ -2136,11 +2137,11 @@
       "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
       "campaign": "KAKAO_alimtalk",
       "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
-      "item_id": "C56YU2743327",
-      "item_name": "YELLOWTAIL™ SHORTY WP OH",
-      "user_id": "masked_db09f95a7639",
+      "item_id": "C56YM0696027",
+      "item_name": "Dawn-to-Dark™Ⅱ TRAPPER",
+      "user_id": "850594150.1736075787",
       "items": 1,
-      "revenue": 97300.0
+      "revenue": 68000.0
     },
     {
       "date": "2025-01-05",
@@ -2153,7 +2154,7 @@
       "term": "-",
       "item_id": "C54YM3489010",
       "item_name": "Ms Valley to Pass™ Down Jacket",
-      "user_id": "masked_1a4911459093",
+      "user_id": "1091627739.1736055688",
       "items": 1,
       "revenue": 321300.0
     }

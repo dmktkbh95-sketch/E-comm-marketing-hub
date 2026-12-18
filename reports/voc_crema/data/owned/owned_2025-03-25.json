@@ -2,7 +2,7 @@
   "date": "2025-03-25",
   "selected_date": "2025-03-25",
   "loaded_date": "2025-03-25",
-  "latest_available_date": "2026-12-16",
+  "latest_available_date": "2026-12-17",
   "available_dates": [
     "2025-01-01",
     "2025-01-02",
@@ -718,7 +718,8 @@
     "2026-12-13",
     "2026-12-14",
     "2026-12-15",
-    "2026-12-16"
+    "2026-12-16",
+    "2026-12-17"
   ],
   "campaign_dates": [
     "2025-03-25"
@@ -2518,13 +2519,55 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
+      "send_id": "KAKAO_CH_event",
+      "campaign": "KAKAO_CH_event",
+      "term": "-",
+      "item_id": "C62YM6596618",
+      "item_name": "Enjoy 365™ Graphic SS Crew",
+      "items": 1,
+      "revenue": 79000.0
+    },
+    {
+      "date": "2025-03-25",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_event",
+      "campaign": "KAKAO_CH_event",
+      "term": "-",
+      "item_id": "C61YL6591785",
+      "item_name": "W’s 365 Mountain™ LS Crew",
+      "items": 1,
+      "revenue": 89000.0
+    },
+    {
+      "date": "2025-03-25",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
       "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
       "campaign": "KAKAO_alimtalk",
       "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
-      "item_id": "C53YL3456679",
-      "item_name": "W’s Arthur Forest™ Jacket",
+      "item_id": "C53YL3465191",
+      "item_name": "Ws Alice Point™ Jacket",
       "items": 1,
-      "revenue": 167300.0
+      "revenue": 160300.0
+    },
+    {
+      "date": "2025-03-25",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MENU_0311_WINDBREAKER",
+      "campaign": "KAKAO_CH_MENU_0311_WINDBREAKER",
+      "term": "-",
+      "item_id": "C51WE4267011",
+      "item_name": "Painted Peak™ Wind Jacket",
+      "items": 1,
+      "revenue": 59000.0
     },
     {
       "date": "2025-03-25",
@@ -2549,10 +2592,10 @@
       "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
       "campaign": "KAKAO_alimtalk",
       "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
-      "item_id": "C53YL3465191",
-      "item_name": "Ws Alice Point™ Jacket",
+      "item_id": "C53YL3456679",
+      "item_name": "W’s Arthur Forest™ Jacket",
       "items": 1,
-      "revenue": 160300.0
+      "revenue": 167300.0
     },
     {
       "date": "2025-03-25",
@@ -2581,48 +2624,6 @@
       "item_name": "Summit Valley™ Woven Long Sleeve Shirt",
       "items": 1,
       "revenue": 59000.0
-    },
-    {
-      "date": "2025-03-25",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MENU_0311_WINDBREAKER",
-      "campaign": "KAKAO_CH_MENU_0311_WINDBREAKER",
-      "term": "-",
-      "item_id": "C51WE4267011",
-      "item_name": "Painted Peak™ Wind Jacket",
-      "items": 1,
-      "revenue": 59000.0
-    },
-    {
-      "date": "2025-03-25",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_CH_event",
-      "campaign": "KAKAO_CH_event",
-      "term": "-",
-      "item_id": "C62YM6596618",
-      "item_name": "Enjoy 365™ Graphic SS Crew",
-      "items": 1,
-      "revenue": 79000.0
-    },
-    {
-      "date": "2025-03-25",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_CH_event",
-      "campaign": "KAKAO_CH_event",
-      "term": "-",
-      "item_id": "C61YL6591785",
-      "item_name": "W’s 365 Mountain™ LS Crew",
-      "items": 1,
-      "revenue": 89000.0
     }
   ],
   "product_users": [
@@ -2632,44 +2633,14 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "KAKAO_CH_event",
-      "campaign": "KAKAO_CH_event",
-      "term": "-",
-      "item_id": "C61YL6591785",
-      "item_name": "W’s 365 Mountain™ LS Crew",
-      "user_id": "masked_99e0c0cc4612",
-      "items": 1,
-      "revenue": 89000.0
-    },
-    {
-      "date": "2025-03-25",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
+      "send_id": "PointDdayClosed",
       "campaign": "KAKAO_alimtalk",
-      "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
-      "item_id": "C53YL3456679",
-      "item_name": "W’s Arthur Forest™ Jacket",
-      "user_id": "masked_37c4e487b347",
+      "term": "PointDdayClosed",
+      "item_id": "C51AM5272013",
+      "item_name": "Explorers Canyon™ Long Sleeve T-Shirt",
+      "user_id": "1222284116.1740104256",
       "items": 1,
-      "revenue": 167300.0
-    },
-    {
-      "date": "2025-03-25",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_CH_event",
-      "campaign": "KAKAO_CH_event",
-      "term": "-",
-      "item_id": "C62YM6596618",
-      "item_name": "Enjoy 365™ Graphic SS Crew",
-      "user_id": "masked_99e0c0cc4612",
-      "items": 1,
-      "revenue": 79000.0
+      "revenue": 35000.0
     },
     {
       "date": "2025-03-25",
@@ -2682,7 +2653,7 @@
       "term": "-",
       "item_id": "C51WE4267011",
       "item_name": "Painted Peak™ Wind Jacket",
-      "user_id": "masked_1acb4d1d6a17",
+      "user_id": "1093826931.1742821635",
       "items": 1,
       "revenue": 59000.0
     },
@@ -2697,9 +2668,24 @@
       "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
       "item_id": "C53YL3465191",
       "item_name": "Ws Alice Point™ Jacket",
-      "user_id": "masked_37c4e487b347",
+      "user_id": "1892381069.1742871058",
       "items": 1,
       "revenue": 160300.0
+    },
+    {
+      "date": "2025-03-25",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
+      "campaign": "KAKAO_alimtalk",
+      "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
+      "item_id": "C53YL3456679",
+      "item_name": "W’s Arthur Forest™ Jacket",
+      "user_id": "1892381069.1742871058",
+      "items": 1,
+      "revenue": 167300.0
     },
     {
       "date": "2025-03-25",
@@ -2710,26 +2696,11 @@
       "send_id": "KAKAO_CH_event",
       "campaign": "KAKAO_CH_event",
       "term": "-",
-      "item_id": "C62AE5592279",
-      "item_name": "Explorers Canyon™ Back SS Tee",
-      "user_id": "masked_99e0c0cc4612",
+      "item_id": "C61YL6591785",
+      "item_name": "W’s 365 Mountain™ LS Crew",
+      "user_id": "1302138396.1711447771",
       "items": 1,
-      "revenue": 49000.0
-    },
-    {
-      "date": "2025-03-25",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "PointDdayClosed",
-      "campaign": "KAKAO_alimtalk",
-      "term": "PointDdayClosed",
-      "item_id": "C51AM5272013",
-      "item_name": "Explorers Canyon™ Long Sleeve T-Shirt",
-      "user_id": "masked_3c88823f62bf",
-      "items": 1,
-      "revenue": 35000.0
+      "revenue": 89000.0
     },
     {
       "date": "2025-03-25",
@@ -2742,9 +2713,39 @@
       "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
       "item_id": "C51AE3482348",
       "item_name": "Summit Valley™ Woven Long Sleeve Shirt",
-      "user_id": "masked_378129dfd30c",
+      "user_id": "571597340.1742911251",
       "items": 1,
       "revenue": 59000.0
+    },
+    {
+      "date": "2025-03-25",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_event",
+      "campaign": "KAKAO_CH_event",
+      "term": "-",
+      "item_id": "C62AE5592279",
+      "item_name": "Explorers Canyon™ Back SS Tee",
+      "user_id": "1302138396.1711447771",
+      "items": 1,
+      "revenue": 49000.0
+    },
+    {
+      "date": "2025-03-25",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_event",
+      "campaign": "KAKAO_CH_event",
+      "term": "-",
+      "item_id": "C62YM6596618",
+      "item_name": "Enjoy 365™ Graphic SS Crew",
+      "user_id": "1302138396.1711447771",
+      "items": 1,
+      "revenue": 79000.0
     }
   ],
   "message_log": [

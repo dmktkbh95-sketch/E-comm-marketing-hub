@@ -2,7 +2,7 @@
   "date": "2026-11-11",
   "selected_date": "2026-11-11",
   "loaded_date": "2026-11-11",
-  "latest_available_date": "2026-12-16",
+  "latest_available_date": "2026-12-17",
   "available_dates": [
     "2025-01-01",
     "2025-01-02",
@@ -718,7 +718,8 @@
     "2026-12-13",
     "2026-12-14",
     "2026-12-15",
-    "2026-12-16"
+    "2026-12-16",
+    "2026-12-17"
   ],
   "campaign_dates": [
     "2026-11-11"
@@ -3597,17 +3598,17 @@
   "products": [
     {
       "date": "2026-11-11",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "2ndPurchase",
-      "campaign": "KAKAO_alimtalk",
-      "term": "2ndPurchase",
-      "item_id": "C75PU8700010",
-      "item_name": "Price Stream Sacoche",
+      "year": "2026",
+      "mmdd": "0716",
+      "has_group_mmdd": true,
+      "channel": "LMS",
+      "send_id": "0716_SEASON_OFF_2ND",
+      "campaign": "0716_SEASON_OFF_2ND",
+      "term": "콜롬비아경량패딩",
+      "item_id": "C76YL0896010",
+      "item_name": "W’s Santuit Falls Glove II",
       "items": 1,
-      "revenue": 31200.0
+      "revenue": 42000.0
     },
     {
       "date": "2026-11-11",
@@ -3618,10 +3619,10 @@
       "send_id": "0716_SEASON_OFF_2ND",
       "campaign": "0716_SEASON_OFF_2ND",
       "term": "콜롬비아경량패딩",
-      "item_id": "C75YR8156012",
-      "item_name": "TRANS TRAIL WATERPROOF",
+      "item_id": "C76CL9684278",
+      "item_name": "W Powder Lite II Glove",
       "items": 1,
-      "revenue": 125300.0
+      "revenue": 59000.0
     },
     {
       "date": "2026-11-11",
@@ -3639,17 +3640,17 @@
     },
     {
       "date": "2026-11-11",
-      "year": "2026",
-      "mmdd": "0716",
-      "has_group_mmdd": true,
-      "channel": "LMS",
-      "send_id": "0716_SEASON_OFF_2ND",
-      "campaign": "0716_SEASON_OFF_2ND",
-      "term": "콜롬비아경량패딩",
-      "item_id": "C76YL0896010",
-      "item_name": "W’s Santuit Falls Glove II",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "2ndPurchase",
+      "campaign": "KAKAO_alimtalk",
+      "term": "2ndPurchase",
+      "item_id": "C75PU8700010",
+      "item_name": "Price Stream Sacoche",
       "items": 1,
-      "revenue": 42000.0
+      "revenue": 31200.0
     },
     {
       "date": "2026-11-11",
@@ -3674,27 +3675,27 @@
       "send_id": "0716_SEASON_OFF_2ND",
       "campaign": "0716_SEASON_OFF_2ND",
       "term": "콜롬비아경량패딩",
-      "item_id": "C76CL9684278",
-      "item_name": "W Powder Lite II Glove",
+      "item_id": "C75YR8156012",
+      "item_name": "TRANS TRAIL WATERPROOF",
       "items": 1,
-      "revenue": 59000.0
+      "revenue": 125300.0
     }
   ],
   "product_users": [
     {
       "date": "2026-11-11",
-      "year": "2026",
-      "mmdd": "0716",
-      "has_group_mmdd": true,
-      "channel": "LMS",
-      "send_id": "0716_SEASON_OFF_2ND",
-      "campaign": "0716_SEASON_OFF_2ND",
-      "term": "콜롬비아경량패딩",
-      "item_id": "C75YR8156012",
-      "item_name": "TRANS TRAIL WATERPROOF",
-      "user_id": "masked_d7bcaea5ecd2",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "2ndPurchase",
+      "campaign": "KAKAO_alimtalk",
+      "term": "2ndPurchase",
+      "item_id": "C75PU8700010",
+      "item_name": "Price Stream Sacoche",
+      "user_id": "281931",
       "items": 1,
-      "revenue": 125300.0
+      "revenue": 31200.0
     },
     {
       "date": "2026-11-11",
@@ -3707,9 +3708,39 @@
       "term": "kakao_coupon_welcom",
       "item_id": "C74AE4498012",
       "item_name": "Helvetia II Printed Half Snap Fleece",
-      "user_id": "masked_26ec54bdd57b",
+      "user_id": "319080",
       "items": 3,
       "revenue": 357000.0
+    },
+    {
+      "date": "2026-11-11",
+      "year": "2026",
+      "mmdd": "0716",
+      "has_group_mmdd": true,
+      "channel": "LMS",
+      "send_id": "0716_SEASON_OFF_2ND",
+      "campaign": "0716_SEASON_OFF_2ND",
+      "term": "콜롬비아경량패딩",
+      "item_id": "C75YR8156012",
+      "item_name": "TRANS TRAIL WATERPROOF",
+      "user_id": "262004",
+      "items": 1,
+      "revenue": 125300.0
+    },
+    {
+      "date": "2026-11-11",
+      "year": "2026",
+      "mmdd": "0716",
+      "has_group_mmdd": true,
+      "channel": "LMS",
+      "send_id": "0716_SEASON_OFF_2ND",
+      "campaign": "0716_SEASON_OFF_2ND",
+      "term": "콜롬비아경량패딩",
+      "item_id": "C76YL0896010",
+      "item_name": "W’s Santuit Falls Glove II",
+      "user_id": "262004",
+      "items": 1,
+      "revenue": 42000.0
     },
     {
       "date": "2026-11-11",
@@ -3722,7 +3753,7 @@
       "term": "-",
       "item_id": "C74AE5780254",
       "item_name": "Helvetia II Half Snap Fleece",
-      "user_id": "masked_441c42831323",
+      "user_id": "320116",
       "items": 1,
       "revenue": 109000.0
     },
@@ -3737,39 +3768,9 @@
       "term": "콜롬비아경량패딩",
       "item_id": "C76CL9684278",
       "item_name": "W Powder Lite II Glove",
-      "user_id": "masked_d7bcaea5ecd2",
+      "user_id": "262004",
       "items": 1,
       "revenue": 59000.0
-    },
-    {
-      "date": "2026-11-11",
-      "year": "2026",
-      "mmdd": "0716",
-      "has_group_mmdd": true,
-      "channel": "LMS",
-      "send_id": "0716_SEASON_OFF_2ND",
-      "campaign": "0716_SEASON_OFF_2ND",
-      "term": "콜롬비아경량패딩",
-      "item_id": "C76YL0896010",
-      "item_name": "W’s Santuit Falls Glove II",
-      "user_id": "masked_d7bcaea5ecd2",
-      "items": 1,
-      "revenue": 42000.0
-    },
-    {
-      "date": "2026-11-11",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "2ndPurchase",
-      "campaign": "KAKAO_alimtalk",
-      "term": "2ndPurchase",
-      "item_id": "C75PU8700010",
-      "item_name": "Price Stream Sacoche",
-      "user_id": "masked_2bee89dc8ba5",
-      "items": 1,
-      "revenue": 31200.0
     }
   ],
   "message_log": [
