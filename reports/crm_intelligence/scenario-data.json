@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-17T21:18:30.818103+00:00",
+  "generated_at": "2026-12-18T21:15:55.302140+00:00",
   "scope": "KR public HTML and first-party script; no runtime send confirmation",
   "stages": [
     {
@@ -180,8 +180,6 @@
         "https://salomon.co.kr/wm_engine_BT/_engine/R2Na/R2Na.js",
         "https://salomon.co.kr/wm_engine_BT/_engine/common/jquery-wingNextPage.js",
         "https://salomon.co.kr/wm_engine_BT/_engine/common/jquery.serializeObject.js",
-        "https://salomon.co.kr/wm_engine_BT/_engine/common/jquery/jquery-3.6.4.min.js",
-        "https://salomon.co.kr/wm_engine_BT/_engine/common/jquery/jquery-ui-3.6.4.min.js",
         "https://salomon.co.kr/wm_engine_BT/_engine/smartEditor/js/HuskyEZCreator.js"
       ],
       "evidence": [
@@ -236,22 +234,7 @@
         "https://www.byn.kr/wm_engine_SW/_engine/common/jquery/jquery-1.11.3.min.js",
         "https://www.byn.kr/wm_engine_SW/_engine/common/jquery/jquery-ui-1.11.3.min.js"
       ],
-      "evidence": [
-        {
-          "scenario": "welcome",
-          "kind": "inline_script",
-          "source": "https://www.byn.kr/blackyak",
-          "signal": "signUp",
-          "status": "technical_signal"
-        },
-        {
-          "scenario": "cart",
-          "kind": "inline_script",
-          "source": "https://www.byn.kr/blackyak",
-          "signal": "addToCart",
-          "status": "technical_signal"
-        }
-      ],
+      "evidence": [],
       "vendors": [
         {
           "name": "Meta Pixel",
@@ -277,11 +260,6 @@
           "name": "IGAWorks",
           "source": "https://www.byn.kr/blackyak",
           "kind": "inline_script"
-        },
-        {
-          "name": "CREMA",
-          "source": "https://www.byn.kr/blackyak",
-          "kind": "inline_script"
         }
       ],
       "failures": [],
@@ -291,7 +269,9 @@
       "brand": "K2",
       "url": "https://www.k-village.co.kr/k2",
       "pages": [
-        "https://www.k-village.co.kr/k2"
+        "https://www.k-village.co.kr/k2",
+        "https://www.k-village.co.kr/policies/useTerms",
+        "https://www.k-village.co.kr/policies/privacy"
       ],
       "scripts": [],
       "evidence": [
@@ -299,6 +279,20 @@
           "scenario": "welcome",
           "kind": "visible_text",
           "source": "https://www.k-village.co.kr/k2",
+          "signal": "회원가입",
+          "status": "public_clue"
+        },
+        {
+          "scenario": "welcome",
+          "kind": "visible_text",
+          "source": "https://www.k-village.co.kr/policies/useTerms",
+          "signal": "회원가입",
+          "status": "public_clue"
+        },
+        {
+          "scenario": "welcome",
+          "kind": "visible_text",
+          "source": "https://www.k-village.co.kr/policies/privacy",
           "signal": "회원가입",
           "status": "public_clue"
         }
@@ -414,22 +408,7 @@
         "https://www.nplus.co.kr/resource/js/lib/swiper-bundle.min.js",
         "https://www.nplus.co.kr/resource/js/pages/customer.js"
       ],
-      "evidence": [
-        {
-          "scenario": "welcome",
-          "kind": "visible_text",
-          "source": "https://www.nplus.co.kr/customer/faq.asp",
-          "signal": "회원가입",
-          "status": "public_clue"
-        },
-        {
-          "scenario": "welcome",
-          "kind": "visible_text",
-          "source": "https://www.nplus.co.kr/customer/notice.asp",
-          "signal": "회원가입",
-          "status": "public_clue"
-        }
-      ],
+      "evidence": [],
       "vendors": [
         {
           "name": "GA4/GTM",
@@ -469,87 +448,10 @@
       "brand": "ARC'TERYX",
       "url": "https://arcteryx.co.kr/",
       "pages": [
-        "https://arcteryx.co.kr/",
-        "https://arcteryx.co.kr/board/faq",
-        "https://arcteryx.co.kr/board/faq/delivery",
-        "https://arcteryx.co.kr/board/notice",
-        "https://arcteryx.co.kr/contents/terms",
-        "https://arcteryx.co.kr/contents/privacy",
-        "https://arcteryx.co.kr/board/faq/product"
+        "https://arcteryx.co.kr/"
       ],
       "scripts": [],
-      "evidence": [
-        {
-          "scenario": "welcome",
-          "kind": "visible_text",
-          "source": "https://arcteryx.co.kr/",
-          "signal": "회원가입",
-          "status": "public_clue"
-        },
-        {
-          "scenario": "welcome",
-          "kind": "visible_text",
-          "source": "https://arcteryx.co.kr/board/faq",
-          "signal": "회원가입",
-          "status": "public_clue"
-        },
-        {
-          "scenario": "welcome",
-          "kind": "visible_text",
-          "source": "https://arcteryx.co.kr/board/faq/delivery",
-          "signal": "회원가입",
-          "status": "public_clue"
-        },
-        {
-          "scenario": "welcome",
-          "kind": "visible_text",
-          "source": "https://arcteryx.co.kr/board/notice",
-          "signal": "회원가입",
-          "status": "public_clue"
-        },
-        {
-          "scenario": "repeat",
-          "kind": "inline_script",
-          "source": "https://arcteryx.co.kr/board/notice",
-          "signal": "재구매",
-          "status": "technical_signal"
-        },
-        {
-          "scenario": "welcome",
-          "kind": "visible_text",
-          "source": "https://arcteryx.co.kr/contents/terms",
-          "signal": "회원가입",
-          "status": "public_clue"
-        },
-        {
-          "scenario": "repeat",
-          "kind": "inline_script",
-          "source": "https://arcteryx.co.kr/contents/terms",
-          "signal": "재구매",
-          "status": "technical_signal"
-        },
-        {
-          "scenario": "welcome",
-          "kind": "visible_text",
-          "source": "https://arcteryx.co.kr/contents/privacy",
-          "signal": "회원가입",
-          "status": "public_clue"
-        },
-        {
-          "scenario": "welcome",
-          "kind": "visible_text",
-          "source": "https://arcteryx.co.kr/board/faq/product",
-          "signal": "회원가입",
-          "status": "public_clue"
-        },
-        {
-          "scenario": "repeat",
-          "kind": "inline_script",
-          "source": "https://arcteryx.co.kr/board/faq/product",
-          "signal": "재구매",
-          "status": "technical_signal"
-        }
-      ],
+      "evidence": [],
       "vendors": [
         {
           "name": "GA4/GTM",
