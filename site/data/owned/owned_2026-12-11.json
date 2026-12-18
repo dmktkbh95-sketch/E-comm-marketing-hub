@@ -2,7 +2,7 @@
   "date": "2026-12-11",
   "selected_date": "2026-12-11",
   "loaded_date": "2026-12-11",
-  "latest_available_date": "2026-12-16",
+  "latest_available_date": "2026-12-17",
   "available_dates": [
     "2025-01-01",
     "2025-01-02",
@@ -718,7 +718,8 @@
     "2026-12-13",
     "2026-12-14",
     "2026-12-15",
-    "2026-12-16"
+    "2026-12-16",
+    "2026-12-17"
   ],
   "campaign_dates": [
     "2026-12-11"
@@ -3136,17 +3137,17 @@
     },
     {
       "date": "2026-12-11",
-      "year": "2026",
-      "mmdd": "1105",
-      "has_group_mmdd": true,
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MESSAGE_1105_RAFFLE",
-      "campaign": "KAKAO_CH_MESSAGE_1105_RAFFLE",
-      "term": "-",
-      "item_id": "C73WE7462010",
-      "item_name": "Saudan Pro 3L Shell",
+      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_2",
+      "campaign": "KAKAO_alimtalk",
+      "term": "KAKAO_alimtalk_0623NEWMEMBERS_2",
+      "item_id": "C76YU2743010",
+      "item_name": "YELLOWTAIL SHORTY WP OH",
       "items": 1,
-      "revenue": 399200.0
+      "revenue": 111200.0
     },
     {
       "date": "2026-12-11",
@@ -3154,13 +3155,13 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MENU_0211_NEW_WOMEN",
-      "campaign": "KAKAO_CH_MENU_0211_NEW_WOMEN",
-      "term": "-",
-      "item_id": "C76YU9682010",
-      "item_name": "SAPLAND IV CHUKKA WP OH INFINITY",
+      "send_id": "Restock",
+      "campaign": "KAKAO_alimtalk",
+      "term": "Restock",
+      "item_id": "C71XE9920278",
+      "item_name": "Centrillium II Jacket",
       "items": 1,
-      "revenue": 167200.0
+      "revenue": 209300.0
     },
     {
       "date": "2026-12-11",
@@ -3182,6 +3183,20 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MENU_0211_NEW_WOMEN",
+      "campaign": "KAKAO_CH_MENU_0211_NEW_WOMEN",
+      "term": "-",
+      "item_id": "C76YU9682010",
+      "item_name": "SAPLAND IV CHUKKA WP OH INFINITY",
+      "items": 1,
+      "revenue": 167200.0
+    },
+    {
+      "date": "2026-12-11",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
       "send_id": "KAKAO_CH_MENU_0211_NEW_MEN",
       "campaign": "KAKAO_CH_MENU_0211_NEW_MEN",
       "term": "-",
@@ -3189,51 +3204,6 @@
       "item_name": "TELLURIX TITANIUM OUTDRY MID BOA WIDE",
       "items": 1,
       "revenue": 239200.0
-    },
-    {
-      "date": "2026-12-11",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "Restock",
-      "campaign": "KAKAO_alimtalk",
-      "term": "Restock",
-      "item_id": "C71XE9920278",
-      "item_name": "Centrillium II Jacket",
-      "items": 1,
-      "revenue": 209300.0
-    },
-    {
-      "date": "2026-12-11",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_2",
-      "campaign": "KAKAO_alimtalk",
-      "term": "KAKAO_alimtalk_0623NEWMEMBERS_2",
-      "item_id": "C76YU2743010",
-      "item_name": "YELLOWTAIL SHORTY WP OH",
-      "items": 1,
-      "revenue": 111200.0
-    }
-  ],
-  "product_users": [
-    {
-      "date": "2026-12-11",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "Restock",
-      "campaign": "KAKAO_alimtalk",
-      "term": "Restock",
-      "item_id": "C71XE9920278",
-      "item_name": "Centrillium II Jacket",
-      "user_id": "masked_2047f3a9425c",
-      "items": 1,
-      "revenue": 209300.0
     },
     {
       "date": "2026-12-11",
@@ -3246,25 +3216,11 @@
       "term": "-",
       "item_id": "C73WE7462010",
       "item_name": "Saudan Pro 3L Shell",
-      "user_id": "masked_f1a5ffe657d6",
       "items": 1,
       "revenue": 399200.0
-    },
-    {
-      "date": "2026-12-11",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MENU_0211_NEW_MEN",
-      "campaign": "KAKAO_CH_MENU_0211_NEW_MEN",
-      "term": "-",
-      "item_id": "C76YI2258088",
-      "item_name": "TELLURIX TITANIUM OUTDRY MID BOA WIDE",
-      "user_id": "masked_f8e34c887795",
-      "items": 1,
-      "revenue": 239200.0
-    },
+    }
+  ],
+  "product_users": [
     {
       "date": "2026-12-11",
       "year": "2026",
@@ -3276,24 +3232,9 @@
       "term": "-",
       "item_id": "C74YM3671010",
       "item_name": "M’s Wing Hill Down Jacket",
-      "user_id": "masked_dc715180918f",
+      "user_id": "304718",
       "items": 1,
       "revenue": 237300.0
-    },
-    {
-      "date": "2026-12-11",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "Birthday",
-      "campaign": "KAKAO_alimtalk",
-      "term": "Birthday",
-      "item_id": "C74AR4888010",
-      "item_name": "Omni-Heat Infinity Tight",
-      "user_id": "masked_704860a6bcd8",
-      "items": 1,
-      "revenue": 69000.0
     },
     {
       "date": "2026-12-11",
@@ -3306,9 +3247,39 @@
       "term": "-",
       "item_id": "C76YU9682010",
       "item_name": "SAPLAND IV CHUKKA WP OH INFINITY",
-      "user_id": "masked_c9f3d1a84464",
+      "user_id": "108987",
       "items": 1,
       "revenue": 167200.0
+    },
+    {
+      "date": "2026-12-11",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "Birthday",
+      "campaign": "KAKAO_alimtalk",
+      "term": "Birthday",
+      "item_id": "C74AR4888010",
+      "item_name": "Omni-Heat Infinity Tight",
+      "user_id": "271865",
+      "items": 1,
+      "revenue": 69000.0
+    },
+    {
+      "date": "2026-12-11",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MENU_0211_NEW_MEN",
+      "campaign": "KAKAO_CH_MENU_0211_NEW_MEN",
+      "term": "-",
+      "item_id": "C76YI2258088",
+      "item_name": "TELLURIX TITANIUM OUTDRY MID BOA WIDE",
+      "user_id": "308171",
+      "items": 1,
+      "revenue": 239200.0
     },
     {
       "date": "2026-12-11",
@@ -3321,9 +3292,39 @@
       "term": "KAKAO_alimtalk_0623NEWMEMBERS_2",
       "item_id": "C76YU2743010",
       "item_name": "YELLOWTAIL SHORTY WP OH",
-      "user_id": "masked_036c308dca96",
+      "user_id": "326124",
       "items": 1,
       "revenue": 111200.0
+    },
+    {
+      "date": "2026-12-11",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "Restock",
+      "campaign": "KAKAO_alimtalk",
+      "term": "Restock",
+      "item_id": "C71XE9920278",
+      "item_name": "Centrillium II Jacket",
+      "user_id": "325744",
+      "items": 1,
+      "revenue": 209300.0
+    },
+    {
+      "date": "2026-12-11",
+      "year": "2026",
+      "mmdd": "1105",
+      "has_group_mmdd": true,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MESSAGE_1105_RAFFLE",
+      "campaign": "KAKAO_CH_MESSAGE_1105_RAFFLE",
+      "term": "-",
+      "item_id": "C73WE7462010",
+      "item_name": "Saudan Pro 3L Shell",
+      "user_id": "318200",
+      "items": 1,
+      "revenue": 399200.0
     }
   ],
   "message_log": [
