@@ -2889,20 +2889,6 @@
   "products": [
     {
       "date": "2026-12-16",
-      "year": "2026",
-      "mmdd": "0421",
-      "has_group_mmdd": true,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MESSAGE_0421_COOLING",
-      "campaign": "KAKAO_CH_MESSAGE_0421_COOLING",
-      "term": "-",
-      "item_id": "C74YL3689011",
-      "item_name": "W’s Lamine Park Down Jacket",
-      "items": 1,
-      "revenue": 300300.0
-    },
-    {
-      "date": "2026-12-16",
       "year": "",
       "mmdd": "",
       "has_group_mmdd": false,
@@ -2928,6 +2914,20 @@
       "item_name": "High Cascades Shirt Jacket",
       "items": 1,
       "revenue": 71550.0
+    },
+    {
+      "date": "2026-12-16",
+      "year": "2026",
+      "mmdd": "0421",
+      "has_group_mmdd": true,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MESSAGE_0421_COOLING",
+      "campaign": "KAKAO_CH_MESSAGE_0421_COOLING",
+      "term": "-",
+      "item_id": "C74YL3689011",
+      "item_name": "W’s Lamine Park Down Jacket",
+      "items": 1,
+      "revenue": 300300.0
     },
     {
       "date": "2026-12-16",
@@ -3339,21 +3339,6 @@
   "product_users": [
     {
       "date": "2026-12-16",
-      "year": "2026",
-      "mmdd": "0421",
-      "has_group_mmdd": true,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MESSAGE_0421_COOLING",
-      "campaign": "KAKAO_CH_MESSAGE_0421_COOLING",
-      "term": "-",
-      "item_id": "C74YL3689011",
-      "item_name": "W’s Lamine Park Down Jacket",
-      "user_id": "123911",
-      "items": 1,
-      "revenue": 300300.0
-    },
-    {
-      "date": "2026-12-16",
       "year": "",
       "mmdd": "",
       "has_group_mmdd": false,
@@ -3381,6 +3366,21 @@
       "user_id": "311180",
       "items": 1,
       "revenue": 71550.0
+    },
+    {
+      "date": "2026-12-16",
+      "year": "2026",
+      "mmdd": "0421",
+      "has_group_mmdd": true,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MESSAGE_0421_COOLING",
+      "campaign": "KAKAO_CH_MESSAGE_0421_COOLING",
+      "term": "-",
+      "item_id": "C74YL3689011",
+      "item_name": "W’s Lamine Park Down Jacket",
+      "user_id": "123911",
+      "items": 1,
+      "revenue": 300300.0
     },
     {
       "date": "2026-12-16",
