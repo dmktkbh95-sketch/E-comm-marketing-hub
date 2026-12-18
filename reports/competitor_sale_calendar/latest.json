@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-17",
-  "generated_at_kst": "2026-12-17T18:25:15+09:00",
+  "as_of": "2026-12-18",
+  "generated_at_kst": "2026-12-18T09:04:06+09:00",
   "status": "fresh",
   "freshness": {
-    "last_snapshot": "2026-12-17",
+    "last_snapshot": "2026-12-18",
     "lag_days": 0,
     "snapshot_days": 54,
     "lookback_days": 65
@@ -288,7 +288,8 @@
       "observed_on": [
         "2026-12-15",
         "2026-12-16",
-        "2026-12-17"
+        "2026-12-17",
+        "2026-12-18"
       ],
       "benefit": null,
       "source_url": "https://www.discovery-expedition.com/display/promotions/collection/2059?gf=A",
@@ -296,7 +297,7 @@
       "channel": "공식몰 배너",
       "note": "해당 수집일에 할인 문구가 포착됨. 실제 행사 시작/종료일은 확인되지 않음",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     {
       "id": "discovery-login-coupon-20260923",
