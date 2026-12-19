@@ -1822,21 +1822,6 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MENU_0902_CHUSEOK",
-      "campaign": "KAKAO_CH_MENU_0902_CHUSEOK",
-      "term": "-",
-      "item_id": "C65BM7249096",
-      "item_name": "TERRASTRIDE™ ARO",
-      "user_id": "masked_d1c86510c888",
-      "items": 1,
-      "revenue": 90300.0
-    },
-    {
-      "date": "2025-08-13",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
       "send_id": "KAKAO_alimtalk",
       "campaign": "KAKAO_alimtalk",
       "term": "-",
@@ -1845,6 +1830,21 @@
       "user_id": "masked_0535e40a3986",
       "items": 1,
       "revenue": 59000.0
+    },
+    {
+      "date": "2025-08-13",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MENU_0902_CHUSEOK",
+      "campaign": "KAKAO_CH_MENU_0902_CHUSEOK",
+      "term": "-",
+      "item_id": "C65BM7249096",
+      "item_name": "TERRASTRIDE™ ARO",
+      "user_id": "masked_d1c86510c888",
+      "items": 1,
+      "revenue": 90300.0
     },
     {
       "date": "2025-08-13",
