@@ -1,0 +1,297 @@
+{
+  "prev_csv": "hero_main_banners_2026-12-19.csv",
+  "curr_csv": "hero_main_banners_2026-12-20.csv",
+  "summary": {
+    "added": 0,
+    "removed": 0,
+    "changed": 3,
+    "brands_touched": 2,
+    "subtypes": {
+      "image_changed": 2,
+      "link_changed": 1
+    }
+  },
+  "by_brand": {
+    "k2": {
+      "added": 0,
+      "removed": 0,
+      "changed": 1,
+      "subtypes": {
+        "image_changed": 1,
+        "title_changed": 1
+      }
+    },
+    "salomon": {
+      "added": 0,
+      "removed": 0,
+      "changed": 2,
+      "subtypes": {
+        "link_changed": 1,
+        "title_changed": 1,
+        "extractor_changed": 1,
+        "image_changed": 1
+      }
+    }
+  },
+  "added": [],
+  "removed": [],
+  "changed": [
+    {
+      "identity": "href:javascript:void(0)",
+      "brand_key": "k2",
+      "rank": "1",
+      "prev_rank": "1",
+      "subtype": "image_changed",
+      "subtypes": [
+        "image_changed",
+        "title_changed"
+      ],
+      "diffs": {
+        "title": {
+          "prev": "K2 KOBOLD BUILD FOR THE EXTREME",
+          "curr": "READY FOR THE MOUNTAIN K2 LIGHT DOWN COLLECTION"
+        },
+        "img_url": {
+          "prev": "https://contents.k-village.co.kr/Prod/temp/1795667073594.jpg/k2dims/optimize",
+          "curr": "https://contents.k-village.co.kr/Prod/temp/1792455182684.jpg/k2dims/optimize"
+        },
+        "img_local": {
+          "prev": "k2_1_5cd90cf3d6.jpg",
+          "curr": "k2_1_c763d04e4d.jpg"
+        },
+        "img_signature": {
+          "prev": "d82a7cdcb3f80ccc",
+          "curr": "fc962a3ff1f0382f"
+        }
+      },
+      "prev": {
+        "date": "2026-12-19",
+        "brand_key": "k2",
+        "brand_name": "K2",
+        "rank": "1",
+        "title": "K2 KOBOLD BUILD FOR THE EXTREME",
+        "href": "javascript:void(0)",
+        "href_clean": "javascript:void(0)",
+        "plan_start": "",
+        "plan_end": "",
+        "img_url": "https://contents.k-village.co.kr/Prod/temp/1795667073594.jpg/k2dims/optimize",
+        "img_local": "k2_1_5cd90cf3d6.jpg",
+        "img_status": "ok",
+        "img_w": "1100",
+        "img_h": "401",
+        "img_bytes": "31859",
+        "img_signature": "d82a7cdcb3f80ccc",
+        "brand_resolved_url": "https://www.k-village.co.kr/K2",
+        "extract_source": "hero_slider_container",
+        "confidence_score": "0.88",
+        "is_fallback": "0",
+        "is_primary_hero": "1",
+        "landing_title": "",
+        "landing_subtitle": "",
+        "landing_summary": "",
+        "landing_keywords": "",
+        "landing_category": "",
+        "landing_text_status": "exception"
+      },
+      "curr": {
+        "date": "2026-12-20",
+        "brand_key": "k2",
+        "brand_name": "K2",
+        "rank": "1",
+        "title": "READY FOR THE MOUNTAIN K2 LIGHT DOWN COLLECTION",
+        "href": "javascript:void(0)",
+        "href_clean": "javascript:void(0)",
+        "plan_start": "",
+        "plan_end": "",
+        "img_url": "https://contents.k-village.co.kr/Prod/temp/1792455182684.jpg/k2dims/optimize",
+        "img_local": "k2_1_c763d04e4d.jpg",
+        "img_status": "ok",
+        "img_w": "1100",
+        "img_h": "401",
+        "img_bytes": "36381",
+        "img_signature": "fc962a3ff1f0382f",
+        "brand_resolved_url": "https://www.k-village.co.kr/K2",
+        "extract_source": "hero_slider_container",
+        "confidence_score": "0.88",
+        "is_fallback": "0",
+        "is_primary_hero": "1",
+        "landing_title": "",
+        "landing_subtitle": "",
+        "landing_summary": "",
+        "landing_keywords": "",
+        "landing_category": "",
+        "landing_text_status": "exception"
+      }
+    },
+    {
+      "identity": "href:https://salomon.co.kr/member/login.php",
+      "brand_key": "salomon",
+      "rank": "2",
+      "prev_rank": "2",
+      "subtype": "link_changed",
+      "subtypes": [
+        "link_changed",
+        "title_changed",
+        "extractor_changed"
+      ],
+      "diffs": {
+        "title": {
+          "prev": "WE ARE SHAPERS",
+          "curr": "신제품"
+        },
+        "href_clean": {
+          "prev": "https://salomon.co.kr/content/content.php?cont=winter_down",
+          "curr": "https://salomon.co.kr/member/login.php"
+        },
+        "img_status": {
+          "prev": "ok",
+          "curr": "cached"
+        },
+        "extract_source": {
+          "prev": "hero_slider_container",
+          "curr": "generic_fallback"
+        },
+        "confidence_score": {
+          "prev": "0.88",
+          "curr": "0.55"
+        },
+        "is_fallback": {
+          "prev": "0",
+          "curr": "1"
+        }
+      },
+      "prev": {
+        "date": "2026-12-19",
+        "brand_key": "salomon",
+        "brand_name": "Salomon",
+        "rank": "2",
+        "title": "WE ARE SHAPERS",
+        "href": "https://salomon.co.kr/content/content.php?cont=winter_down",
+        "href_clean": "https://salomon.co.kr/content/content.php?cont=winter_down",
+        "plan_start": "",
+        "plan_end": "",
+        "img_url": "https://cdn.salomon.co.kr/_data/banner/user_group_banner/salomon/23/1f2b48f9a10156ea56bf902b7cb71477.jpg",
+        "img_local": "salomon_2_a73f4ebe24.jpg",
+        "img_status": "ok",
+        "img_w": "750",
+        "img_h": "1120",
+        "img_bytes": "137353",
+        "img_signature": "86fbbb797b1ac086",
+        "brand_resolved_url": "https://salomon.co.kr/",
+        "extract_source": "hero_slider_container",
+        "confidence_score": "0.88",
+        "is_fallback": "0",
+        "is_primary_hero": "0",
+        "landing_title": "",
+        "landing_subtitle": "",
+        "landing_summary": "",
+        "landing_keywords": "",
+        "landing_category": "",
+        "landing_text_status": "skipped"
+      },
+      "curr": {
+        "date": "2026-12-20",
+        "brand_key": "salomon",
+        "brand_name": "Salomon",
+        "rank": "2",
+        "title": "신제품",
+        "href": "https://salomon.co.kr/member/login.php",
+        "href_clean": "https://salomon.co.kr/member/login.php",
+        "plan_start": "",
+        "plan_end": "",
+        "img_url": "https://cdn.salomon.co.kr/_data/banner/user_group_banner/salomon/23/1f2b48f9a10156ea56bf902b7cb71477.jpg",
+        "img_local": "salomon_2_a73f4ebe24.jpg",
+        "img_status": "cached",
+        "img_w": "750",
+        "img_h": "1120",
+        "img_bytes": "137353",
+        "img_signature": "86fbbb797b1ac086",
+        "brand_resolved_url": "https://salomon.co.kr/",
+        "extract_source": "generic_fallback",
+        "confidence_score": "0.55",
+        "is_fallback": "1",
+        "is_primary_hero": "0",
+        "landing_title": "",
+        "landing_subtitle": "",
+        "landing_summary": "",
+        "landing_keywords": "",
+        "landing_category": "",
+        "landing_text_status": "skipped"
+      }
+    },
+    {
+      "identity": "href:https://salomon.co.kr/shop/detail.php?pno=97AF07A14CACBA681FEACF3012730892&ctype=1&cno1=1751",
+      "brand_key": "salomon",
+      "rank": "16",
+      "prev_rank": "16",
+      "subtype": "image_changed",
+      "subtypes": [
+        "image_changed"
+      ],
+      "diffs": {
+        "img_local": {
+          "prev": "salomon_47_deb12cc28b.jpg",
+          "curr": "salomon_45_deb12cc28b.jpg"
+        }
+      },
+      "prev": {
+        "date": "2026-12-19",
+        "brand_key": "salomon",
+        "brand_name": "Salomon",
+        "rank": "16",
+        "title": "컨투어 다운 자켓",
+        "href": "https://salomon.co.kr/shop/detail.php?pno=97AF07A14CACBA681FEACF3012730892&ctype=1&cno1=1751",
+        "href_clean": "https://salomon.co.kr/shop/detail.php?pno=97AF07A14CACBA681FEACF3012730892&ctype=1&cno1=1751",
+        "plan_start": "",
+        "plan_end": "",
+        "img_url": "https://cdn.salomon.co.kr/_data/product/202611/09/c0a620223058dee1d3e37be3b868737c_w600.webp",
+        "img_local": "salomon_47_deb12cc28b.jpg",
+        "img_status": "cached",
+        "img_w": "600",
+        "img_h": "600",
+        "img_bytes": "26611",
+        "img_signature": "e50c0c0911d761a1",
+        "brand_resolved_url": "https://salomon.co.kr/",
+        "extract_source": "generic_fallback",
+        "confidence_score": "0.55",
+        "is_fallback": "1",
+        "is_primary_hero": "0",
+        "landing_title": "",
+        "landing_subtitle": "",
+        "landing_summary": "",
+        "landing_keywords": "",
+        "landing_category": "",
+        "landing_text_status": "skipped"
+      },
+      "curr": {
+        "date": "2026-12-20",
+        "brand_key": "salomon",
+        "brand_name": "Salomon",
+        "rank": "16",
+        "title": "컨투어 다운 자켓",
+        "href": "https://salomon.co.kr/shop/detail.php?pno=97AF07A14CACBA681FEACF3012730892&ctype=1&cno1=1751",
+        "href_clean": "https://salomon.co.kr/shop/detail.php?pno=97AF07A14CACBA681FEACF3012730892&ctype=1&cno1=1751",
+        "plan_start": "",
+        "plan_end": "",
+        "img_url": "https://cdn.salomon.co.kr/_data/product/202611/09/c0a620223058dee1d3e37be3b868737c_w600.webp",
+        "img_local": "salomon_45_deb12cc28b.jpg",
+        "img_status": "cached",
+        "img_w": "600",
+        "img_h": "600",
+        "img_bytes": "26611",
+        "img_signature": "e50c0c0911d761a1",
+        "brand_resolved_url": "https://salomon.co.kr/",
+        "extract_source": "generic_fallback",
+        "confidence_score": "0.55",
+        "is_fallback": "1",
+        "is_primary_hero": "0",
+        "landing_title": "",
+        "landing_subtitle": "",
+        "landing_summary": "",
+        "landing_keywords": "",
+        "landing_category": "",
+        "landing_text_status": "skipped"
+      }
+    }
+  ]
+}
