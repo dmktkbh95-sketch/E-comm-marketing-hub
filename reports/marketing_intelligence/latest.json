@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "status": "PARTIAL",
   "quality": {
     "overall": true,
@@ -10,7 +10,7 @@
       {
         "code": "UNASSIGNED_TRAFFIC",
         "level": "block",
-        "message": "ETC 21.7% — 미귀속 세션 상세 및 GA4 (not set)/(other) 점검 필요"
+        "message": "ETC 24.3% — 미귀속 세션 상세 및 GA4 (not set)/(other) 점검 필요"
       },
       {
         "code": "PAID_NOT_VERIFIED",
@@ -23,7 +23,7 @@
         "message": "어드민 실적이 0으로 내려왔습니다. 실제 매출 0으로 단정하지 않습니다."
       }
     ],
-    "etc_share": 0.2170518809933612,
+    "etc_share": 0.24309437019036048,
     "channel_gap": 0.0,
     "status": "PARTIAL"
   },
@@ -31,30 +31,30 @@
     {
       "name": "세션",
       "key": "sessions",
-      "current": 16268.0,
-      "wow_pct": 47.301702281781964,
-      "yoy_pct": 38.90027322404372
+      "current": 12345.0,
+      "wow_pct": 16.781761422760376,
+      "yoy_pct": 12.719138056975886
     },
     {
       "name": "주문",
       "key": "orders",
-      "current": 177.0,
-      "wow_pct": 126.92307692307692,
-      "yoy_pct": 13.461538461538458
+      "current": 112.0,
+      "wow_pct": 53.42465753424656,
+      "yoy_pct": -13.178294573643413
     },
     {
       "name": "매출",
       "key": "revenue",
-      "current": 56202060.0,
-      "wow_pct": 382.34079475177526,
-      "yoy_pct": 144.3782453937259
+      "current": 19168790.0,
+      "wow_pct": 71.33731089808049,
+      "yoy_pct": 8.134824488414406
     },
     {
       "name": "구매 CVR",
       "key": "cvr",
-      "current": 0.010880255716744528,
-      "wow_pct": 54.05326171246996,
-      "yoy_pct": -18.314387849671842
+      "current": 0.009072498987444309,
+      "wow_pct": 31.377242186676433,
+      "yoy_pct": -22.975186891092967
     }
   ],
   "actions": [
