@@ -1,40 +1,16 @@
 ﻿scope,scope_label,metric,metric_label,direction,current,previous,delta,delta_rate,score,sessions,prev_sessions,revenue,prev_revenue,channel_group,media_family,source,medium,campaign
-source_medium,소스 / 매체 미지정,aov_per_buyer,AOV / Buyer,DOWN,190932.0,654575.0,-463643.0,-70.83114998281329,51.08637666552089,1711.0,2154.0,2291190.0,14400650.0,6. etc,Other,(not set),(not set),-
-source_medium,adwords / ppc,aov_per_buyer,AOV / Buyer,DOWN,168302.0,520473.0,-352171.0,-67.66364441575259,39.728009627716844,1824.0,1729.0,3197740.0,12491360.0,2. Paid Ad,Other,adwords,ppc,-
-source_medium,naverbs / cpc,aov_per_buyer,AOV / Buyer,DOWN,169063.0,359277.0,-190214.0,-52.94355051951558,22.55097003463437,1676.0,1695.0,4733770.0,14371090.0,2. Paid Ad,Naver,naverbs,cpc,-
-source_medium,소스 / 매체 미지정,revenue,Revenue,DOWN,2291190.0,14400650.0,-12109460.0,-84.08967650765764,20.518427650765766,1711.0,2154.0,2291190.0,14400650.0,6. etc,Other,(not set),(not set),-
-source_medium,meta / banner,aov_per_buyer,AOV / Buyer,DOWN,179361.0,317704.0,-138343.0,-43.54462014957319,16.737274676638215,3489.0,4652.0,1255530.0,3177040.0,2. Paid Ad,Meta,meta,banner,-
-source_medium,adwords / ppc,revenue,Revenue,DOWN,3197740.0,12491360.0,-9293620.0,-74.40038554648973,16.733658554648976,1824.0,1729.0,3197740.0,12491360.0,2. Paid Ad,Other,adwords,ppc,-
-source_medium,naverbs / cpc,revenue,Revenue,DOWN,4733770.0,14371090.0,-9637320.0,-67.06046653385374,16.343366653385374,1676.0,1695.0,4733770.0,14371090.0,2. Paid Ad,Naver,naverbs,cpc,-
-source_medium,meta / banner,avg_signup_user_pv,Avg Signup User PV,UP,29.5,18.3,11.2,61.20218579234973,15.280145719489981,3489.0,4652.0,1255530.0,3177040.0,2. Paid Ad,Meta,meta,banner,-
-source_medium,lms_ecom / lms_ecom,sessions,Sessions,DOWN,230.0,2012.0,-1782.0,-88.56858846918489,14.79685884691849,230.0,2012.0,222050.0,1776430.0,5. Owned Channel,LMS,lms_ecom,lms_ecom,-
-source_medium,lms_ecom / lms_ecom,users,Users,DOWN,192.0,1854.0,-1662.0,-89.64401294498381,14.504401294498383,230.0,2012.0,222050.0,1776430.0,5. Owned Channel,LMS,lms_ecom,lms_ecom,-
-source_medium,ig / social,revenue,Revenue,DOWN,0.0,1298000.0,-1298000.0,-100.0,11.298,28.0,65.0,0.0,1298000.0,2. Paid Ad,Meta,ig,social,-
-source_medium,lms_ecom / lms_ecom,revenue,Revenue,DOWN,222050.0,1776430.0,-1554380.0,-87.50021109753831,10.304401109753831,230.0,2012.0,222050.0,1776430.0,5. Owned Channel,LMS,lms_ecom,lms_ecom,-
-source_medium,kakao_alimtalk / kakao_alimtalk,revenue,Revenue,DOWN,521350.0,1734170.0,-1212820.0,-69.93662674362952,8.206482674362952,114.0,98.0,521350.0,1734170.0,5. Owned Channel,Kakao,kakao_alimtalk,kakao_alimtalk,-
-source_medium,meta / banner,revenue,Revenue,DOWN,1255530.0,3177040.0,-1921510.0,-60.48113967718379,7.969623967718379,3489.0,4652.0,1255530.0,3177040.0,2. Paid Ad,Meta,meta,banner,-
-source_medium,kakao_ch / kakao_ch,sessions,Sessions,DOWN,171.0,509.0,-338.0,-66.40471512770138,7.767138179436805,171.0,509.0,574430.0,770390.0,5. Owned Channel,Kakao,kakao_ch,kakao_ch,-
-source_medium,kakao_ch / kakao_ch,buy_cvr,Buy CVR,UP,3.5,1.4,2.1,150.0,7.000000000000001,171.0,509.0,574430.0,770390.0,5. Owned Channel,Kakao,kakao_ch,kakao_ch,-
-source_medium,meta / banner,sessions,Sessions,DOWN,3489.0,4652.0,-1163.0,-25.0,6.376666666666667,3489.0,4652.0,1255530.0,3177040.0,2. Paid Ad,Meta,meta,banner,-
-source_medium,meta / banner,users,Users,DOWN,3205.0,4270.0,-1065.0,-24.941451990632324,6.044145199063232,3489.0,4652.0,1255530.0,3177040.0,2. Paid Ad,Meta,meta,banner,-
-source_medium,소스 / 매체 미지정,purchase,Purchase,DOWN,12.0,31.0,-19.0,-61.29032258064516,5.986021505376344,1711.0,2154.0,2291190.0,14400650.0,6. etc,Other,(not set),(not set),-
-source_medium,lms_ecom / lms_ecom,pv_per_user,PV / User,UP,6.3,4.3,2.0,46.51162790697674,5.10077519379845,230.0,2012.0,222050.0,1776430.0,5. Owned Channel,LMS,lms_ecom,lms_ecom,-
-source_medium,naverbs / cpc,purchase,Purchase,DOWN,28.0,47.0,-19.0,-40.42553191489362,4.595035460992907,1676.0,1695.0,4733770.0,14371090.0,2. Paid Ad,Naver,naverbs,cpc,-
-source_medium,소스 / 매체 미지정,avg_signup_user_pv,Avg Signup User PV,DOWN,16.1,19.1,-3.0,-15.706806282722507,4.047120418848167,1711.0,2154.0,2291190.0,14400650.0,6. etc,Other,(not set),(not set),-
-source_medium,소스 / 매체 미지정,buyers,Buyers,DOWN,12.0,22.0,-10.0,-45.45454545454546,4.030303030303031,1711.0,2154.0,2291190.0,14400650.0,6. etc,Other,(not set),(not set),-
-source_medium,adwords / ppc,purchase,Purchase,DOWN,19.0,30.0,-11.0,-36.66666666666667,3.5444444444444447,1824.0,1729.0,3197740.0,12491360.0,2. Paid Ad,Other,adwords,ppc,-
-source_medium,소스 / 매체 미지정,sessions,Sessions,DOWN,1711.0,2154.0,-443.0,-20.566388115134636,3.53330547818013,1711.0,2154.0,2291190.0,14400650.0,6. etc,Other,(not set),(not set),-
-source_medium,kakao_ch / kakao_ch,pv_per_user,PV / User,UP,9.9,8.0,1.9000000000000004,23.750000000000004,3.483333333333334,171.0,509.0,574430.0,770390.0,5. Owned Channel,Kakao,kakao_ch,kakao_ch,-
-source_medium,google / organic,buy_cvr,Buy CVR,UP,1.9,0.9,0.9999999999999999,111.11111111111111,3.333333333333333,319.0,337.0,1619850.0,1697690.0,3. Organic Traffic,Google,google,organic,-
-source_medium,소스 / 매체 미지정,users,Users,DOWN,1549.0,1931.0,-382.0,-19.78249611600207,3.2515829449335403,1711.0,2154.0,2291190.0,14400650.0,6. etc,Other,(not set),(not set),-
-source_medium,naverbs / cpc,buyers,Buyers,DOWN,28.0,40.0,-12.0,-30.000000000000004,3.2,1676.0,1695.0,4733770.0,14371090.0,2. Paid Ad,Naver,naverbs,cpc,-
-source_medium,lms_ecom / lms_ecom,buy_cvr,Buy CVR,UP,1.3,0.4,0.9,225.0,3.0,230.0,2012.0,222050.0,1776430.0,5. Owned Channel,LMS,lms_ecom,lms_ecom,-
-source_medium,naverbs / cpc,buy_cvr,Buy CVR,DOWN,1.7,2.4,-0.7,-29.166666666666664,2.3333333333333335,1676.0,1695.0,4733770.0,14371090.0,2. Paid Ad,Naver,naverbs,cpc,-
-source_medium,naver / cpc,signup_cvr,Signup CVR,DOWN,1.1,1.6,-0.5,-31.25,1.6666666666666667,470.0,487.0,1983710.0,2635850.0,2. Paid Ad,Naver,naver,cpc,-
-source_medium,naver / cpc,buy_cvr,Buy CVR,DOWN,1.3,1.8,-0.5,-27.77777777777778,1.6666666666666667,470.0,487.0,1983710.0,2635850.0,2. Paid Ad,Naver,naver,cpc,-
-source_medium,google / organic,signup_cvr,Signup CVR,UP,1.6,1.2,0.40000000000000013,33.33333333333335,1.333333333333334,319.0,337.0,1619850.0,1697690.0,3. Organic Traffic,Google,google,organic,-
-source_medium,kakao_ch / kakao_ch,signup_cvr,Signup CVR,DOWN,0.6,1.0,-0.4,-40.0,1.3333333333333335,171.0,509.0,574430.0,770390.0,5. Owned Channel,Kakao,kakao_ch,kakao_ch,-
-source_medium,소스 / 매체 미지정,signup_cvr,Signup CVR,DOWN,0.6,1.0,-0.4,-40.0,1.3333333333333335,1711.0,2154.0,2291190.0,14400650.0,6. etc,Other,(not set),(not set),-
-source_medium,naverbs / cpc,signup_cvr,Signup CVR,DOWN,1.0,1.4,-0.3999999999999999,-28.57142857142857,1.333333333333333,1676.0,1695.0,4733770.0,14371090.0,2. Paid Ad,Naver,naverbs,cpc,-
-source_medium,adwords / ppc,buy_cvr,Buy CVR,DOWN,1.0,1.4,-0.3999999999999999,-28.57142857142857,1.333333333333333,1824.0,1729.0,3197740.0,12491360.0,2. Paid Ad,Other,adwords,ppc,-
-source_medium,소스 / 매체 미지정,buy_cvr,Buy CVR,DOWN,0.7,1.0,-0.30000000000000004,-30.000000000000004,1.0000000000000002,1711.0,2154.0,2291190.0,14400650.0,6. etc,Other,(not set),(not set),-
+source_medium,adwords / ppc,avg_signup_user_pv,Avg Signup User PV,UP,51.4,27.6,23.799999999999997,86.231884057971,29.548792270531397,1286.0,1824.0,2077430.0,3197740.0,2. Paid Ad,Other,adwords,ppc,-
+source_medium,meta / banner,avg_signup_user_pv,Avg Signup User PV,DOWN,14.5,29.5,-15.0,-50.847457627118644,18.389830508474574,2607.0,3489.0,492360.0,1255530.0,2. Paid Ad,Meta,meta,banner,-
+source_medium,google / organic,revenue,Revenue,DOWN,122040.0,1619850.0,-1497810.0,-92.4659690712103,10.744406907121029,278.0,319.0,122040.0,1619850.0,3. Organic Traffic,Google,google,organic,-
+source_medium,소스 / 매체 미지정,avg_signup_user_pv,Avg Signup User PV,UP,23.4,16.1,7.299999999999997,45.341614906832284,10.322774327122149,1746.0,1711.0,1877660.0,2291190.0,6. etc,Other,(not set),(not set),-
+source_medium,naverbs / cpc,avg_signup_user_pv,Avg Signup User PV,UP,34.4,27.9,6.5,23.297491039426532,8.053166069295102,1937.0,1676.0,5328250.0,4733770.0,2. Paid Ad,Naver,naverbs,cpc,-
+source_medium,naver / cpc,revenue,Revenue,DOWN,711560.0,1983710.0,-1272150.0,-64.1298375266546,7.685133752665459,524.0,470.0,711560.0,1983710.0,2. Paid Ad,Naver,naver,cpc,-
+source_medium,소스 / 매체 미지정,aov_per_buyer,AOV / Buyer,DOWN,134119.0,190932.0,-56813.0,-29.75561980181426,7.665007986787618,1746.0,1711.0,1877660.0,2291190.0,6. etc,Other,(not set),(not set),-
+source_medium,meta / banner,sessions,Sessions,DOWN,2607.0,3489.0,-882.0,-25.27944969905417,5.4679449699054175,2607.0,3489.0,492360.0,1255530.0,2. Paid Ad,Meta,meta,banner,-
+source_medium,meta / banner,users,Users,DOWN,2412.0,3205.0,-793.0,-24.74258970358815,5.117592303692149,2607.0,3489.0,492360.0,1255530.0,2. Paid Ad,Meta,meta,banner,-
+source_medium,adwords / ppc,sessions,Sessions,DOWN,1286.0,1824.0,-538.0,-29.495614035087712,4.742894736842104,1286.0,1824.0,2077430.0,3197740.0,2. Paid Ad,Other,adwords,ppc,-
+source_medium,adwords / ppc,revenue,Revenue,DOWN,2077430.0,3197740.0,-1120310.0,-35.03443056658765,4.6237530566587655,1286.0,1824.0,2077430.0,3197740.0,2. Paid Ad,Other,adwords,ppc,-
+source_medium,adwords / ppc,users,Users,DOWN,1126.0,1536.0,-410.0,-26.692708333333336,4.0359375,1286.0,1824.0,2077430.0,3197740.0,2. Paid Ad,Other,adwords,ppc,-
+source_medium,google / organic,buy_cvr,Buy CVR,DOWN,0.7,1.9,-1.2,-63.1578947368421,4.0,278.0,319.0,122040.0,1619850.0,3. Organic Traffic,Google,google,organic,-
+source_medium,google / organic,signup_cvr,Signup CVR,DOWN,1.1,1.6,-0.5,-31.25,1.6666666666666667,278.0,319.0,122040.0,1619850.0,3. Organic Traffic,Google,google,organic,-
+source_medium,naver / cpc,signup_cvr,Signup CVR,UP,1.5,1.1,0.3999999999999999,36.36363636363635,1.333333333333333,524.0,470.0,711560.0,1983710.0,2. Paid Ad,Naver,naver,cpc,-
