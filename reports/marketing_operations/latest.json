@@ -1,7 +1,7 @@
 {
   "version": "3.0",
-  "report_date": "2026-12-18",
-  "generated_at_kst": "2026-12-19T11:00:44+09:00",
+  "report_date": "2026-12-19",
+  "generated_at_kst": "2026-12-20T10:45:20+09:00",
   "status": "PARTIAL",
   "executive": {
     "headline": "원천 복구 우선",
@@ -23,13 +23,12 @@
     "decision": "복구 및 원천 정합성 확인이 최우선. Paid 예산 재배분이나 상품 예상 매출액은 데이터 검증 전 실행하지 않음."
   },
   "weekly": {
-    "period": "2026-12-12 ~ 2026-12-18",
-    "comparison_period": "2026-12-05 ~ 2026-12-11",
+    "period": "2026-12-13 ~ 2026-12-19",
+    "comparison_period": "2026-12-06 ~ 2026-12-12",
     "status": "incomplete",
     "current": {
       "status": "incomplete",
       "missing_dates": [
-        "2026-12-12",
         "2026-12-13"
       ],
       "total": null
@@ -41,14 +40,15 @@
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-12"
       ],
       "total": null
     },
     "wow_pct": {},
     "yoy": {
       "status": "unavailable",
-      "period": "2025-12-13 ~ 2025-12-19",
+      "period": "2025-12-14 ~ 2025-12-20",
       "alignment": "same_weekday_364_days",
       "source": null,
       "reference": {
@@ -65,24 +65,10 @@
   "calendar": {
     "status": "available",
     "current_status": "not_connected",
-    "yoy_window": "2025-12-13 ~ 2025-12-19",
-    "current_window": "2026-12-12 ~ 2026-12-18",
+    "yoy_window": "2025-12-14 ~ 2025-12-20",
+    "current_window": "2026-12-13 ~ 2026-12-19",
     "current": [],
     "last_year_confirmed": [
-      {
-        "date": "2025-12-13",
-        "end_date": null,
-        "kind": "message",
-        "channel": null,
-        "title": "LMS · Winter Season Off",
-        "detail": "발송 실적: 유입 1,984, 매출 210만원",
-        "source": "W50 · 3p",
-        "origin": "marketing_calendar_2025",
-        "status": "confirmed",
-        "year": 2025,
-        "sent_count": null,
-        "sent_confirmed": null
-      },
       {
         "date": "2025-12-15",
         "end_date": null,
@@ -163,7 +149,7 @@
       "online_confirmed": 0,
       "offline_confirmed": 0
     },
-    "reference_total": 6,
+    "reference_total": 5,
     "impact_diagnostics": {
       "status": "insufficient",
       "start_date": null,
@@ -185,13 +171,13 @@
       {
         "code": "C74XM8790206",
         "name": "Cassian Yavin 4 Jacket",
-        "sessions": 1969,
+        "sessions": 2137,
         "cart_rate_pct": 0.0,
         "purchase_sessions": 0,
         "state": "MEASUREMENT_QA",
         "reason": "구매 이벤트와 어드민 상품코드 일치 여부 검증 필요",
         "verification": "동기간 GA4 purchase.item_id·view_item.item_id·어드민 상품별 주문을 먼저 대조",
-        "period": "2026-11-20 ~ 2026-12-19",
+        "period": "2026-11-21 ~ 2026-12-20",
         "stock_evidence": "unknown",
         "order_reconciliation": "blocked",
         "margin_evidence": "not_connected",
@@ -200,28 +186,13 @@
       {
         "code": "C74XM9937093",
         "name": "Cassian Pullover",
-        "sessions": 1204,
+        "sessions": 1312,
         "cart_rate_pct": 0.0,
         "purchase_sessions": 0,
         "state": "MEASUREMENT_QA",
         "reason": "구매 이벤트와 어드민 상품코드 일치 여부 검증 필요",
         "verification": "동기간 GA4 purchase.item_id·view_item.item_id·어드민 상품별 주문을 먼저 대조",
-        "period": "2026-11-20 ~ 2026-12-19",
-        "stock_evidence": "unknown",
-        "order_reconciliation": "blocked",
-        "margin_evidence": "not_connected",
-        "revenue_opportunity_krw": null
-      },
-      {
-        "code": "C75YU0154191",
-        "name": "HAZY JOURNEY II WATERPROOF",
-        "sessions": 855,
-        "cart_rate_pct": 0.12,
-        "purchase_sessions": 0,
-        "state": "MEASUREMENT_QA",
-        "reason": "구매 이벤트와 어드민 상품코드 일치 여부 검증 필요",
-        "verification": "동기간 GA4 purchase.item_id·view_item.item_id·어드민 상품별 주문을 먼저 대조",
-        "period": "2026-11-20 ~ 2026-12-19",
+        "period": "2026-11-21 ~ 2026-12-20",
         "stock_evidence": "unknown",
         "order_reconciliation": "blocked",
         "margin_evidence": "not_connected",
@@ -230,13 +201,28 @@
       {
         "code": "C74XM8060117",
         "name": "Cassian Long Sleeve Shirt",
-        "sessions": 788,
+        "sessions": 854,
         "cart_rate_pct": 0.0,
         "purchase_sessions": 0,
         "state": "MEASUREMENT_QA",
         "reason": "구매 이벤트와 어드민 상품코드 일치 여부 검증 필요",
         "verification": "동기간 GA4 purchase.item_id·view_item.item_id·어드민 상품별 주문을 먼저 대조",
-        "period": "2026-11-20 ~ 2026-12-19",
+        "period": "2026-11-21 ~ 2026-12-20",
+        "stock_evidence": "unknown",
+        "order_reconciliation": "blocked",
+        "margin_evidence": "not_connected",
+        "revenue_opportunity_krw": null
+      },
+      {
+        "code": "C75YU0154191",
+        "name": "HAZY JOURNEY II WATERPROOF",
+        "sessions": 822,
+        "cart_rate_pct": 0.12,
+        "purchase_sessions": 0,
+        "state": "MEASUREMENT_QA",
+        "reason": "구매 이벤트와 어드민 상품코드 일치 여부 검증 필요",
+        "verification": "동기간 GA4 purchase.item_id·view_item.item_id·어드민 상품별 주문을 먼저 대조",
+        "period": "2026-11-21 ~ 2026-12-20",
         "stock_evidence": "unknown",
         "order_reconciliation": "blocked",
         "margin_evidence": "not_connected",
@@ -245,13 +231,13 @@
       {
         "code": "C75BM1935063",
         "name": "PFG PRO SPORT BOOT",
-        "sessions": 432,
+        "sessions": 427,
         "cart_rate_pct": 0.0,
         "purchase_sessions": 0,
         "state": "CRO_HYPOTHESIS",
         "reason": "PDP→Cart 이탈 후보. 유입 매체·재고·상세페이지 요인 검증 전",
         "verification": "동기간 재고·사이즈 품절·가격·프로모션과 유입 매체를 확인해야 원인 판단 가능",
-        "period": "2026-11-20 ~ 2026-12-19",
+        "period": "2026-11-21 ~ 2026-12-20",
         "stock_evidence": "unknown",
         "order_reconciliation": "blocked",
         "margin_evidence": "not_connected",
@@ -260,13 +246,13 @@
       {
         "code": "C73AE2740278",
         "name": "Superior Summit Grid Full Zip M",
-        "sessions": 239,
+        "sessions": 242,
         "cart_rate_pct": 0.0,
         "purchase_sessions": 0,
         "state": "CRO_HYPOTHESIS",
         "reason": "PDP→Cart 이탈 후보. 유입 매체·재고·상세페이지 요인 검증 전",
         "verification": "동기간 재고·사이즈 품절·가격·프로모션과 유입 매체를 확인해야 원인 판단 가능",
-        "period": "2026-11-20 ~ 2026-12-19",
+        "period": "2026-11-21 ~ 2026-12-20",
         "stock_evidence": "unknown",
         "order_reconciliation": "blocked",
         "margin_evidence": "not_connected",
@@ -275,13 +261,13 @@
       {
         "code": "C73AR3742011",
         "name": "ROC Wide Leg Pant",
-        "sessions": 182,
+        "sessions": 176,
         "cart_rate_pct": 0.0,
         "purchase_sessions": 0,
         "state": "CRO_HYPOTHESIS",
         "reason": "PDP→Cart 이탈 후보. 유입 매체·재고·상세페이지 요인 검증 전",
         "verification": "동기간 재고·사이즈 품절·가격·프로모션과 유입 매체를 확인해야 원인 판단 가능",
-        "period": "2026-11-20 ~ 2026-12-19",
+        "period": "2026-11-21 ~ 2026-12-20",
         "stock_evidence": "unknown",
         "order_reconciliation": "blocked",
         "margin_evidence": "not_connected",
@@ -290,13 +276,13 @@
       {
         "code": "C71XR6553525",
         "name": "Clearmont Heights Rain Jacket",
-        "sessions": 169,
+        "sessions": 163,
         "cart_rate_pct": 0.0,
         "purchase_sessions": 0,
         "state": "CRO_HYPOTHESIS",
         "reason": "PDP→Cart 이탈 후보. 유입 매체·재고·상세페이지 요인 검증 전",
         "verification": "동기간 재고·사이즈 품절·가격·프로모션과 유입 매체를 확인해야 원인 판단 가능",
-        "period": "2026-11-20 ~ 2026-12-19",
+        "period": "2026-11-21 ~ 2026-12-20",
         "stock_evidence": "unknown",
         "order_reconciliation": "blocked",
         "margin_evidence": "not_connected",
@@ -320,7 +306,7 @@
           "active": 5743,
           "avg_price_krw": 60979,
           "listed_sale_share_pct": 46.2,
-          "checkpoint_date": "2026-12-18",
+          "checkpoint_date": "2026-12-19",
           "status": "recent"
         },
         {
@@ -329,7 +315,7 @@
           "active": 5149,
           "avg_price_krw": 113699,
           "listed_sale_share_pct": 1.8,
-          "checkpoint_date": "2026-12-18",
+          "checkpoint_date": "2026-12-19",
           "status": "recent"
         },
         {
@@ -338,16 +324,16 @@
           "active": 3602,
           "avg_price_krw": 144729,
           "listed_sale_share_pct": 0.0,
-          "checkpoint_date": "2026-12-18",
+          "checkpoint_date": "2026-12-19",
           "status": "recent"
         },
         {
           "brand": "NEPA",
-          "products": 3327,
-          "active": 3317,
-          "avg_price_krw": 91931,
+          "products": 3337,
+          "active": 3327,
+          "avg_price_krw": 91831,
           "listed_sale_share_pct": 0.0,
-          "checkpoint_date": "2026-12-18",
+          "checkpoint_date": "2026-12-19",
           "status": "recent"
         },
         {
@@ -356,7 +342,7 @@
           "active": 2361,
           "avg_price_krw": 117640,
           "listed_sale_share_pct": 92.4,
-          "checkpoint_date": "2026-12-18",
+          "checkpoint_date": "2026-12-19",
           "status": "recent"
         },
         {
@@ -365,7 +351,7 @@
           "active": 1342,
           "avg_price_krw": 132520,
           "listed_sale_share_pct": 0.0,
-          "checkpoint_date": "2026-12-18",
+          "checkpoint_date": "2026-12-19",
           "status": "recent"
         },
         {
@@ -374,7 +360,7 @@
           "active": 677,
           "avg_price_krw": 220000,
           "listed_sale_share_pct": 0.0,
-          "checkpoint_date": "2026-12-18",
+          "checkpoint_date": "2026-12-19",
           "status": "recent"
         }
       ],

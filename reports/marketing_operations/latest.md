@@ -1,4 +1,4 @@
-# CSK Marketing Operations 3.0 — 2026-12-18
+# CSK Marketing Operations 3.0 — 2026-12-19
 
 **보고 상태: PARTIAL** · 원천 복구 우선
 
@@ -13,16 +13,15 @@
 
 ## 7일 KPI (전주 완결 기간 비교)
 상태: **incomplete**
-기간: 2026-12-12 ~ 2026-12-18 / 비교: 2026-12-05 ~ 2026-12-11
+기간: 2026-12-13 ~ 2026-12-19 / 비교: 2026-12-06 ~ 2026-12-12
 - 7일 중 일별 KPI 누락/이상 존재. 기간 합계를 만들지 않음
-- 현재 기간 누락일: 2026-12-12, 2026-12-13
-- 비교 기간 누락일: 2026-12-06, 2026-12-08, 2026-12-09, 2026-12-10, 2026-12-11
+- 현재 기간 누락일: 2026-12-13
+- 비교 기간 누락일: 2026-12-06, 2026-12-08, 2026-12-09, 2026-12-10, 2026-12-11, 2026-12-12
 
 ## 마케팅 캘린더 (기간과 출처 확인)
-올해 2026-12-12 ~ 2026-12-18: not_connected
-전년 동요일 대응 기간 2025-12-13 ~ 2025-12-19: available
+올해 2026-12-13 ~ 2026-12-19: not_connected
+전년 동요일 대응 기간 2025-12-14 ~ 2025-12-20: available
 ### 전년 확인 활동
-- 2025-12-13 [message] LMS · Winter Season Off · W50 · 3p
 - 2025-12-15 [message] (광고) 연말 선물 고민 끝! 최대 55% 할인 & 무료반품까지 · 트래픽현황 2026 · 2025 비교기준 74행
 - 2025-12-15 [event] Holiday Gift 추천 기획전 · W50 · 8p
 - 2025-12-15 [message] LMS · Holiday Gift · W51 · 3p
@@ -30,25 +29,25 @@
 - 2025-12-18 [event] 방한용품 연합전 · W51 · 8p
 
 ## 상품/PDP 개선 검토
-- [MEASUREMENT_QA] Cassian Yavin 4 Jacket (C74XM8790206) · PDP 1,969 · Cart 0.00% · 구매 이벤트와 어드민 상품코드 일치 여부 검증 필요
-- [MEASUREMENT_QA] Cassian Pullover (C74XM9937093) · PDP 1,204 · Cart 0.00% · 구매 이벤트와 어드민 상품코드 일치 여부 검증 필요
-- [MEASUREMENT_QA] HAZY JOURNEY II WATERPROOF (C75YU0154191) · PDP 855 · Cart 0.12% · 구매 이벤트와 어드민 상품코드 일치 여부 검증 필요
-- [MEASUREMENT_QA] Cassian Long Sleeve Shirt (C74XM8060117) · PDP 788 · Cart 0.00% · 구매 이벤트와 어드민 상품코드 일치 여부 검증 필요
-- [CRO_HYPOTHESIS] PFG PRO SPORT BOOT (C75BM1935063) · PDP 432 · Cart 0.00% · PDP→Cart 이탈 후보. 유입 매체·재고·상세페이지 요인 검증 전
-- [CRO_HYPOTHESIS] Superior Summit Grid Full Zip M (C73AE2740278) · PDP 239 · Cart 0.00% · PDP→Cart 이탈 후보. 유입 매체·재고·상세페이지 요인 검증 전
-- [CRO_HYPOTHESIS] ROC Wide Leg Pant (C73AR3742011) · PDP 182 · Cart 0.00% · PDP→Cart 이탈 후보. 유입 매체·재고·상세페이지 요인 검증 전
-- [CRO_HYPOTHESIS] Clearmont Heights Rain Jacket (C71XR6553525) · PDP 169 · Cart 0.00% · PDP→Cart 이탈 후보. 유입 매체·재고·상세페이지 요인 검증 전
+- [MEASUREMENT_QA] Cassian Yavin 4 Jacket (C74XM8790206) · PDP 2,137 · Cart 0.00% · 구매 이벤트와 어드민 상품코드 일치 여부 검증 필요
+- [MEASUREMENT_QA] Cassian Pullover (C74XM9937093) · PDP 1,312 · Cart 0.00% · 구매 이벤트와 어드민 상품코드 일치 여부 검증 필요
+- [MEASUREMENT_QA] Cassian Long Sleeve Shirt (C74XM8060117) · PDP 854 · Cart 0.00% · 구매 이벤트와 어드민 상품코드 일치 여부 검증 필요
+- [MEASUREMENT_QA] HAZY JOURNEY II WATERPROOF (C75YU0154191) · PDP 822 · Cart 0.12% · 구매 이벤트와 어드민 상품코드 일치 여부 검증 필요
+- [CRO_HYPOTHESIS] PFG PRO SPORT BOOT (C75BM1935063) · PDP 427 · Cart 0.00% · PDP→Cart 이탈 후보. 유입 매체·재고·상세페이지 요인 검증 전
+- [CRO_HYPOTHESIS] Superior Summit Grid Full Zip M (C73AE2740278) · PDP 242 · Cart 0.00% · PDP→Cart 이탈 후보. 유입 매체·재고·상세페이지 요인 검증 전
+- [CRO_HYPOTHESIS] ROC Wide Leg Pant (C73AR3742011) · PDP 176 · Cart 0.00% · PDP→Cart 이탈 후보. 유입 매체·재고·상세페이지 요인 검증 전
+- [CRO_HYPOTHESIS] Clearmont Heights Rain Jacket (C71XR6553525) · PDP 163 · Cart 0.00% · PDP→Cart 이탈 후보. 유입 매체·재고·상세페이지 요인 검증 전
 
 ## 경쟁사 가격 참고 (동일 SKU 비교 불가)
 수집 상태: reference_fresh
 브랜드 평균 가격은 상품 구성·시즌·판매처가 달라 동일 SKU의 가격 차이를 증명하지 않음
-- DISCOVERY: 수집상품 5,743, 표기 평균가 ₩60,979, 할인 상품 비율 46.2% (수집일 2026-12-18, recent)
-- NEW_BALANCE: 수집상품 5,308, 표기 평균가 ₩113,699, 할인 상품 비율 1.8% (수집일 2026-12-18, recent)
-- THE_NORTH_FACE: 수집상품 3,631, 표기 평균가 ₩144,729, 할인 상품 비율 0.0% (수집일 2026-12-18, recent)
-- NEPA: 수집상품 3,327, 표기 평균가 ₩91,931, 할인 상품 비율 0.0% (수집일 2026-12-18, recent)
-- MILLET: 수집상품 2,361, 표기 평균가 ₩117,640, 할인 상품 비율 92.4% (수집일 2026-12-18, recent)
-- COLUMBIA: 수집상품 1,644, 표기 평균가 ₩132,520, 할인 상품 비율 0.0% (수집일 2026-12-18, recent)
-- ARCTERYX: 수집상품 677, 표기 평균가 ₩220,000, 할인 상품 비율 0.0% (수집일 2026-12-18, recent)
+- DISCOVERY: 수집상품 5,743, 표기 평균가 ₩60,979, 할인 상품 비율 46.2% (수집일 2026-12-19, recent)
+- NEW_BALANCE: 수집상품 5,308, 표기 평균가 ₩113,699, 할인 상품 비율 1.8% (수집일 2026-12-19, recent)
+- THE_NORTH_FACE: 수집상품 3,631, 표기 평균가 ₩144,729, 할인 상품 비율 0.0% (수집일 2026-12-19, recent)
+- NEPA: 수집상품 3,337, 표기 평균가 ₩91,831, 할인 상품 비율 0.0% (수집일 2026-12-19, recent)
+- MILLET: 수집상품 2,361, 표기 평균가 ₩117,640, 할인 상품 비율 92.4% (수집일 2026-12-19, recent)
+- COLUMBIA: 수집상품 1,644, 표기 평균가 ₩132,520, 할인 상품 비율 0.0% (수집일 2026-12-19, recent)
+- ARCTERYX: 수집상품 677, 표기 평균가 ₩220,000, 할인 상품 비율 0.0% (수집일 2026-12-19, recent)
 
 ## 신상품 7·14·30일
 상태: launch_registry_missing
