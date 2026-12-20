@@ -1,11 +1,11 @@
 {
   "title": "상품 키워드 성과",
-  "start_date": "2026-11-20",
-  "end_date": "2026-12-19",
-  "ly_start_date": "2025-11-20",
-  "ly_end_date": "2025-12-19",
+  "start_date": "2026-11-21",
+  "end_date": "2026-12-20",
+  "ly_start_date": "2025-11-21",
+  "ly_end_date": "2025-12-20",
   "lookback_days": 7,
-  "updated_at_kst": "2026-12-20 01:39 KST",
-  "period_text": "2026-11-20 ~ 2026-12-19",
+  "updated_at_kst": "2026-12-21 02:00 KST",
+  "period_text": "2026-11-21 ~ 2026-12-20",
   "source": "GA4 search terms + SQL Server order product mart"
 }
