@@ -2,7 +2,7 @@
   "date": "2026-09-20",
   "selected_date": "2026-09-20",
   "loaded_date": "2026-09-20",
-  "latest_available_date": "2026-12-17",
+  "latest_available_date": "2026-12-18",
   "available_dates": [
     "2025-01-01",
     "2025-01-02",
@@ -719,7 +719,8 @@
     "2026-12-14",
     "2026-12-15",
     "2026-12-16",
-    "2026-12-17"
+    "2026-12-17",
+    "2026-12-18"
   ],
   "campaign_dates": [
     "2026-09-20"
@@ -3164,6 +3165,34 @@
       "year": "",
       "mmdd": "",
       "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MENU_0211_NEW_MEN",
+      "campaign": "KAKAO_CH_MENU_0211_NEW_MEN",
+      "term": "-",
+      "item_id": "C64AE4742278",
+      "item_name": "Sequoia Grove Printed Full Zip",
+      "items": 1,
+      "revenue": 59000.0
+    },
+    {
+      "date": "2026-09-20",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_2",
+      "campaign": "KAKAO_alimtalk",
+      "term": "KAKAO_alimtalk_0623NEWMEMBERS_2",
+      "item_id": "C74AR5760555",
+      "item_name": "Helvetia II Printed Cropped Half Snap",
+      "items": 1,
+      "revenue": 119000.0
+    },
+    {
+      "date": "2026-09-20",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
       "channel": "EDM",
       "send_id": "Email_mkt",
       "campaign": "Email_mkt",
@@ -3193,20 +3222,6 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MENU_0211_NEW_MEN",
-      "campaign": "KAKAO_CH_MENU_0211_NEW_MEN",
-      "term": "-",
-      "item_id": "C64AE4742278",
-      "item_name": "Sequoia Grove Printed Full Zip",
-      "items": 1,
-      "revenue": 59000.0
-    },
-    {
-      "date": "2026-09-20",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
       "send_id": "kakao_coupon_welcom",
       "campaign": "(direct)",
       "term": "kakao_coupon_welcom",
@@ -3228,20 +3243,6 @@
       "item_name": "River Point Down Jacket",
       "items": 1,
       "revenue": 271200.0
-    },
-    {
-      "date": "2026-09-20",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_2",
-      "campaign": "KAKAO_alimtalk",
-      "term": "KAKAO_alimtalk_0623NEWMEMBERS_2",
-      "item_id": "C74AR5760555",
-      "item_name": "Helvetia II Printed Cropped Half Snap",
-      "items": 1,
-      "revenue": 119000.0
     }
   ],
   "product_users": [
@@ -3251,29 +3252,29 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "kakao_coupon_welcom",
-      "campaign": "(direct)",
-      "term": "kakao_coupon_welcom",
-      "item_id": "C74YM3679043",
-      "item_name": "River Point Down Jacket",
-      "user_id": "masked_4a216bcadc6a",
+      "send_id": "KAKAO_CH_MENU_0211_NEW_MEN",
+      "campaign": "KAKAO_CH_MENU_0211_NEW_MEN",
+      "term": "-",
+      "item_id": "C64AE4742278",
+      "item_name": "Sequoia Grove Printed Full Zip",
+      "user_id": "masked_4ed99817f259",
       "items": 1,
-      "revenue": 271200.0
+      "revenue": 59000.0
     },
     {
       "date": "2026-09-20",
       "year": "",
       "mmdd": "",
       "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MENU_0211_NEW_MEN",
-      "campaign": "KAKAO_CH_MENU_0211_NEW_MEN",
+      "channel": "EDM",
+      "send_id": "Email_mkt",
+      "campaign": "Email_mkt",
       "term": "-",
-      "item_id": "C64AE4742278",
-      "item_name": "Sequoia Grove Printed Full Zip",
-      "user_id": "masked_85dec2d85e6e",
+      "item_id": "C75PU8697010",
+      "item_name": "Price Stream Shoulder Wallet",
+      "user_id": "masked_dadcfdc715af",
       "items": 1,
-      "revenue": 59000.0
+      "revenue": 31200.0
     },
     {
       "date": "2026-09-20",
@@ -3286,7 +3287,22 @@
       "term": "PointDdayClosed",
       "item_id": "C74YM3679043",
       "item_name": "River Point Down Jacket",
-      "user_id": "masked_02a1a5f88899",
+      "user_id": "masked_ed7dce7d7184",
+      "items": 1,
+      "revenue": 271200.0
+    },
+    {
+      "date": "2026-09-20",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "kakao_coupon_welcom",
+      "campaign": "(direct)",
+      "term": "kakao_coupon_welcom",
+      "item_id": "C74YM3679043",
+      "item_name": "River Point Down Jacket",
+      "user_id": "masked_e90d098227bb",
       "items": 1,
       "revenue": 271200.0
     },
@@ -3301,7 +3317,7 @@
       "term": "KAKAO_alimtalk_0623NEWMEMBERS_2",
       "item_id": "C74AR5760555",
       "item_name": "Helvetia II Printed Cropped Half Snap",
-      "user_id": "masked_5b5b7067bc8d",
+      "user_id": "masked_4342e1b6451f",
       "items": 1,
       "revenue": 119000.0
     },
@@ -3316,24 +3332,9 @@
       "term": "Birthday",
       "item_id": "C76PU7277357",
       "item_name": "Byside Sacoche",
-      "user_id": "masked_0c14374d70ba",
+      "user_id": "masked_046ab3116fe0",
       "items": 1,
       "revenue": 45000.0
-    },
-    {
-      "date": "2026-09-20",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "EDM",
-      "send_id": "Email_mkt",
-      "campaign": "Email_mkt",
-      "term": "-",
-      "item_id": "C75PU8697010",
-      "item_name": "Price Stream Shoulder Wallet",
-      "user_id": "masked_4e296f62f2e7",
-      "items": 1,
-      "revenue": 31200.0
     }
   ],
   "message_log": [

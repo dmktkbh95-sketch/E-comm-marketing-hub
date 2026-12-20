@@ -2,7 +2,7 @@
   "date": "2026-03-17",
   "selected_date": "2026-03-17",
   "loaded_date": "2026-03-17",
-  "latest_available_date": "2026-12-17",
+  "latest_available_date": "2026-12-18",
   "available_dates": [
     "2025-01-01",
     "2025-01-02",
@@ -719,7 +719,8 @@
     "2026-12-14",
     "2026-12-15",
     "2026-12-16",
-    "2026-12-17"
+    "2026-12-17",
+    "2026-12-18"
   ],
   "campaign_dates": [
     "2026-03-17"
@@ -3336,20 +3337,6 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MENU_0211_NEW_MEN",
-      "campaign": "KAKAO_CH_MENU_0211_NEW_MEN",
-      "term": "-",
-      "item_id": "C72YM6638464",
-      "item_name": "M’s Pines to Avenue Crew",
-      "items": 1,
-      "revenue": 79000.0
-    },
-    {
-      "date": "2026-03-17",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
       "send_id": "PointReminder",
       "campaign": "KAKAO_alimtalk",
       "term": "PointReminder",
@@ -3357,6 +3344,20 @@
       "item_name": "Helvetia II Printed Half Snap Fleece",
       "items": 1,
       "revenue": 89000.0
+    },
+    {
+      "date": "2026-03-17",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MENU_0211_NEW_MEN",
+      "campaign": "KAKAO_CH_MENU_0211_NEW_MEN",
+      "term": "-",
+      "item_id": "C72YM6638464",
+      "item_name": "M’s Pines to Avenue Crew",
+      "items": 1,
+      "revenue": 79000.0
     },
     {
       "date": "2026-03-17",
@@ -3388,6 +3389,20 @@
     },
     {
       "date": "2026-03-17",
+      "year": "2026",
+      "mmdd": "0304",
+      "has_group_mmdd": true,
+      "channel": "LMS",
+      "send_id": "LMS_ECOM_0304",
+      "campaign": "LMS_ECOM_0304",
+      "term": "콜럼비아",
+      "item_id": "C56PU8663506",
+      "item_name": "Castle Rock™ 20L Backpack II",
+      "items": 1,
+      "revenue": 89000.0
+    },
+    {
+      "date": "2026-03-17",
       "year": "",
       "mmdd": "",
       "has_group_mmdd": false,
@@ -3416,17 +3431,17 @@
     },
     {
       "date": "2026-03-17",
-      "year": "2026",
-      "mmdd": "0304",
-      "has_group_mmdd": true,
-      "channel": "LMS",
-      "send_id": "LMS_ECOM_0304",
-      "campaign": "LMS_ECOM_0304",
-      "term": "콜럼비아",
-      "item_id": "C56PU8663506",
-      "item_name": "Castle Rock™ 20L Backpack II",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MENU_0211_NEW_MEN",
+      "campaign": "KAKAO_CH_MENU_0211_NEW_MEN",
+      "term": "-",
+      "item_id": "C63PM0537659",
+      "item_name": "Lake To Avenue Graphic Ss Tee",
       "items": 1,
-      "revenue": 89000.0
+      "revenue": 48300.0
     },
     {
       "date": "2026-03-17",
@@ -3455,20 +3470,6 @@
       "item_name": "Provisions™ Ball Cap",
       "items": 1,
       "revenue": 35000.0
-    },
-    {
-      "date": "2026-03-17",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MENU_0211_NEW_MEN",
-      "campaign": "KAKAO_CH_MENU_0211_NEW_MEN",
-      "term": "-",
-      "item_id": "C63PM0537659",
-      "item_name": "Lake To Avenue Graphic Ss Tee",
-      "items": 1,
-      "revenue": 48300.0
     }
   ],
   "product_users": [
@@ -3481,11 +3482,11 @@
       "send_id": "KAKAO_CH_MENU_0211_NEW_MEN",
       "campaign": "KAKAO_CH_MENU_0211_NEW_MEN",
       "term": "-",
-      "item_id": "C72AE9125278",
-      "item_name": "Diamond Peak Pro Short Sleeve",
-      "user_id": "masked_68af1eaf0795",
+      "item_id": "C63PM0537466",
+      "item_name": "Lake To Avenue Graphic Ss Tee",
+      "user_id": "masked_b9f66599be15",
       "items": 1,
-      "revenue": 89000.0
+      "revenue": 48300.0
     },
     {
       "date": "2026-03-17",
@@ -3496,26 +3497,11 @@
       "send_id": "KAKAO_CH_MENU_0211_NEW_MEN",
       "campaign": "KAKAO_CH_MENU_0211_NEW_MEN",
       "term": "-",
-      "item_id": "C63PM0537466",
-      "item_name": "Lake To Avenue Graphic Ss Tee",
-      "user_id": "masked_68af1eaf0795",
+      "item_id": "C72AE9125278",
+      "item_name": "Diamond Peak Pro Short Sleeve",
+      "user_id": "masked_b9f66599be15",
       "items": 1,
-      "revenue": 48300.0
-    },
-    {
-      "date": "2026-03-17",
-      "year": "2026",
-      "mmdd": "0312",
-      "has_group_mmdd": true,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_CH_message_0312_wintersale",
-      "campaign": "KAKAO_CH_MENU_0226_TRAILRUN",
-      "term": "KAKAO_CH_message_0312_wintersale",
-      "item_id": "C75CT9272464",
-      "item_name": "Provisions™ Ball Cap",
-      "user_id": "masked_f529b9b90ad7",
-      "items": 1,
-      "revenue": 35000.0
+      "revenue": 89000.0
     },
     {
       "date": "2026-03-17",
@@ -3528,54 +3514,9 @@
       "term": "-",
       "item_id": "C63PM0537659",
       "item_name": "Lake To Avenue Graphic Ss Tee",
-      "user_id": "masked_68af1eaf0795",
+      "user_id": "masked_b9f66599be15",
       "items": 1,
       "revenue": 48300.0
-    },
-    {
-      "date": "2026-03-17",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MENU_0211_NEW_MEN",
-      "campaign": "KAKAO_CH_MENU_0211_NEW_MEN",
-      "term": "-",
-      "item_id": "C72AE9125010",
-      "item_name": "Diamond Peak Pro Short Sleeve",
-      "user_id": "masked_68af1eaf0795",
-      "items": 1,
-      "revenue": 89000.0
-    },
-    {
-      "date": "2026-03-17",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MENU_0211_NEW_MEN",
-      "campaign": "KAKAO_CH_MENU_0211_NEW_MEN",
-      "term": "-",
-      "item_id": "C72AE3375479",
-      "item_name": "CSC Heavyweight Iconic Tee",
-      "user_id": "masked_68af1eaf0795",
-      "items": 1,
-      "revenue": 49000.0
-    },
-    {
-      "date": "2026-03-17",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MENU_0211_NEW_MEN",
-      "campaign": "KAKAO_CH_MENU_0211_NEW_MEN",
-      "term": "-",
-      "item_id": "C72YM6638464",
-      "item_name": "M’s Pines to Avenue Crew",
-      "user_id": "masked_68af1eaf0795",
-      "items": 1,
-      "revenue": 79000.0
     },
     {
       "date": "2026-03-17",
@@ -3588,9 +3529,24 @@
       "term": "-",
       "item_id": "C75BM7473803",
       "item_name": "KONOS TRILLIUM ATR",
-      "user_id": "masked_fc5f35bb11e0",
+      "user_id": "masked_de8d01c7ff0e",
       "items": 1,
       "revenue": 179000.0
+    },
+    {
+      "date": "2026-03-17",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MENU_0211_NEW_MEN",
+      "campaign": "KAKAO_CH_MENU_0211_NEW_MEN",
+      "term": "-",
+      "item_id": "C72AE3375479",
+      "item_name": "CSC Heavyweight Iconic Tee",
+      "user_id": "masked_b9f66599be15",
+      "items": 1,
+      "revenue": 49000.0
     },
     {
       "date": "2026-03-17",
@@ -3603,9 +3559,24 @@
       "term": "콜럼비아",
       "item_id": "C56PU8663506",
       "item_name": "Castle Rock™ 20L Backpack II",
-      "user_id": "masked_98ec37e5ce38",
+      "user_id": "masked_3e03381473ba",
       "items": 1,
       "revenue": 89000.0
+    },
+    {
+      "date": "2026-03-17",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MENU_0211_NEW_MEN",
+      "campaign": "KAKAO_CH_MENU_0211_NEW_MEN",
+      "term": "-",
+      "item_id": "C72YM6638464",
+      "item_name": "M’s Pines to Avenue Crew",
+      "user_id": "masked_b9f66599be15",
+      "items": 1,
+      "revenue": 79000.0
     },
     {
       "date": "2026-03-17",
@@ -3618,7 +3589,37 @@
       "term": "PointReminder",
       "item_id": "C71AE4498462",
       "item_name": "Helvetia II Printed Half Snap Fleece",
-      "user_id": "masked_997e1f6d65ea",
+      "user_id": "masked_ca51afc520aa",
+      "items": 1,
+      "revenue": 89000.0
+    },
+    {
+      "date": "2026-03-17",
+      "year": "2026",
+      "mmdd": "0312",
+      "has_group_mmdd": true,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_message_0312_wintersale",
+      "campaign": "KAKAO_CH_MENU_0226_TRAILRUN",
+      "term": "KAKAO_CH_message_0312_wintersale",
+      "item_id": "C75CT9272464",
+      "item_name": "Provisions™ Ball Cap",
+      "user_id": "masked_039bd05844f2",
+      "items": 1,
+      "revenue": 35000.0
+    },
+    {
+      "date": "2026-03-17",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MENU_0211_NEW_MEN",
+      "campaign": "KAKAO_CH_MENU_0211_NEW_MEN",
+      "term": "-",
+      "item_id": "C72AE9125010",
+      "item_name": "Diamond Peak Pro Short Sleeve",
+      "user_id": "masked_b9f66599be15",
       "items": 1,
       "revenue": 89000.0
     }

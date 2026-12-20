@@ -2,7 +2,7 @@
   "date": "2025-04-02",
   "selected_date": "2025-04-02",
   "loaded_date": "2025-04-02",
-  "latest_available_date": "2026-12-17",
+  "latest_available_date": "2026-12-18",
   "available_dates": [
     "2025-01-01",
     "2025-01-02",
@@ -719,7 +719,8 @@
     "2026-12-14",
     "2026-12-15",
     "2026-12-16",
-    "2026-12-17"
+    "2026-12-17",
+    "2026-12-18"
   ],
   "campaign_dates": [
     "2025-04-02"
@@ -2102,14 +2103,14 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "Birthday",
-      "campaign": "KAKAO_alimtalk",
-      "term": "Birthday",
-      "item_id": "C51AM5272013",
-      "item_name": "Explorers Canyon™ Long Sleeve T-Shirt",
-      "user_id": "masked_3335abc827d8",
+      "send_id": "KAKAO_CH_MENU_0326_SPRINGHIKE",
+      "campaign": "KAKAO_CH_MENU_0326_SPRINGHIKE",
+      "term": "-",
+      "item_id": "C55YU5270292",
+      "item_name": "HAWTHORNE™ RAIN LO OMNI-TECH™",
+      "user_id": "masked_d90bec5c0a73",
       "items": 1,
-      "revenue": 35000.0
+      "revenue": 83000.0
     },
     {
       "date": "2025-04-02",
@@ -2122,24 +2123,9 @@
       "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
       "item_id": "C62YM3533010",
       "item_name": "M’s Sun Lake™ Jacket",
-      "user_id": "masked_1a39ade36418",
+      "user_id": "masked_0af14af07e2d",
       "items": 1,
       "revenue": 169000.0
-    },
-    {
-      "date": "2025-04-02",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MENU_0326_SPRINGHIKE",
-      "campaign": "KAKAO_CH_MENU_0326_SPRINGHIKE",
-      "term": "-",
-      "item_id": "C55YU5270292",
-      "item_name": "HAWTHORNE™ RAIN LO OMNI-TECH™",
-      "user_id": "masked_cb5dd1c4ef78",
-      "items": 1,
-      "revenue": 83000.0
     },
     {
       "date": "2025-04-02",
@@ -2152,9 +2138,24 @@
       "term": "-",
       "item_id": "C45YU0605101",
       "item_name": "Homochitto Lake Dome™ Arm sleeve",
-      "user_id": "masked_804bf6f4afa9",
+      "user_id": "masked_d1d93cafd2af",
       "items": 1,
       "revenue": 10000.0
+    },
+    {
+      "date": "2025-04-02",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "Birthday",
+      "campaign": "KAKAO_alimtalk",
+      "term": "Birthday",
+      "item_id": "C51AM5272013",
+      "item_name": "Explorers Canyon™ Long Sleeve T-Shirt",
+      "user_id": "masked_afe54bd6ce84",
+      "items": 1,
+      "revenue": 35000.0
     }
   ],
   "message_log": [
