@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-20",
-  "checked_at_kst": "2026-12-20T06:50:25.956053+09:00",
+  "date": "2026-12-21",
+  "checked_at_kst": "2026-12-21T07:02:02.373551+09:00",
   "brand": "COLUMBIA",
   "status": "partial",
   "pages_checked": 33,
@@ -367,6 +367,14 @@
       "date_mentions": []
     },
     {
+      "title": "FALL SEASON OFF UP TO 30% | 컬럼비아 COLUMBIA",
+      "url": "https://www.columbiakorea.co.kr/event/261015/seasonoff.asp",
+      "evidence": [
+        "Sale"
+      ],
+      "date_mentions": []
+    },
+    {
       "title": "GOLD DOTS, GOLDEN LUCK | 컬럼비아 COLUMBIA",
       "url": "https://www.columbiakorea.co.kr/event/261105/raffle.asp",
       "evidence": [
@@ -380,14 +388,6 @@
         "11.5~11.11",
         "11.12~11.18"
       ]
-    },
-    {
-      "title": "FALL SEASON OFF UP TO 30% | 컬럼비아 COLUMBIA",
-      "url": "https://www.columbiakorea.co.kr/event/261015/seasonoff.asp",
-      "evidence": [
-        "Sale"
-      ],
-      "date_mentions": []
     }
   ],
   "errors": [

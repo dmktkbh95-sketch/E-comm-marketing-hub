@@ -1,10 +1,11 @@
 {
-  "discount_pair_brands": 6,
-  "discount_pair_coverage_pct": 54.55,
+  "discount_pair_brands": 5,
+  "discount_pair_coverage_pct": 45.45,
   "discount_pair_target_met": false,
   "discount_pair_missing_brands": [
     "DISCOVERY",
     "BLACKYAK",
+    "NEPA",
     "NATIONAL GEOGRAPHIC",
     "MILLET",
     "SALOMON"
@@ -12,9 +13,9 @@
   "owned_discount_pair_available": true,
   "accessible_brands": 10,
   "accessible_pct": 90.91,
-  "collected_pages": 206,
-  "strict_candidate_brands": 4,
-  "strict_candidate_pct": 36.36,
+  "collected_pages": 214,
+  "strict_candidate_brands": 3,
+  "strict_candidate_pct": 27.27,
   "target_met_strict_candidate": false,
   "measurement_available": true,
   "structured_evidence_brands": 0,
@@ -24,7 +25,7 @@
   "verified_success_pct": null,
   "verified_sample_count": null,
   "target_met_verified": null,
-  "checked_at_kst": "2026-12-20T06:50:25.956053+09:00",
+  "checked_at_kst": "2026-12-21T07:02:02.373551+09:00",
   "target": 11,
   "denominator": 11,
   "candidate_usable": 6,
@@ -33,26 +34,39 @@
   "brands": [
     {
       "brand": "TNF",
-      "pages": 36,
-      "promotion_pages": 17,
-      "price_pages": 33,
+      "pages": 33,
+      "promotion_pages": 10,
+      "price_pages": 31,
       "candidate_usable": true,
       "strict_candidate": true,
-      "dated_promotion_pages": 17,
+      "dated_promotion_pages": 10,
       "structured_price_pair_count": 0,
-      "discount_candidate_count": 26,
+      "discount_candidate_count": 17,
       "verified_sample_count": null,
       "verified_correct_count": null,
       "verified_accuracy_pct": null,
-      "errors": [],
-      "paired_discount_cards_count": 26,
+      "errors": [
+        {
+          "url": "https://www.thenorthfacekorea.co.kr/",
+          "error": "robots HTTP 403"
+        },
+        {
+          "url": "https://www.thenorthfacekorea.co.kr/event/view/eventlistnf/85573",
+          "error": "robots HTTP 403"
+        },
+        {
+          "url": "https://www.thenorthfacekorea.co.kr/category/n/activity?sold_out=false&sort=SALES_COUNT_DESC",
+          "error": "robots HTTP 403"
+        }
+      ],
+      "paired_discount_cards_count": 17,
       "structured_product_prices_count": 0
     },
     {
       "brand": "K2",
-      "pages": 5,
+      "pages": 4,
       "promotion_pages": 0,
-      "price_pages": 1,
+      "price_pages": 0,
       "candidate_usable": false,
       "strict_candidate": false,
       "dated_promotion_pages": 0,
@@ -65,6 +79,10 @@
         {
           "url": "https://www.k2.co.kr/",
           "error": "empty document"
+        },
+        {
+          "url": "https://www.k-village.co.kr/goods/KWU26546YS",
+          "error": "Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.k-village.co.kr/goods/KWU26546YS\", waiting until \"domcontentloaded\"\n"
         },
         {
           "url": "https://www.k-village.co.kr/eventDetail?eventNo=1096",
@@ -98,9 +116,9 @@
     },
     {
       "brand": "BLACKYAK",
-      "pages": 25,
+      "pages": 36,
       "promotion_pages": 0,
-      "price_pages": 10,
+      "price_pages": 20,
       "candidate_usable": false,
       "strict_candidate": false,
       "dated_promotion_pages": 0,
@@ -109,64 +127,42 @@
       "verified_sample_count": null,
       "verified_correct_count": null,
       "verified_accuracy_pct": null,
-      "errors": [
-        {
-          "url": "https://www.byn.kr/blackyak/shop/detail.php?pno=65666FB67EB93A76F6F9422B46943C50&rURL=https%3A%2F%2Fwww.byn.kr%2Fshop%2Fbig_section.php%3Fhta_brand%3Dblackyak%26cno1%3D1612&ctype=1&cno1=1612",
-          "error": "Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.byn.kr/blackyak/shop/detail.php?pno=65666FB67EB93A76F6F9422B46943C50&rURL=https%3A%2F%2Fwww.byn.kr%2Fshop%2Fbig_section.php%3Fhta_brand%3Dblackyak%26cno1%3D1612&ctype=1&cno1=1612\", waiting until \"domcontentloaded\"\n"
-        },
-        {
-          "url": "https://www.byn.kr/blackyak/shop/detail.php?pno=60ACF4751963420390FC8F2CF2F3705F&rURL=https%3A%2F%2Fwww.byn.kr%2Fshop%2Fbig_section.php%3Fhta_brand%3Dblackyak%26cno1%3D1612&ctype=1&cno1=1612",
-          "error": "Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.byn.kr/blackyak/shop/detail.php?pno=60ACF4751963420390FC8F2CF2F3705F&rURL=https%3A%2F%2Fwww.byn.kr%2Fshop%2Fbig_section.php%3Fhta_brand%3Dblackyak%26cno1%3D1612&ctype=1&cno1=1612\", waiting until \"domcontentloaded\"\n"
-        },
-        {
-          "url": "https://www.byn.kr/blackyak/shop/detail.php?pno=B6B6898FC35E971153AF26A60558BB8D&rURL=https%3A%2F%2Fwww.byn.kr%2Fshop%2Fbig_section.php%3Fhta_brand%3Dblackyak%26cno1%3D1612&ctype=1&cno1=1612",
-          "error": "Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.byn.kr/blackyak/shop/detail.php?pno=B6B6898FC35E971153AF26A60558BB8D&rURL=https%3A%2F%2Fwww.byn.kr%2Fshop%2Fbig_section.php%3Fhta_brand%3Dblackyak%26cno1%3D1612&ctype=1&cno1=1612\", waiting until \"domcontentloaded\"\n"
-        },
-        {
-          "url": "https://www.byn.kr/blackyak/shop/detail.php?pno=41B2B0D58D94EB0485213F31F0BAA0D5&rURL=https%3A%2F%2Fwww.byn.kr%2Fshop%2Fbig_section.php%3Fhta_brand%3Dblackyak%26cno1%3D1612&ctype=1&cno1=1612",
-          "error": "Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.byn.kr/blackyak/shop/detail.php?pno=41B2B0D58D94EB0485213F31F0BAA0D5&rURL=https%3A%2F%2Fwww.byn.kr%2Fshop%2Fbig_section.php%3Fhta_brand%3Dblackyak%26cno1%3D1612&ctype=1&cno1=1612\", waiting until \"domcontentloaded\"\n"
-        }
-      ],
+      "errors": [],
       "paired_discount_cards_count": 0,
       "structured_product_prices_count": 0
     },
     {
       "brand": "NEPA",
       "pages": 36,
-      "promotion_pages": 28,
+      "promotion_pages": 27,
       "price_pages": 26,
       "candidate_usable": true,
-      "strict_candidate": true,
-      "dated_promotion_pages": 20,
+      "strict_candidate": false,
+      "dated_promotion_pages": 19,
       "structured_price_pair_count": 0,
-      "discount_candidate_count": 6,
+      "discount_candidate_count": 0,
       "verified_sample_count": null,
       "verified_correct_count": null,
       "verified_accuracy_pct": null,
       "errors": [],
-      "paired_discount_cards_count": 6,
+      "paired_discount_cards_count": 0,
       "structured_product_prices_count": 1
     },
     {
       "brand": "KOLON SPORT",
-      "pages": 35,
-      "promotion_pages": 9,
+      "pages": 36,
+      "promotion_pages": 10,
       "price_pages": 32,
       "candidate_usable": true,
       "strict_candidate": true,
-      "dated_promotion_pages": 9,
+      "dated_promotion_pages": 10,
       "structured_price_pair_count": 0,
-      "discount_candidate_count": 621,
+      "discount_candidate_count": 617,
       "verified_sample_count": null,
       "verified_correct_count": null,
       "verified_accuracy_pct": null,
-      "errors": [
-        {
-          "url": "https://www.kolonsport.com/Event",
-          "error": "Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.kolonsport.com/Event\", waiting until \"domcontentloaded\"\n"
-        }
-      ],
-      "paired_discount_cards_count": 621,
+      "errors": [],
+      "paired_discount_cards_count": 617,
       "structured_product_prices_count": 7
     },
     {
@@ -178,7 +174,7 @@
       "strict_candidate": true,
       "dated_promotion_pages": 13,
       "structured_price_pair_count": 0,
-      "discount_candidate_count": 46,
+      "discount_candidate_count": 47,
       "verified_sample_count": null,
       "verified_correct_count": null,
       "verified_accuracy_pct": null,
@@ -188,7 +184,7 @@
           "error": "navigation failed HTTP 200"
         }
       ],
-      "paired_discount_cards_count": 46,
+      "paired_discount_cards_count": 47,
       "structured_product_prices_count": 0
     },
     {
@@ -222,7 +218,7 @@
       "strict_candidate": false,
       "dated_promotion_pages": 0,
       "structured_price_pair_count": 0,
-      "discount_candidate_count": 21,
+      "discount_candidate_count": 22,
       "verified_sample_count": null,
       "verified_correct_count": null,
       "verified_accuracy_pct": null,
@@ -240,7 +236,7 @@
           "error": "robots disallowed path"
         }
       ],
-      "paired_discount_cards_count": 21,
+      "paired_discount_cards_count": 22,
       "structured_product_prices_count": 0
     },
     {
@@ -375,8 +371,8 @@
     ]
   },
   "note": "Candidate coverage only; human verification of dates and paired prices still required.",
-  "run_id": "50544016718",
-  "source_sha": "8124a95b0ea10c90038dc62fed513d7f919d3795",
+  "run_id": "50685663117",
+  "source_sha": "ff0293bc0d9e57d19bad597a3db9c596ab9c1cca",
   "job_status": "failure",
-  "published_at": "2026-12-19T22:07:44.615441+00:00"
+  "published_at": "2026-12-20T22:17:02.496710+00:00"
 }
