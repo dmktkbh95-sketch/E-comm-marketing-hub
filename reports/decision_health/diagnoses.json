@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "report_date": "2026-12-18",
-  "period": "2026-12-12 ~ 2026-12-18",
+  "report_date": "2026-12-19",
+  "period": "2026-12-13 ~ 2026-12-19",
   "status": "partial",
   "method": "관측 사실, 산술 분해, 검증 전 가설 구분. 단순 동시 발생을 원인으로 선언하지 않음.",
   "finance": {
     "status": "source_required",
-    "period": "2026-12-12 ~ 2026-12-18",
-    "compare_period": "2026-12-05 ~ 2026-12-11",
+    "period": "2026-12-13 ~ 2026-12-19",
+    "compare_period": "2026-12-06 ~ 2026-12-12",
     "revenue": null,
     "revenue_prior": null,
     "revenue_pct": null,
@@ -70,8 +70,8 @@
     "order_mart_accessible": true,
     "coupon_column_present": true,
     "order_mart_last_modified": "2026-06-05T06:07:21.605000+00:00",
-    "order_mart_lag_days": 196,
-    "admin_mart_lag_days": 115
+    "order_mart_lag_days": 197,
+    "admin_mart_lag_days": 116
   },
   "problems": [
     {
@@ -126,8 +126,8 @@
       "priority": "P0",
       "status": "source_error_confirmed",
       "title": "광고비·주문·CRM·재고 원천의 최신성이 부족함",
-      "finding": "paid_cost: stale / order_mart: stale / crm: stale / inventory: connection_error · 주문마트 196일, 관리자마트 115일 갱신 지연",
-      "cause_component": "주문상품마트 마지막 수정 2026-06-05T06:07:21.605000+00:00 (196일 지연); 관리자 일별마트 마지막 수정 2026-08-25T01:23:53.290000+00:00 (115일 지연). BigQuery 테이블 메타데이터로 직접 확인함.",
+      "finding": "paid_cost: stale / order_mart: stale / crm: stale / inventory: connection_error · 주문마트 197일, 관리자마트 116일 갱신 지연",
+      "cause_component": "주문상품마트 마지막 수정 2026-06-05T06:07:21.605000+00:00 (197일 지연); 관리자 일별마트 마지막 수정 2026-08-25T01:23:53.290000+00:00 (116일 지연). BigQuery 테이블 메타데이터로 직접 확인함.",
       "cause_hypotheses": [],
       "hypothesis_status": "confirmed_metadata_staleness",
       "causal_confirmed": false,
