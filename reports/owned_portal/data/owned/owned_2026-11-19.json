@@ -2,7 +2,7 @@
   "date": "2026-11-19",
   "selected_date": "2026-11-19",
   "loaded_date": "2026-11-19",
-  "latest_available_date": "2026-12-19",
+  "latest_available_date": "2026-12-20",
   "available_dates": [
     "2025-01-01",
     "2025-01-02",
@@ -721,7 +721,8 @@
     "2026-12-16",
     "2026-12-17",
     "2026-12-18",
-    "2026-12-19"
+    "2026-12-19",
+    "2026-12-20"
   ],
   "campaign_dates": [
     "2026-11-19"
@@ -4040,20 +4041,6 @@
       "year": "",
       "mmdd": "",
       "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MENU_0211_NEW_MEN",
-      "campaign": "KAKAO_CH_MENU_0211_NEW_MEN",
-      "term": "-",
-      "item_id": "C73YM6669464",
-      "item_name": "Donne Bowl SS Tee (2pack)",
-      "items": 1,
-      "revenue": 69000.0
-    },
-    {
-      "date": "2026-11-19",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
       "channel": "EDM",
       "send_id": "Email_Birthday",
       "campaign": "Email_mkt",
@@ -4072,38 +4059,10 @@
       "send_id": "KAKAO_CH_MENU_0211_NEW_MEN",
       "campaign": "KAKAO_CH_MENU_0211_NEW_MEN",
       "term": "-",
-      "item_id": "C63YM6593351",
-      "item_name": "M’s 365 TREK LS Crew",
-      "items": 1,
-      "revenue": 59000.0
-    },
-    {
-      "date": "2026-11-19",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MENU_0211_NEW_MEN",
-      "campaign": "KAKAO_CH_MENU_0211_NEW_MEN",
-      "term": "-",
       "item_id": "C74AM2289257",
       "item_name": "Pitchstone Shirt Jacket",
       "items": 1,
       "revenue": 139000.0
-    },
-    {
-      "date": "2026-11-19",
-      "year": "2026",
-      "mmdd": "1105",
-      "has_group_mmdd": true,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MESSAGE_1105_RAFFLE",
-      "campaign": "KAKAO_CH_MESSAGE_1105_RAFFLE",
-      "term": "-",
-      "item_id": "C73YL8590395",
-      "item_name": "W’s 365 TREK II Pants",
-      "items": 1,
-      "revenue": 143200.0
     },
     {
       "date": "2026-11-19",
@@ -4118,6 +4077,20 @@
       "item_name": "W’s Garden to Park L/S Crew",
       "items": 1,
       "revenue": 69300.0
+    },
+    {
+      "date": "2026-11-19",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MENU_0211_NEW_MEN",
+      "campaign": "KAKAO_CH_MENU_0211_NEW_MEN",
+      "term": "-",
+      "item_id": "C63YM6593351",
+      "item_name": "M’s 365 TREK LS Crew",
+      "items": 1,
+      "revenue": 59000.0
     },
     {
       "date": "2026-11-19",
@@ -4146,6 +4119,34 @@
       "item_name": "Tech Trail Utility Warm LS Crew",
       "items": 1,
       "revenue": 55200.0
+    },
+    {
+      "date": "2026-11-19",
+      "year": "2026",
+      "mmdd": "1105",
+      "has_group_mmdd": true,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MESSAGE_1105_RAFFLE",
+      "campaign": "KAKAO_CH_MESSAGE_1105_RAFFLE",
+      "term": "-",
+      "item_id": "C73YL8590395",
+      "item_name": "W’s 365 TREK II Pants",
+      "items": 1,
+      "revenue": 143200.0
+    },
+    {
+      "date": "2026-11-19",
+      "year": "2026",
+      "mmdd": "1118",
+      "has_group_mmdd": true,
+      "channel": "LMS",
+      "send_id": "1118_Winter_seasonoff_teaser",
+      "campaign": "1118_Winter_seasonoff_teaser",
+      "term": "main",
+      "item_id": "C64WE4925779",
+      "item_name": "High Cascades Shirt Jacket",
+      "items": 1,
+      "revenue": 95000.0
     },
     {
       "date": "2026-11-19",
@@ -4191,22 +4192,6 @@
     },
     {
       "date": "2026-11-19",
-      "year": "2026",
-      "mmdd": "1118",
-      "has_group_mmdd": true,
-      "channel": "LMS",
-      "send_id": "1118_Winter_seasonoff_teaser",
-      "campaign": "1118_Winter_seasonoff_teaser",
-      "term": "main",
-      "item_id": "C64WE4925779",
-      "item_name": "High Cascades Shirt Jacket",
-      "items": 1,
-      "revenue": 95000.0
-    }
-  ],
-  "product_users": [
-    {
-      "date": "2026-11-19",
       "year": "",
       "mmdd": "",
       "has_group_mmdd": false,
@@ -4214,12 +4199,13 @@
       "send_id": "KAKAO_CH_MENU_0211_NEW_MEN",
       "campaign": "KAKAO_CH_MENU_0211_NEW_MEN",
       "term": "-",
-      "item_id": "C63YM6593003",
-      "item_name": "M’s 365 TREK LS Crew",
-      "user_id": "321918",
+      "item_id": "C73YM6669464",
+      "item_name": "Donne Bowl SS Tee (2pack)",
       "items": 1,
-      "revenue": 59000.0
-    },
+      "revenue": 69000.0
+    }
+  ],
+  "product_users": [
     {
       "date": "2026-11-19",
       "year": "",
@@ -4252,21 +4238,6 @@
     },
     {
       "date": "2026-11-19",
-      "year": "2026",
-      "mmdd": "1118",
-      "has_group_mmdd": true,
-      "channel": "LMS",
-      "send_id": "1118_Winter_seasonoff_teaser",
-      "campaign": "1118_Winter_seasonoff_teaser",
-      "term": "main",
-      "item_id": "C64WE4925779",
-      "item_name": "High Cascades Shirt Jacket",
-      "user_id": "268760",
-      "items": 1,
-      "revenue": 95000.0
-    },
-    {
-      "date": "2026-11-19",
       "year": "",
       "mmdd": "",
       "has_group_mmdd": false,
@@ -4282,18 +4253,18 @@
     },
     {
       "date": "2026-11-19",
-      "year": "2026",
-      "mmdd": "1105",
-      "has_group_mmdd": true,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MESSAGE_1105_RAFFLE",
-      "campaign": "KAKAO_CH_MESSAGE_1105_RAFFLE",
-      "term": "-",
-      "item_id": "C73YL8590395",
-      "item_name": "W’s 365 TREK II Pants",
-      "user_id": "275842",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "EDM",
+      "send_id": "Email_Birthday",
+      "campaign": "Email_mkt",
+      "term": "Email_Birthday",
+      "item_id": "C76CU6065010",
+      "item_name": "Itsakeeper Beanie",
+      "user_id": "172671",
       "items": 1,
-      "revenue": 143200.0
+      "revenue": 35000.0
     },
     {
       "date": "2026-11-19",
@@ -4304,11 +4275,26 @@
       "send_id": "KAKAO_CH_MENU_0211_NEW_MEN",
       "campaign": "KAKAO_CH_MENU_0211_NEW_MEN",
       "term": "-",
-      "item_id": "C73YM6669464",
-      "item_name": "Donne Bowl SS Tee (2pack)",
+      "item_id": "C63YM6593003",
+      "item_name": "M’s 365 TREK LS Crew",
       "user_id": "321918",
       "items": 1,
-      "revenue": 69000.0
+      "revenue": 59000.0
+    },
+    {
+      "date": "2026-11-19",
+      "year": "2026",
+      "mmdd": "1118",
+      "has_group_mmdd": true,
+      "channel": "LMS",
+      "send_id": "1118_Winter_seasonoff_teaser",
+      "campaign": "1118_Winter_seasonoff_teaser",
+      "term": "main",
+      "item_id": "C64WE4925779",
+      "item_name": "High Cascades Shirt Jacket",
+      "user_id": "268760",
+      "items": 1,
+      "revenue": 95000.0
     },
     {
       "date": "2026-11-19",
@@ -4349,11 +4335,11 @@
       "send_id": "KAKAO_CH_MENU_0211_NEW_MEN",
       "campaign": "KAKAO_CH_MENU_0211_NEW_MEN",
       "term": "-",
-      "item_id": "C73YM6590735",
-      "item_name": "M’s 365 TREK II LS Crew",
+      "item_id": "C73YM6669464",
+      "item_name": "Donne Bowl SS Tee (2pack)",
       "user_id": "321918",
       "items": 1,
-      "revenue": 87200.0
+      "revenue": 69000.0
     },
     {
       "date": "2026-11-19",
@@ -4372,18 +4358,33 @@
     },
     {
       "date": "2026-11-19",
+      "year": "2026",
+      "mmdd": "1105",
+      "has_group_mmdd": true,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MESSAGE_1105_RAFFLE",
+      "campaign": "KAKAO_CH_MESSAGE_1105_RAFFLE",
+      "term": "-",
+      "item_id": "C73YL8590395",
+      "item_name": "W’s 365 TREK II Pants",
+      "user_id": "275842",
+      "items": 1,
+      "revenue": 143200.0
+    },
+    {
+      "date": "2026-11-19",
       "year": "",
       "mmdd": "",
       "has_group_mmdd": false,
-      "channel": "EDM",
-      "send_id": "Email_Birthday",
-      "campaign": "Email_mkt",
-      "term": "Email_Birthday",
-      "item_id": "C76CU6065010",
-      "item_name": "Itsakeeper Beanie",
-      "user_id": "172671",
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MENU_0211_NEW_MEN",
+      "campaign": "KAKAO_CH_MENU_0211_NEW_MEN",
+      "term": "-",
+      "item_id": "C73YM6590735",
+      "item_name": "M’s 365 TREK II LS Crew",
+      "user_id": "321918",
       "items": 1,
-      "revenue": 35000.0
+      "revenue": 87200.0
     }
   ],
   "message_log": [

@@ -1,14 +1,14 @@
 {
-  "built_kst": "2026.12.21 (Mon) 15:15 KST",
-  "latest_available_date": "2026-12-19",
-  "default_date": "2026-12-19",
+  "built_kst": "2026.12.21 (Mon) 16:40 KST",
+  "latest_available_date": "2026-12-20",
+  "default_date": "2026-12-20",
   "default_view": "WEEK",
   "default_channel": "EDM",
-  "available_dates_count": 718,
+  "available_dates_count": 719,
   "build_start_date": "2025-01-01",
   "build_end_date": "2026-12-20",
   "message_workbook": "/home/runner/work/E-comm-marketing-hub/E-comm-marketing-hub/reports/owned_portal/owned_message_map.xlsx",
   "owned_message_source": "/home/runner/work/E-comm-marketing-hub/E-comm-marketing-hub/data/owned_inputs/KAKAO,LMS 2025.xlsx",
-  "cache_bust": "1797833708",
-  "build_ts": "1797833708"
+  "cache_bust": "1797838821",
+  "build_ts": "1797838821"
 }
