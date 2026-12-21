@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-21",
-  "checked_at_kst": "2026-12-21T07:02:02.373551+09:00",
+  "date": "2026-12-22",
+  "checked_at_kst": "2026-12-22T06:57:35.716693+09:00",
   "brand": "COLUMBIA",
   "status": "partial",
-  "pages_checked": 33,
+  "pages_checked": 30,
   "assets": [
     {
       "local_image": "7b059f16fb257edc2328.png",
@@ -310,22 +310,6 @@
       "date_mentions": []
     },
     {
-      "title": "ALL-DAY COMFORT | 컬럼비아 COLUMBIA",
-      "url": "https://www.columbiakorea.co.kr/event/261013/helvetia-solid.asp",
-      "evidence": [
-        "Sale"
-      ],
-      "date_mentions": []
-    },
-    {
-      "title": "WARM TO THE CORE | 컬럼비아 COLUMBIA",
-      "url": "https://www.columbiakorea.co.kr/event/261109/winter_acc.asp",
-      "evidence": [
-        "Sale"
-      ],
-      "date_mentions": []
-    },
-    {
       "title": "BUGABOO™ IS BACK | 컬럼비아 COLUMBIA",
       "url": "https://www.columbiakorea.co.kr/event/261116/bugaboo.asp",
       "evidence": [
@@ -367,8 +351,8 @@
       "date_mentions": []
     },
     {
-      "title": "FALL SEASON OFF UP TO 30% | 컬럼비아 COLUMBIA",
-      "url": "https://www.columbiakorea.co.kr/event/261015/seasonoff.asp",
+      "title": "ALL-DAY COMFORT | 컬럼비아 COLUMBIA",
+      "url": "https://www.columbiakorea.co.kr/event/261013/helvetia-solid.asp",
       "evidence": [
         "Sale"
       ],
@@ -396,6 +380,18 @@
       "error": "navigation failed HTTP 404"
     },
     {
+      "url": "https://www.columbiakorea.co.kr/event/261120/winter_festival.asp",
+      "error": "Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.columbiakorea.co.kr/event/261120/winter_festival.asp\", waiting until \"domcontentloaded\"\n"
+    },
+    {
+      "url": "https://www.columbiakorea.co.kr/event/261015/seasonoff.asp",
+      "error": "Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.columbiakorea.co.kr/event/261015/seasonoff.asp\", waiting until \"domcontentloaded\"\n"
+    },
+    {
+      "url": "https://www.columbiakorea.co.kr/event/261109/winter_acc.asp",
+      "error": "Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.columbiakorea.co.kr/event/261109/winter_acc.asp\", waiting until \"domcontentloaded\"\n"
+    },
+    {
       "url": "https://www.columbiakorea.co.kr/product/view.asp?pno=19322",
       "error": "navigation failed HTTP 200"
     },
@@ -404,5 +400,5 @@
       "error": "navigation failed HTTP 200"
     }
   ],
-  "latest_attempt_pages": 33
+  "latest_attempt_pages": 30
 }
