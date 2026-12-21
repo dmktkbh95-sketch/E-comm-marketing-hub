@@ -3125,20 +3125,6 @@
   "products": [
     {
       "date": "2026-12-11",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MENU_0211_NEW_MEN",
-      "campaign": "KAKAO_CH_MENU_0211_NEW_MEN",
-      "term": "-",
-      "item_id": "C76YI2258088",
-      "item_name": "TELLURIX TITANIUM OUTDRY MID BOA WIDE",
-      "items": 1,
-      "revenue": 239200.0
-    },
-    {
-      "date": "2026-12-11",
       "year": "2026",
       "mmdd": "1003",
       "has_group_mmdd": true,
@@ -3157,34 +3143,6 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "Restock",
-      "campaign": "KAKAO_alimtalk",
-      "term": "Restock",
-      "item_id": "C71XE9920278",
-      "item_name": "Centrillium II Jacket",
-      "items": 1,
-      "revenue": 209300.0
-    },
-    {
-      "date": "2026-12-11",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "Birthday",
-      "campaign": "KAKAO_alimtalk",
-      "term": "Birthday",
-      "item_id": "C74AR4888010",
-      "item_name": "Omni-Heat Infinity Tight",
-      "items": 1,
-      "revenue": 69000.0
-    },
-    {
-      "date": "2026-12-11",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
       "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_2",
       "campaign": "KAKAO_alimtalk",
       "term": "KAKAO_alimtalk_0623NEWMEMBERS_2",
@@ -3192,6 +3150,20 @@
       "item_name": "YELLOWTAIL SHORTY WP OH",
       "items": 1,
       "revenue": 111200.0
+    },
+    {
+      "date": "2026-12-11",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MENU_0211_NEW_MEN",
+      "campaign": "KAKAO_CH_MENU_0211_NEW_MEN",
+      "term": "-",
+      "item_id": "C76YI2258088",
+      "item_name": "TELLURIX TITANIUM OUTDRY MID BOA WIDE",
+      "items": 1,
+      "revenue": 239200.0
     },
     {
       "date": "2026-12-11",
@@ -3213,16 +3185,14 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MENU_0211_NEW_WOMEN",
-      "campaign": "KAKAO_CH_MENU_0211_NEW_WOMEN",
-      "term": "-",
-      "item_id": "C76YU9682010",
-      "item_name": "SAPLAND IV CHUKKA WP OH INFINITY",
+      "send_id": "Birthday",
+      "campaign": "KAKAO_alimtalk",
+      "term": "Birthday",
+      "item_id": "C74AR4888010",
+      "item_name": "Omni-Heat Infinity Tight",
       "items": 1,
-      "revenue": 167200.0
-    }
-  ],
-  "product_users": [
+      "revenue": 69000.0
+    },
     {
       "date": "2026-12-11",
       "year": "",
@@ -3234,7 +3204,6 @@
       "term": "-",
       "item_id": "C76YU9682010",
       "item_name": "SAPLAND IV CHUKKA WP OH INFINITY",
-      "user_id": "108987",
       "items": 1,
       "revenue": 167200.0
     },
@@ -3249,40 +3218,11 @@
       "term": "Restock",
       "item_id": "C71XE9920278",
       "item_name": "Centrillium II Jacket",
-      "user_id": "325744",
       "items": 1,
       "revenue": 209300.0
-    },
-    {
-      "date": "2026-12-11",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_2",
-      "campaign": "KAKAO_alimtalk",
-      "term": "KAKAO_alimtalk_0623NEWMEMBERS_2",
-      "item_id": "C76YU2743010",
-      "item_name": "YELLOWTAIL SHORTY WP OH",
-      "user_id": "326124",
-      "items": 1,
-      "revenue": 111200.0
-    },
-    {
-      "date": "2026-12-11",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "Birthday",
-      "campaign": "KAKAO_alimtalk",
-      "term": "Birthday",
-      "item_id": "C74AR4888010",
-      "item_name": "Omni-Heat Infinity Tight",
-      "user_id": "271865",
-      "items": 1,
-      "revenue": 69000.0
-    },
+    }
+  ],
+  "product_users": [
     {
       "date": "2026-12-11",
       "year": "2026",
@@ -3315,6 +3255,51 @@
     },
     {
       "date": "2026-12-11",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MENU_0211_NEW_WOMEN",
+      "campaign": "KAKAO_CH_MENU_0211_NEW_WOMEN",
+      "term": "-",
+      "item_id": "C76YU9682010",
+      "item_name": "SAPLAND IV CHUKKA WP OH INFINITY",
+      "user_id": "108987",
+      "items": 1,
+      "revenue": 167200.0
+    },
+    {
+      "date": "2026-12-11",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_2",
+      "campaign": "KAKAO_alimtalk",
+      "term": "KAKAO_alimtalk_0623NEWMEMBERS_2",
+      "item_id": "C76YU2743010",
+      "item_name": "YELLOWTAIL SHORTY WP OH",
+      "user_id": "326124",
+      "items": 1,
+      "revenue": 111200.0
+    },
+    {
+      "date": "2026-12-11",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "Restock",
+      "campaign": "KAKAO_alimtalk",
+      "term": "Restock",
+      "item_id": "C71XE9920278",
+      "item_name": "Centrillium II Jacket",
+      "user_id": "325744",
+      "items": 1,
+      "revenue": 209300.0
+    },
+    {
+      "date": "2026-12-11",
       "year": "2026",
       "mmdd": "1105",
       "has_group_mmdd": true,
@@ -3327,6 +3312,21 @@
       "user_id": "318200",
       "items": 1,
       "revenue": 399200.0
+    },
+    {
+      "date": "2026-12-11",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "Birthday",
+      "campaign": "KAKAO_alimtalk",
+      "term": "Birthday",
+      "item_id": "C74AR4888010",
+      "item_name": "Omni-Heat Infinity Tight",
+      "user_id": "271865",
+      "items": 1,
+      "revenue": 69000.0
     }
   ],
   "message_log": [
