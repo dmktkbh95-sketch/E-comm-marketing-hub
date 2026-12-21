@@ -2898,48 +2898,6 @@
   "products": [
     {
       "date": "2026-08-14",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "PointDdayClosed",
-      "campaign": "KAKAO_alimtalk",
-      "term": "PointDdayClosed",
-      "item_id": "C76YU9623271",
-      "item_name": "Cove Heights Park™ Ⅱ mid  socks",
-      "items": 1,
-      "revenue": 13000.0
-    },
-    {
-      "date": "2026-08-14",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "Restock",
-      "campaign": "KAKAO_alimtalk",
-      "term": "Restock",
-      "item_id": "C72AE5094011",
-      "item_name": "Acker Rock Convertible Pant",
-      "items": 1,
-      "revenue": 111200.0
-    },
-    {
-      "date": "2026-08-14",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "EDM",
-      "send_id": "Email_CartRemind",
-      "campaign": "Email_mkt",
-      "term": "Email_CartRemind",
-      "item_id": "C72AE9400011",
-      "item_name": "CSC Heavyweight Back Graphic Tee",
-      "items": 1,
-      "revenue": 39200.0
-    },
-    {
-      "date": "2026-08-14",
       "year": "2026",
       "mmdd": "0812",
       "has_group_mmdd": true,
@@ -2951,76 +2909,6 @@
       "item_name": "Price Stream Mini Wallet",
       "items": 1,
       "revenue": 12000.0
-    },
-    {
-      "date": "2026-08-14",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "PointDdayClosed",
-      "campaign": "KAKAO_alimtalk",
-      "term": "PointDdayClosed",
-      "item_id": "C76YU9623100",
-      "item_name": "Cove Heights Park™ Ⅱ mid  socks",
-      "items": 1,
-      "revenue": 13000.0
-    },
-    {
-      "date": "2026-08-14",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "PointDdayClosed",
-      "campaign": "KAKAO_alimtalk",
-      "term": "PointDdayClosed",
-      "item_id": "C72AJ3185040",
-      "item_name": "Cedar Trail Back Graphic Tee",
-      "items": 1,
-      "revenue": 39200.0
-    },
-    {
-      "date": "2026-08-14",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_CH_event",
-      "campaign": "KAKAO_CH_event",
-      "term": "-",
-      "item_id": "C52AE8827292",
-      "item_name": "North Passage™ II Graphic SS Tee",
-      "items": 1,
-      "revenue": 19600.0
-    },
-    {
-      "date": "2026-08-14",
-      "year": "2026",
-      "mmdd": "0812",
-      "has_group_mmdd": true,
-      "channel": "LMS",
-      "send_id": "0812_CLEARANCE",
-      "campaign": "0812_CLEARANCE",
-      "term": "MAIN",
-      "item_id": "C61XE5850010",
-      "item_name": "Centrillium 2.5L Jacket",
-      "items": 1,
-      "revenue": 129000.0
-    },
-    {
-      "date": "2026-08-14",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MENU_0211_NEW_WOMEN",
-      "campaign": "KAKAO_CH_MENU_0211_NEW_WOMEN",
-      "term": "-",
-      "item_id": "C76YU0625375",
-      "item_name": "Rolling Cove III™ Cap",
-      "items": 1,
-      "revenue": 39000.0
     },
     {
       "date": "2026-08-14",
@@ -3042,13 +2930,13 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MENU_260603_SEASONOFF",
-      "campaign": "KAKAO_CH_MENU_260603_SEASONOFF",
-      "term": "-",
-      "item_id": "C62YM6535432",
-      "item_name": "[GRAFFLEX] Dash to Cove Graphic Tee",
+      "send_id": "PointDdayClosed",
+      "campaign": "KAKAO_alimtalk",
+      "term": "PointDdayClosed",
+      "item_id": "C76YU9623100",
+      "item_name": "Cove Heights Park™ Ⅱ mid  socks",
       "items": 1,
-      "revenue": 39500.0
+      "revenue": 13000.0
     },
     {
       "date": "2026-08-14",
@@ -3059,10 +2947,38 @@
       "send_id": "KAKAO_CH_event",
       "campaign": "KAKAO_CH_event",
       "term": "-",
-      "item_id": "C52AM9099754",
-      "item_name": "Painted Peak™ Knit SS Top",
+      "item_id": "C52AE8827292",
+      "item_name": "North Passage™ II Graphic SS Tee",
       "items": 1,
       "revenue": 19600.0
+    },
+    {
+      "date": "2026-08-14",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "PointDdayClosed",
+      "campaign": "KAKAO_alimtalk",
+      "term": "PointDdayClosed",
+      "item_id": "C76YU9623271",
+      "item_name": "Cove Heights Park™ Ⅱ mid  socks",
+      "items": 1,
+      "revenue": 13000.0
+    },
+    {
+      "date": "2026-08-14",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MENU_260603_SEASONOFF",
+      "campaign": "KAKAO_CH_MENU_260603_SEASONOFF",
+      "term": "-",
+      "item_id": "C62YM6535432",
+      "item_name": "[GRAFFLEX] Dash to Cove Graphic Tee",
+      "items": 1,
+      "revenue": 39500.0
     },
     {
       "date": "2026-08-14",
@@ -3077,11 +2993,10 @@
       "item_name": "Bahama II Short",
       "items": 1,
       "revenue": 55200.0
-    }
-  ],
-  "product_users": [
+    },
     {
       "date": "2026-08-14",
+<<<<<<< Updated upstream
       "year": "",
       "mmdd": "",
       "has_group_mmdd": false,
@@ -3092,8 +3007,19 @@
       "item_id": "C76YU0625375",
       "item_name": "Rolling Cove III™ Cap",
       "user_id": "masked_682dbf5e683a",
+=======
+      "year": "2026",
+      "mmdd": "0812",
+      "has_group_mmdd": true,
+      "channel": "LMS",
+      "send_id": "0812_CLEARANCE",
+      "campaign": "0812_CLEARANCE",
+      "term": "MAIN",
+      "item_id": "C61XE5850010",
+      "item_name": "Centrillium 2.5L Jacket",
+>>>>>>> Stashed changes
       "items": 1,
-      "revenue": 39000.0
+      "revenue": 129000.0
     },
     {
       "date": "2026-08-14",
@@ -3106,9 +3032,54 @@
       "term": "-",
       "item_id": "C52AM9099754",
       "item_name": "Painted Peak™ Knit SS Top",
+<<<<<<< Updated upstream
       "user_id": "masked_dd8df96cd339",
+=======
+>>>>>>> Stashed changes
       "items": 1,
       "revenue": 19600.0
+    },
+    {
+      "date": "2026-08-14",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "PointDdayClosed",
+      "campaign": "KAKAO_alimtalk",
+      "term": "PointDdayClosed",
+      "item_id": "C72AJ3185040",
+      "item_name": "Cedar Trail Back Graphic Tee",
+      "items": 1,
+      "revenue": 39200.0
+    },
+    {
+      "date": "2026-08-14",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "Restock",
+      "campaign": "KAKAO_alimtalk",
+      "term": "Restock",
+      "item_id": "C72AE5094011",
+      "item_name": "Acker Rock Convertible Pant",
+      "items": 1,
+      "revenue": 111200.0
+    },
+    {
+      "date": "2026-08-14",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MENU_0211_NEW_WOMEN",
+      "campaign": "KAKAO_CH_MENU_0211_NEW_WOMEN",
+      "term": "-",
+      "item_id": "C76YU0625375",
+      "item_name": "Rolling Cove III™ Cap",
+      "items": 1,
+      "revenue": 39000.0
     },
     {
       "date": "2026-08-14",
@@ -3121,10 +3092,15 @@
       "term": "Email_CartRemind",
       "item_id": "C72AE9400011",
       "item_name": "CSC Heavyweight Back Graphic Tee",
+<<<<<<< Updated upstream
       "user_id": "masked_fcfad366f248",
+=======
+>>>>>>> Stashed changes
       "items": 1,
       "revenue": 39200.0
-    },
+    }
+  ],
+  "product_users": [
     {
       "date": "2026-08-14",
       "year": "",
@@ -3145,6 +3121,7 @@
       "year": "",
       "mmdd": "",
       "has_group_mmdd": false,
+<<<<<<< Updated upstream
       "channel": "KAKAO",
       "send_id": "PointDdayClosed",
       "campaign": "KAKAO_alimtalk",
@@ -3152,6 +3129,15 @@
       "item_id": "C72AJ3185040",
       "item_name": "Cedar Trail Back Graphic Tee",
       "user_id": "masked_a2fcb4a3e775",
+=======
+      "channel": "EDM",
+      "send_id": "Email_CartRemind",
+      "campaign": "Email_mkt",
+      "term": "Email_CartRemind",
+      "item_id": "C72AE9400011",
+      "item_name": "CSC Heavyweight Back Graphic Tee",
+      "user_id": "311273",
+>>>>>>> Stashed changes
       "items": 1,
       "revenue": 39200.0
     },
@@ -3187,6 +3173,7 @@
     },
     {
       "date": "2026-08-14",
+<<<<<<< Updated upstream
       "year": "2026",
       "mmdd": "0812",
       "has_group_mmdd": true,
@@ -3197,8 +3184,20 @@
       "item_id": "C61XE5850010",
       "item_name": "Centrillium 2.5L Jacket",
       "user_id": "masked_4ce28f6efe5f",
+=======
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MENU_0211_NEW_WOMEN",
+      "campaign": "KAKAO_CH_MENU_0211_NEW_WOMEN",
+      "term": "-",
+      "item_id": "C76YU0625375",
+      "item_name": "Rolling Cove III™ Cap",
+      "user_id": "304226",
+>>>>>>> Stashed changes
       "items": 1,
-      "revenue": 129000.0
+      "revenue": 39000.0
     },
     {
       "date": "2026-08-14",
@@ -3224,14 +3223,21 @@
       "send_id": "KAKAO_CH_event",
       "campaign": "KAKAO_CH_event",
       "term": "-",
+<<<<<<< Updated upstream
       "item_id": "C52AE8827292",
       "item_name": "North Passage™ II Graphic SS Tee",
       "user_id": "masked_dd8df96cd339",
+=======
+      "item_id": "C52AM9099754",
+      "item_name": "Painted Peak™ Knit SS Top",
+      "user_id": "146317",
+>>>>>>> Stashed changes
       "items": 1,
       "revenue": 19600.0
     },
     {
       "date": "2026-08-14",
+<<<<<<< Updated upstream
       "year": "",
       "mmdd": "",
       "has_group_mmdd": false,
@@ -3247,6 +3253,8 @@
     },
     {
       "date": "2026-08-14",
+=======
+>>>>>>> Stashed changes
       "year": "2026",
       "mmdd": "0803",
       "has_group_mmdd": true,
@@ -3266,6 +3274,51 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
+      "send_id": "PointDdayClosed",
+      "campaign": "KAKAO_alimtalk",
+      "term": "PointDdayClosed",
+      "item_id": "C72AJ3185040",
+      "item_name": "Cedar Trail Back Graphic Tee",
+      "user_id": "311181",
+      "items": 1,
+      "revenue": 39200.0
+    },
+    {
+      "date": "2026-08-14",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "PointDdayClosed",
+      "campaign": "KAKAO_alimtalk",
+      "term": "PointDdayClosed",
+      "item_id": "C76YU9623271",
+      "item_name": "Cove Heights Park™ Ⅱ mid  socks",
+      "user_id": "309513",
+      "items": 1,
+      "revenue": 13000.0
+    },
+    {
+      "date": "2026-08-14",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_event",
+      "campaign": "KAKAO_CH_event",
+      "term": "-",
+      "item_id": "C52AE8827292",
+      "item_name": "North Passage™ II Graphic SS Tee",
+      "user_id": "146317",
+      "items": 1,
+      "revenue": 19600.0
+    },
+    {
+      "date": "2026-08-14",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
       "send_id": "KAKAO_CH_MENU_260603_SEASONOFF",
       "campaign": "KAKAO_CH_MENU_260603_SEASONOFF",
       "term": "-",
@@ -3274,6 +3327,21 @@
       "user_id": "masked_b7430a8db722",
       "items": 1,
       "revenue": 39200.0
+    },
+    {
+      "date": "2026-08-14",
+      "year": "2026",
+      "mmdd": "0812",
+      "has_group_mmdd": true,
+      "channel": "LMS",
+      "send_id": "0812_CLEARANCE",
+      "campaign": "0812_CLEARANCE",
+      "term": "MAIN",
+      "item_id": "C61XE5850010",
+      "item_name": "Centrillium 2.5L Jacket",
+      "user_id": "193253",
+      "items": 1,
+      "revenue": 129000.0
     }
   ],
   "message_log": [

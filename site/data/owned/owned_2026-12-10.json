@@ -3331,20 +3331,6 @@
     {
       "date": "2026-12-10",
       "year": "2026",
-      "mmdd": "1206",
-      "has_group_mmdd": true,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MESSAGE_1206_WINTER_ACC",
-      "campaign": "KAKAO_CH_MESSAGE_1206_WINTER_ACC",
-      "term": "-",
-      "item_id": "C74YM8676011",
-      "item_name": "M’s Forest Garden Insulation Straight Pants",
-      "items": 1,
-      "revenue": 153300.0
-    },
-    {
-      "date": "2026-12-10",
-      "year": "2026",
       "mmdd": "1203",
       "has_group_mmdd": true,
       "channel": "LMS",
@@ -3358,17 +3344,17 @@
     },
     {
       "date": "2026-12-10",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
+      "year": "2026",
+      "mmdd": "1206",
+      "has_group_mmdd": true,
       "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MENU_1130_WINTERBOOTS",
-      "campaign": "KAKAO_CH_MENU_1130_WINTERBOOTS",
+      "send_id": "KAKAO_CH_MESSAGE_1206_WINTER_ACC",
+      "campaign": "KAKAO_CH_MESSAGE_1206_WINTER_ACC",
       "term": "-",
-      "item_id": "C76YU9626010",
-      "item_name": "SAPLAND IV WP OMNI-HEAT INFINITY",
+      "item_id": "C74YM8676011",
+      "item_name": "M’s Forest Garden Insulation Straight Pants",
       "items": 1,
-      "revenue": 183200.0
+      "revenue": 153300.0
     },
     {
       "date": "2026-12-10",
@@ -3397,9 +3383,7 @@
       "item_name": "YELLOWTAIL SHORTY WP OH",
       "items": 1,
       "revenue": 111200.0
-    }
-  ],
-  "product_users": [
+    },
     {
       "date": "2026-12-10",
       "year": "",
@@ -3411,10 +3395,15 @@
       "term": "-",
       "item_id": "C76YU9626010",
       "item_name": "SAPLAND IV WP OMNI-HEAT INFINITY",
+<<<<<<< Updated upstream
       "user_id": "masked_e94541b75fad",
+=======
+>>>>>>> Stashed changes
       "items": 1,
       "revenue": 183200.0
-    },
+    }
+  ],
+  "product_users": [
     {
       "date": "2026-12-10",
       "year": "2026",
@@ -3474,6 +3463,21 @@
       "user_id": "masked_8d3645e0e56c",
       "items": 1,
       "revenue": 111200.0
+    },
+    {
+      "date": "2026-12-10",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MENU_1130_WINTERBOOTS",
+      "campaign": "KAKAO_CH_MENU_1130_WINTERBOOTS",
+      "term": "-",
+      "item_id": "C76YU9626010",
+      "item_name": "SAPLAND IV WP OMNI-HEAT INFINITY",
+      "user_id": "326298",
+      "items": 1,
+      "revenue": 183200.0
     },
     {
       "date": "2026-12-10",

@@ -1860,178 +1860,10 @@
       "send_id": "CoupounDdayClosed",
       "campaign": "KAKAO_alimtalk",
       "term": "CoupounDdayClosed",
-      "item_id": "C65BL0341278",
-      "item_name": "PEAKFREAK RUSH™ SHANDAL",
-      "items": 1,
-      "revenue": 103200.0
-    },
-    {
-      "date": "2025-07-31",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "EDM",
-      "send_id": "mail",
-      "campaign": "mail",
-      "term": "-",
-      "item_id": "C62YM8532160",
-      "item_name": "M’s Stony Lake™ OFZ ICE+ Tapered Pants",
-      "items": 1,
-      "revenue": 97300.0
-    },
-    {
-      "date": "2025-07-31",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "CoupounDdayClosed",
-      "campaign": "KAKAO_alimtalk",
-      "term": "CoupounDdayClosed",
-      "item_id": "C62XE5716431",
-      "item_name": "Lake Arrowhead™ Graphic Short Sleeve Tee",
-      "items": 1,
-      "revenue": 47200.0
-    },
-    {
-      "date": "2025-07-31",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "CoupounDdayClosed",
-      "campaign": "KAKAO_alimtalk",
-      "term": "CoupounDdayClosed",
-      "item_id": "C62FM7047638",
-      "item_name": "Bahama™ II S/S Shirt",
-      "items": 1,
-      "revenue": 71200.0
-    },
-    {
-      "date": "2025-07-31",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "PointDdayClosed",
-      "campaign": "KAKAO_alimtalk",
-      "term": "PointDdayClosed",
-      "item_id": "C62XE5716010",
-      "item_name": "Lake Arrowhead™ Graphic Short Sleeve Tee",
-      "items": 1,
-      "revenue": 47200.0
-    },
-    {
-      "date": "2025-07-31",
-      "year": "2025",
-      "mmdd": "0410",
-      "has_group_mmdd": true,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MESSAGE_0410_SPRINGHIKE",
-      "campaign": "KAKAO_CH_MESSAGE_0410_SPRINGHIKE",
-      "term": "-",
-      "item_id": "C54AE5780861",
-      "item_name": "Helvetia™ II Half Snap Fleece",
-      "items": 1,
-      "revenue": 47400.0
-    },
-    {
-      "date": "2025-07-31",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "CoupounDdayClosed",
-      "campaign": "KAKAO_alimtalk",
-      "term": "CoupounDdayClosed",
-      "item_id": "C62XE8841371",
-      "item_name": "Cold Bay Dash™ Short Sleeve Tee",
-      "items": 1,
-      "revenue": 41300.0
-    },
-    {
-      "date": "2025-07-31",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "PointDdayClosed",
-      "campaign": "KAKAO_alimtalk",
-      "term": "PointDdayClosed",
-      "item_id": "C66UU3561010",
-      "item_name": "Trail Traveler™ 28L Rucksack",
-      "items": 1,
-      "revenue": 109000.0
-    },
-    {
-      "date": "2025-07-31",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "CoupounDdayClosed",
-      "campaign": "KAKAO_alimtalk",
-      "term": "CoupounDdayClosed",
       "item_id": "C63PM0538466",
       "item_name": "Crest To Valley Graphic Ss Tee",
       "items": 1,
       "revenue": 69000.0
-    },
-    {
-      "date": "2025-07-31",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "CoupounDdayClosed",
-      "campaign": "KAKAO_alimtalk",
-      "term": "CoupounDdayClosed",
-      "item_id": "C54AE5780191",
-      "item_name": "Helvetia™ II Half Snap Fleece",
-      "items": 1,
-      "revenue": 47400.0
-    },
-    {
-      "date": "2025-07-31",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "CoupounDdayClosed",
-      "campaign": "KAKAO_alimtalk",
-      "term": "CoupounDdayClosed",
-      "item_id": "C61XE2738227",
-      "item_name": "Glacial Vista™ Long Sleeve Shirt",
-      "items": 1,
-      "revenue": 83300.0
-    },
-    {
-      "date": "2025-07-31",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "CoupounDdayClosed",
-      "campaign": "KAKAO_alimtalk",
-      "term": "CoupounDdayClosed",
-      "item_id": "C62AE5763221",
-      "item_name": "Silver Ridge™ Utility Cargo Short",
-      "items": 1,
-      "revenue": 55200.0
-    },
-    {
-      "date": "2025-07-31",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "CoupounDdayClosed",
-      "campaign": "KAKAO_alimtalk",
-      "term": "CoupounDdayClosed",
-      "item_id": "C62XR4414011",
-      "item_name": "Ruby Falls™ II Pant",
-      "items": 1,
-      "revenue": 62300.0
     },
     {
       "date": "2025-07-31",
@@ -2056,10 +1888,10 @@
       "send_id": "CoupounDdayClosed",
       "campaign": "KAKAO_alimtalk",
       "term": "CoupounDdayClosed",
-      "item_id": "C62AE5806397",
-      "item_name": "Sharpe Canyon™ Pant",
+      "item_id": "C62FM7047638",
+      "item_name": "Bahama™ II S/S Shirt",
       "items": 1,
-      "revenue": 87200.0
+      "revenue": 71200.0
     },
     {
       "date": "2025-07-31",
@@ -2067,13 +1899,13 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_2",
+      "send_id": "CoupounDdayClosed",
       "campaign": "KAKAO_alimtalk",
-      "term": "KAKAO_alimtalk_0623NEWMEMBERS_2",
-      "item_id": "C65UU0951010",
-      "item_name": "Trail Traveler™ Water Bottle Sling",
+      "term": "CoupounDdayClosed",
+      "item_id": "C62AE5806397",
+      "item_name": "Sharpe Canyon™ Pant",
       "items": 1,
-      "revenue": 35000.0
+      "revenue": 87200.0
     },
     {
       "date": "2025-07-31",
@@ -2109,13 +1941,13 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "PointDdayClosed",
+      "send_id": "CoupounDdayClosed",
       "campaign": "KAKAO_alimtalk",
-      "term": "PointDdayClosed",
-      "item_id": "C62YM6524010",
-      "item_name": "M’s Loop Rock Point™ OFZ ICE+ Half Zip Up",
+      "term": "CoupounDdayClosed",
+      "item_id": "C62XE8841371",
+      "item_name": "Cold Bay Dash™ Short Sleeve Tee",
       "items": 1,
-      "revenue": 69300.0
+      "revenue": 41300.0
     },
     {
       "date": "2025-07-31",
@@ -2126,52 +1958,10 @@
       "send_id": "CoupounDdayClosed",
       "campaign": "KAKAO_alimtalk",
       "term": "CoupounDdayClosed",
-      "item_id": "C52YL8421005",
-      "item_name": "Ws Bay to Rim™ Jogger Pants",
+      "item_id": "C62XR4414011",
+      "item_name": "Ruby Falls™ II Pant",
       "items": 1,
-      "revenue": 77000.0
-    },
-    {
-      "date": "2025-07-31",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "CoupounDdayClosed",
-      "campaign": "KAKAO_alimtalk",
-      "term": "CoupounDdayClosed",
-      "item_id": "C62YL6533191",
-      "item_name": "W’s Garden to Park™ Crew",
-      "items": 1,
-      "revenue": 55200.0
-    },
-    {
-      "date": "2025-07-31",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "CoupounDdayClosed",
-      "campaign": "KAKAO_alimtalk",
-      "term": "CoupounDdayClosed",
-      "item_id": "C63PM0538039",
-      "item_name": "Crest To Valley Graphic Ss Tee",
-      "items": 1,
-      "revenue": 69000.0
-    },
-    {
-      "date": "2025-07-31",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "Restock",
-      "campaign": "KAKAO_alimtalk",
-      "term": "Restock",
-      "item_id": "C61AR0356348",
-      "item_name": "Silver Ridge™ 3.0 LS",
-      "items": 1,
-      "revenue": 71200.0
+      "revenue": 62300.0
     },
     {
       "date": "2025-07-31",
@@ -2196,10 +1986,66 @@
       "send_id": "CoupounDdayClosed",
       "campaign": "KAKAO_alimtalk",
       "term": "CoupounDdayClosed",
-      "item_id": "C62YL6534105",
-      "item_name": "W’s Scotts River™ OFZI+ Crew",
-      "items": 2,
-      "revenue": 96600.0
+      "item_id": "C62XE5716431",
+      "item_name": "Lake Arrowhead™ Graphic Short Sleeve Tee",
+      "items": 1,
+      "revenue": 47200.0
+    },
+    {
+      "date": "2025-07-31",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "CoupounDdayClosed",
+      "campaign": "KAKAO_alimtalk",
+      "term": "CoupounDdayClosed",
+      "item_id": "C63PM0538039",
+      "item_name": "Crest To Valley Graphic Ss Tee",
+      "items": 1,
+      "revenue": 69000.0
+    },
+    {
+      "date": "2025-07-31",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "CoupounDdayClosed",
+      "campaign": "KAKAO_alimtalk",
+      "term": "CoupounDdayClosed",
+      "item_id": "C54AE5780191",
+      "item_name": "Helvetia™ II Half Snap Fleece",
+      "items": 1,
+      "revenue": 47400.0
+    },
+    {
+      "date": "2025-07-31",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "Restock",
+      "campaign": "KAKAO_alimtalk",
+      "term": "Restock",
+      "item_id": "C61AR0356348",
+      "item_name": "Silver Ridge™ 3.0 LS",
+      "items": 1,
+      "revenue": 71200.0
+    },
+    {
+      "date": "2025-07-31",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_2",
+      "campaign": "KAKAO_alimtalk",
+      "term": "KAKAO_alimtalk_0623NEWMEMBERS_2",
+      "item_id": "C65UU0951010",
+      "item_name": "Trail Traveler™ Water Bottle Sling",
+      "items": 1,
+      "revenue": 35000.0
     },
     {
       "date": "2025-07-31",
@@ -2210,10 +2056,10 @@
       "send_id": "PointDdayClosed",
       "campaign": "KAKAO_alimtalk",
       "term": "PointDdayClosed",
-      "item_id": "C56CU8682010",
-      "item_name": "Powderkeg™ Ball Cap",
+      "item_id": "C66UU3561010",
+      "item_name": "Trail Traveler™ 28L Rucksack",
       "items": 1,
-      "revenue": 39000.0
+      "revenue": 109000.0
     },
     {
       "date": "2025-07-31",
@@ -2221,13 +2067,13 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_2",
-      "campaign": "KAKAO_CH_MENU_0605_SEASONOFF",
-      "term": "KAKAO_alimtalk_0623NEWMEMBERS_2",
-      "item_id": "C65BM0341010",
-      "item_name": "PEAKFREAK RUSH™ SHANDAL",
+      "send_id": "CoupounDdayClosed",
+      "campaign": "KAKAO_alimtalk",
+      "term": "CoupounDdayClosed",
+      "item_id": "C62AE5763221",
+      "item_name": "Silver Ridge™ Utility Cargo Short",
       "items": 1,
-      "revenue": 103200.0
+      "revenue": 55200.0
     },
     {
       "date": "2025-07-31",
@@ -2256,6 +2102,7 @@
       "item_name": "Glacial Vista™ Graphic Tee",
       "items": 1,
       "revenue": 47200.0
+<<<<<<< Updated upstream
     }
   ],
   "product_users": [
@@ -2273,6 +2120,8 @@
       "user_id": "masked_8efb3781c7ec",
       "items": 1,
       "revenue": 47200.0
+=======
+>>>>>>> Stashed changes
     },
     {
       "date": "2025-07-31",
@@ -2283,11 +2132,44 @@
       "send_id": "CoupounDdayClosed",
       "campaign": "KAKAO_alimtalk",
       "term": "CoupounDdayClosed",
+<<<<<<< Updated upstream
       "item_id": "C62XE8841371",
       "item_name": "Cold Bay Dash™ Short Sleeve Tee",
       "user_id": "masked_bbbe5b022c28",
+=======
+      "item_id": "C61XE2738227",
+      "item_name": "Glacial Vista™ Long Sleeve Shirt",
+>>>>>>> Stashed changes
       "items": 1,
-      "revenue": 41300.0
+      "revenue": 83300.0
+    },
+    {
+      "date": "2025-07-31",
+      "year": "2025",
+      "mmdd": "0410",
+      "has_group_mmdd": true,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MESSAGE_0410_SPRINGHIKE",
+      "campaign": "KAKAO_CH_MESSAGE_0410_SPRINGHIKE",
+      "term": "-",
+      "item_id": "C54AE5780861",
+      "item_name": "Helvetia™ II Half Snap Fleece",
+      "items": 1,
+      "revenue": 47400.0
+    },
+    {
+      "date": "2025-07-31",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "CoupounDdayClosed",
+      "campaign": "KAKAO_alimtalk",
+      "term": "CoupounDdayClosed",
+      "item_id": "C65BL0341278",
+      "item_name": "PEAKFREAK RUSH™ SHANDAL",
+      "items": 1,
+      "revenue": 103200.0
     },
     {
       "date": "2025-07-31",
@@ -2298,11 +2180,30 @@
       "send_id": "PointDdayClosed",
       "campaign": "KAKAO_alimtalk",
       "term": "PointDdayClosed",
+<<<<<<< Updated upstream
       "item_id": "C66UU3561010",
       "item_name": "Trail Traveler™ 28L Rucksack",
       "user_id": "masked_46e2a45096a4",
+=======
+      "item_id": "C62XE5716010",
+      "item_name": "Lake Arrowhead™ Graphic Short Sleeve Tee",
+>>>>>>> Stashed changes
       "items": 1,
-      "revenue": 109000.0
+      "revenue": 47200.0
+    },
+    {
+      "date": "2025-07-31",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "EDM",
+      "send_id": "mail",
+      "campaign": "mail",
+      "term": "-",
+      "item_id": "C62YM8532160",
+      "item_name": "M’s Stony Lake™ OFZ ICE+ Tapered Pants",
+      "items": 1,
+      "revenue": 97300.0
     },
     {
       "date": "2025-07-31",
@@ -2315,9 +2216,99 @@
       "term": "CoupounDdayClosed",
       "item_id": "C62YL6534105",
       "item_name": "W’s Scotts River™ OFZI+ Crew",
+<<<<<<< Updated upstream
       "user_id": "masked_707bb66ebdb1",
+=======
+      "items": 2,
+      "revenue": 96600.0
+    },
+    {
+      "date": "2025-07-31",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "CoupounDdayClosed",
+      "campaign": "KAKAO_alimtalk",
+      "term": "CoupounDdayClosed",
+      "item_id": "C62YL6533191",
+      "item_name": "W’s Garden to Park™ Crew",
+>>>>>>> Stashed changes
       "items": 1,
-      "revenue": 48300.0
+      "revenue": 55200.0
+    },
+    {
+      "date": "2025-07-31",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "PointDdayClosed",
+      "campaign": "KAKAO_alimtalk",
+      "term": "PointDdayClosed",
+      "item_id": "C56CU8682010",
+      "item_name": "Powderkeg™ Ball Cap",
+      "items": 1,
+      "revenue": 39000.0
+    },
+    {
+      "date": "2025-07-31",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "CoupounDdayClosed",
+      "campaign": "KAKAO_alimtalk",
+      "term": "CoupounDdayClosed",
+      "item_id": "C52YL8421005",
+      "item_name": "Ws Bay to Rim™ Jogger Pants",
+      "items": 1,
+      "revenue": 77000.0
+    },
+    {
+      "date": "2025-07-31",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "PointDdayClosed",
+      "campaign": "KAKAO_alimtalk",
+      "term": "PointDdayClosed",
+      "item_id": "C62YM6524010",
+      "item_name": "M’s Loop Rock Point™ OFZ ICE+ Half Zip Up",
+      "items": 1,
+      "revenue": 69300.0
+    },
+    {
+      "date": "2025-07-31",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_2",
+      "campaign": "KAKAO_CH_MENU_0605_SEASONOFF",
+      "term": "KAKAO_alimtalk_0623NEWMEMBERS_2",
+      "item_id": "C65BM0341010",
+      "item_name": "PEAKFREAK RUSH™ SHANDAL",
+      "items": 1,
+      "revenue": 103200.0
+    }
+  ],
+  "product_users": [
+    {
+      "date": "2025-07-31",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "CoupounDdayClosed",
+      "campaign": "KAKAO_alimtalk",
+      "term": "CoupounDdayClosed",
+      "item_id": "C54AE5780191",
+      "item_name": "Helvetia™ II Half Snap Fleece",
+      "user_id": "466677705.1730965222",
+      "items": 1,
+      "revenue": 47400.0
     },
     {
       "date": "2025-07-31",
@@ -2358,11 +2349,32 @@
       "send_id": "CoupounDdayClosed",
       "campaign": "KAKAO_alimtalk",
       "term": "CoupounDdayClosed",
+<<<<<<< Updated upstream
       "item_id": "C61XE2738227",
       "item_name": "Glacial Vista™ Long Sleeve Shirt",
       "user_id": "masked_8cda1e59c013",
+=======
+      "item_id": "C62YL6534105",
+      "item_name": "W’s Scotts River™ OFZI+ Crew",
+      "user_id": "1410572473.1741842400",
+>>>>>>> Stashed changes
       "items": 1,
-      "revenue": 83300.0
+      "revenue": 48300.0
+    },
+    {
+      "date": "2025-07-31",
+      "year": "2025",
+      "mmdd": "0410",
+      "has_group_mmdd": true,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MESSAGE_0410_SPRINGHIKE",
+      "campaign": "KAKAO_CH_MESSAGE_0410_SPRINGHIKE",
+      "term": "-",
+      "item_id": "C54AE5780861",
+      "item_name": "Helvetia™ II Half Snap Fleece",
+      "user_id": "1454643984.1744279194",
+      "items": 1,
+      "revenue": 47400.0
     },
     {
       "date": "2025-07-31",
@@ -2370,20 +2382,28 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "Restock",
+      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_2",
       "campaign": "KAKAO_alimtalk",
+<<<<<<< Updated upstream
       "term": "Restock",
       "item_id": "C62XE3513492",
       "item_name": "Glacial Vista™ Graphic Tee",
       "user_id": "masked_2ecdb066971c",
+=======
+      "term": "KAKAO_alimtalk_0623NEWMEMBERS_2",
+      "item_id": "C65UU0951010",
+      "item_name": "Trail Traveler™ Water Bottle Sling",
+      "user_id": "1421901761.1753912740",
+>>>>>>> Stashed changes
       "items": 1,
-      "revenue": 47200.0
+      "revenue": 35000.0
     },
     {
       "date": "2025-07-31",
       "year": "",
       "mmdd": "",
       "has_group_mmdd": false,
+<<<<<<< Updated upstream
       "channel": "EDM",
       "send_id": "mail",
       "campaign": "mail",
@@ -2391,8 +2411,32 @@
       "item_id": "C62YM8532160",
       "item_name": "M’s Stony Lake™ OFZ ICE+ Tapered Pants",
       "user_id": "masked_b4f9c4c00367",
+=======
+      "channel": "KAKAO",
+      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
+      "campaign": "KAKAO_alimtalk",
+      "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
+      "item_id": "C62YL6525011",
+      "item_name": "W’s Dana Cove™ OFZ ICE+ Crew",
+      "user_id": "1907016133.1753951044",
+>>>>>>> Stashed changes
       "items": 1,
-      "revenue": 97300.0
+      "revenue": 55300.0
+    },
+    {
+      "date": "2025-07-31",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "PointDdayClosed",
+      "campaign": "KAKAO_alimtalk",
+      "term": "PointDdayClosed",
+      "item_id": "C66UU3561010",
+      "item_name": "Trail Traveler™ 28L Rucksack",
+      "user_id": "1566427472.1746514076",
+      "items": 1,
+      "revenue": 109000.0
     },
     {
       "date": "2025-07-31",
@@ -2403,11 +2447,32 @@
       "send_id": "CoupounDdayClosed",
       "campaign": "KAKAO_alimtalk",
       "term": "CoupounDdayClosed",
+<<<<<<< Updated upstream
       "item_id": "C65BL0341278",
       "item_name": "PEAKFREAK RUSH™ SHANDAL",
       "user_id": "masked_bbbe5b022c28",
+=======
+      "item_id": "C62XR4414011",
+      "item_name": "Ruby Falls™ II Pant",
+      "user_id": "1141308583.1753513779",
+>>>>>>> Stashed changes
       "items": 1,
-      "revenue": 103200.0
+      "revenue": 62300.0
+    },
+    {
+      "date": "2025-07-31",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "CoupounDdayClosed",
+      "campaign": "KAKAO_alimtalk",
+      "term": "CoupounDdayClosed",
+      "item_id": "C62AE5763221",
+      "item_name": "Silver Ridge™ Utility Cargo Short",
+      "user_id": "1787230602.1753930144",
+      "items": 1,
+      "revenue": 55200.0
     },
     {
       "date": "2025-07-31",
@@ -2448,9 +2513,189 @@
       "send_id": "CoupounDdayClosed",
       "campaign": "KAKAO_alimtalk",
       "term": "CoupounDdayClosed",
+      "item_id": "C65BL0341278",
+      "item_name": "PEAKFREAK RUSH™ SHANDAL",
+      "user_id": "1655724302.1753511552",
+      "items": 1,
+      "revenue": 103200.0
+    },
+    {
+      "date": "2025-07-31",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "PointDdayClosed",
+      "campaign": "KAKAO_alimtalk",
+      "term": "PointDdayClosed",
+      "item_id": "C62YM6524010",
+      "item_name": "M’s Loop Rock Point™ OFZ ICE+ Half Zip Up",
+      "user_id": "1566427472.1746514076",
+      "items": 1,
+      "revenue": 69300.0
+    },
+    {
+      "date": "2025-07-31",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "CoupounDdayClosed",
+      "campaign": "KAKAO_alimtalk",
+      "term": "CoupounDdayClosed",
+      "item_id": "C52YL8421005",
+      "item_name": "Ws Bay to Rim™ Jogger Pants",
+      "user_id": "1141308583.1753513779",
+      "items": 1,
+      "revenue": 77000.0
+    },
+    {
+      "date": "2025-07-31",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "CoupounDdayClosed",
+      "campaign": "KAKAO_alimtalk",
+      "term": "CoupounDdayClosed",
+      "item_id": "C62FM7047638",
+      "item_name": "Bahama™ II S/S Shirt",
+      "user_id": "216192192.1729662349",
+      "items": 1,
+      "revenue": 71200.0
+    },
+    {
+      "date": "2025-07-31",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "EDM",
+      "send_id": "mail",
+      "campaign": "mail",
+      "term": "-",
+      "item_id": "C62YM8532160",
+      "item_name": "M’s Stony Lake™ OFZ ICE+ Tapered Pants",
+      "user_id": "1319395016.1649290845",
+      "items": 1,
+      "revenue": 97300.0
+    },
+    {
+      "date": "2025-07-31",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "Restock",
+      "campaign": "KAKAO_alimtalk",
+      "term": "Restock",
+      "item_id": "C62XE3513492",
+      "item_name": "Glacial Vista™ Graphic Tee",
+      "user_id": "1119134167.1752278697",
+      "items": 1,
+      "revenue": 47200.0
+    },
+    {
+      "date": "2025-07-31",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "CoupounDdayClosed",
+      "campaign": "KAKAO_alimtalk",
+      "term": "CoupounDdayClosed",
+      "item_id": "C61XE2738227",
+      "item_name": "Glacial Vista™ Long Sleeve Shirt",
+      "user_id": "216192192.1729662349",
+      "items": 1,
+      "revenue": 83300.0
+    },
+    {
+      "date": "2025-07-31",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "CoupounDdayClosed",
+      "campaign": "KAKAO_alimtalk",
+      "term": "CoupounDdayClosed",
+      "item_id": "C62YL6533191",
+      "item_name": "W’s Garden to Park™ Crew",
+      "user_id": "1367137804.1693778302",
+      "items": 1,
+      "revenue": 55200.0
+    },
+    {
+      "date": "2025-07-31",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "PointDdayClosed",
+      "campaign": "KAKAO_alimtalk",
+      "term": "PointDdayClosed",
+      "item_id": "C56CU8682010",
+      "item_name": "Powderkeg™ Ball Cap",
+      "user_id": "1566427472.1746514076",
+      "items": 1,
+      "revenue": 39000.0
+    },
+    {
+      "date": "2025-07-31",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "CoupounDdayClosed",
+      "campaign": "KAKAO_alimtalk",
+      "term": "CoupounDdayClosed",
       "item_id": "C62XE8841243",
       "item_name": "Cold Bay Dash™ Short Sleeve Tee",
       "user_id": "masked_bbbe5b022c28",
+      "items": 1,
+      "revenue": 41300.0
+    },
+    {
+      "date": "2025-07-31",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "PointDdayClosed",
+      "campaign": "KAKAO_alimtalk",
+      "term": "PointDdayClosed",
+      "item_id": "C62XE5716010",
+      "item_name": "Lake Arrowhead™ Graphic Short Sleeve Tee",
+      "user_id": "1566427472.1746514076",
+      "items": 1,
+      "revenue": 47200.0
+    },
+    {
+      "date": "2025-07-31",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "CoupounDdayClosed",
+      "campaign": "KAKAO_alimtalk",
+      "term": "CoupounDdayClosed",
+      "item_id": "C62XE5716431",
+      "item_name": "Lake Arrowhead™ Graphic Short Sleeve Tee",
+      "user_id": "640631933.1753970604",
+      "items": 1,
+      "revenue": 47200.0
+    },
+    {
+      "date": "2025-07-31",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "CoupounDdayClosed",
+      "campaign": "KAKAO_alimtalk",
+      "term": "CoupounDdayClosed",
+      "item_id": "C62XE8841371",
+      "item_name": "Cold Bay Dash™ Short Sleeve Tee",
+      "user_id": "1655724302.1753511552",
       "items": 1,
       "revenue": 41300.0
     },
@@ -2465,7 +2710,11 @@
       "term": "CoupounDdayClosed",
       "item_id": "C62YL6534105",
       "item_name": "W’s Scotts River™ OFZI+ Crew",
+<<<<<<< Updated upstream
       "user_id": "masked_c136446affcc",
+=======
+      "user_id": "1367137804.1693778302",
+>>>>>>> Stashed changes
       "items": 1,
       "revenue": 48300.0
     },
@@ -2478,6 +2727,7 @@
       "send_id": "CoupounDdayClosed",
       "campaign": "KAKAO_alimtalk",
       "term": "CoupounDdayClosed",
+<<<<<<< Updated upstream
       "item_id": "C62FM7047638",
       "item_name": "Bahama™ II S/S Shirt",
       "user_id": "masked_8cda1e59c013",
@@ -2493,6 +2743,8 @@
       "send_id": "CoupounDdayClosed",
       "campaign": "KAKAO_alimtalk",
       "term": "CoupounDdayClosed",
+=======
+>>>>>>> Stashed changes
       "item_id": "C63PM0538039",
       "item_name": "Crest To Valley Graphic Ss Tee",
       "user_id": "masked_5af92e16b142",
@@ -2505,14 +2757,21 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "CoupounDdayClosed",
+      "send_id": "Restock",
       "campaign": "KAKAO_alimtalk",
+<<<<<<< Updated upstream
       "term": "CoupounDdayClosed",
       "item_id": "C54AE5780191",
       "item_name": "Helvetia™ II Half Snap Fleece",
       "user_id": "masked_923c79ea8484",
+=======
+      "term": "Restock",
+      "item_id": "C61AR0356348",
+      "item_name": "Silver Ridge™ 3.0 LS",
+      "user_id": "1392920237.1753956957",
+>>>>>>> Stashed changes
       "items": 1,
-      "revenue": 47400.0
+      "revenue": 71200.0
     },
     {
       "date": "2025-07-31",
@@ -2543,6 +2802,7 @@
       "user_id": "masked_565e1670bd41",
       "items": 1,
       "revenue": 103200.0
+<<<<<<< Updated upstream
     },
     {
       "date": "2025-07-31",
@@ -2708,6 +2968,8 @@
       "user_id": "masked_df8bbf66c7f9",
       "items": 1,
       "revenue": 55200.0
+=======
+>>>>>>> Stashed changes
     }
   ],
   "message_log": [

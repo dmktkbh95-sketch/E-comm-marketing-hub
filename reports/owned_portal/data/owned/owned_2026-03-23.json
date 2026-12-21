@@ -2521,90 +2521,6 @@
       "year": "",
       "mmdd": "",
       "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "PointReminder",
-      "campaign": "KAKAO_alimtalk",
-      "term": "PointReminder",
-      "item_id": "C62AE3282010",
-      "item_name": "Cove Beach Pocket Tee",
-      "items": 1,
-      "revenue": 41000.0
-    },
-    {
-      "date": "2026-03-23",
-      "year": "2026",
-      "mmdd": "1212",
-      "has_group_mmdd": true,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MESSAGE_1212_STARWARS",
-      "campaign": "KAKAO_CH_MESSAGE_1212_STARWARS",
-      "term": "-",
-      "item_id": "C75BM6246036",
-      "item_name": "KONOS™ TRS OUTDRY™",
-      "items": 1,
-      "revenue": 189000.0
-    },
-    {
-      "date": "2026-03-23",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "kakao_coupon_welcom",
-      "campaign": "(direct)",
-      "term": "kakao_coupon_welcom",
-      "item_id": "C75BM0341010",
-      "item_name": "PEAKFREAK RUSH SHANDAL",
-      "items": 1,
-      "revenue": 129000.0
-    },
-    {
-      "date": "2026-03-23",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MENU_0211_NEW_WOMEN",
-      "campaign": "KAKAO_CH_MENU_0211_NEW_WOMEN",
-      "term": "-",
-      "item_id": "C63PM0537126",
-      "item_name": "Lake To Avenue Graphic Ss Tee",
-      "items": 1,
-      "revenue": 48300.0
-    },
-    {
-      "date": "2026-03-23",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MENU_0211_NEW_WOMEN",
-      "campaign": "KAKAO_CH_MENU_0211_NEW_WOMEN",
-      "term": "-",
-      "item_id": "C71WR6545191",
-      "item_name": "Acker Rock Twill Interchange Jacket",
-      "items": 2,
-      "revenue": 518000.0
-    },
-    {
-      "date": "2026-03-23",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_2",
-      "campaign": "KAKAO_alimtalk",
-      "term": "KAKAO_alimtalk_0623NEWMEMBERS_2",
-      "item_id": "C75UU1979010",
-      "item_name": "Cottonwood Creek Side Bag",
-      "items": 1,
-      "revenue": 29000.0
-    },
-    {
-      "date": "2026-03-23",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
       "channel": "EDM",
       "send_id": "Email_mkt",
       "campaign": "Email_mkt",
@@ -2634,6 +2550,62 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
+      "send_id": "PointReminder",
+      "campaign": "KAKAO_alimtalk",
+      "term": "PointReminder",
+      "item_id": "C62AE3282010",
+      "item_name": "Cove Beach Pocket Tee",
+      "items": 1,
+      "revenue": 41000.0
+    },
+    {
+      "date": "2026-03-23",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "Birthday",
+      "campaign": "KAKAO_alimtalk",
+      "term": "Birthday",
+      "item_id": "C72YM3621010",
+      "item_name": "M’s Somo Hike Jacket",
+      "items": 1,
+      "revenue": 189000.0
+    },
+    {
+      "date": "2026-03-23",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MENU_0211_NEW_WOMEN",
+      "campaign": "KAKAO_CH_MENU_0211_NEW_WOMEN",
+      "term": "-",
+      "item_id": "C71WR6545191",
+      "item_name": "Acker Rock Twill Interchange Jacket",
+      "items": 2,
+      "revenue": 518000.0
+    },
+    {
+      "date": "2026-03-23",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MENU_0211_NEW_WOMEN",
+      "campaign": "KAKAO_CH_MENU_0211_NEW_WOMEN",
+      "term": "-",
+      "item_id": "C63PM0537126",
+      "item_name": "Lake To Avenue Graphic Ss Tee",
+      "items": 1,
+      "revenue": 48300.0
+    },
+    {
+      "date": "2026-03-23",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
       "send_id": "KAKAO_CH_MENU_0211_NEW_MEN",
       "campaign": "KAKAO_CH_MENU_0211_NEW_MEN",
       "term": "-",
@@ -2641,6 +2613,20 @@
       "item_name": "ROC Tech 5 Pocket Pant",
       "items": 1,
       "revenue": 109000.0
+    },
+    {
+      "date": "2026-03-23",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "kakao_coupon_welcom",
+      "campaign": "(direct)",
+      "term": "kakao_coupon_welcom",
+      "item_id": "C75BM0341010",
+      "item_name": "PEAKFREAK RUSH SHANDAL",
+      "items": 1,
+      "revenue": 129000.0
     },
     {
       "date": "2026-03-23",
@@ -2658,17 +2644,31 @@
     },
     {
       "date": "2026-03-23",
+      "year": "2026",
+      "mmdd": "1212",
+      "has_group_mmdd": true,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MESSAGE_1212_STARWARS",
+      "campaign": "KAKAO_CH_MESSAGE_1212_STARWARS",
+      "term": "-",
+      "item_id": "C75BM6246036",
+      "item_name": "KONOS™ TRS OUTDRY™",
+      "items": 1,
+      "revenue": 189000.0
+    },
+    {
+      "date": "2026-03-23",
       "year": "",
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "Birthday",
+      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_2",
       "campaign": "KAKAO_alimtalk",
-      "term": "Birthday",
-      "item_id": "C72YM3621010",
-      "item_name": "M’s Somo Hike Jacket",
+      "term": "KAKAO_alimtalk_0623NEWMEMBERS_2",
+      "item_id": "C75UU1979010",
+      "item_name": "Cottonwood Creek Side Bag",
       "items": 1,
-      "revenue": 189000.0
+      "revenue": 29000.0
     }
   ],
   "product_users": [
@@ -2693,6 +2693,7 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
+<<<<<<< Updated upstream
       "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_2",
       "campaign": "KAKAO_alimtalk",
       "term": "KAKAO_alimtalk_0623NEWMEMBERS_2",
@@ -2708,6 +2709,8 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
+=======
+>>>>>>> Stashed changes
       "send_id": "KAKAO_CH_MENU_0317_S26NEW",
       "campaign": "KAKAO_CH_MENU_0317_S26NEW",
       "term": "-",
@@ -2723,6 +2726,7 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
+<<<<<<< Updated upstream
       "send_id": "KAKAO_CH_MENU_0211_NEW_MEN",
       "campaign": "KAKAO_CH_MENU_0211_NEW_MEN",
       "term": "-",
@@ -2738,6 +2742,8 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
+=======
+>>>>>>> Stashed changes
       "send_id": "PointReminder",
       "campaign": "KAKAO_alimtalk",
       "term": "PointReminder",
@@ -2756,11 +2762,19 @@
       "send_id": "KAKAO_CH_MENU_0211_NEW_WOMEN",
       "campaign": "KAKAO_CH_MENU_0211_NEW_WOMEN",
       "term": "-",
+<<<<<<< Updated upstream
       "item_id": "C63PM0537126",
       "item_name": "Lake To Avenue Graphic Ss Tee",
       "user_id": "masked_bc705a78b4c5",
       "items": 1,
       "revenue": 48300.0
+=======
+      "item_id": "C71WR6545191",
+      "item_name": "Acker Rock Twill Interchange Jacket",
+      "user_id": "301483",
+      "items": 2,
+      "revenue": 518000.0
+>>>>>>> Stashed changes
     },
     {
       "date": "2026-03-23",
@@ -2783,14 +2797,22 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MENU_0211_NEW_WOMEN",
-      "campaign": "KAKAO_CH_MENU_0211_NEW_WOMEN",
+      "send_id": "KAKAO_CH_MENU_0211_NEW_MEN",
+      "campaign": "KAKAO_CH_MENU_0211_NEW_MEN",
       "term": "-",
+<<<<<<< Updated upstream
       "item_id": "C71WR6545191",
       "item_name": "Acker Rock Twill Interchange Jacket",
       "user_id": "masked_bc30d6697d2b",
       "items": 2,
       "revenue": 518000.0
+=======
+      "item_id": "C63AE5846010",
+      "item_name": "ROC Tech 5 Pocket Pant",
+      "user_id": "288480",
+      "items": 1,
+      "revenue": 109000.0
+>>>>>>> Stashed changes
     },
     {
       "date": "2026-03-23",
@@ -2798,14 +2820,38 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
+<<<<<<< Updated upstream
       "send_id": "kakao_coupon_welcom",
       "campaign": "(direct)",
       "term": "kakao_coupon_welcom",
       "item_id": "C75BM0341010",
       "item_name": "PEAKFREAK RUSH SHANDAL",
       "user_id": "masked_ad6d9dce717d",
+=======
+      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_2",
+      "campaign": "KAKAO_alimtalk",
+      "term": "KAKAO_alimtalk_0623NEWMEMBERS_2",
+      "item_id": "C75UU1979010",
+      "item_name": "Cottonwood Creek Side Bag",
+      "user_id": "302606",
+>>>>>>> Stashed changes
       "items": 1,
-      "revenue": 129000.0
+      "revenue": 29000.0
+    },
+    {
+      "date": "2026-03-23",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "Birthday",
+      "campaign": "KAKAO_alimtalk",
+      "term": "Birthday",
+      "item_id": "C72YM3621010",
+      "item_name": "M’s Somo Hike Jacket",
+      "user_id": "283763",
+      "items": 1,
+      "revenue": 189000.0
     },
     {
       "date": "2026-03-23",
@@ -2828,14 +2874,38 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
+<<<<<<< Updated upstream
       "send_id": "Birthday",
       "campaign": "KAKAO_alimtalk",
       "term": "Birthday",
       "item_id": "C72YM3621010",
       "item_name": "M’s Somo Hike Jacket",
       "user_id": "masked_c11f2b3105ca",
+=======
+      "send_id": "kakao_coupon_welcom",
+      "campaign": "(direct)",
+      "term": "kakao_coupon_welcom",
+      "item_id": "C75BM0341010",
+      "item_name": "PEAKFREAK RUSH SHANDAL",
+      "user_id": "302558",
+>>>>>>> Stashed changes
       "items": 1,
-      "revenue": 189000.0
+      "revenue": 129000.0
+    },
+    {
+      "date": "2026-03-23",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MENU_0211_NEW_WOMEN",
+      "campaign": "KAKAO_CH_MENU_0211_NEW_WOMEN",
+      "term": "-",
+      "item_id": "C63PM0537126",
+      "item_name": "Lake To Avenue Graphic Ss Tee",
+      "user_id": "224009",
+      "items": 1,
+      "revenue": 48300.0
     }
   ],
   "message_log": [

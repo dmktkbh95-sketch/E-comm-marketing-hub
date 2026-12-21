@@ -2959,6 +2959,48 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
+      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
+      "campaign": "(direct)",
+      "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
+      "item_id": "C76PU5737011",
+      "item_name": "Kendrick Park Fur Flap Cap",
+      "items": 2,
+      "revenue": 110000.0
+    },
+    {
+      "date": "2026-10-09",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_alimtalk",
+      "campaign": "KAKAO_alimtalk",
+      "term": "-",
+      "item_id": "C75BK9168028",
+      "item_name": "PEAKFREAK RUSH OUTDRY WIDE",
+      "items": 1,
+      "revenue": 199000.0
+    },
+    {
+      "date": "2026-10-09",
+      "year": "2026",
+      "mmdd": "1008",
+      "has_group_mmdd": true,
+      "channel": "EDM",
+      "send_id": "1008_ONLINE_EXCLUSIVE",
+      "campaign": "1008_ONLINE_EXCLUSIVE",
+      "term": "Longsleve",
+      "item_id": "C74AE1334010",
+      "item_name": "M Omni-Heat Infinity Knit LS Crew",
+      "items": 1,
+      "revenue": 69000.0
+    },
+    {
+      "date": "2026-10-09",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
       "send_id": "Birthday",
       "campaign": "KAKAO_alimtalk",
       "term": "Birthday",
@@ -2983,6 +3025,20 @@
     },
     {
       "date": "2026-10-09",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_alimtalk",
+      "campaign": "KAKAO_alimtalk",
+      "term": "-",
+      "item_id": "C76BI9168010",
+      "item_name": "PEAKFREAK RUSH OUTDRY WIDE",
+      "items": 1,
+      "revenue": 199000.0
+    },
+    {
+      "date": "2026-10-09",
       "year": "2026",
       "mmdd": "1001",
       "has_group_mmdd": true,
@@ -3001,27 +3057,13 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "KAKAO_alimtalk",
+      "send_id": "PointDdayClosed",
       "campaign": "KAKAO_alimtalk",
-      "term": "-",
-      "item_id": "C75BK9168028",
-      "item_name": "PEAKFREAK RUSH OUTDRY WIDE",
+      "term": "PointDdayClosed",
+      "item_id": "C75YU0511010",
+      "item_name": "Cass Rim Neck Gaiter",
       "items": 1,
-      "revenue": 199000.0
-    },
-    {
-      "date": "2026-10-09",
-      "year": "2026",
-      "mmdd": "1008",
-      "has_group_mmdd": true,
-      "channel": "EDM",
-      "send_id": "1008_ONLINE_EXCLUSIVE",
-      "campaign": "1008_ONLINE_EXCLUSIVE",
-      "term": "Longsleve",
-      "item_id": "C74AE1334010",
-      "item_name": "M Omni-Heat Infinity Knit LS Crew",
-      "items": 1,
-      "revenue": 69000.0
+      "revenue": 39000.0
     },
     {
       "date": "2026-10-09",
@@ -3036,20 +3078,6 @@
       "item_name": "Helvetia II Printed Cropped Half Snap",
       "items": 1,
       "revenue": 119000.0
-    },
-    {
-      "date": "2026-10-09",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
-      "campaign": "(direct)",
-      "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
-      "item_id": "C76PU5737011",
-      "item_name": "Kendrick Park Fur Flap Cap",
-      "items": 2,
-      "revenue": 110000.0
     },
     {
       "date": "2026-10-09",
@@ -3074,34 +3102,6 @@
       "send_id": "PointDdayClosed",
       "campaign": "KAKAO_alimtalk",
       "term": "PointDdayClosed",
-      "item_id": "C75YU0511010",
-      "item_name": "Cass Rim Neck Gaiter",
-      "items": 1,
-      "revenue": 39000.0
-    },
-    {
-      "date": "2026-10-09",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_alimtalk",
-      "campaign": "KAKAO_alimtalk",
-      "term": "-",
-      "item_id": "C76BI9168010",
-      "item_name": "PEAKFREAK RUSH OUTDRY WIDE",
-      "items": 1,
-      "revenue": 199000.0
-    },
-    {
-      "date": "2026-10-09",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "PointDdayClosed",
-      "campaign": "KAKAO_alimtalk",
-      "term": "PointDdayClosed",
       "item_id": "C76YU0366010",
       "item_name": "REDWOOD30 N.PLUS BACKPACK",
       "items": 1,
@@ -3111,6 +3111,7 @@
   "product_users": [
     {
       "date": "2026-10-09",
+<<<<<<< Updated upstream
       "year": "2026",
       "mmdd": "1008",
       "has_group_mmdd": true,
@@ -3126,18 +3127,27 @@
     },
     {
       "date": "2026-10-09",
+=======
+>>>>>>> Stashed changes
       "year": "",
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "KAKAO_alimtalk",
+      "send_id": "PointDdayClosed",
       "campaign": "KAKAO_alimtalk",
+<<<<<<< Updated upstream
       "term": "-",
       "item_id": "C75BK9168028",
       "item_name": "PEAKFREAK RUSH OUTDRY WIDE",
       "user_id": "masked_68b8b3a6e242",
+=======
+      "term": "PointDdayClosed",
+      "item_id": "C75YU0511010",
+      "item_name": "Cass Rim Neck Gaiter",
+      "user_id": "114795",
+>>>>>>> Stashed changes
       "items": 1,
-      "revenue": 199000.0
+      "revenue": 39000.0
     },
     {
       "date": "2026-10-09",
@@ -3171,6 +3181,7 @@
     },
     {
       "date": "2026-10-09",
+<<<<<<< Updated upstream
       "year": "",
       "mmdd": "",
       "has_group_mmdd": false,
@@ -3186,9 +3197,12 @@
     },
     {
       "date": "2026-10-09",
+=======
+>>>>>>> Stashed changes
       "year": "2026",
-      "mmdd": "1001",
+      "mmdd": "1008",
       "has_group_mmdd": true,
+<<<<<<< Updated upstream
       "channel": "KAKAO",
       "send_id": "ONLINE_EXCLUSIVE",
       "campaign": "KAKAO_CH_MESSAGE_1001",
@@ -3213,6 +3227,17 @@
       "user_id": "masked_dfae0e2c467c",
       "items": 1,
       "revenue": 39000.0
+=======
+      "channel": "EDM",
+      "send_id": "1008_ONLINE_EXCLUSIVE",
+      "campaign": "1008_ONLINE_EXCLUSIVE",
+      "term": "Longsleve",
+      "item_id": "C74AE1334010",
+      "item_name": "M Omni-Heat Infinity Knit LS Crew",
+      "user_id": "314066",
+      "items": 1,
+      "revenue": 69000.0
+>>>>>>> Stashed changes
     },
     {
       "date": "2026-10-09",
@@ -3228,6 +3253,21 @@
       "user_id": "masked_803eb165e902",
       "items": 1,
       "revenue": 89000.0
+    },
+    {
+      "date": "2026-10-09",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_alimtalk",
+      "campaign": "KAKAO_alimtalk",
+      "term": "-",
+      "item_id": "C75BK9168028",
+      "item_name": "PEAKFREAK RUSH OUTDRY WIDE",
+      "user_id": "304657",
+      "items": 1,
+      "revenue": 199000.0
     },
     {
       "date": "2026-10-09",
@@ -3258,6 +3298,36 @@
       "user_id": "masked_68b8b3a6e242",
       "items": 1,
       "revenue": 199000.0
+    },
+    {
+      "date": "2026-10-09",
+      "year": "2026",
+      "mmdd": "1001",
+      "has_group_mmdd": true,
+      "channel": "KAKAO",
+      "send_id": "ONLINE_EXCLUSIVE",
+      "campaign": "KAKAO_CH_MESSAGE_1001",
+      "term": "ONLINE_EXCLUSIVE",
+      "item_id": "C73YL3653254",
+      "item_name": "W’s Cone Rock 2L Jacket",
+      "user_id": "208460",
+      "items": 1,
+      "revenue": 299000.0
+    },
+    {
+      "date": "2026-10-09",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "PointDdayClosed",
+      "campaign": "KAKAO_alimtalk",
+      "term": "PointDdayClosed",
+      "item_id": "C76YU0366010",
+      "item_name": "REDWOOD30 N.PLUS BACKPACK",
+      "user_id": "169304",
+      "items": 1,
+      "revenue": 149000.0
     },
     {
       "date": "2026-10-09",

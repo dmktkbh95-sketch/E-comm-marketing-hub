@@ -1898,10 +1898,24 @@
       "send_id": "KAKAO_alimtalk",
       "campaign": "KAKAO_alimtalk",
       "term": "-",
-      "item_id": "C62AE9165010",
-      "item_name": "Cove Beach™ Short",
+      "item_id": "C62WE2798010",
+      "item_name": "Cove Beach™ Windbreaker",
       "items": 1,
-      "revenue": 63200.0
+      "revenue": 127200.0
+    },
+    {
+      "date": "2025-09-14",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_alimtalk",
+      "campaign": "KAKAO_alimtalk",
+      "term": "-",
+      "item_id": "C56YU9608100",
+      "item_name": "Cove Heights Park™ long socks",
+      "items": 1,
+      "revenue": 14000.0
     },
     {
       "date": "2025-09-14",
@@ -1950,6 +1964,104 @@
       "year": "",
       "mmdd": "",
       "has_group_mmdd": false,
+      "channel": "LMS",
+      "send_id": "LMS_ECOM_NEWMEMBER",
+      "campaign": "LMS_ECOM_NEWMEMBER",
+      "term": "LMS_ECOM_NEW5000",
+      "item_id": "C51AM5287011",
+      "item_name": "Landroamer™ Cargo Shirt",
+      "items": 1,
+      "revenue": 53000.0
+    },
+    {
+      "date": "2025-09-14",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_2",
+      "campaign": "KAKAO_alimtalk",
+      "term": "KAKAO_alimtalk_0623NEWMEMBERS_2",
+      "item_id": "C65PU8666010",
+      "item_name": "Panacea™ Hip bag",
+      "items": 1,
+      "revenue": 34300.0
+    },
+    {
+      "date": "2025-09-14",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MENU_1024_NEW_WOMEN",
+      "campaign": "KAKAO_CH_MENU_1024_NEW_WOMEN",
+      "term": "-",
+      "item_id": "C62YL6533010",
+      "item_name": "W’s Garden to Park™ Crew",
+      "items": 1,
+      "revenue": 55200.0
+    },
+    {
+      "date": "2025-09-14",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_2",
+      "campaign": "KAKAO_alimtalk",
+      "term": "KAKAO_alimtalk_0623NEWMEMBERS_2",
+      "item_id": "C66YU9622010",
+      "item_name": "Quillayute Butte™ Ⅱ Socks",
+      "items": 1,
+      "revenue": 10000.0
+    },
+    {
+      "date": "2025-09-14",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_alimtalk_COUPONCLOSE_7day",
+      "campaign": "KAKAO_alimtalk",
+      "term": "KAKAO_alimtalk_COUPONCLOSE_7day",
+      "item_id": "C52FM7047384",
+      "item_name": "Bahama™ II S/S Shirt",
+      "items": 1,
+      "revenue": 71200.0
+    },
+    {
+      "date": "2025-09-14",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_alimtalk",
+      "campaign": "KAKAO_alimtalk",
+      "term": "-",
+      "item_id": "C62AE9165010",
+      "item_name": "Cove Beach™ Short",
+      "items": 1,
+      "revenue": 63200.0
+    },
+    {
+      "date": "2025-09-14",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_alimtalk_COUPONCLOSE_7day",
+      "campaign": "KAKAO_alimtalk",
+      "term": "KAKAO_alimtalk_COUPONCLOSE_7day",
+      "item_id": "C66CT9272364",
+      "item_name": "Provisions™ Ball Cap",
+      "items": 2,
+      "revenue": 70000.0
+    },
+    {
+      "date": "2025-09-14",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
       "channel": "KAKAO",
       "send_id": "KAKAO_alimtalk",
       "campaign": "KAKAO_alimtalk",
@@ -1979,83 +2091,13 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "KAKAO_alimtalk_COUPONCLOSE_7day",
-      "campaign": "KAKAO_alimtalk",
-      "term": "KAKAO_alimtalk_COUPONCLOSE_7day",
-      "item_id": "C66CT9272364",
-      "item_name": "Provisions™ Ball Cap",
-      "items": 2,
-      "revenue": 70000.0
-    },
-    {
-      "date": "2025-09-14",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_2",
-      "campaign": "KAKAO_alimtalk",
-      "term": "KAKAO_alimtalk_0623NEWMEMBERS_2",
-      "item_id": "C66YU9622010",
-      "item_name": "Quillayute Butte™ Ⅱ Socks",
-      "items": 1,
-      "revenue": 10000.0
-    },
-    {
-      "date": "2025-09-14",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
       "send_id": "KAKAO_alimtalk",
       "campaign": "KAKAO_alimtalk",
       "term": "-",
-      "item_id": "C62WE2798010",
-      "item_name": "Cove Beach™ Windbreaker",
+      "item_id": "C65YU9708345",
+      "item_name": "Creek to Point™ Bandana",
       "items": 1,
-      "revenue": 127200.0
-    },
-    {
-      "date": "2025-09-14",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MENU_1024_NEW_WOMEN",
-      "campaign": "KAKAO_CH_MENU_1024_NEW_WOMEN",
-      "term": "-",
-      "item_id": "C62YL6533010",
-      "item_name": "W’s Garden to Park™ Crew",
-      "items": 1,
-      "revenue": 55200.0
-    },
-    {
-      "date": "2025-09-14",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_2",
-      "campaign": "KAKAO_alimtalk",
-      "term": "KAKAO_alimtalk_0623NEWMEMBERS_2",
-      "item_id": "C65PU8666010",
-      "item_name": "Panacea™ Hip bag",
-      "items": 1,
-      "revenue": 34300.0
-    },
-    {
-      "date": "2025-09-14",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_alimtalk",
-      "campaign": "KAKAO_alimtalk",
-      "term": "-",
-      "item_id": "C56YU9608100",
-      "item_name": "Cove Heights Park™ long socks",
-      "items": 1,
-      "revenue": 14000.0
+      "revenue": 10500.0
     },
     {
       "date": "2025-09-14",
@@ -2070,48 +2112,6 @@
       "item_name": "Creek to Point™ Bandana",
       "items": 1,
       "revenue": 10500.0
-    },
-    {
-      "date": "2025-09-14",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_alimtalk_COUPONCLOSE_7day",
-      "campaign": "KAKAO_alimtalk",
-      "term": "KAKAO_alimtalk_COUPONCLOSE_7day",
-      "item_id": "C52FM7047384",
-      "item_name": "Bahama™ II S/S Shirt",
-      "items": 1,
-      "revenue": 71200.0
-    },
-    {
-      "date": "2025-09-14",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_alimtalk",
-      "campaign": "KAKAO_alimtalk",
-      "term": "-",
-      "item_id": "C65YU9708345",
-      "item_name": "Creek to Point™ Bandana",
-      "items": 1,
-      "revenue": 10500.0
-    },
-    {
-      "date": "2025-09-14",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "LMS",
-      "send_id": "LMS_ECOM_NEWMEMBER",
-      "campaign": "LMS_ECOM_NEWMEMBER",
-      "term": "LMS_ECOM_NEW5000",
-      "item_id": "C51AM5287011",
-      "item_name": "Landroamer™ Cargo Shirt",
-      "items": 1,
-      "revenue": 53000.0
     }
   ],
   "product_users": [
@@ -2121,14 +2121,23 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "KAKAO_alimtalk_COUPONCLOSE_7day",
+      "send_id": "KAKAO_alimtalk",
       "campaign": "KAKAO_alimtalk",
+<<<<<<< Updated upstream
       "term": "KAKAO_alimtalk_COUPONCLOSE_7day",
       "item_id": "C66CT9272364",
       "item_name": "Provisions™ Ball Cap",
       "user_id": "masked_05631b4fc688",
       "items": 2,
       "revenue": 70000.0
+=======
+      "term": "-",
+      "item_id": "C66PU2410010",
+      "item_name": "Price Stream™ Coin Case",
+      "user_id": "2145495651.1757655900",
+      "items": 1,
+      "revenue": 13000.0
+>>>>>>> Stashed changes
     },
     {
       "date": "2025-09-14",
@@ -2139,11 +2148,17 @@
       "send_id": "KAKAO_alimtalk",
       "campaign": "KAKAO_alimtalk",
       "term": "-",
+<<<<<<< Updated upstream
       "item_id": "C62AE9165010",
       "item_name": "Cove Beach™ Short",
       "user_id": "masked_6a7e1aea5e50",
+=======
+      "item_id": "C56CL2522010",
+      "item_name": "Women’’s Sweater Weather™ Glove",
+      "user_id": "2145495651.1757655900",
+>>>>>>> Stashed changes
       "items": 1,
-      "revenue": 63200.0
+      "revenue": 29000.0
     },
     {
       "date": "2025-09-14",
@@ -2154,11 +2169,17 @@
       "send_id": "KAKAO_alimtalk",
       "campaign": "KAKAO_alimtalk",
       "term": "-",
+<<<<<<< Updated upstream
       "item_id": "C62WE2798010",
       "item_name": "Cove Beach™ Windbreaker",
       "user_id": "masked_6a7e1aea5e50",
+=======
+      "item_id": "C65YU9708833",
+      "item_name": "Creek to Point™ Bandana",
+      "user_id": "2145495651.1757655900",
+>>>>>>> Stashed changes
       "items": 1,
-      "revenue": 127200.0
+      "revenue": 10500.0
     },
     {
       "date": "2025-09-14",
@@ -2184,11 +2205,17 @@
       "send_id": "KAKAO_alimtalk",
       "campaign": "KAKAO_alimtalk",
       "term": "-",
+<<<<<<< Updated upstream
       "item_id": "C56CL2522010",
       "item_name": "Women’’s Sweater Weather™ Glove",
       "user_id": "masked_6a7e1aea5e50",
+=======
+      "item_id": "C62AE9165010",
+      "item_name": "Cove Beach™ Short",
+      "user_id": "2145495651.1757655900",
+>>>>>>> Stashed changes
       "items": 1,
-      "revenue": 29000.0
+      "revenue": 63200.0
     },
     {
       "date": "2025-09-14",
@@ -2199,6 +2226,7 @@
       "send_id": "KAKAO_alimtalk",
       "campaign": "KAKAO_alimtalk",
       "term": "-",
+<<<<<<< Updated upstream
       "item_id": "C65YU9708833",
       "item_name": "Creek to Point™ Bandana",
       "user_id": "masked_6a7e1aea5e50",
@@ -2249,6 +2277,13 @@
       "user_id": "masked_e7fd0912f8c8",
       "items": 1,
       "revenue": 34300.0
+=======
+      "item_id": "C62WE2798010",
+      "item_name": "Cove Beach™ Windbreaker",
+      "user_id": "2145495651.1757655900",
+      "items": 1,
+      "revenue": 127200.0
+>>>>>>> Stashed changes
     },
     {
       "date": "2025-09-14",
@@ -2271,6 +2306,7 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
+<<<<<<< Updated upstream
       "send_id": "KAKAO_alimtalk",
       "campaign": "KAKAO_alimtalk",
       "term": "-",
@@ -2294,6 +2330,16 @@
       "user_id": "masked_05631b4fc688",
       "items": 1,
       "revenue": 71200.0
+=======
+      "send_id": "KAKAO_alimtalk_COUPONCLOSE_7day",
+      "campaign": "KAKAO_alimtalk",
+      "term": "KAKAO_alimtalk_COUPONCLOSE_7day",
+      "item_id": "C66CT9272364",
+      "item_name": "Provisions™ Ball Cap",
+      "user_id": "1414462228.1755842112",
+      "items": 2,
+      "revenue": 70000.0
+>>>>>>> Stashed changes
     },
     {
       "date": "2025-09-14",
@@ -2315,6 +2361,7 @@
       "year": "",
       "mmdd": "",
       "has_group_mmdd": false,
+<<<<<<< Updated upstream
       "channel": "LMS",
       "send_id": "LMS_ECOM_NEWMEMBER",
       "campaign": "LMS_ECOM_NEWMEMBER",
@@ -2322,8 +2369,17 @@
       "item_id": "C51AM5287011",
       "item_name": "Landroamer™ Cargo Shirt",
       "user_id": "masked_475f60506d95",
+=======
+      "channel": "KAKAO",
+      "send_id": "KAKAO_alimtalk_COUPONCLOSE_7day",
+      "campaign": "KAKAO_alimtalk",
+      "term": "KAKAO_alimtalk_COUPONCLOSE_7day",
+      "item_id": "C52FM7047384",
+      "item_name": "Bahama™ II S/S Shirt",
+      "user_id": "1414462228.1755842112",
+>>>>>>> Stashed changes
       "items": 1,
-      "revenue": 53000.0
+      "revenue": 71200.0
     },
     {
       "date": "2025-09-14",
@@ -2354,6 +2410,66 @@
       "user_id": "masked_e7fd0912f8c8",
       "items": 1,
       "revenue": 10000.0
+    },
+    {
+      "date": "2025-09-14",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "Birthday",
+      "campaign": "KAKAO_alimtalk",
+      "term": "Birthday",
+      "item_id": "C65YU0650010",
+      "item_name": "Cronin RangeⅡ™ Booney",
+      "user_id": "2029955575.1725169028",
+      "items": 1,
+      "revenue": 41300.0
+    },
+    {
+      "date": "2025-09-14",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_alimtalk",
+      "campaign": "KAKAO_alimtalk",
+      "term": "-",
+      "item_id": "C56YU9608100",
+      "item_name": "Cove Heights Park™ long socks",
+      "user_id": "2145495651.1757655900",
+      "items": 1,
+      "revenue": 14000.0
+    },
+    {
+      "date": "2025-09-14",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "LMS",
+      "send_id": "LMS_ECOM_NEWMEMBER",
+      "campaign": "LMS_ECOM_NEWMEMBER",
+      "term": "LMS_ECOM_NEW5000",
+      "item_id": "C51AM5287011",
+      "item_name": "Landroamer™ Cargo Shirt",
+      "user_id": "1967475783.1757817326",
+      "items": 1,
+      "revenue": 53000.0
+    },
+    {
+      "date": "2025-09-14",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_2",
+      "campaign": "KAKAO_alimtalk",
+      "term": "KAKAO_alimtalk_0623NEWMEMBERS_2",
+      "item_id": "C65PU8666010",
+      "item_name": "Panacea™ Hip bag",
+      "user_id": "692066195.1757844952",
+      "items": 1,
+      "revenue": 34300.0
     }
   ],
   "message_log": [

@@ -3757,27 +3757,13 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
-      "campaign": "[PF_Pmax] 컬럼비아 상시",
-      "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
-      "item_id": "C74YM8673046",
-      "item_name": "M’s Black Hill Bonding Straight Pants",
+      "send_id": "KAKAO_CH_MENU_0211_NEW_WOMEN",
+      "campaign": "KAKAO_CH_MENU_0211_NEW_WOMEN",
+      "term": "-",
+      "item_id": "C74YL3664271",
+      "item_name": "W’s Star Range II Down Jacket",
       "items": 1,
-      "revenue": 209000.0
-    },
-    {
-      "date": "2026-10-08",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "Birthday",
-      "campaign": "KAKAO_alimtalk",
-      "term": "Birthday",
-      "item_id": "C64FO8530011",
-      "item_name": "PFG Uncharted II Insulated Anorak",
-      "items": 1,
-      "revenue": 89000.0
+      "revenue": 439000.0
     },
     {
       "date": "2026-10-08",
@@ -3813,13 +3799,27 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "KAKO_CH_MENU_0904_LWDOWN",
-      "campaign": "KAKO_CH_MENU_0904_LWDOWN",
-      "term": "-",
-      "item_id": "C74YM3679841",
-      "item_name": "River Point Down Jacket",
+      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
+      "campaign": "[PF_Pmax] 컬럼비아 상시",
+      "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
+      "item_id": "C74XE3314342",
+      "item_name": "Falls Mile Interchange Jacket",
       "items": 1,
-      "revenue": 271200.0
+      "revenue": 359000.0
+    },
+    {
+      "date": "2026-10-08",
+      "year": "2026",
+      "mmdd": "1001",
+      "has_group_mmdd": true,
+      "channel": "KAKAO",
+      "send_id": "EFW",
+      "campaign": "KAKAO_CH_MESSAGE_1001",
+      "term": "EFW",
+      "item_id": "C74XE6524337",
+      "item_name": "Hope Pines Forest III Jacket",
+      "items": 1,
+      "revenue": 259000.0
     },
     {
       "date": "2026-10-08",
@@ -3827,13 +3827,41 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "PointReminder",
-      "campaign": "KAKAO_alimtalk",
-      "term": "PointReminder",
-      "item_id": "C76YU0369021",
-      "item_name": "Bonre Forest 20L Packable Backpack",
+      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
+      "campaign": "[PF_Pmax] 컬럼비아 상시",
+      "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
+      "item_id": "C74YM8673046",
+      "item_name": "M’s Black Hill Bonding Straight Pants",
       "items": 1,
-      "revenue": 69000.0
+      "revenue": 209000.0
+    },
+    {
+      "date": "2026-10-08",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "Birthday",
+      "campaign": "KAKAO_alimtalk",
+      "term": "Birthday",
+      "item_id": "C64FO8530011",
+      "item_name": "PFG Uncharted II Insulated Anorak",
+      "items": 1,
+      "revenue": 89000.0
+    },
+    {
+      "date": "2026-10-08",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "PointDdayClosed",
+      "campaign": "KAKAO_alimtalk",
+      "term": "PointDdayClosed",
+      "item_id": "C64YL3586102",
+      "item_name": "W’s Anne Road Down Jacket",
+      "items": 1,
+      "revenue": 143000.0
     },
     {
       "date": "2026-10-08",
@@ -3855,20 +3883,6 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MENU_0211_NEW_WOMEN",
-      "campaign": "KAKAO_CH_MENU_0211_NEW_WOMEN",
-      "term": "-",
-      "item_id": "C74YL3664271",
-      "item_name": "W’s Star Range II Down Jacket",
-      "items": 1,
-      "revenue": 439000.0
-    },
-    {
-      "date": "2026-10-08",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
       "send_id": "kakao_coupon_welcom",
       "campaign": "KAKAO_CH_event",
       "term": "kakao_coupon_welcom",
@@ -3876,20 +3890,6 @@
       "item_name": "Helvetia II Printed Cropped Half Snap",
       "items": 1,
       "revenue": 119000.0
-    },
-    {
-      "date": "2026-10-08",
-      "year": "2026",
-      "mmdd": "1001",
-      "has_group_mmdd": true,
-      "channel": "KAKAO",
-      "send_id": "EFW",
-      "campaign": "KAKAO_CH_MESSAGE_1001",
-      "term": "EFW",
-      "item_id": "C74XE6524337",
-      "item_name": "Hope Pines Forest III Jacket",
-      "items": 1,
-      "revenue": 259000.0
     },
     {
       "date": "2026-10-08",
@@ -3911,6 +3911,34 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
+      "send_id": "PointReminder",
+      "campaign": "KAKAO_alimtalk",
+      "term": "PointReminder",
+      "item_id": "C76YU0369021",
+      "item_name": "Bonre Forest 20L Packable Backpack",
+      "items": 1,
+      "revenue": 69000.0
+    },
+    {
+      "date": "2026-10-08",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKO_CH_MENU_0904_LWDOWN",
+      "campaign": "KAKO_CH_MENU_0904_LWDOWN",
+      "term": "-",
+      "item_id": "C74YM3679841",
+      "item_name": "River Point Down Jacket",
+      "items": 1,
+      "revenue": 271200.0
+    },
+    {
+      "date": "2026-10-08",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
       "send_id": "EFW",
       "campaign": "KAKO_CH_MESSAGE_0910_EFW_HELVETIA",
       "term": "EFW",
@@ -3918,34 +3946,6 @@
       "item_name": "Centrillium II Jacket",
       "items": 1,
       "revenue": 209300.0
-    },
-    {
-      "date": "2026-10-08",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "PointDdayClosed",
-      "campaign": "KAKAO_alimtalk",
-      "term": "PointDdayClosed",
-      "item_id": "C64YL3586102",
-      "item_name": "W’s Anne Road Down Jacket",
-      "items": 1,
-      "revenue": 143000.0
-    },
-    {
-      "date": "2026-10-08",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
-      "campaign": "[PF_Pmax] 컬럼비아 상시",
-      "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
-      "item_id": "C74XE3314342",
-      "item_name": "Falls Mile Interchange Jacket",
-      "items": 1,
-      "revenue": 359000.0
     }
   ],
   "product_users": [
@@ -3955,6 +3955,7 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
+<<<<<<< Updated upstream
       "send_id": "kakao_coupon_welcom",
       "campaign": "KAKAO_CH_event",
       "term": "kakao_coupon_welcom",
@@ -3970,6 +3971,8 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
+=======
+>>>>>>> Stashed changes
       "send_id": "KAKAO_alimtalk_pointreview",
       "campaign": "KAKAO_alimtalk",
       "term": "KAKAO_alimtalk_pointreview",
@@ -3981,6 +3984,7 @@
     },
     {
       "date": "2026-10-08",
+<<<<<<< Updated upstream
       "year": "2026",
       "mmdd": "1001",
       "has_group_mmdd": true,
@@ -3996,10 +4000,13 @@
     },
     {
       "date": "2026-10-08",
+=======
+>>>>>>> Stashed changes
       "year": "",
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
+<<<<<<< Updated upstream
       "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
       "campaign": "[PF_Pmax] 컬럼비아 상시",
       "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
@@ -4053,6 +4060,16 @@
       "user_id": "masked_1e3a2bd8211f",
       "items": 1,
       "revenue": 439000.0
+=======
+      "send_id": "kakao_coupon_welcom",
+      "campaign": "KAKAO_CH_event",
+      "term": "kakao_coupon_welcom",
+      "item_id": "C74AR5760555",
+      "item_name": "Helvetia II Printed Cropped Half Snap",
+      "user_id": "315424",
+      "items": 1,
+      "revenue": 119000.0
+>>>>>>> Stashed changes
     },
     {
       "date": "2026-10-08",
@@ -4071,6 +4088,7 @@
     },
     {
       "date": "2026-10-08",
+<<<<<<< Updated upstream
       "year": "",
       "mmdd": "",
       "has_group_mmdd": false,
@@ -4131,6 +4149,8 @@
     },
     {
       "date": "2026-10-08",
+=======
+>>>>>>> Stashed changes
       "year": "2026",
       "mmdd": "1001",
       "has_group_mmdd": true,
@@ -4150,6 +4170,111 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
+      "send_id": "PointDdayClosed",
+      "campaign": "KAKAO_alimtalk",
+      "term": "PointDdayClosed",
+      "item_id": "C64YL3586102",
+      "item_name": "W’s Anne Road Down Jacket",
+      "user_id": "283914",
+      "items": 1,
+      "revenue": 143000.0
+    },
+    {
+      "date": "2026-10-08",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "PointReminder",
+      "campaign": "KAKAO_alimtalk",
+      "term": "PointReminder",
+      "item_id": "C66YM0659439",
+      "item_name": "Trail to Brush Booney",
+      "user_id": "283858",
+      "items": 1,
+      "revenue": 49000.0
+    },
+    {
+      "date": "2026-10-08",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
+      "campaign": "[PF_Pmax] 컬럼비아 상시",
+      "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
+      "item_id": "C74YM8673046",
+      "item_name": "M’s Black Hill Bonding Straight Pants",
+      "user_id": "315913",
+      "items": 1,
+      "revenue": 209000.0
+    },
+    {
+      "date": "2026-10-08",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "Birthday",
+      "campaign": "KAKAO_alimtalk",
+      "term": "Birthday",
+      "item_id": "C64FO8530011",
+      "item_name": "PFG Uncharted II Insulated Anorak",
+      "user_id": "89035",
+      "items": 1,
+      "revenue": 89000.0
+    },
+    {
+      "date": "2026-10-08",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "EFW",
+      "campaign": "KAKO_CH_MESSAGE_0910_EFW_HELVETIA",
+      "term": "EFW",
+      "item_id": "C71XE9920464",
+      "item_name": "Centrillium II Jacket",
+      "user_id": "228004",
+      "items": 1,
+      "revenue": 209300.0
+    },
+    {
+      "date": "2026-10-08",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MENU_0211_NEW_WOMEN",
+      "campaign": "KAKAO_CH_MENU_0211_NEW_WOMEN",
+      "term": "-",
+      "item_id": "C74YL3664271",
+      "item_name": "W’s Star Range II Down Jacket",
+      "user_id": "315595",
+      "items": 1,
+      "revenue": 439000.0
+    },
+    {
+      "date": "2026-10-08",
+      "year": "2026",
+      "mmdd": "1001",
+      "has_group_mmdd": true,
+      "channel": "KAKAO",
+      "send_id": "EFW",
+      "campaign": "KAKAO_CH_MESSAGE_1001",
+      "term": "EFW",
+      "item_id": "C74XE6524337",
+      "item_name": "Hope Pines Forest III Jacket",
+      "user_id": "309920",
+      "items": 1,
+      "revenue": 259000.0
+    },
+    {
+      "date": "2026-10-08",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
       "send_id": "KAKO_CH_MENU_0904_LWDOWN",
       "campaign": "KAKO_CH_MENU_0904_LWDOWN",
       "term": "-",
@@ -4158,6 +4283,36 @@
       "user_id": "masked_27a410666852",
       "items": 1,
       "revenue": 271200.0
+    },
+    {
+      "date": "2026-10-08",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
+      "campaign": "[PF_Pmax] 컬럼비아 상시",
+      "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
+      "item_id": "C74XE3314342",
+      "item_name": "Falls Mile Interchange Jacket",
+      "user_id": "315913",
+      "items": 1,
+      "revenue": 359000.0
+    },
+    {
+      "date": "2026-10-08",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "PointReminder",
+      "campaign": "KAKAO_alimtalk",
+      "term": "PointReminder",
+      "item_id": "C76YU0369021",
+      "item_name": "Bonre Forest 20L Packable Backpack",
+      "user_id": "283858",
+      "items": 1,
+      "revenue": 69000.0
     }
   ],
   "message_log": [

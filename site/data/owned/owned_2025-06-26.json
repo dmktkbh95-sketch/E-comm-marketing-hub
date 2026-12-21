@@ -2145,6 +2145,34 @@
       "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
       "campaign": "KAKAO_alimtalk",
       "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
+      "item_id": "C65YL7787102",
+      "item_name": "THRIVE™ REVIVE SHANDAL",
+      "items": 1,
+      "revenue": 119200.0
+    },
+    {
+      "date": "2025-06-26",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_alimtalk",
+      "campaign": "KAKAO_alimtalk",
+      "term": "-",
+      "item_id": "C65YL7787010",
+      "item_name": "THRIVE™ REVIVE SHANDAL",
+      "items": 1,
+      "revenue": 119200.0
+    },
+    {
+      "date": "2025-06-26",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
+      "campaign": "KAKAO_alimtalk",
+      "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
       "item_id": "C62YM6538023",
       "item_name": "M’s Pines to Avenue™ Crew",
       "items": 1,
@@ -2254,20 +2282,6 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
-      "campaign": "naver_brandsearch_pc",
-      "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
-      "item_id": "C56PU2406240",
-      "item_name": "Price Stream™ Bottle Holder",
-      "items": 1,
-      "revenue": 15200.0
-    },
-    {
-      "date": "2025-06-26",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
       "send_id": "KAKAO_CH_MENU_0619_DRY",
       "campaign": "KAKAO_CH_MENU_0619_DRY",
       "term": "-",
@@ -2275,34 +2289,6 @@
       "item_name": "M’s Stony Lake™ OFZ ICE+ Set Up Polo",
       "items": 1,
       "revenue": 99000.0
-    },
-    {
-      "date": "2025-06-26",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
-      "campaign": "KAKAO_alimtalk",
-      "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
-      "item_id": "C65YL7787102",
-      "item_name": "THRIVE™ REVIVE SHANDAL",
-      "items": 1,
-      "revenue": 119200.0
-    },
-    {
-      "date": "2025-06-26",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MENU_0605_SEASONOFF",
-      "campaign": "KAKAO_CH_MENU_0605_SEASONOFF",
-      "term": "-",
-      "item_id": "C62AE5806397",
-      "item_name": "Sharpe Canyon™ Pant",
-      "items": 1,
-      "revenue": 87200.0
     },
     {
       "date": "2025-06-26",
@@ -2324,16 +2310,75 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "KAKAO_alimtalk",
-      "campaign": "KAKAO_alimtalk",
-      "term": "-",
-      "item_id": "C65YL7787010",
-      "item_name": "THRIVE™ REVIVE SHANDAL",
+      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
+      "campaign": "naver_brandsearch_pc",
+      "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
+      "item_id": "C56PU2406240",
+      "item_name": "Price Stream™ Bottle Holder",
       "items": 1,
-      "revenue": 119200.0
+      "revenue": 15200.0
+    },
+    {
+      "date": "2025-06-26",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MENU_0605_SEASONOFF",
+      "campaign": "KAKAO_CH_MENU_0605_SEASONOFF",
+      "term": "-",
+      "item_id": "C62AE5806397",
+      "item_name": "Sharpe Canyon™ Pant",
+      "items": 1,
+      "revenue": 87200.0
     }
   ],
   "product_users": [
+    {
+      "date": "2025-06-26",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MENU_0605_SEASONOFF",
+      "campaign": "KAKAO_CH_MENU_0605_SEASONOFF",
+      "term": "-",
+      "item_id": "C62AE5806397",
+      "item_name": "Sharpe Canyon™ Pant",
+      "user_id": "218838468.1750806557",
+      "items": 1,
+      "revenue": 87200.0
+    },
+    {
+      "date": "2025-06-26",
+      "year": "2025",
+      "mmdd": "0608",
+      "has_group_mmdd": true,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MESSAGE_0608_SEASONOFF",
+      "campaign": "KAKAO_CH_MESSAGE_0608_SEASONOFF",
+      "term": "-",
+      "item_id": "C62AE5806028",
+      "item_name": "Sharpe Canyon™ Pant",
+      "user_id": "218838468.1750806557",
+      "items": 1,
+      "revenue": 87200.0
+    },
+    {
+      "date": "2025-06-26",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_alimtalk_COUPONCLOSE",
+      "campaign": "KAKAO_alimtalk",
+      "term": "KAKAO_alimtalk_COUPONCLOSE",
+      "item_id": "C65PU8697449",
+      "item_name": "Price Stream™ Shoulder Wallet",
+      "user_id": "1779411086.1738298831",
+      "items": 1,
+      "revenue": 31200.0
+    },
     {
       "date": "2025-06-26",
       "year": "",
@@ -2356,6 +2401,7 @@
       "has_group_mmdd": false,
       "channel": "KAKAO",
       "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
+<<<<<<< Updated upstream
       "campaign": "naver_brandsearch_pc",
       "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
       "item_id": "C65CU1539010",
@@ -2371,6 +2417,8 @@
       "has_group_mmdd": false,
       "channel": "KAKAO",
       "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
+=======
+>>>>>>> Stashed changes
       "campaign": "KAKAO_alimtalk",
       "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
       "item_id": "C42AE8966464",
@@ -2400,6 +2448,7 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
+<<<<<<< Updated upstream
       "send_id": "KAKAO_alimtalk_COUPONCLOSE",
       "campaign": "KAKAO_alimtalk",
       "term": "KAKAO_alimtalk_COUPONCLOSE",
@@ -2415,9 +2464,12 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
+=======
+>>>>>>> Stashed changes
       "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
-      "campaign": "KAKAO_alimtalk",
+      "campaign": "naver_brandsearch_pc",
       "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
+<<<<<<< Updated upstream
       "item_id": "C62YM6538023",
       "item_name": "M’s Pines to Avenue™ Crew",
       "user_id": "masked_c1fe6f548148",
@@ -2453,6 +2505,13 @@
       "user_id": "masked_079603357015",
       "items": 1,
       "revenue": 99000.0
+=======
+      "item_id": "C65CU1539010",
+      "item_name": "Creek Side™ 5 Panel Hat",
+      "user_id": "344552421.1750828641",
+      "items": 1,
+      "revenue": 27300.0
+>>>>>>> Stashed changes
     },
     {
       "date": "2025-06-26",
@@ -2475,6 +2534,7 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
+<<<<<<< Updated upstream
       "send_id": "KAKAO_alimtalk",
       "campaign": "KAKAO_alimtalk",
       "term": "-",
@@ -2490,6 +2550,8 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
+=======
+>>>>>>> Stashed changes
       "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
       "campaign": "naver_brandsearch_pc",
       "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
@@ -2498,6 +2560,36 @@
       "user_id": "masked_31235ce906c8",
       "items": 1,
       "revenue": 15200.0
+    },
+    {
+      "date": "2025-06-26",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
+      "campaign": "KAKAO_alimtalk",
+      "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
+      "item_id": "C62YM6538023",
+      "item_name": "M’s Pines to Avenue™ Crew",
+      "user_id": "922407439.1750947876",
+      "items": 1,
+      "revenue": 55200.0
+    },
+    {
+      "date": "2025-06-26",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MENU_0619_DRY",
+      "campaign": "KAKAO_CH_MENU_0619_DRY",
+      "term": "-",
+      "item_id": "C62YM6536010",
+      "item_name": "M’s Stony Lake™ OFZ ICE+ Set Up Polo",
+      "user_id": "1533419903.1720937252",
+      "items": 1,
+      "revenue": 99000.0
     },
     {
       "date": "2025-06-26",
@@ -2535,14 +2627,20 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MENU_0605_SEASONOFF",
-      "campaign": "KAKAO_CH_MENU_0605_SEASONOFF",
+      "send_id": "KAKAO_alimtalk",
+      "campaign": "KAKAO_alimtalk",
       "term": "-",
+<<<<<<< Updated upstream
       "item_id": "C62AE5806397",
       "item_name": "Sharpe Canyon™ Pant",
       "user_id": "masked_05708245a5c9",
+=======
+      "item_id": "C55YU6488063",
+      "item_name": "HAWTHORNE™ RAIN LO ALT",
+      "user_id": "1904286856.1750486642",
+>>>>>>> Stashed changes
       "items": 1,
-      "revenue": 87200.0
+      "revenue": 83000.0
     }
   ],
   "message_log": [

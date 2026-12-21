@@ -3867,59 +3867,17 @@
   "products": [
     {
       "date": "2026-11-30",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MENU_1119_WINTERFESTIVAL",
-      "campaign": "KAKAO_CH_MENU_1119_WINTERFESTIVAL",
-      "term": "-",
-      "item_id": "C76YI7340010",
-      "item_name": "TRANS TREKKER SPEED OUTDRY WIDE",
-      "items": 2,
-      "revenue": 264600.0
-    },
-    {
-      "date": "2026-11-30",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "PointReminder",
-      "campaign": "KAKAO_alimtalk",
-      "term": "PointReminder",
-      "item_id": "C66CU1399010",
-      "item_name": "Alder Springs Beanie",
-      "items": 1,
-      "revenue": 21000.0
-    },
-    {
-      "date": "2026-11-30",
       "year": "2026",
-      "mmdd": "0916",
+      "mmdd": "0619",
       "has_group_mmdd": true,
-      "channel": "LMS",
-      "send_id": "0916_FLLECE",
-      "campaign": "0916_FLLECE",
-      "term": "MAIN",
-      "item_id": "C64XE0098257",
-      "item_name": "Clove Summit Interchange Jacket",
-      "items": 1,
-      "revenue": 251000.0
-    },
-    {
-      "date": "2026-11-30",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MENU_1119_WINTERFESTIVAL",
-      "campaign": "KAKAO_CH_MENU_1119_WINTERFESTIVAL",
+      "channel": "EDM",
+      "send_id": "EDM_TOP_0619",
+      "campaign": "EDM_TOP_0619",
       "term": "-",
-      "item_id": "C66BL7922010",
-      "item_name": "VOYAGER FLX PCT",
-      "items": 2,
-      "revenue": 190000.0
+      "item_id": "C74YM8678010",
+      "item_name": "M’s Eagle Bay Hybrid Insulation Straight Pants",
+      "items": 1,
+      "revenue": 249000.0
     },
     {
       "date": "2026-11-30",
@@ -3941,27 +3899,27 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MENU_1119_WINTERFESTIVAL",
-      "campaign": "KAKAO_CH_MENU_1119_WINTERFESTIVAL",
-      "term": "-",
-      "item_id": "C76YK7546010",
-      "item_name": "TRANS TREKKER SPEED OUTDRY WIDE",
-      "items": 2,
-      "revenue": 264600.0
+      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
+      "campaign": "KAKAO_alimtalk",
+      "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
+      "item_id": "C75YR8156063",
+      "item_name": "TRANS TRAIL WATERPROOF",
+      "items": 1,
+      "revenue": 125300.0
     },
     {
       "date": "2026-11-30",
-      "year": "2026",
-      "mmdd": "0619",
-      "has_group_mmdd": true,
-      "channel": "EDM",
-      "send_id": "EDM_TOP_0619",
-      "campaign": "EDM_TOP_0619",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MENU_1119_WINTERFESTIVAL",
+      "campaign": "KAKAO_CH_MENU_1119_WINTERFESTIVAL",
       "term": "-",
-      "item_id": "C74YM8678010",
-      "item_name": "M’s Eagle Bay Hybrid Insulation Straight Pants",
-      "items": 1,
-      "revenue": 249000.0
+      "item_id": "C76YI7340010",
+      "item_name": "TRANS TREKKER SPEED OUTDRY WIDE",
+      "items": 2,
+      "revenue": 264600.0
     },
     {
       "date": "2026-11-30",
@@ -3983,41 +3941,13 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "PointReminder",
-      "campaign": "KAKAO_alimtalk",
-      "term": "PointReminder",
-      "item_id": "C76YU9682010",
-      "item_name": "SAPLAND IV CHUKKA WP OH INFINITY",
-      "items": 1,
-      "revenue": 209000.0
-    },
-    {
-      "date": "2026-11-30",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
       "send_id": "KAKAO_CH_MENU_1119_WINTERFESTIVAL",
       "campaign": "KAKAO_CH_MENU_1119_WINTERFESTIVAL",
       "term": "-",
-      "item_id": "C76YL9726MUL",
-      "item_name": "W’s Columbia Mid Length Mix Socks 5 Pack",
+      "item_id": "C66BL7922010",
+      "item_name": "VOYAGER FLX PCT",
       "items": 2,
-      "revenue": 58000.0
-    },
-    {
-      "date": "2026-11-30",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MENU_1119_WINTERFESTIVAL",
-      "campaign": "KAKAO_CH_MENU_1119_WINTERFESTIVAL",
-      "term": "-",
-      "item_id": "C66PU5736478",
-      "item_name": "Parabolism Creek Fleece Cap",
-      "items": 1,
-      "revenue": 29000.0
+      "revenue": 190000.0
     },
     {
       "date": "2026-11-30",
@@ -4053,13 +3983,83 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
-      "campaign": "KAKAO_alimtalk",
-      "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
-      "item_id": "C75YR8156063",
-      "item_name": "TRANS TRAIL WATERPROOF",
+      "send_id": "KAKAO_CH_MENU_1119_WINTERFESTIVAL",
+      "campaign": "KAKAO_CH_MENU_1119_WINTERFESTIVAL",
+      "term": "-",
+      "item_id": "C76YK7546010",
+      "item_name": "TRANS TREKKER SPEED OUTDRY WIDE",
+      "items": 2,
+      "revenue": 264600.0
+    },
+    {
+      "date": "2026-11-30",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MENU_1119_WINTERFESTIVAL",
+      "campaign": "KAKAO_CH_MENU_1119_WINTERFESTIVAL",
+      "term": "-",
+      "item_id": "C76YL9726MUL",
+      "item_name": "W’s Columbia Mid Length Mix Socks 5 Pack",
+      "items": 2,
+      "revenue": 58000.0
+    },
+    {
+      "date": "2026-11-30",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MENU_1119_WINTERFESTIVAL",
+      "campaign": "KAKAO_CH_MENU_1119_WINTERFESTIVAL",
+      "term": "-",
+      "item_id": "C66PU5736478",
+      "item_name": "Parabolism Creek Fleece Cap",
       "items": 1,
-      "revenue": 125300.0
+      "revenue": 29000.0
+    },
+    {
+      "date": "2026-11-30",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "PointReminder",
+      "campaign": "KAKAO_alimtalk",
+      "term": "PointReminder",
+      "item_id": "C66CU1399010",
+      "item_name": "Alder Springs Beanie",
+      "items": 1,
+      "revenue": 21000.0
+    },
+    {
+      "date": "2026-11-30",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "PointReminder",
+      "campaign": "KAKAO_alimtalk",
+      "term": "PointReminder",
+      "item_id": "C76YU9682010",
+      "item_name": "SAPLAND IV CHUKKA WP OH INFINITY",
+      "items": 1,
+      "revenue": 209000.0
+    },
+    {
+      "date": "2026-11-30",
+      "year": "2026",
+      "mmdd": "0916",
+      "has_group_mmdd": true,
+      "channel": "LMS",
+      "send_id": "0916_FLLECE",
+      "campaign": "0916_FLLECE",
+      "term": "MAIN",
+      "item_id": "C64XE0098257",
+      "item_name": "Clove Summit Interchange Jacket",
+      "items": 1,
+      "revenue": 251000.0
     }
   ],
   "product_users": [
@@ -4084,6 +4084,7 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
+<<<<<<< Updated upstream
       "send_id": "CoupounDdayClosed",
       "campaign": "KAKAO_alimtalk",
       "term": "CoupounDdayClosed",
@@ -4092,6 +4093,16 @@
       "user_id": "masked_1dadcfa9ddaf",
       "items": 1,
       "revenue": 31200.0
+=======
+      "send_id": "KAKAO_CH_MENU_1119_WINTERFESTIVAL",
+      "campaign": "KAKAO_CH_MENU_1119_WINTERFESTIVAL",
+      "term": "-",
+      "item_id": "C76YI7340010",
+      "item_name": "TRANS TREKKER SPEED OUTDRY WIDE",
+      "user_id": "262004",
+      "items": 2,
+      "revenue": 264600.0
+>>>>>>> Stashed changes
     },
     {
       "date": "2026-11-30",
@@ -4114,14 +4125,23 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
+<<<<<<< Updated upstream
       "send_id": "KAKAO_CH_MENU_1119_WINTERFESTIVAL",
       "campaign": "KAKAO_CH_MENU_1119_WINTERFESTIVAL",
       "term": "-",
       "item_id": "C66PU5736478",
       "item_name": "Parabolism Creek Fleece Cap",
       "user_id": "masked_4df2c02fb6db",
+=======
+      "send_id": "PointReminder",
+      "campaign": "KAKAO_alimtalk",
+      "term": "PointReminder",
+      "item_id": "C76YU9682010",
+      "item_name": "SAPLAND IV CHUKKA WP OH INFINITY",
+      "user_id": "324838",
+>>>>>>> Stashed changes
       "items": 1,
-      "revenue": 29000.0
+      "revenue": 209000.0
     },
     {
       "date": "2026-11-30",
@@ -4137,6 +4157,36 @@
       "user_id": "masked_2b14386ccb95",
       "items": 1,
       "revenue": 209000.0
+    },
+    {
+      "date": "2026-11-30",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "CoupounDdayClosed",
+      "campaign": "KAKAO_alimtalk",
+      "term": "CoupounDdayClosed",
+      "item_id": "C75PU8700010",
+      "item_name": "Price Stream Sacoche",
+      "user_id": "246836",
+      "items": 1,
+      "revenue": 31200.0
+    },
+    {
+      "date": "2026-11-30",
+      "year": "2026",
+      "mmdd": "0619",
+      "has_group_mmdd": true,
+      "channel": "EDM",
+      "send_id": "EDM_TOP_0619",
+      "campaign": "EDM_TOP_0619",
+      "term": "-",
+      "item_id": "C74YM8678010",
+      "item_name": "M’s Eagle Bay Hybrid Insulation Straight Pants",
+      "user_id": "191344",
+      "items": 1,
+      "revenue": 249000.0
     },
     {
       "date": "2026-11-30",
@@ -4162,6 +4212,36 @@
       "send_id": "0916_FLLECE",
       "campaign": "0916_FLLECE",
       "term": "MAIN",
+      "item_id": "C64XE0098257",
+      "item_name": "Clove Summit Interchange Jacket",
+      "user_id": "238676",
+      "items": 1,
+      "revenue": 251000.0
+    },
+    {
+      "date": "2026-11-30",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MENU_1119_WINTERFESTIVAL",
+      "campaign": "KAKAO_CH_MENU_1119_WINTERFESTIVAL",
+      "term": "-",
+      "item_id": "C66PU5736478",
+      "item_name": "Parabolism Creek Fleece Cap",
+      "user_id": "325424",
+      "items": 1,
+      "revenue": 29000.0
+    },
+    {
+      "date": "2026-11-30",
+      "year": "2026",
+      "mmdd": "0916",
+      "has_group_mmdd": true,
+      "channel": "LMS",
+      "send_id": "0916_FLLECE",
+      "campaign": "0916_FLLECE",
+      "term": "MAIN",
       "item_id": "C74AE4498343",
       "item_name": "Helvetia II Printed Half Snap Fleece",
       "user_id": "masked_bb39ac032aaa",
@@ -4185,6 +4265,7 @@
     },
     {
       "date": "2026-11-30",
+<<<<<<< Updated upstream
       "year": "2026",
       "mmdd": "0916",
       "has_group_mmdd": true,
@@ -4200,6 +4281,8 @@
     },
     {
       "date": "2026-11-30",
+=======
+>>>>>>> Stashed changes
       "year": "",
       "mmdd": "",
       "has_group_mmdd": false,
@@ -4227,6 +4310,7 @@
       "user_id": "masked_1dadcfa9ddaf",
       "items": 1,
       "revenue": 28000.0
+<<<<<<< Updated upstream
     },
     {
       "date": "2026-11-30",
@@ -4272,6 +4356,8 @@
       "user_id": "masked_349e2203902c",
       "items": 1,
       "revenue": 209000.0
+=======
+>>>>>>> Stashed changes
     }
   ],
   "message_log": [

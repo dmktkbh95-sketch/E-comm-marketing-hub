@@ -4859,13 +4859,97 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
+      "send_id": "CoupounDdayClosed",
       "campaign": "KAKAO_alimtalk",
-      "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
-      "item_id": "C74YM3679021",
-      "item_name": "River Point Down Jacket",
+      "term": "CoupounDdayClosed",
+      "item_id": "C74AE8888464",
+      "item_name": "Timber Crest MTR Fleece Full Zip",
       "items": 1,
-      "revenue": 271200.0
+      "revenue": 89000.0
+    },
+    {
+      "date": "2026-09-30",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MENU_0211_NEW_WOMEN",
+      "campaign": "KAKAO_CH_MENU_0211_NEW_WOMEN",
+      "term": "-",
+      "item_id": "C76BK8634083",
+      "item_name": "TELLURIX TITANIUM OUTDRY WIDE",
+      "items": 1,
+      "revenue": 219000.0
+    },
+    {
+      "date": "2026-09-30",
+      "year": "2026",
+      "mmdd": "0924",
+      "has_group_mmdd": true,
+      "channel": "EDM",
+      "send_id": "0924_SOLID_HELVETIA",
+      "campaign": "0924_SOLID_HELVETIA",
+      "term": "BROWN",
+      "item_id": "C74AE5780258",
+      "item_name": "Helvetia II Half Snap Fleece",
+      "items": 1,
+      "revenue": 109000.0
+    },
+    {
+      "date": "2026-09-30",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "PointDdayClosed",
+      "campaign": "KAKAO_alimtalk",
+      "term": "PointDdayClosed",
+      "item_id": "C71FM3447100",
+      "item_name": "Bahama Elite LS Shirt",
+      "items": 1,
+      "revenue": 103200.0
+    },
+    {
+      "date": "2026-09-30",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "CoupounDdayClosed",
+      "campaign": "KAKAO_alimtalk",
+      "term": "CoupounDdayClosed",
+      "item_id": "C76YU0677278",
+      "item_name": "Desor Bowl Bucket",
+      "items": 1,
+      "revenue": 55000.0
+    },
+    {
+      "date": "2026-09-30",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "CoupounDdayClosed",
+      "campaign": "KAKAO_alimtalk",
+      "term": "CoupounDdayClosed",
+      "item_id": "C76YU4957286",
+      "item_name": "HOVERTUBER SNEAK COZY CLOG",
+      "items": 1,
+      "revenue": 169000.0
+    },
+    {
+      "date": "2026-09-30",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "CoupounDdayClosed",
+      "campaign": "KAKAO_alimtalk",
+      "term": "CoupounDdayClosed",
+      "item_id": "C75PU2434010",
+      "item_name": "Price Stream Mini Wallet",
+      "items": 1,
+      "revenue": 12000.0
     },
     {
       "date": "2026-09-30",
@@ -4904,122 +4988,10 @@
       "send_id": "CoupounDdayClosed",
       "campaign": "KAKAO_alimtalk",
       "term": "CoupounDdayClosed",
-      "item_id": "C76YU0677278",
-      "item_name": "Desor Bowl Bucket",
-      "items": 1,
-      "revenue": 55000.0
-    },
-    {
-      "date": "2026-09-30",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "PointDdayClosed",
-      "campaign": "KAKAO_alimtalk",
-      "term": "PointDdayClosed",
-      "item_id": "C71FM3447100",
-      "item_name": "Bahama Elite LS Shirt",
-      "items": 1,
-      "revenue": 103200.0
-    },
-    {
-      "date": "2026-09-30",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "CoupounDdayClosed",
-      "campaign": "KAKAO_alimtalk",
-      "term": "CoupounDdayClosed",
-      "item_id": "C76PU2409010",
-      "item_name": "Price Stream Earphone Case",
-      "items": 1,
-      "revenue": 10000.0
-    },
-    {
-      "date": "2026-09-30",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "PointDdayClosed",
-      "campaign": "KAKAO_alimtalk",
-      "term": "PointDdayClosed",
-      "item_id": "C66BM7922010",
-      "item_name": "VOYAGER FLX PCT",
-      "items": 1,
-      "revenue": 95000.0
-    },
-    {
-      "date": "2026-09-30",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "EDM",
-      "send_id": "EDM_Logo",
-      "campaign": "EDM_TOP",
-      "term": "EDM_Logo",
-      "item_id": "C74AE4498012",
-      "item_name": "Helvetia II Printed Half Snap Fleece",
-      "items": 1,
-      "revenue": 119000.0
-    },
-    {
-      "date": "2026-09-30",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MENU_0921_FLEECE",
-      "campaign": "KAKAO_CH_MENU_0921_FLEECE",
-      "term": "-",
-      "item_id": "C76BI1209053",
-      "item_name": "CRESTWOOD WATERPROOF WIDE",
-      "items": 1,
-      "revenue": 119200.0
-    },
-    {
-      "date": "2026-09-30",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "CoupounDdayClosed",
-      "campaign": "KAKAO_alimtalk",
-      "term": "CoupounDdayClosed",
-      "item_id": "C64YM7587439",
-      "item_name": "M’s Dart Forest Corduroy Shirts",
-      "items": 1,
-      "revenue": 107000.0
-    },
-    {
-      "date": "2026-09-30",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "CoupounDdayClosed",
-      "campaign": "KAKAO_alimtalk",
-      "term": "CoupounDdayClosed",
-      "item_id": "C74AE8888464",
-      "item_name": "Timber Crest MTR Fleece Full Zip",
-      "items": 1,
-      "revenue": 89000.0
-    },
-    {
-      "date": "2026-09-30",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
-      "campaign": "KAKAO_alimtalk",
-      "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
-      "item_id": "C71XE9920010",
-      "item_name": "Centrillium II Jacket",
-      "items": 1,
-      "revenue": 209300.0
+      "item_id": "C76YU9625278",
+      "item_name": "Cabin Cove Long Socks",
+      "items": 2,
+      "revenue": 28000.0
     },
     {
       "date": "2026-09-30",
@@ -5044,10 +5016,80 @@
       "send_id": "CoupounDdayClosed",
       "campaign": "KAKAO_alimtalk",
       "term": "CoupounDdayClosed",
-      "item_id": "C74AR5760343",
-      "item_name": "Helvetia II Printed Cropped Half Snap",
+      "item_id": "C76PU2409010",
+      "item_name": "Price Stream Earphone Case",
       "items": 1,
-      "revenue": 119000.0
+      "revenue": 10000.0
+    },
+    {
+      "date": "2026-09-30",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "CoupounDdayClosed",
+      "campaign": "KAKAO_alimtalk",
+      "term": "CoupounDdayClosed",
+      "item_id": "C76YM9727MUL",
+      "item_name": "M’s Columbia Mid Socks 5 Pack",
+      "items": 1,
+      "revenue": 29000.0
+    },
+    {
+      "date": "2026-09-30",
+      "year": "2026",
+      "mmdd": "0826",
+      "has_group_mmdd": true,
+      "channel": "LMS",
+      "send_id": "0826_LIGHTBACKPACK",
+      "campaign": "0826_LIGHTBACKPACK",
+      "term": "120254093631020427",
+      "item_id": "C74AE8888464",
+      "item_name": "Timber Crest MTR Fleece Full Zip",
+      "items": 1,
+      "revenue": 89000.0
+    },
+    {
+      "date": "2026-09-30",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "CoupounDdayClosed",
+      "campaign": "KAKAO_alimtalk",
+      "term": "CoupounDdayClosed",
+      "item_id": "C64YM7587439",
+      "item_name": "M’s Dart Forest Corduroy Shirts",
+      "items": 1,
+      "revenue": 107000.0
+    },
+    {
+      "date": "2026-09-30",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MENU_0921_FLEECE",
+      "campaign": "KAKAO_CH_MENU_0921_FLEECE",
+      "term": "-",
+      "item_id": "C76BI1209053",
+      "item_name": "CRESTWOOD WATERPROOF WIDE",
+      "items": 1,
+      "revenue": 119200.0
+    },
+    {
+      "date": "2026-09-30",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
+      "campaign": "KAKAO_alimtalk",
+      "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
+      "item_id": "C71XE9920010",
+      "item_name": "Centrillium II Jacket",
+      "items": 1,
+      "revenue": 209300.0
     },
     {
       "date": "2026-09-30",
@@ -5072,10 +5114,52 @@
       "send_id": "CoupounDdayClosed",
       "campaign": "KAKAO_alimtalk",
       "term": "CoupounDdayClosed",
-      "item_id": "C76YM9727MUL",
-      "item_name": "M’s Columbia Mid Socks 5 Pack",
+      "item_id": "C74AR5760343",
+      "item_name": "Helvetia II Printed Cropped Half Snap",
       "items": 1,
-      "revenue": 29000.0
+      "revenue": 119000.0
+    },
+    {
+      "date": "2026-09-30",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "PointDdayClosed",
+      "campaign": "KAKAO_alimtalk",
+      "term": "PointDdayClosed",
+      "item_id": "C66BM7922010",
+      "item_name": "VOYAGER FLX PCT",
+      "items": 1,
+      "revenue": 95000.0
+    },
+    {
+      "date": "2026-09-30",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
+      "campaign": "KAKAO_alimtalk",
+      "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
+      "item_id": "C74YM3679021",
+      "item_name": "River Point Down Jacket",
+      "items": 1,
+      "revenue": 271200.0
+    },
+    {
+      "date": "2026-09-30",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "EDM",
+      "send_id": "EDM_Logo",
+      "campaign": "EDM_TOP",
+      "term": "EDM_Logo",
+      "item_id": "C74AE4498012",
+      "item_name": "Helvetia II Printed Half Snap Fleece",
+      "items": 1,
+      "revenue": 119000.0
     },
     {
       "date": "2026-09-30",
@@ -5107,48 +5191,6 @@
     },
     {
       "date": "2026-09-30",
-      "year": "2026",
-      "mmdd": "0826",
-      "has_group_mmdd": true,
-      "channel": "LMS",
-      "send_id": "0826_LIGHTBACKPACK",
-      "campaign": "0826_LIGHTBACKPACK",
-      "term": "120254093631020427",
-      "item_id": "C74AE8888464",
-      "item_name": "Timber Crest MTR Fleece Full Zip",
-      "items": 1,
-      "revenue": 89000.0
-    },
-    {
-      "date": "2026-09-30",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "CoupounDdayClosed",
-      "campaign": "KAKAO_alimtalk",
-      "term": "CoupounDdayClosed",
-      "item_id": "C76YU4957286",
-      "item_name": "HOVERTUBER SNEAK COZY CLOG",
-      "items": 1,
-      "revenue": 169000.0
-    },
-    {
-      "date": "2026-09-30",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MENU_0211_NEW_WOMEN",
-      "campaign": "KAKAO_CH_MENU_0211_NEW_WOMEN",
-      "term": "-",
-      "item_id": "C76BK8634083",
-      "item_name": "TELLURIX TITANIUM OUTDRY WIDE",
-      "items": 1,
-      "revenue": 219000.0
-    },
-    {
-      "date": "2026-09-30",
       "year": "",
       "mmdd": "",
       "has_group_mmdd": false,
@@ -5174,6 +5216,68 @@
       "item_name": "Timber Crest MTR Fleece Full Zip",
       "items": 1,
       "revenue": 89000.0
+    }
+  ],
+  "product_users": [
+    {
+      "date": "2026-09-30",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MENU_0211_NEW_WOMEN",
+      "campaign": "KAKAO_CH_MENU_0211_NEW_WOMEN",
+      "term": "-",
+      "item_id": "C76BK8634083",
+      "item_name": "TELLURIX TITANIUM OUTDRY WIDE",
+      "user_id": "314675",
+      "items": 1,
+      "revenue": 219000.0
+    },
+    {
+      "date": "2026-09-30",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "kakao_coupon_welcom",
+      "campaign": "KAKAO_CH_event",
+      "term": "kakao_coupon_welcom",
+      "item_id": "C76YI8698100",
+      "item_name": "KONOS FEATHERWEIGHT WATERPROOF BOA WIDE",
+      "user_id": "214184",
+      "items": 1,
+      "revenue": 189000.0
+    },
+    {
+      "date": "2026-09-30",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "CoupounDdayClosed",
+      "campaign": "KAKAO_alimtalk",
+      "term": "CoupounDdayClosed",
+      "item_id": "C76YU4957286",
+      "item_name": "HOVERTUBER SNEAK COZY CLOG",
+      "user_id": "76313",
+      "items": 1,
+      "revenue": 169000.0
+    },
+    {
+      "date": "2026-09-30",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "CoupounDdayClosed",
+      "campaign": "KAKAO_alimtalk",
+      "term": "CoupounDdayClosed",
+      "item_id": "C74AR5760343",
+      "item_name": "Helvetia II Printed Cropped Half Snap",
+      "user_id": "144084",
+      "items": 1,
+      "revenue": 119000.0
     },
     {
       "date": "2026-09-30",
@@ -5186,22 +5290,9 @@
       "term": "CoupounDdayClosed",
       "item_id": "C75PU2434010",
       "item_name": "Price Stream Mini Wallet",
+      "user_id": "254718",
       "items": 1,
       "revenue": 12000.0
-    },
-    {
-      "date": "2026-09-30",
-      "year": "2026",
-      "mmdd": "0924",
-      "has_group_mmdd": true,
-      "channel": "EDM",
-      "send_id": "0924_SOLID_HELVETIA",
-      "campaign": "0924_SOLID_HELVETIA",
-      "term": "BROWN",
-      "item_id": "C74AE5780258",
-      "item_name": "Helvetia II Half Snap Fleece",
-      "items": 1,
-      "revenue": 109000.0
     },
     {
       "date": "2026-09-30",
@@ -5209,8 +5300,9 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "CoupounDdayClosed",
+      "send_id": "PointDdayClosed",
       "campaign": "KAKAO_alimtalk",
+<<<<<<< Updated upstream
       "term": "CoupounDdayClosed",
       "item_id": "C76YU9625278",
       "item_name": "Cabin Cove Long Socks",
@@ -5248,6 +5340,14 @@
       "user_id": "masked_e191506dc3e0",
       "items": 1,
       "revenue": 55000.0
+=======
+      "term": "PointDdayClosed",
+      "item_id": "C66BM7922010",
+      "item_name": "VOYAGER FLX PCT",
+      "user_id": "296100",
+      "items": 1,
+      "revenue": 95000.0
+>>>>>>> Stashed changes
     },
     {
       "date": "2026-09-30",
@@ -5270,14 +5370,23 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
+<<<<<<< Updated upstream
       "send_id": "KAKAO_CH_MENU_0211_NEW_WOMEN",
       "campaign": "KAKAO_CH_MENU_0211_NEW_WOMEN",
       "term": "-",
       "item_id": "C76BK8634083",
       "item_name": "TELLURIX TITANIUM OUTDRY WIDE",
       "user_id": "masked_b3341cc78c6b",
+=======
+      "send_id": "CoupounDdayClosed",
+      "campaign": "KAKAO_alimtalk",
+      "term": "CoupounDdayClosed",
+      "item_id": "C76YU9625278",
+      "item_name": "Cabin Cove Long Socks",
+      "user_id": "295621",
+>>>>>>> Stashed changes
       "items": 1,
-      "revenue": 219000.0
+      "revenue": 14000.0
     },
     {
       "date": "2026-09-30",
@@ -5288,11 +5397,77 @@
       "send_id": "KAKAO_CH_MENU_0921_FLEECE",
       "campaign": "KAKAO_CH_MENU_0921_FLEECE",
       "term": "-",
+<<<<<<< Updated upstream
       "item_id": "C76BI1209053",
       "item_name": "CRESTWOOD WATERPROOF WIDE",
       "user_id": "masked_f90e7199781e",
+=======
+      "item_id": "C65YU0619191",
+      "item_name": "Arrow CoveⅡ Bucket",
+      "user_id": "225294",
+>>>>>>> Stashed changes
       "items": 1,
-      "revenue": 119200.0
+      "revenue": 35000.0
+    },
+    {
+      "date": "2026-09-30",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_2",
+      "campaign": "KAKAO_alimtalk",
+      "term": "KAKAO_alimtalk_0623NEWMEMBERS_2",
+      "item_id": "C74YM3679021",
+      "item_name": "River Point Down Jacket",
+      "user_id": "315051",
+      "items": 1,
+      "revenue": 271200.0
+    },
+    {
+      "date": "2026-09-30",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "CoupounDdayClosed",
+      "campaign": "KAKAO_alimtalk",
+      "term": "CoupounDdayClosed",
+      "item_id": "C76YM9727MUL",
+      "item_name": "M’s Columbia Mid Socks 5 Pack",
+      "user_id": "295621",
+      "items": 1,
+      "revenue": 29000.0
+    },
+    {
+      "date": "2026-09-30",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "CoupounDdayClosed",
+      "campaign": "KAKAO_alimtalk",
+      "term": "CoupounDdayClosed",
+      "item_id": "C76YU9625278",
+      "item_name": "Cabin Cove Long Socks",
+      "user_id": "144084",
+      "items": 1,
+      "revenue": 14000.0
+    },
+    {
+      "date": "2026-09-30",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "CoupounDdayClosed",
+      "campaign": "KAKAO_alimtalk",
+      "term": "CoupounDdayClosed",
+      "item_id": "C76PU2409851",
+      "item_name": "Price Stream Earphone Case",
+      "user_id": "254718",
+      "items": 1,
+      "revenue": 10000.0
     },
     {
       "date": "2026-09-30",
@@ -5315,6 +5490,7 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
+<<<<<<< Updated upstream
       "send_id": "CoupounDdayClosed",
       "campaign": "KAKAO_alimtalk",
       "term": "CoupounDdayClosed",
@@ -5368,6 +5544,16 @@
       "user_id": "masked_eb24d53b4d0a",
       "items": 1,
       "revenue": 189000.0
+=======
+      "send_id": "KAKAO_CH_MENU_0921_FLEECE",
+      "campaign": "KAKAO_CH_MENU_0921_FLEECE",
+      "term": "-",
+      "item_id": "C76BI1209053",
+      "item_name": "CRESTWOOD WATERPROOF WIDE",
+      "user_id": "315000",
+      "items": 1,
+      "revenue": 119200.0
+>>>>>>> Stashed changes
     },
     {
       "date": "2026-09-30",
@@ -5393,11 +5579,17 @@
       "send_id": "CoupounDdayClosed",
       "campaign": "KAKAO_alimtalk",
       "term": "CoupounDdayClosed",
+<<<<<<< Updated upstream
       "item_id": "C76PU2409851",
       "item_name": "Price Stream Earphone Case",
       "user_id": "masked_0e25b535124f",
+=======
+      "item_id": "C76YU0677278",
+      "item_name": "Desor Bowl Bucket",
+      "user_id": "17481",
+>>>>>>> Stashed changes
       "items": 1,
-      "revenue": 10000.0
+      "revenue": 55000.0
     },
     {
       "date": "2026-09-30",
@@ -5405,8 +5597,9 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_2",
+      "send_id": "CoupounDdayClosed",
       "campaign": "KAKAO_alimtalk",
+<<<<<<< Updated upstream
       "term": "KAKAO_alimtalk_0623NEWMEMBERS_2",
       "item_id": "C74YM3679021",
       "item_name": "River Point Down Jacket",
@@ -5428,6 +5621,14 @@
       "user_id": "masked_b3112cb0882e",
       "items": 1,
       "revenue": 109000.0
+=======
+      "term": "CoupounDdayClosed",
+      "item_id": "C76YL9726MUL",
+      "item_name": "W’s Columbia Mid Length Mix Socks 5 Pack",
+      "user_id": "208329",
+      "items": 1,
+      "revenue": 29000.0
+>>>>>>> Stashed changes
     },
     {
       "date": "2026-09-30",
@@ -5468,9 +5669,13 @@
       "send_id": "CoupounDdayClosed",
       "campaign": "KAKAO_alimtalk",
       "term": "CoupounDdayClosed",
-      "item_id": "C74AE8888010",
+      "item_id": "C74AE8888464",
       "item_name": "Timber Crest MTR Fleece Full Zip",
+<<<<<<< Updated upstream
       "user_id": "masked_005f7e26a17b",
+=======
+      "user_id": "208329",
+>>>>>>> Stashed changes
       "items": 1,
       "revenue": 89000.0
     },
@@ -5483,9 +5688,28 @@
       "send_id": "CoupounDdayClosed",
       "campaign": "KAKAO_alimtalk",
       "term": "CoupounDdayClosed",
+      "item_id": "C64YM7587439",
+      "item_name": "M’s Dart Forest Corduroy Shirts",
+      "user_id": "314066",
+      "items": 1,
+      "revenue": 107000.0
+    },
+    {
+      "date": "2026-09-30",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "PointDdayClosed",
+      "campaign": "KAKAO_alimtalk",
+      "term": "PointDdayClosed",
       "item_id": "C76YM9727MUL",
       "item_name": "M’s Columbia Mid Socks 5 Pack",
+<<<<<<< Updated upstream
       "user_id": "masked_f1d1ccd17d10",
+=======
+      "user_id": "254923",
+>>>>>>> Stashed changes
       "items": 1,
       "revenue": 29000.0
     },
@@ -5494,6 +5718,7 @@
       "year": "",
       "mmdd": "",
       "has_group_mmdd": false,
+<<<<<<< Updated upstream
       "channel": "KAKAO",
       "send_id": "CoupounDdayClosed",
       "campaign": "KAKAO_alimtalk",
@@ -5539,6 +5764,8 @@
       "year": "",
       "mmdd": "",
       "has_group_mmdd": false,
+=======
+>>>>>>> Stashed changes
       "channel": "EDM",
       "send_id": "EDM_Logo",
       "campaign": "EDM_TOP",
@@ -5551,6 +5778,7 @@
     },
     {
       "date": "2026-09-30",
+<<<<<<< Updated upstream
       "year": "",
       "mmdd": "",
       "has_group_mmdd": false,
@@ -5561,8 +5789,20 @@
       "item_id": "C74AR5760343",
       "item_name": "Helvetia II Printed Cropped Half Snap",
       "user_id": "masked_eb4fc4569524",
+=======
+      "year": "2026",
+      "mmdd": "0924",
+      "has_group_mmdd": true,
+      "channel": "EDM",
+      "send_id": "0924_SOLID_HELVETIA",
+      "campaign": "0924_SOLID_HELVETIA",
+      "term": "BROWN",
+      "item_id": "C74AE5780258",
+      "item_name": "Helvetia II Half Snap Fleece",
+      "user_id": "188988",
+>>>>>>> Stashed changes
       "items": 1,
-      "revenue": 119000.0
+      "revenue": 109000.0
     },
     {
       "date": "2026-09-30",
@@ -5573,6 +5813,7 @@
       "send_id": "CoupounDdayClosed",
       "campaign": "KAKAO_alimtalk",
       "term": "CoupounDdayClosed",
+<<<<<<< Updated upstream
       "item_id": "C76YL9726MUL",
       "item_name": "W’s Columbia Mid Length Mix Socks 5 Pack",
       "user_id": "masked_e2206f33dee1",
@@ -5621,8 +5862,28 @@
       "item_id": "C74AE8888464",
       "item_name": "Timber Crest MTR Fleece Full Zip",
       "user_id": "masked_e2206f33dee1",
+=======
+      "item_id": "C74AE8888010",
+      "item_name": "Timber Crest MTR Fleece Full Zip",
+      "user_id": "297852",
+>>>>>>> Stashed changes
       "items": 1,
       "revenue": 89000.0
+    },
+    {
+      "date": "2026-09-30",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "CoupounDdayClosed",
+      "campaign": "KAKAO_alimtalk",
+      "term": "CoupounDdayClosed",
+      "item_id": "C76PU2409010",
+      "item_name": "Price Stream Earphone Case",
+      "user_id": "254718",
+      "items": 1,
+      "revenue": 10000.0
     }
   ],
   "message_log": [

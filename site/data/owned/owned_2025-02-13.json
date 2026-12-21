@@ -2746,17 +2746,31 @@
   "products": [
     {
       "date": "2025-02-13",
+      "year": "2025",
+      "mmdd": "0212",
+      "has_group_mmdd": true,
+      "channel": "LMS",
+      "send_id": "LMS_ECOM_0212_backpack",
+      "campaign": "LMS_ECOM_0212_backpack",
+      "term": "LMS_ECOM_0212_backpack",
+      "item_id": "C46YU0204010",
+      "item_name": "Cove to Butte ™ 30 BACKPACK",
+      "items": 4,
+      "revenue": 332000.0
+    },
+    {
+      "date": "2025-02-13",
       "year": "",
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MENU_0206_BACKPACK_2",
-      "campaign": "KAKAO_CH_MENU_0206_BACKPACK_2",
-      "term": "-",
-      "item_id": "C65YU0366010",
-      "item_name": "REDWOOD™30 N.PLUS BACKPACK",
+      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_2",
+      "campaign": "KAKAO_alimtalk",
+      "term": "KAKAO_alimtalk_0623NEWMEMBERS_2",
+      "item_id": "C65BK5371271",
+      "item_name": "CRESTWOOD MID WATERPROOF",
       "items": 1,
-      "revenue": 149000.0
+      "revenue": 111300.0
     },
     {
       "date": "2025-02-13",
@@ -2767,10 +2781,10 @@
       "send_id": "KAKAO_CH_MESSAGE_0206_BACKPACK1",
       "campaign": "KAKAO_CH_MESSAGE_0206_BACKPACK1",
       "term": "-",
-      "item_id": "C54AR7330010",
-      "item_name": "Helvetia™ II Cropped Half Snap Fleece",
-      "items": 1,
-      "revenue": 63200.0
+      "item_id": "C46YU0204010",
+      "item_name": "Cove to Butte ™ 30 BACKPACK",
+      "items": 2,
+      "revenue": 166000.0
     },
     {
       "date": "2025-02-13",
@@ -2794,25 +2808,11 @@
       "channel": "LMS",
       "send_id": "LMS_ECOM_0212_backpack",
       "campaign": "LMS_ECOM_0212_backpack",
-      "term": "-",
-      "item_id": "C65YU0371010",
-      "item_name": "Ashley Cove 30L Backpack",
-      "items": 1,
-      "revenue": 111200.0
-    },
-    {
-      "date": "2025-02-13",
-      "year": "2025",
-      "mmdd": "0212",
-      "has_group_mmdd": true,
-      "channel": "LMS",
-      "send_id": "LMS_ECOM_0212_backpack",
-      "campaign": "LMS_ECOM_0212_backpack",
       "term": "LMS_ECOM_0212_backpack",
-      "item_id": "C46RUS175030",
-      "item_name": "HIKE CREW MEDIUM WEIGHT",
-      "items": 2,
-      "revenue": 36000.0
+      "item_id": "C65BM7679202",
+      "item_name": "NEWTON RIDGE™ BC NB",
+      "items": 1,
+      "revenue": 97300.0
     },
     {
       "date": "2025-02-13",
@@ -2837,164 +2837,10 @@
       "send_id": "LMS_ECOM_0212_backpack",
       "campaign": "LMS_ECOM_0212_backpack",
       "term": "LMS_ECOM_0212_backpack",
-      "item_id": "C65UU0951010",
-      "item_name": "Trail Traveler™ Water Bottle Sling",
-      "items": 1,
-      "revenue": 35000.0
-    },
-    {
-      "date": "2025-02-13",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "Birthday",
-      "campaign": "KAKAO_alimtalk",
-      "term": "Birthday",
-      "item_id": "C65CT9272010",
-      "item_name": "Provisions™ Ball Cap",
-      "items": 1,
-      "revenue": 35000.0
-    },
-    {
-      "date": "2025-02-13",
-      "year": "2025",
-      "mmdd": "0212",
-      "has_group_mmdd": true,
-      "channel": "LMS",
-      "send_id": "LMS_ECOM_0212_backpack",
-      "campaign": "LMS_ECOM_0212_backpack",
-      "term": "LMS_ECOM_0212_backpack",
-      "item_id": "C46YU0204010",
-      "item_name": "Cove to Butte ™ 30 BACKPACK",
-      "items": 4,
-      "revenue": 332000.0
-    },
-    {
-      "date": "2025-02-13",
-      "year": "2025",
-      "mmdd": "0206",
-      "has_group_mmdd": true,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MESSAGE_0206_BACKPACK1",
-      "campaign": "KAKAO_CH_MESSAGE_0206_BACKPACK1",
-      "term": "-",
-      "item_id": "C46YU0204010",
-      "item_name": "Cove to Butte ™ 30 BACKPACK",
+      "item_id": "C46RUS175030",
+      "item_name": "HIKE CREW MEDIUM WEIGHT",
       "items": 2,
-      "revenue": 166000.0
-    },
-    {
-      "date": "2025-02-13",
-      "year": "2025",
-      "mmdd": "0207",
-      "has_group_mmdd": true,
-      "channel": "LMS",
-      "send_id": "LMS_ECOM_0207_HikingBootsSale",
-      "campaign": "(direct)",
-      "term": "LMS_ECOM_0207_HikingBootsSale",
-      "item_id": "C65YU0371010",
-      "item_name": "Ashley Cove 30L Backpack",
-      "items": 1,
-      "revenue": 111200.0
-    },
-    {
-      "date": "2025-02-13",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
-      "campaign": "KAKAO_alimtalk",
-      "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
-      "item_id": "C56CT9272366",
-      "item_name": "Provisions™ Ball Cap",
-      "items": 1,
-      "revenue": 35000.0
-    },
-    {
-      "date": "2025-02-13",
-      "year": "2025",
-      "mmdd": "0207",
-      "has_group_mmdd": true,
-      "channel": "LMS",
-      "send_id": "LMS_ECOM_0207_WinterSpecialOffer",
-      "campaign": "LMS_ECOM_0207_WinterSpecialOffer",
-      "term": "-",
-      "item_id": "C46YU0204010",
-      "item_name": "Cove to Butte ™ 30 BACKPACK",
-      "items": 1,
-      "revenue": 83000.0
-    },
-    {
-      "date": "2025-02-13",
-      "year": "2025",
-      "mmdd": "0212",
-      "has_group_mmdd": true,
-      "channel": "LMS",
-      "send_id": "LMS_ECOM_0212_backpack",
-      "campaign": "LMS_ECOM_0212_backpack",
-      "term": "LMS_ECOM_0212_backpack",
-      "item_id": "C65PU2409010",
-      "item_name": "Price Stream™ Earphone Case",
-      "items": 2,
-      "revenue": 20000.0
-    },
-    {
-      "date": "2025-02-13",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MENU_0123_PEAKFREACK",
-      "campaign": "KAKAO_CH_MENU_0123_PEAKFREACK",
-      "term": "-",
-      "item_id": "C56UU4597352",
-      "item_name": "Triple Canyon™ 24L Backpack",
-      "items": 1,
-      "revenue": 119200.0
-    },
-    {
-      "date": "2025-02-13",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_alimtalk",
-      "campaign": "KAKAO_alimtalk",
-      "term": "-",
-      "item_id": "C56PU5586191",
-      "item_name": "Keith Heights™ Flight Cap",
-      "items": 1,
-      "revenue": 55200.0
-    },
-    {
-      "date": "2025-02-13",
-      "year": "2025",
-      "mmdd": "0212",
-      "has_group_mmdd": true,
-      "channel": "LMS",
-      "send_id": "LMS_ECOM_0212_backpack",
-      "campaign": "LMS_ECOM_0212_backpack",
-      "term": "-",
-      "item_id": "C46YU0204010",
-      "item_name": "Cove to Butte ™ 30 BACKPACK",
-      "items": 1,
-      "revenue": 83000.0
-    },
-    {
-      "date": "2025-02-13",
-      "year": "2025",
-      "mmdd": "0212",
-      "has_group_mmdd": true,
-      "channel": "LMS",
-      "send_id": "LMS_ECOM_0212_backpack",
-      "campaign": "LMS_ECOM_0212_backpack",
-      "term": "LMS_ECOM_0212_backpack",
-      "item_id": "C65YU0371010",
-      "item_name": "Ashley Cove 30L Backpack",
-      "items": 3,
-      "revenue": 333600.0
+      "revenue": 36000.0
     },
     {
       "date": "2025-02-13",
@@ -3009,20 +2855,6 @@
       "item_name": "Castle Rock 15L Backpack",
       "items": 1,
       "revenue": 79000.0
-    },
-    {
-      "date": "2025-02-13",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "Restock",
-      "campaign": "KAKAO_CH_MENU_BLACKFRIDAY",
-      "term": "Restock",
-      "item_id": "C54AE5780366",
-      "item_name": "Helvetia™ II Half Snap Fleece",
-      "items": 1,
-      "revenue": 63200.0
     },
     {
       "date": "2025-02-13",
@@ -3058,13 +2890,55 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_2",
+      "send_id": "Birthday",
       "campaign": "KAKAO_alimtalk",
-      "term": "KAKAO_alimtalk_0623NEWMEMBERS_2",
-      "item_id": "C65BK5371271",
-      "item_name": "CRESTWOOD MID WATERPROOF",
+      "term": "Birthday",
+      "item_id": "C65CT9272010",
+      "item_name": "Provisions™ Ball Cap",
       "items": 1,
-      "revenue": 111300.0
+      "revenue": 35000.0
+    },
+    {
+      "date": "2025-02-13",
+      "year": "2025",
+      "mmdd": "0206",
+      "has_group_mmdd": true,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MESSAGE_0206_BACKPACK1",
+      "campaign": "KAKAO_CH_MESSAGE_0206_BACKPACK1",
+      "term": "-",
+      "item_id": "C54AR7330010",
+      "item_name": "Helvetia™ II Cropped Half Snap Fleece",
+      "items": 1,
+      "revenue": 63200.0
+    },
+    {
+      "date": "2025-02-13",
+      "year": "2025",
+      "mmdd": "0207",
+      "has_group_mmdd": true,
+      "channel": "LMS",
+      "send_id": "LMS_ECOM_0207_HikingBootsSale",
+      "campaign": "(direct)",
+      "term": "LMS_ECOM_0207_HikingBootsSale",
+      "item_id": "C65YU0371010",
+      "item_name": "Ashley Cove 30L Backpack",
+      "items": 1,
+      "revenue": 111200.0
+    },
+    {
+      "date": "2025-02-13",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MENU_0123_PEAKFREACK",
+      "campaign": "KAKAO_CH_MENU_0123_PEAKFREACK",
+      "term": "-",
+      "item_id": "C56UU4597352",
+      "item_name": "Triple Canyon™ 24L Backpack",
+      "items": 1,
+      "revenue": 119200.0
     },
     {
       "date": "2025-02-13",
@@ -3075,10 +2949,108 @@
       "send_id": "LMS_ECOM_0212_backpack",
       "campaign": "LMS_ECOM_0212_backpack",
       "term": "LMS_ECOM_0212_backpack",
-      "item_id": "C65BM7679202",
-      "item_name": "NEWTON RIDGE™ BC NB",
+      "item_id": "C65PU2409010",
+      "item_name": "Price Stream™ Earphone Case",
+      "items": 2,
+      "revenue": 20000.0
+    },
+    {
+      "date": "2025-02-13",
+      "year": "2025",
+      "mmdd": "0212",
+      "has_group_mmdd": true,
+      "channel": "LMS",
+      "send_id": "LMS_ECOM_0212_backpack",
+      "campaign": "LMS_ECOM_0212_backpack",
+      "term": "-",
+      "item_id": "C46YU0204010",
+      "item_name": "Cove to Butte ™ 30 BACKPACK",
       "items": 1,
-      "revenue": 97300.0
+      "revenue": 83000.0
+    },
+    {
+      "date": "2025-02-13",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "Restock",
+      "campaign": "KAKAO_CH_MENU_BLACKFRIDAY",
+      "term": "Restock",
+      "item_id": "C54AE5780366",
+      "item_name": "Helvetia™ II Half Snap Fleece",
+      "items": 1,
+      "revenue": 63200.0
+    },
+    {
+      "date": "2025-02-13",
+      "year": "2025",
+      "mmdd": "0207",
+      "has_group_mmdd": true,
+      "channel": "LMS",
+      "send_id": "LMS_ECOM_0207_WinterSpecialOffer",
+      "campaign": "LMS_ECOM_0207_WinterSpecialOffer",
+      "term": "-",
+      "item_id": "C46YU0204010",
+      "item_name": "Cove to Butte ™ 30 BACKPACK",
+      "items": 1,
+      "revenue": 83000.0
+    },
+    {
+      "date": "2025-02-13",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
+      "campaign": "KAKAO_alimtalk",
+      "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
+      "item_id": "C56CT9272366",
+      "item_name": "Provisions™ Ball Cap",
+      "items": 1,
+      "revenue": 35000.0
+    },
+    {
+      "date": "2025-02-13",
+      "year": "2025",
+      "mmdd": "0212",
+      "has_group_mmdd": true,
+      "channel": "LMS",
+      "send_id": "LMS_ECOM_0212_backpack",
+      "campaign": "LMS_ECOM_0212_backpack",
+      "term": "LMS_ECOM_0212_backpack",
+      "item_id": "C65UU0951010",
+      "item_name": "Trail Traveler™ Water Bottle Sling",
+      "items": 1,
+      "revenue": 35000.0
+    },
+    {
+      "date": "2025-02-13",
+      "year": "2025",
+      "mmdd": "0207",
+      "has_group_mmdd": true,
+      "channel": "LMS",
+      "send_id": "LMS_ECOM_0207_HikingBootsSale",
+      "campaign": "LMS_ECOM_0207_HikingBootsSale",
+      "term": "LMS_ECOM_0207_HikingBootsSale",
+      "item_id": "C56BM0225010",
+      "item_name": "FACET™ 75 EQUINOX™",
+      "items": 1,
+      "revenue": 139300.0
+    },
+    {
+      "date": "2025-02-13",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MENU_0206_BACKPACK_2",
+      "campaign": "KAKAO_CH_MENU_0206_BACKPACK_2",
+      "term": "-",
+      "item_id": "C65YU0366010",
+      "item_name": "REDWOOD™30 N.PLUS BACKPACK",
+      "items": 1,
+      "revenue": 149000.0
     },
     {
       "date": "2025-02-13",
@@ -3102,11 +3074,11 @@
       "channel": "LMS",
       "send_id": "LMS_ECOM_0212_backpack",
       "campaign": "LMS_ECOM_0212_backpack",
-      "term": "LMS_ECOM_0212_backpack",
-      "item_id": "C46BK4552305",
-      "item_name": "NEWTON RIDGE™ PLUS WATERPROOF AMPED WIDE",
+      "term": "-",
+      "item_id": "C65YU0371010",
+      "item_name": "Ashley Cove 30L Backpack",
       "items": 1,
-      "revenue": 55000.0
+      "revenue": 111200.0
     },
     {
       "date": "2025-02-13",
@@ -3124,22 +3096,51 @@
     },
     {
       "date": "2025-02-13",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_alimtalk",
+      "campaign": "KAKAO_alimtalk",
+      "term": "-",
+      "item_id": "C56PU5586191",
+      "item_name": "Keith Heights™ Flight Cap",
+      "items": 1,
+      "revenue": 55200.0
+    },
+    {
+      "date": "2025-02-13",
       "year": "2025",
-      "mmdd": "0207",
+      "mmdd": "0212",
       "has_group_mmdd": true,
       "channel": "LMS",
-      "send_id": "LMS_ECOM_0207_HikingBootsSale",
-      "campaign": "LMS_ECOM_0207_HikingBootsSale",
-      "term": "LMS_ECOM_0207_HikingBootsSale",
-      "item_id": "C56BM0225010",
-      "item_name": "FACET™ 75 EQUINOX™",
+      "send_id": "LMS_ECOM_0212_backpack",
+      "campaign": "LMS_ECOM_0212_backpack",
+      "term": "LMS_ECOM_0212_backpack",
+      "item_id": "C65YU0371010",
+      "item_name": "Ashley Cove 30L Backpack",
+      "items": 3,
+      "revenue": 333600.0
+    },
+    {
+      "date": "2025-02-13",
+      "year": "2025",
+      "mmdd": "0212",
+      "has_group_mmdd": true,
+      "channel": "LMS",
+      "send_id": "LMS_ECOM_0212_backpack",
+      "campaign": "LMS_ECOM_0212_backpack",
+      "term": "LMS_ECOM_0212_backpack",
+      "item_id": "C46BK4552305",
+      "item_name": "NEWTON RIDGE™ PLUS WATERPROOF AMPED WIDE",
       "items": 1,
-      "revenue": 139300.0
+      "revenue": 55000.0
     }
   ],
   "product_users": [
     {
       "date": "2025-02-13",
+<<<<<<< Updated upstream
       "year": "",
       "mmdd": "",
       "has_group_mmdd": false,
@@ -3170,6 +3171,8 @@
     },
     {
       "date": "2025-02-13",
+=======
+>>>>>>> Stashed changes
       "year": "2025",
       "mmdd": "0212",
       "has_group_mmdd": true,
@@ -3200,6 +3203,7 @@
     },
     {
       "date": "2025-02-13",
+<<<<<<< Updated upstream
       "year": "2025",
       "mmdd": "0212",
       "has_group_mmdd": true,
@@ -3215,18 +3219,27 @@
     },
     {
       "date": "2025-02-13",
+=======
+>>>>>>> Stashed changes
       "year": "",
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "Birthday",
+      "send_id": "PointReminder",
       "campaign": "KAKAO_alimtalk",
+<<<<<<< Updated upstream
       "term": "Birthday",
       "item_id": "C56PU5586012",
       "item_name": "Keith Heights™ Flight Cap",
       "user_id": "masked_4f3d6751a7fe",
+=======
+      "term": "PointReminder",
+      "item_id": "C56YU5200191",
+      "item_name": "HOVERTUBER OMNI-TECH",
+      "user_id": "828806305.1709815312",
+>>>>>>> Stashed changes
       "items": 1,
-      "revenue": 55200.0
+      "revenue": 90300.0
     },
     {
       "date": "2025-02-13",
@@ -3234,14 +3247,23 @@
       "mmdd": "0207",
       "has_group_mmdd": true,
       "channel": "LMS",
+<<<<<<< Updated upstream
       "send_id": "LMS_ECOM_0207_HikingBootsSale",
       "campaign": "LMS_ECOM_0207_HikingBootsSale",
       "term": "LMS_ECOM_0207_HikingBootsSale",
       "item_id": "C56BM0225010",
       "item_name": "FACET™ 75 EQUINOX™",
       "user_id": "masked_dc8808afb1e4",
+=======
+      "send_id": "LMS_ECOM_0207_WinterSpecialOffer",
+      "campaign": "LMS_ECOM_0207_WinterSpecialOffer",
+      "term": "-",
+      "item_id": "C46YU0204010",
+      "item_name": "Cove to Butte ™ 30 BACKPACK",
+      "user_id": "512189132.1738896599",
+>>>>>>> Stashed changes
       "items": 1,
-      "revenue": 139300.0
+      "revenue": 83000.0
     },
     {
       "date": "2025-02-13",
@@ -3260,6 +3282,7 @@
     },
     {
       "date": "2025-02-13",
+<<<<<<< Updated upstream
       "year": "",
       "mmdd": "",
       "has_group_mmdd": false,
@@ -3270,8 +3293,35 @@
       "item_id": "C54WE4714010",
       "item_name": "Hikebound™ II Interchange Jacket",
       "user_id": "masked_557359876dac",
+=======
+      "year": "2025",
+      "mmdd": "0212",
+      "has_group_mmdd": true,
+      "channel": "LMS",
+      "send_id": "LMS_ECOM_0212_backpack",
+      "campaign": "LMS_ECOM_0212_backpack",
+      "term": "LMS_ECOM_0212_backpack",
+      "item_id": "C65PU8664010",
+      "item_name": "Castle Rock 15L Backpack",
+      "user_id": "649888313.1697462688",
+>>>>>>> Stashed changes
       "items": 1,
-      "revenue": 167300.0
+      "revenue": 79000.0
+    },
+    {
+      "date": "2025-02-13",
+      "year": "2025",
+      "mmdd": "0212",
+      "has_group_mmdd": true,
+      "channel": "LMS",
+      "send_id": "LMS_ECOM_0212_backpack",
+      "campaign": "LMS_ECOM_0212_backpack",
+      "term": "-",
+      "item_id": "C46YU0204010",
+      "item_name": "Cove to Butte ™ 30 BACKPACK",
+      "user_id": "196497354.1739415218",
+      "items": 1,
+      "revenue": 83000.0
     },
     {
       "date": "2025-02-13",
@@ -3290,6 +3340,7 @@
     },
     {
       "date": "2025-02-13",
+<<<<<<< Updated upstream
       "year": "",
       "mmdd": "",
       "has_group_mmdd": false,
@@ -3300,8 +3351,80 @@
       "item_id": "C56CT9272366",
       "item_name": "Provisions™ Ball Cap",
       "user_id": "masked_a434bfa3383b",
+=======
+      "year": "2025",
+      "mmdd": "0212",
+      "has_group_mmdd": true,
+      "channel": "LMS",
+      "send_id": "LMS_ECOM_0212_backpack",
+      "campaign": "LMS_ECOM_0212_backpack",
+      "term": "LMS_ECOM_0212_backpack",
+      "item_id": "C46YU0204010",
+      "item_name": "Cove to Butte ™ 30 BACKPACK",
+      "user_id": "2117706834.1739418992",
+>>>>>>> Stashed changes
       "items": 1,
-      "revenue": 35000.0
+      "revenue": 83000.0
+    },
+    {
+      "date": "2025-02-13",
+      "year": "2025",
+      "mmdd": "0212",
+      "has_group_mmdd": true,
+      "channel": "LMS",
+      "send_id": "LMS_ECOM_0212_backpack",
+      "campaign": "LMS_ECOM_0212_backpack",
+      "term": "LMS_ECOM_0212_backpack",
+      "item_id": "C46YU0204010",
+      "item_name": "Cove to Butte ™ 30 BACKPACK",
+      "user_id": "243533819.1739414184",
+      "items": 1,
+      "revenue": 83000.0
+    },
+    {
+      "date": "2025-02-13",
+      "year": "2025",
+      "mmdd": "0212",
+      "has_group_mmdd": true,
+      "channel": "LMS",
+      "send_id": "LMS_ECOM_0212_backpack",
+      "campaign": "LMS_ECOM_0212_backpack",
+      "term": "LMS_ECOM_0212_backpack",
+      "item_id": "C46RUS175030",
+      "item_name": "HIKE CREW MEDIUM WEIGHT",
+      "user_id": "2097982811.1739419955",
+      "items": 2,
+      "revenue": 36000.0
+    },
+    {
+      "date": "2025-02-13",
+      "year": "2025",
+      "mmdd": "0212",
+      "has_group_mmdd": true,
+      "channel": "LMS",
+      "send_id": "LMS_ECOM_0212_backpack",
+      "campaign": "LMS_ECOM_0212_backpack",
+      "term": "LMS_ECOM_0212_backpack",
+      "item_id": "C65YU0371010",
+      "item_name": "Ashley Cove 30L Backpack",
+      "user_id": "369018059.1737631429",
+      "items": 1,
+      "revenue": 111200.0
+    },
+    {
+      "date": "2025-02-13",
+      "year": "2025",
+      "mmdd": "0212",
+      "has_group_mmdd": true,
+      "channel": "LMS",
+      "send_id": "LMS_ECOM_0212_backpack",
+      "campaign": "LMS_ECOM_0212_backpack",
+      "term": "LMS_ECOM_0212_backpack",
+      "item_id": "C46BK4552305",
+      "item_name": "NEWTON RIDGE™ PLUS WATERPROOF AMPED WIDE",
+      "user_id": "560467772.1739337720",
+      "items": 1,
+      "revenue": 55000.0
     },
     {
       "date": "2025-02-13",
@@ -3335,6 +3458,141 @@
     },
     {
       "date": "2025-02-13",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "Birthday",
+      "campaign": "KAKAO_alimtalk",
+      "term": "Birthday",
+      "item_id": "C65CT9272010",
+      "item_name": "Provisions™ Ball Cap",
+      "user_id": "1052497703.1737598435",
+      "items": 1,
+      "revenue": 35000.0
+    },
+    {
+      "date": "2025-02-13",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
+      "campaign": "KAKAO_alimtalk",
+      "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
+      "item_id": "C56CT9272366",
+      "item_name": "Provisions™ Ball Cap",
+      "user_id": "1188703828.1739403634",
+      "items": 1,
+      "revenue": 35000.0
+    },
+    {
+      "date": "2025-02-13",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
+      "campaign": "KAKAO_alimtalk",
+      "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
+      "item_id": "C56PU8709221",
+      "item_name": "Panacea™ 30L Backpack",
+      "user_id": "278359402.1739378943",
+      "items": 1,
+      "revenue": 99000.0
+    },
+    {
+      "date": "2025-02-13",
+      "year": "2025",
+      "mmdd": "0207",
+      "has_group_mmdd": true,
+      "channel": "LMS",
+      "send_id": "LMS_ECOM_0207_HikingBootsSale",
+      "campaign": "(direct)",
+      "term": "LMS_ECOM_0207_HikingBootsSale",
+      "item_id": "C65YU0371010",
+      "item_name": "Ashley Cove 30L Backpack",
+      "user_id": "1545704092.1739414524",
+      "items": 1,
+      "revenue": 111200.0
+    },
+    {
+      "date": "2025-02-13",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "Birthday",
+      "campaign": "KAKAO_alimtalk",
+      "term": "Birthday",
+      "item_id": "C56PU5586012",
+      "item_name": "Keith Heights™ Flight Cap",
+      "user_id": "837357832.1739404851",
+      "items": 1,
+      "revenue": 55200.0
+    },
+    {
+      "date": "2025-02-13",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "Restock",
+      "campaign": "KAKAO_alimtalk",
+      "term": "Restock",
+      "item_id": "C54WE4714010",
+      "item_name": "Hikebound™ II Interchange Jacket",
+      "user_id": "262097221.1698299353",
+      "items": 1,
+      "revenue": 167300.0
+    },
+    {
+      "date": "2025-02-13",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MENU_0206_BACKPACK_2",
+      "campaign": "KAKAO_CH_MENU_0206_BACKPACK_2",
+      "term": "-",
+      "item_id": "C65YU0366010",
+      "item_name": "REDWOOD™30 N.PLUS BACKPACK",
+      "user_id": "905167377.1739428238",
+      "items": 1,
+      "revenue": 149000.0
+    },
+    {
+      "date": "2025-02-13",
+      "year": "2025",
+      "mmdd": "0206",
+      "has_group_mmdd": true,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MESSAGE_0206_BACKPACK1",
+      "campaign": "KAKAO_CH_MESSAGE_0206_BACKPACK1",
+      "term": "-",
+      "item_id": "C46YU0204010",
+      "item_name": "Cove to Butte ™ 30 BACKPACK",
+      "user_id": "1483085994.1738811415",
+      "items": 1,
+      "revenue": 83000.0
+    },
+    {
+      "date": "2025-02-13",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_alimtalk",
+      "campaign": "KAKAO_alimtalk",
+      "term": "-",
+      "item_id": "C56PU5586191",
+      "item_name": "Keith Heights™ Flight Cap",
+      "user_id": "1820774958.1707351081",
+      "items": 1,
+      "revenue": 55200.0
+    },
+    {
+      "date": "2025-02-13",
       "year": "2025",
       "mmdd": "0212",
       "has_group_mmdd": true,
@@ -3342,11 +3600,17 @@
       "send_id": "LMS_ECOM_0212_backpack",
       "campaign": "LMS_ECOM_0212_backpack",
       "term": "LMS_ECOM_0212_backpack",
+<<<<<<< Updated upstream
       "item_id": "C65PU8664010",
       "item_name": "Castle Rock 15L Backpack",
       "user_id": "masked_5d55c4582ffc",
+=======
+      "item_id": "C65UU0951010",
+      "item_name": "Trail Traveler™ Water Bottle Sling",
+      "user_id": "649888313.1697462688",
+>>>>>>> Stashed changes
       "items": 1,
-      "revenue": 79000.0
+      "revenue": 35000.0
     },
     {
       "date": "2025-02-13",
@@ -3372,6 +3636,7 @@
       "send_id": "LMS_ECOM_0212_backpack",
       "campaign": "LMS_ECOM_0212_backpack",
       "term": "LMS_ECOM_0212_backpack",
+<<<<<<< Updated upstream
       "item_id": "C65UU0951010",
       "item_name": "Trail Traveler™ Water Bottle Sling",
       "user_id": "masked_5d55c4582ffc",
@@ -3407,6 +3672,13 @@
       "user_id": "masked_1bcfb4f28a3f",
       "items": 1,
       "revenue": 83000.0
+=======
+      "item_id": "C65PU2409010",
+      "item_name": "Price Stream™ Earphone Case",
+      "user_id": "649888313.1697462688",
+      "items": 2,
+      "revenue": 20000.0
+>>>>>>> Stashed changes
     },
     {
       "date": "2025-02-13",
@@ -3426,8 +3698,9 @@
     {
       "date": "2025-02-13",
       "year": "2025",
-      "mmdd": "0212",
+      "mmdd": "0206",
       "has_group_mmdd": true,
+<<<<<<< Updated upstream
       "channel": "LMS",
       "send_id": "LMS_ECOM_0212_backpack",
       "campaign": "LMS_ECOM_0212_backpack",
@@ -3437,6 +3710,17 @@
       "user_id": "masked_5d55c4582ffc",
       "items": 2,
       "revenue": 20000.0
+=======
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MESSAGE_0206_BACKPACK1",
+      "campaign": "KAKAO_CH_MESSAGE_0206_BACKPACK1",
+      "term": "-",
+      "item_id": "C46YU0204010",
+      "item_name": "Cove to Butte ™ 30 BACKPACK",
+      "user_id": "568734777.1722003171",
+      "items": 1,
+      "revenue": 83000.0
+>>>>>>> Stashed changes
     },
     {
       "date": "2025-02-13",
@@ -3445,11 +3729,45 @@
       "has_group_mmdd": true,
       "channel": "LMS",
       "send_id": "LMS_ECOM_0207_HikingBootsSale",
-      "campaign": "(direct)",
+      "campaign": "LMS_ECOM_0207_HikingBootsSale",
       "term": "LMS_ECOM_0207_HikingBootsSale",
+      "item_id": "C56BM0225010",
+      "item_name": "FACET™ 75 EQUINOX™",
+      "user_id": "1864224837.1738906057",
+      "items": 1,
+      "revenue": 139300.0
+    },
+    {
+      "date": "2025-02-13",
+      "year": "2025",
+      "mmdd": "0212",
+      "has_group_mmdd": true,
+      "channel": "LMS",
+      "send_id": "LMS_ECOM_0212_backpack",
+      "campaign": "LMS_ECOM_0212_backpack",
+      "term": "LMS_ECOM_0212_backpack",
+      "item_id": "C46YU0204010",
+      "item_name": "Cove to Butte ™ 30 BACKPACK",
+      "user_id": "1726835668.1739414013",
+      "items": 1,
+      "revenue": 83000.0
+    },
+    {
+      "date": "2025-02-13",
+      "year": "2025",
+      "mmdd": "0212",
+      "has_group_mmdd": true,
+      "channel": "LMS",
+      "send_id": "LMS_ECOM_0212_backpack",
+      "campaign": "LMS_ECOM_0212_backpack",
+      "term": "LMS_ECOM_0212_backpack",
       "item_id": "C65YU0371010",
       "item_name": "Ashley Cove 30L Backpack",
+<<<<<<< Updated upstream
       "user_id": "masked_823c9543069b",
+=======
+      "user_id": "970594612.1699584044",
+>>>>>>> Stashed changes
       "items": 1,
       "revenue": 111200.0
     },
@@ -3482,6 +3800,7 @@
       "user_id": "masked_2d1a29d38b50",
       "items": 1,
       "revenue": 97300.0
+<<<<<<< Updated upstream
     },
     {
       "date": "2025-02-13",
@@ -3647,6 +3966,8 @@
       "user_id": "masked_dd51519ce2a7",
       "items": 2,
       "revenue": 36000.0
+=======
+>>>>>>> Stashed changes
     }
   ],
   "message_log": [

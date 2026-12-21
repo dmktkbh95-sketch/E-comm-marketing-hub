@@ -1993,34 +1993,6 @@
       "send_id": "KAKAO_CH_MESSAGE_0515_PEAKFREAK",
       "campaign": "KAKAO_CH_MESSAGE_0515_PEAKFREAK",
       "term": "-",
-      "item_id": "C62YM6536010",
-      "item_name": "M’s Stony Lake™ OFZ ICE+ Set Up Polo",
-      "items": 1,
-      "revenue": 99000.0
-    },
-    {
-      "date": "2025-05-21",
-      "year": "2025",
-      "mmdd": "0515",
-      "has_group_mmdd": true,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MESSAGE_0515_PEAKFREAK",
-      "campaign": "KAKAO_CH_MESSAGE_0515_PEAKFREAK",
-      "term": "-",
-      "item_id": "C65BM6246012",
-      "item_name": "KONOS™ TRS OUTDRY™",
-      "items": 1,
-      "revenue": 189000.0
-    },
-    {
-      "date": "2025-05-21",
-      "year": "2025",
-      "mmdd": "0515",
-      "has_group_mmdd": true,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MESSAGE_0515_PEAKFREAK",
-      "campaign": "KAKAO_CH_MESSAGE_0515_PEAKFREAK",
-      "term": "-",
       "item_id": "C62YM3595028",
       "item_name": "M’s Enjoy 365™ Wind Jacket",
       "items": 1,
@@ -2056,17 +2028,17 @@
     },
     {
       "date": "2025-05-21",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
+      "year": "2025",
+      "mmdd": "0515",
+      "has_group_mmdd": true,
       "channel": "KAKAO",
-      "send_id": "kakao_coupon_welcom",
-      "campaign": "KAKAO_CH_event",
-      "term": "kakao_coupon_welcom",
-      "item_id": "C55CU0019349",
-      "item_name": "ROC™ II Ball Cap",
+      "send_id": "KAKAO_CH_MESSAGE_0515_PEAKFREAK",
+      "campaign": "KAKAO_CH_MESSAGE_0515_PEAKFREAK",
+      "term": "-",
+      "item_id": "C65BM6246012",
+      "item_name": "KONOS™ TRS OUTDRY™",
       "items": 1,
-      "revenue": 23000.0
+      "revenue": 189000.0
     },
     {
       "date": "2025-05-21",
@@ -2081,6 +2053,34 @@
       "item_name": "Painted Peak™ Short",
       "items": 1,
       "revenue": 47000.0
+    },
+    {
+      "date": "2025-05-21",
+      "year": "2025",
+      "mmdd": "0515",
+      "has_group_mmdd": true,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MESSAGE_0515_PEAKFREAK",
+      "campaign": "KAKAO_CH_MESSAGE_0515_PEAKFREAK",
+      "term": "-",
+      "item_id": "C62YM6536010",
+      "item_name": "M’s Stony Lake™ OFZ ICE+ Set Up Polo",
+      "items": 1,
+      "revenue": 99000.0
+    },
+    {
+      "date": "2025-05-21",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "kakao_coupon_welcom",
+      "campaign": "KAKAO_CH_event",
+      "term": "kakao_coupon_welcom",
+      "item_id": "C55CU0019349",
+      "item_name": "ROC™ II Ball Cap",
+      "items": 1,
+      "revenue": 23000.0
     },
     {
       "date": "2025-05-21",
@@ -2107,11 +2107,17 @@
       "send_id": "KAKAO_CH_MESSAGE_0515_PEAKFREAK",
       "campaign": "KAKAO_CH_MESSAGE_0515_PEAKFREAK",
       "term": "-",
+<<<<<<< Updated upstream
       "item_id": "C65BM6246012",
       "item_name": "KONOS™ TRS OUTDRY™",
       "user_id": "masked_b7c3914670b3",
+=======
+      "item_id": "C62YM6536010",
+      "item_name": "M’s Stony Lake™ OFZ ICE+ Set Up Polo",
+      "user_id": "1244540472.1747726194",
+>>>>>>> Stashed changes
       "items": 1,
-      "revenue": 189000.0
+      "revenue": 99000.0
     },
     {
       "date": "2025-05-21",
@@ -2127,6 +2133,21 @@
       "user_id": "masked_2c752c78003a",
       "items": 1,
       "revenue": 35000.0
+    },
+    {
+      "date": "2025-05-21",
+      "year": "2025",
+      "mmdd": "0515",
+      "has_group_mmdd": true,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MESSAGE_0515_PEAKFREAK",
+      "campaign": "KAKAO_CH_MESSAGE_0515_PEAKFREAK",
+      "term": "-",
+      "item_id": "C62AE5806010",
+      "item_name": "Sharpe Canyon™ Pant",
+      "user_id": "1244540472.1747726194",
+      "items": 1,
+      "revenue": 109000.0
     },
     {
       "date": "2025-05-21",
@@ -2152,6 +2173,7 @@
       "send_id": "KAKAO_CH_MESSAGE_0515_PEAKFREAK",
       "campaign": "KAKAO_CH_MESSAGE_0515_PEAKFREAK",
       "term": "-",
+<<<<<<< Updated upstream
       "item_id": "C62AE5806010",
       "item_name": "Sharpe Canyon™ Pant",
       "user_id": "masked_b7c3914670b3",
@@ -2172,6 +2194,13 @@
       "user_id": "masked_e1b61462e50b",
       "items": 1,
       "revenue": 23000.0
+=======
+      "item_id": "C65BM6246012",
+      "item_name": "KONOS™ TRS OUTDRY™",
+      "user_id": "1244540472.1747726194",
+      "items": 1,
+      "revenue": 189000.0
+>>>>>>> Stashed changes
     },
     {
       "date": "2025-05-21",
@@ -2205,18 +2234,27 @@
     },
     {
       "date": "2025-05-21",
-      "year": "2025",
-      "mmdd": "0515",
-      "has_group_mmdd": true,
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
       "channel": "KAKAO",
+<<<<<<< Updated upstream
       "send_id": "KAKAO_CH_MESSAGE_0515_PEAKFREAK",
       "campaign": "KAKAO_CH_MESSAGE_0515_PEAKFREAK",
       "term": "-",
       "item_id": "C62YM6536010",
       "item_name": "M’s Stony Lake™ OFZ ICE+ Set Up Polo",
       "user_id": "masked_b7c3914670b3",
+=======
+      "send_id": "kakao_coupon_welcom",
+      "campaign": "KAKAO_CH_event",
+      "term": "kakao_coupon_welcom",
+      "item_id": "C55CU0019349",
+      "item_name": "ROC™ II Ball Cap",
+      "user_id": "117403715.1744543320",
+>>>>>>> Stashed changes
       "items": 1,
-      "revenue": 99000.0
+      "revenue": 23000.0
     }
   ],
   "message_log": [

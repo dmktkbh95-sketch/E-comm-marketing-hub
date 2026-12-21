@@ -2532,20 +2532,6 @@
     },
     {
       "date": "2026-06-21",
-      "year": "2026",
-      "mmdd": "0625",
-      "has_group_mmdd": true,
-      "channel": "LMS",
-      "send_id": "0625_GRADEUP",
-      "campaign": "0625_GRADEUP",
-      "term": "GOLD",
-      "item_id": "C72XE3849030",
-      "item_name": "Colorado River Polo",
-      "items": 1,
-      "revenue": 71200.0
-    },
-    {
-      "date": "2026-06-21",
       "year": "",
       "mmdd": "",
       "has_group_mmdd": false,
@@ -2553,38 +2539,10 @@
       "send_id": "KAKAO_CH_MENU_260603_SEASONOFF",
       "campaign": "KAKAO_CH_MENU_260603_SEASONOFF",
       "term": "-",
-      "item_id": "C75CU5631010",
-      "item_name": "Coolhead III Ball Cap",
+      "item_id": "C72FM8679100",
+      "item_name": "Bonefish Flats Short Sleeve Tee",
       "items": 1,
-      "revenue": 29000.0
-    },
-    {
-      "date": "2026-06-21",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MENU_260603_SEASONOFF",
-      "campaign": "KAKAO_CH_MENU_260603_SEASONOFF",
-      "term": "-",
-      "item_id": "C72AE1387278",
-      "item_name": "CSC Outdoor Back Graphic Tee",
-      "items": 1,
-      "revenue": 39000.0
-    },
-    {
-      "date": "2026-06-21",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
-      "campaign": "KAKAO_alimtalk",
-      "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
-      "item_id": "C76YU0369010",
-      "item_name": "Bonre Forest™ 20L Packable Backpack",
-      "items": 1,
-      "revenue": 69000.0
+      "revenue": 47200.0
     },
     {
       "date": "2026-06-21",
@@ -2606,97 +2564,27 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MENU_260603_SEASONOFF",
-      "campaign": "KAKAO_CH_MENU_260603_SEASONOFF",
-      "term": "-",
-      "item_id": "C72FM8679100",
-      "item_name": "Bonefish Flats Short Sleeve Tee",
-      "items": 1,
-      "revenue": 47200.0
-    },
-    {
-      "date": "2026-06-21",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MENU_260603_SEASONOFF",
-      "campaign": "KAKAO_CH_MENU_260603_SEASONOFF",
-      "term": "-",
-      "item_id": "C65YU0367346",
-      "item_name": "REDWOOD35 BACKPACK",
+      "send_id": "Restock",
+      "campaign": "KAKAO_alimtalk",
+      "term": "Restock",
+      "item_id": "C75YM5970395",
+      "item_name": "THRIVE REVIVE MX BREEZE",
       "items": 1,
       "revenue": 159000.0
     },
     {
       "date": "2026-06-21",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MENU_260603_SEASONOFF",
-      "campaign": "KAKAO_CH_MENU_260603_SEASONOFF",
-      "term": "-",
-      "item_id": "C66PU8801010",
-      "item_name": "Panacea Mini Shoulder",
-      "items": 1,
-      "revenue": 41300.0
-    },
-    {
-      "date": "2026-06-21",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_alimtalk",
-      "campaign": "KAKAO_alimtalk",
-      "term": "-",
-      "item_id": "C75YU8771010",
-      "item_name": "RUDDY LEAF SHORT II",
-      "items": 1,
-      "revenue": 79000.0
-    },
-    {
-      "date": "2026-06-21",
       "year": "2026",
-      "mmdd": "0617",
+      "mmdd": "0625",
       "has_group_mmdd": true,
       "channel": "LMS",
-      "send_id": "0617",
-      "campaign": "0617",
-      "term": "A",
-      "item_id": "C72AE5094214",
-      "item_name": "Acker Rock Convertible Pant",
+      "send_id": "0625_GRADEUP",
+      "campaign": "0625_GRADEUP",
+      "term": "GOLD",
+      "item_id": "C72XE3849030",
+      "item_name": "Colorado River Polo",
       "items": 1,
-      "revenue": 111200.0
-    },
-    {
-      "date": "2026-06-21",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "LMS",
-      "send_id": "LMS_ECOM_familycoupon",
-      "campaign": "LMS_ECOM_familycoupon",
-      "term": "-",
-      "item_id": "C75BK0998096",
-      "item_name": "CRESTWOOD™ MID WATERPROOF WIDE",
-      "items": 1,
-      "revenue": 127200.0
-    },
-    {
-      "date": "2026-06-21",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "LMS",
-      "send_id": "LMS_ECOM_familycoupon",
-      "campaign": "LMS_ECOM_familycoupon",
-      "term": "-",
-      "item_id": "C62YL3533125",
-      "item_name": "W’s Sun Lake Jacket",
-      "items": 1,
-      "revenue": 84000.0
+      "revenue": 71200.0
     },
     {
       "date": "2026-06-21",
@@ -2717,56 +2605,28 @@
       "year": "",
       "mmdd": "",
       "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_alimtalk",
-      "campaign": "KAKAO_alimtalk",
+      "channel": "LMS",
+      "send_id": "LMS_ECOM_familycoupon",
+      "campaign": "LMS_ECOM_familycoupon",
       "term": "-",
-      "item_id": "C72AR0863010",
-      "item_name": "Chill Creek Cargo Pant",
+      "item_id": "C62YL3533125",
+      "item_name": "W’s Sun Lake Jacket",
       "items": 1,
-      "revenue": 95200.0
+      "revenue": 84000.0
     },
     {
       "date": "2026-06-21",
       "year": "2026",
-      "mmdd": "0622",
+      "mmdd": "0617",
       "has_group_mmdd": true,
-      "channel": "EDM",
-      "send_id": "0622",
-      "campaign": "0622",
-      "term": "C75BM1935063",
-      "item_id": "C72FM7047466",
-      "item_name": "Bahama II S/S Shirt",
-      "items": 1,
-      "revenue": 89000.0
-    },
-    {
-      "date": "2026-06-21",
-      "year": "2026",
-      "mmdd": "0622",
-      "has_group_mmdd": true,
-      "channel": "EDM",
-      "send_id": "0622",
-      "campaign": "0622",
-      "term": "C75BM1935063",
-      "item_id": "C75BM1935010",
-      "item_name": "PFG PRO SPORT BOOT",
-      "items": 1,
-      "revenue": 169000.0
-    },
-    {
-      "date": "2026-06-21",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "A",
-      "campaign": "KAKAO_CH_MENU_0507_EFW",
+      "channel": "LMS",
+      "send_id": "0617",
+      "campaign": "0617",
       "term": "A",
-      "item_id": "C75BM6246012",
-      "item_name": "KONOS™ TRS OUTDRY™",
+      "item_id": "C72AE5094214",
+      "item_name": "Acker Rock Convertible Pant",
       "items": 1,
-      "revenue": 132300.0
+      "revenue": 111200.0
     },
     {
       "date": "2026-06-21",
@@ -2788,30 +2648,19 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "Restock",
-      "campaign": "KAKAO_alimtalk",
-      "term": "Restock",
-      "item_id": "C75YM5970395",
-      "item_name": "THRIVE REVIVE MX BREEZE",
-      "items": 1,
-      "revenue": 159000.0
-    }
-  ],
-  "product_users": [
-    {
-      "date": "2026-06-21",
-      "year": "2026",
-      "mmdd": "0617",
-      "has_group_mmdd": true,
-      "channel": "LMS",
-      "send_id": "0617",
-      "campaign": "0617",
+      "send_id": "A",
+      "campaign": "KAKAO_CH_MENU_0507_EFW",
       "term": "A",
+<<<<<<< Updated upstream
       "item_id": "C72AE5094214",
       "item_name": "Acker Rock Convertible Pant",
       "user_id": "masked_3b632e34164e",
+=======
+      "item_id": "C75BM6246012",
+      "item_name": "KONOS™ TRS OUTDRY™",
+>>>>>>> Stashed changes
       "items": 1,
-      "revenue": 111200.0
+      "revenue": 132300.0
     },
     {
       "date": "2026-06-21",
@@ -2824,25 +2673,150 @@
       "term": "-",
       "item_id": "C66PU8801010",
       "item_name": "Panacea Mini Shoulder",
+<<<<<<< Updated upstream
       "user_id": "masked_00fa8fd97c58",
+=======
+>>>>>>> Stashed changes
       "items": 1,
       "revenue": 41300.0
     },
     {
       "date": "2026-06-21",
-      "year": "2026",
-      "mmdd": "0625",
-      "has_group_mmdd": true,
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
       "channel": "LMS",
+<<<<<<< Updated upstream
       "send_id": "0625_GRADEUP",
       "campaign": "0625_GRADEUP",
       "term": "GOLD",
       "item_id": "C72XE3849030",
       "item_name": "Colorado River Polo",
       "user_id": "masked_6e34f30dec43",
+=======
+      "send_id": "LMS_ECOM_familycoupon",
+      "campaign": "LMS_ECOM_familycoupon",
+      "term": "-",
+      "item_id": "C75BK0998096",
+      "item_name": "CRESTWOOD™ MID WATERPROOF WIDE",
+>>>>>>> Stashed changes
       "items": 1,
-      "revenue": 71200.0
+      "revenue": 127200.0
     },
+    {
+      "date": "2026-06-21",
+      "year": "2026",
+      "mmdd": "0622",
+      "has_group_mmdd": true,
+      "channel": "EDM",
+      "send_id": "0622",
+      "campaign": "0622",
+      "term": "C75BM1935063",
+      "item_id": "C72FM7047466",
+      "item_name": "Bahama II S/S Shirt",
+      "items": 1,
+      "revenue": 89000.0
+    },
+    {
+      "date": "2026-06-21",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MENU_260603_SEASONOFF",
+      "campaign": "KAKAO_CH_MENU_260603_SEASONOFF",
+      "term": "-",
+      "item_id": "C65YU0367346",
+      "item_name": "REDWOOD35 BACKPACK",
+      "items": 1,
+      "revenue": 159000.0
+    },
+    {
+      "date": "2026-06-21",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MENU_260603_SEASONOFF",
+      "campaign": "KAKAO_CH_MENU_260603_SEASONOFF",
+      "term": "-",
+      "item_id": "C72AE1387278",
+      "item_name": "CSC Outdoor Back Graphic Tee",
+      "items": 1,
+      "revenue": 39000.0
+    },
+    {
+      "date": "2026-06-21",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MENU_260603_SEASONOFF",
+      "campaign": "KAKAO_CH_MENU_260603_SEASONOFF",
+      "term": "-",
+      "item_id": "C75CU5631010",
+      "item_name": "Coolhead III Ball Cap",
+      "items": 1,
+      "revenue": 29000.0
+    },
+    {
+      "date": "2026-06-21",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
+      "campaign": "KAKAO_alimtalk",
+      "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
+      "item_id": "C76YU0369010",
+      "item_name": "Bonre Forest™ 20L Packable Backpack",
+      "items": 1,
+      "revenue": 69000.0
+    },
+    {
+      "date": "2026-06-21",
+      "year": "2026",
+      "mmdd": "0622",
+      "has_group_mmdd": true,
+      "channel": "EDM",
+      "send_id": "0622",
+      "campaign": "0622",
+      "term": "C75BM1935063",
+      "item_id": "C75BM1935010",
+      "item_name": "PFG PRO SPORT BOOT",
+      "items": 1,
+      "revenue": 169000.0
+    },
+    {
+      "date": "2026-06-21",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_alimtalk",
+      "campaign": "KAKAO_alimtalk",
+      "term": "-",
+      "item_id": "C75YU8771010",
+      "item_name": "RUDDY LEAF SHORT II",
+      "items": 1,
+      "revenue": 79000.0
+    },
+    {
+      "date": "2026-06-21",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_alimtalk",
+      "campaign": "KAKAO_alimtalk",
+      "term": "-",
+      "item_id": "C72AR0863010",
+      "item_name": "Chill Creek Cargo Pant",
+      "items": 1,
+      "revenue": 95200.0
+    }
+  ],
+  "product_users": [
     {
       "date": "2026-06-21",
       "year": "",
@@ -2882,11 +2856,92 @@
       "send_id": "KAKAO_CH_MENU_260603_SEASONOFF",
       "campaign": "KAKAO_CH_MENU_260603_SEASONOFF",
       "term": "-",
+<<<<<<< Updated upstream
       "item_id": "C65YU0367346",
       "item_name": "REDWOOD35 BACKPACK",
       "user_id": "masked_4bf166044069",
+=======
+      "item_id": "C75CU5631010",
+      "item_name": "Coolhead III Ball Cap",
+      "user_id": "307858",
+>>>>>>> Stashed changes
       "items": 1,
-      "revenue": 159000.0
+      "revenue": 29000.0
+    },
+    {
+      "date": "2026-06-21",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_alimtalk",
+      "campaign": "KAKAO_alimtalk",
+      "term": "-",
+      "item_id": "C72AK9443125",
+      "item_name": "Cool Tempo Polo",
+      "user_id": "212254",
+      "items": 1,
+      "revenue": 69300.0
+    },
+    {
+      "date": "2026-06-21",
+      "year": "2026",
+      "mmdd": "0625",
+      "has_group_mmdd": true,
+      "channel": "LMS",
+      "send_id": "0625_GRADEUP",
+      "campaign": "0625_GRADEUP",
+      "term": "GOLD",
+      "item_id": "C72XE3849030",
+      "item_name": "Colorado River Polo",
+      "user_id": "67042",
+      "items": 1,
+      "revenue": 71200.0
+    },
+    {
+      "date": "2026-06-21",
+      "year": "2026",
+      "mmdd": "0617",
+      "has_group_mmdd": true,
+      "channel": "LMS",
+      "send_id": "0617",
+      "campaign": "0617",
+      "term": "A",
+      "item_id": "C72AE5094214",
+      "item_name": "Acker Rock Convertible Pant",
+      "user_id": "274970",
+      "items": 1,
+      "revenue": 111200.0
+    },
+    {
+      "date": "2026-06-21",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "LMS",
+      "send_id": "LMS_ECOM_familycoupon",
+      "campaign": "LMS_ECOM_familycoupon",
+      "term": "-",
+      "item_id": "C72YL8627381",
+      "item_name": "W’s English Hike OFZ ICE Set Up Straight Pant",
+      "user_id": "293034",
+      "items": 1,
+      "revenue": 127200.0
+    },
+    {
+      "date": "2026-06-21",
+      "year": "2026",
+      "mmdd": "0622",
+      "has_group_mmdd": true,
+      "channel": "EDM",
+      "send_id": "0622",
+      "campaign": "0622",
+      "term": "C75BM1935063",
+      "item_id": "C75BM1935010",
+      "item_name": "PFG PRO SPORT BOOT",
+      "user_id": "282860",
+      "items": 1,
+      "revenue": 169000.0
     },
     {
       "date": "2026-06-21",
@@ -2909,6 +2964,7 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
+<<<<<<< Updated upstream
       "send_id": "A",
       "campaign": "KAKAO_CH_MENU_0507_EFW",
       "term": "A",
@@ -2945,8 +3001,16 @@
       "item_id": "C75CU5631010",
       "item_name": "Coolhead III Ball Cap",
       "user_id": "masked_00fa8fd97c58",
+=======
+      "send_id": "KAKAO_CH_MENU_260603_SEASONOFF",
+      "campaign": "KAKAO_CH_MENU_260603_SEASONOFF",
+      "term": "-",
+      "item_id": "C65YU0367346",
+      "item_name": "REDWOOD35 BACKPACK",
+      "user_id": "184271",
+>>>>>>> Stashed changes
       "items": 1,
-      "revenue": 29000.0
+      "revenue": 159000.0
     },
     {
       "date": "2026-06-21",
@@ -2957,11 +3021,32 @@
       "send_id": "0622",
       "campaign": "0622",
       "term": "C75BM1935063",
+<<<<<<< Updated upstream
       "item_id": "C75BM1935010",
       "item_name": "PFG PRO SPORT BOOT",
       "user_id": "masked_3ad3755d6ee3",
+=======
+      "item_id": "C72FM7047466",
+      "item_name": "Bahama II S/S Shirt",
+      "user_id": "282860",
+>>>>>>> Stashed changes
       "items": 1,
-      "revenue": 169000.0
+      "revenue": 89000.0
+    },
+    {
+      "date": "2026-06-21",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MENU_260603_SEASONOFF",
+      "campaign": "KAKAO_CH_MENU_260603_SEASONOFF",
+      "term": "-",
+      "item_id": "C66PU8801010",
+      "item_name": "Panacea Mini Shoulder",
+      "user_id": "307858",
+      "items": 1,
+      "revenue": 41300.0
     },
     {
       "date": "2026-06-21",
@@ -2984,14 +3069,20 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MENU_260603_SEASONOFF",
-      "campaign": "KAKAO_CH_MENU_260603_SEASONOFF",
+      "send_id": "KAKAO_alimtalk",
+      "campaign": "KAKAO_alimtalk",
       "term": "-",
+<<<<<<< Updated upstream
       "item_id": "C72AE1387278",
       "item_name": "CSC Outdoor Back Graphic Tee",
       "user_id": "masked_00fa8fd97c58",
+=======
+      "item_id": "C72AR0863010",
+      "item_name": "Chill Creek Cargo Pant",
+      "user_id": "212254",
+>>>>>>> Stashed changes
       "items": 1,
-      "revenue": 39000.0
+      "revenue": 95200.0
     },
     {
       "date": "2026-06-21",
@@ -2999,14 +3090,23 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
+<<<<<<< Updated upstream
       "send_id": "PointReminder",
       "campaign": "KAKAO_alimtalk",
       "term": "PointReminder",
       "item_id": "C75YU2555214",
       "item_name": "CHADWICK KNIT",
       "user_id": "masked_104c5dda717d",
+=======
+      "send_id": "A",
+      "campaign": "KAKAO_CH_MENU_0507_EFW",
+      "term": "A",
+      "item_id": "C75BM6246012",
+      "item_name": "KONOS™ TRS OUTDRY™",
+      "user_id": "244284",
+>>>>>>> Stashed changes
       "items": 1,
-      "revenue": 83300.0
+      "revenue": 132300.0
     },
     {
       "date": "2026-06-21",
@@ -3029,6 +3129,36 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
+      "send_id": "PointReminder",
+      "campaign": "KAKAO_alimtalk",
+      "term": "PointReminder",
+      "item_id": "C75YU2555214",
+      "item_name": "CHADWICK KNIT",
+      "user_id": "307913",
+      "items": 1,
+      "revenue": 83300.0
+    },
+    {
+      "date": "2026-06-21",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MENU_260603_SEASONOFF",
+      "campaign": "KAKAO_CH_MENU_260603_SEASONOFF",
+      "term": "-",
+      "item_id": "C72AE1387278",
+      "item_name": "CSC Outdoor Back Graphic Tee",
+      "user_id": "307858",
+      "items": 1,
+      "revenue": 39000.0
+    },
+    {
+      "date": "2026-06-21",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
       "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
       "campaign": "KAKAO_alimtalk",
       "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
@@ -3040,6 +3170,7 @@
     },
     {
       "date": "2026-06-21",
+<<<<<<< Updated upstream
       "year": "2026",
       "mmdd": "0622",
       "has_group_mmdd": true,
@@ -3085,6 +3216,8 @@
     },
     {
       "date": "2026-06-21",
+=======
+>>>>>>> Stashed changes
       "year": "",
       "mmdd": "",
       "has_group_mmdd": false,

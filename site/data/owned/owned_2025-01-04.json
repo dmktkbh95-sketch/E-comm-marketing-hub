@@ -1686,11 +1686,11 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
+      "send_id": "KAKAO_alimtalk",
       "campaign": "KAKAO_alimtalk",
-      "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
-      "item_id": "C56BM8261008",
-      "item_name": "NEWTON RIDGE™ BC",
+      "term": "-",
+      "item_id": "C56YU2743010",
+      "item_name": "YELLOWTAIL™ SHORTY WP OH",
       "items": 1,
       "revenue": 97300.0
     },
@@ -1700,11 +1700,11 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "KAKAO_alimtalk",
-      "campaign": "KAKAO_alimtalk",
+      "send_id": "KAKAO_CH_MENU_1202_WINTERSEASONOFF",
+      "campaign": "KAKAO_CH_MENU_1202_WINTERSEASONOFF",
       "term": "-",
-      "item_id": "C56YU2743010",
-      "item_name": "YELLOWTAIL™ SHORTY WP OH",
+      "item_id": "C56BL8261252",
+      "item_name": "NEWTON RIDGE™ BC",
       "items": 1,
       "revenue": 97300.0
     },
@@ -1728,11 +1728,11 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MENU_1202_WINTERSEASONOFF",
-      "campaign": "KAKAO_CH_MENU_1202_WINTERSEASONOFF",
-      "term": "-",
-      "item_id": "C56BL8261252",
-      "item_name": "NEWTON RIDGE™ BC",
+      "send_id": "CoupounDdayClosed",
+      "campaign": "KAKAO_alimtalk",
+      "term": "CoupounDdayClosed",
+      "item_id": "C56YU2743010",
+      "item_name": "YELLOWTAIL™ SHORTY WP OH",
       "items": 1,
       "revenue": 97300.0
     },
@@ -1742,11 +1742,11 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "CoupounDdayClosed",
+      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
       "campaign": "KAKAO_alimtalk",
-      "term": "CoupounDdayClosed",
-      "item_id": "C56YU2743010",
-      "item_name": "YELLOWTAIL™ SHORTY WP OH",
+      "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
+      "item_id": "C56BM8261008",
+      "item_name": "NEWTON RIDGE™ BC",
       "items": 1,
       "revenue": 97300.0
     },
@@ -1782,18 +1782,27 @@
   "product_users": [
     {
       "date": "2025-01-04",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
+      "year": "2025",
+      "mmdd": "1206",
+      "has_group_mmdd": true,
       "channel": "KAKAO",
+<<<<<<< Updated upstream
       "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
       "campaign": "KAKAO_alimtalk",
       "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
       "item_id": "C56PU8721030",
       "item_name": "Tyger Brook™ 40L Travel Backpack",
       "user_id": "masked_6b59936e02fa",
+=======
+      "send_id": "KAKAO_CH_MESSAGE_1206_STARWARS",
+      "campaign": "KAKAO_CH_MESSAGE_1206_STARWARS",
+      "term": "-",
+      "item_id": "C56BM8261008",
+      "item_name": "NEWTON RIDGE™ BC",
+      "user_id": "1886550288.1733044249",
+>>>>>>> Stashed changes
       "items": 1,
-      "revenue": 180000.0
+      "revenue": 97300.0
     },
     {
       "date": "2025-01-04",
@@ -1831,6 +1840,21 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
+      "send_id": "CoupounDdayClosed",
+      "campaign": "KAKAO_alimtalk",
+      "term": "CoupounDdayClosed",
+      "item_id": "C56YU2743010",
+      "item_name": "YELLOWTAIL™ SHORTY WP OH",
+      "user_id": "1542495516.1735950653",
+      "items": 1,
+      "revenue": 97300.0
+    },
+    {
+      "date": "2025-01-04",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
       "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
       "campaign": "KAKAO_alimtalk",
       "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
@@ -1842,6 +1866,7 @@
     },
     {
       "date": "2025-01-04",
+<<<<<<< Updated upstream
       "year": "2025",
       "mmdd": "1206",
       "has_group_mmdd": true,
@@ -1857,6 +1882,8 @@
     },
     {
       "date": "2025-01-04",
+=======
+>>>>>>> Stashed changes
       "year": "",
       "mmdd": "",
       "has_group_mmdd": false,
@@ -1876,14 +1903,21 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "CoupounDdayClosed",
+      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
       "campaign": "KAKAO_alimtalk",
+<<<<<<< Updated upstream
       "term": "CoupounDdayClosed",
       "item_id": "C56YU2743010",
       "item_name": "YELLOWTAIL™ SHORTY WP OH",
       "user_id": "masked_8a3e0a2a4288",
+=======
+      "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
+      "item_id": "C56PU8721030",
+      "item_name": "Tyger Brook™ 40L Travel Backpack",
+      "user_id": "302484047.1735992967",
+>>>>>>> Stashed changes
       "items": 1,
-      "revenue": 97300.0
+      "revenue": 180000.0
     }
   ],
   "message_log": [

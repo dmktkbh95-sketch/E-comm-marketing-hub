@@ -2702,11 +2702,11 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
+      "send_id": "KAKAO_alimtalk",
       "campaign": "KAKAO_alimtalk",
-      "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
-      "item_id": "C46YU0204010",
-      "item_name": "Cove to Butte ™ 30 BACKPACK",
+      "term": "-",
+      "item_id": "C46BK4552305",
+      "item_name": "NEWTON RIDGE™ PLUS WATERPROOF AMPED WIDE",
       "items": 1,
       "revenue": 83000.0
     },
@@ -2733,10 +2733,10 @@
       "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
       "campaign": "KAKAO_alimtalk",
       "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
-      "item_id": "C65YU0366346",
-      "item_name": "REDWOOD™30 N.PLUS BACKPACK",
+      "item_id": "C46YU0204010",
+      "item_name": "Cove to Butte ™ 30 BACKPACK",
       "items": 1,
-      "revenue": 149000.0
+      "revenue": 83000.0
     },
     {
       "date": "2025-02-03",
@@ -2744,13 +2744,13 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "KAKAO_alimtalk",
+      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
       "campaign": "KAKAO_alimtalk",
-      "term": "-",
-      "item_id": "C46BK4552305",
-      "item_name": "NEWTON RIDGE™ PLUS WATERPROOF AMPED WIDE",
+      "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
+      "item_id": "C65YU0366346",
+      "item_name": "REDWOOD™30 N.PLUS BACKPACK",
       "items": 1,
-      "revenue": 83000.0
+      "revenue": 149000.0
     }
   ],
   "product_users": [
@@ -2763,11 +2763,17 @@
       "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
       "campaign": "KAKAO_alimtalk",
       "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
+<<<<<<< Updated upstream
       "item_id": "C46YU0204010",
       "item_name": "Cove to Butte ™ 30 BACKPACK",
       "user_id": "masked_621bb3ff9e36",
+=======
+      "item_id": "C65YU0366346",
+      "item_name": "REDWOOD™30 N.PLUS BACKPACK",
+      "user_id": "781515011.1738576633",
+>>>>>>> Stashed changes
       "items": 1,
-      "revenue": 83000.0
+      "revenue": 149000.0
     },
     {
       "date": "2025-02-03",
@@ -2793,6 +2799,7 @@
       "send_id": "KAKAO_alimtalk",
       "campaign": "KAKAO_alimtalk",
       "term": "-",
+<<<<<<< Updated upstream
       "item_id": "C56CM4393465",
       "item_name": "Men’’s Sweater Weather™ Glove",
       "user_id": "masked_7ada182dfefa",
@@ -2808,6 +2815,8 @@
       "send_id": "KAKAO_alimtalk",
       "campaign": "KAKAO_alimtalk",
       "term": "-",
+=======
+>>>>>>> Stashed changes
       "item_id": "C46BK4552305",
       "item_name": "NEWTON RIDGE™ PLUS WATERPROOF AMPED WIDE",
       "user_id": "masked_726356fa984d",
@@ -2838,11 +2847,32 @@
       "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
       "campaign": "KAKAO_alimtalk",
       "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
+<<<<<<< Updated upstream
       "item_id": "C65YU0366346",
       "item_name": "REDWOOD™30 N.PLUS BACKPACK",
       "user_id": "masked_802739a0f33d",
+=======
+      "item_id": "C46YU0204010",
+      "item_name": "Cove to Butte ™ 30 BACKPACK",
+      "user_id": "1671996360.1738567469",
+>>>>>>> Stashed changes
       "items": 1,
-      "revenue": 149000.0
+      "revenue": 83000.0
+    },
+    {
+      "date": "2025-02-03",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_alimtalk",
+      "campaign": "KAKAO_alimtalk",
+      "term": "-",
+      "item_id": "C56CM4393465",
+      "item_name": "Men’’s Sweater Weather™ Glove",
+      "user_id": "2039665040.1736746514",
+      "items": 1,
+      "revenue": 49000.0
     }
   ],
   "message_log": [

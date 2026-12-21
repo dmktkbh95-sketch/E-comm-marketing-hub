@@ -3107,20 +3107,6 @@
   "products": [
     {
       "date": "2026-11-17",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_FridnsTalk_CartSale",
-      "campaign": "KAKAO_FridnsTalk_CartSale",
-      "term": "KAKAO_FridnsTalk_CartSale",
-      "item_id": "C73YM6666439",
-      "item_name": "M’s Toms Pines L/S Polo",
-      "items": 1,
-      "revenue": 95200.0
-    },
-    {
-      "date": "2026-11-17",
       "year": "2026",
       "mmdd": "0626",
       "has_group_mmdd": true,
@@ -3132,6 +3118,20 @@
       "item_name": "Timber Crest MTR Fleece Full Zip",
       "items": 1,
       "revenue": 89000.0
+    },
+    {
+      "date": "2026-11-17",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_2",
+      "campaign": "KAKAO_alimtalk",
+      "term": "KAKAO_alimtalk_0623NEWMEMBERS_2",
+      "item_id": "C76BK9165012",
+      "item_name": "SNOWTROT MID WIDE",
+      "items": 1,
+      "revenue": 159000.0
     },
     {
       "date": "2026-11-17",
@@ -3153,20 +3153,6 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "KAKAO_alimtalk_point",
-      "campaign": "KAKAO_alimtalk",
-      "term": "KAKAO_alimtalk_point",
-      "item_id": "C73AE9975342",
-      "item_name": "Tech Trail Utility Warm LS Crew",
-      "items": 1,
-      "revenue": 55200.0
-    },
-    {
-      "date": "2026-11-17",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
       "send_id": "PointReminder",
       "campaign": "KAKAO_alimtalk",
       "term": "PointReminder",
@@ -3174,6 +3160,20 @@
       "item_name": "Timber Meadow MTR Fleece Hoodie",
       "items": 1,
       "revenue": 79000.0
+    },
+    {
+      "date": "2026-11-17",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_alimtalk_point",
+      "campaign": "KAKAO_alimtalk",
+      "term": "KAKAO_alimtalk_point",
+      "item_id": "C73AE9975342",
+      "item_name": "Tech Trail Utility Warm LS Crew",
+      "items": 1,
+      "revenue": 55200.0
     },
     {
       "date": "2026-11-17",
@@ -3195,13 +3195,13 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_2",
-      "campaign": "KAKAO_alimtalk",
-      "term": "KAKAO_alimtalk_0623NEWMEMBERS_2",
-      "item_id": "C76BK9165012",
-      "item_name": "SNOWTROT MID WIDE",
+      "send_id": "KAKAO_FridnsTalk_CartSale",
+      "campaign": "KAKAO_FridnsTalk_CartSale",
+      "term": "KAKAO_FridnsTalk_CartSale",
+      "item_id": "C73YM6666439",
+      "item_name": "M’s Toms Pines L/S Polo",
       "items": 1,
-      "revenue": 159000.0
+      "revenue": 95200.0
     }
   ],
   "product_users": [
@@ -3211,14 +3211,21 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_2",
+      "send_id": "KAKAO_alimtalk_point",
       "campaign": "KAKAO_alimtalk",
+<<<<<<< Updated upstream
       "term": "KAKAO_alimtalk_0623NEWMEMBERS_2",
       "item_id": "C76BK9165012",
       "item_name": "SNOWTROT MID WIDE",
       "user_id": "masked_495b1738d6a9",
+=======
+      "term": "KAKAO_alimtalk_point",
+      "item_id": "C73AE9975342",
+      "item_name": "Tech Trail Utility Warm LS Crew",
+      "user_id": "231999",
+>>>>>>> Stashed changes
       "items": 1,
-      "revenue": 159000.0
+      "revenue": 55200.0
     },
     {
       "date": "2026-11-17",
@@ -3256,14 +3263,21 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "KAKAO_alimtalk_point",
+      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_2",
       "campaign": "KAKAO_alimtalk",
+<<<<<<< Updated upstream
       "term": "KAKAO_alimtalk_point",
       "item_id": "C73AE9975342",
       "item_name": "Tech Trail Utility Warm LS Crew",
       "user_id": "masked_3d4cb283822d",
+=======
+      "term": "KAKAO_alimtalk_0623NEWMEMBERS_2",
+      "item_id": "C76BK9165012",
+      "item_name": "SNOWTROT MID WIDE",
+      "user_id": "322030",
+>>>>>>> Stashed changes
       "items": 1,
-      "revenue": 55200.0
+      "revenue": 159000.0
     },
     {
       "date": "2026-11-17",
