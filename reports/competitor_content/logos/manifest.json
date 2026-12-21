@@ -13,42 +13,42 @@
       "source": "https://arcteryx.co.kr/",
       "asset": "https://arcteryx.co.kr/arcteryx-logo-gnb.svg",
       "method": "visible_official_logo",
-      "observed_at": "2026-12-15T15:00:20.006346+00:00"
+      "observed_at": "2026-12-21T20:57:53.385584+00:00"
     },
     "SNOW PEAK": {
       "file": "logos/snow-peak.png",
       "source": "https://www.snowpeak.co.kr/event-page/2026/lookBook2/apparel.html",
       "asset": null,
       "method": "visible_official_logo",
-      "observed_at": "2026-12-15T15:00:23.945950+00:00"
+      "observed_at": "2026-12-21T20:57:57.034056+00:00"
     },
     "DISCOVERY": {
       "file": "logos/discovery.png",
       "source": "https://www.discovery-expedition.com/?gf=A",
       "asset": "https://www.discovery-expedition.com/_next/static/media/logo_pc.ca461e53.svg",
       "method": "visible_official_logo",
-      "observed_at": "2026-12-15T15:00:25.524648+00:00"
+      "observed_at": "2026-12-21T20:57:58.192691+00:00"
     },
     "SALOMON": {
       "file": "logos/salomon.png",
       "source": "https://salomon.co.kr/",
       "asset": null,
       "method": "visible_official_logo",
-      "observed_at": "2026-12-08T06:48:44.980312+00:00"
+      "observed_at": "2026-12-21T20:58:03.652367+00:00"
     },
     "K2": {
       "file": "logos/k2.png",
       "source": "https://www.k-village.co.kr/k2",
       "asset": "https://contents.k-village.co.kr/BO_Attach/up/1773362353367.svg",
       "method": "visible_official_logo",
-      "observed_at": "2026-12-15T15:00:33.466661+00:00"
+      "observed_at": "2026-12-21T20:58:13.364321+00:00"
     },
     "EIDER": {
       "file": "logos/eider.png",
       "source": "https://www.k-village.co.kr/eider",
       "asset": "https://contents.k-village.co.kr/BO_Attach/up/1773362374564.svg",
       "method": "visible_official_logo",
-      "observed_at": "2026-12-15T15:00:37.753843+00:00"
+      "observed_at": "2026-12-21T20:58:14.605556+00:00"
     },
     "NEW BALANCE": {
       "file": "logos/new-balance.png",
@@ -62,35 +62,42 @@
       "source": "https://www.nplus.co.kr/main/main.asp",
       "asset": null,
       "method": "visible_official_logo",
-      "observed_at": "2026-12-15T15:00:39.410622+00:00"
+      "observed_at": "2026-12-21T20:58:14.056470+00:00"
     },
     "FJALLRAVEN": {
       "file": "logos/fjallraven.png",
       "source": "https://www.fjallraven.co.kr/app/",
       "asset": "https://www.fjallraven.co.kr/content_images/20250414/main-logo.png",
       "method": "visible_official_logo",
-      "observed_at": "2026-12-15T15:00:46.531683+00:00"
+      "observed_at": "2026-12-21T20:58:25.508604+00:00"
     },
     "BLACK DIAMOND": {
       "file": "logos/black-diamond.png",
       "source": "https://www.blackdiamondequipment.co.kr/",
       "asset": null,
       "method": "visible_official_logo",
-      "observed_at": "2026-12-15T15:00:51.738370+00:00"
+      "observed_at": "2026-12-21T20:58:26.859921+00:00"
     },
     "GREGORY": {
       "file": "logos/gregory.png",
       "source": "https://www.gregorypacks.co.kr/home/",
       "asset": "https://www.gregorypacks.co.kr/on/demandware.static/Sites-GregoryKR-Site/-/default/dwca23e0f1/images/header/outdoor/logo-d.png",
       "method": "visible_official_logo",
-      "observed_at": "2026-12-15T15:00:53.157551+00:00"
+      "observed_at": "2026-12-21T20:58:30.304421+00:00"
     },
     "MONTBELL": {
       "file": "logos/montbell.png",
       "source": "https://www.montbell.co.kr/",
       "asset": null,
       "method": "visible_official_logo",
-      "observed_at": "2026-12-15T15:00:45.186877+00:00"
+      "observed_at": "2026-12-21T20:58:20.591537+00:00"
+    },
+    "PATAGONIA": {
+      "file": "logos/patagonia.png",
+      "source": "https://www.patagonia.co.kr/",
+      "asset": null,
+      "method": "visible_official_logo",
+      "observed_at": "2026-12-21T20:58:00.528725+00:00"
     }
   },
   "unverified": [
@@ -102,7 +109,6 @@
     "MERRELL",
     "MILLET",
     "NATIONAL GEOGRAPHIC",
-    "PATAGONIA",
     "SNOWLINE"
   ],
   "note": "Public visible brand logos only; failures retain earlier verified logo or text fallback."
