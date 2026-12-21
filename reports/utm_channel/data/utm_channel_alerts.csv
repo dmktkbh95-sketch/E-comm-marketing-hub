@@ -1,16 +1,19 @@
 ﻿scope,scope_label,metric,metric_label,direction,current,previous,delta,delta_rate,score,sessions,prev_sessions,revenue,prev_revenue,channel_group,media_family,source,medium,campaign
-source_medium,adwords / ppc,avg_signup_user_pv,Avg Signup User PV,UP,51.4,27.6,23.799999999999997,86.231884057971,29.548792270531397,1286.0,1824.0,2077430.0,3197740.0,2. Paid Ad,Other,adwords,ppc,-
-source_medium,meta / banner,avg_signup_user_pv,Avg Signup User PV,DOWN,14.5,29.5,-15.0,-50.847457627118644,18.389830508474574,2607.0,3489.0,492360.0,1255530.0,2. Paid Ad,Meta,meta,banner,-
-source_medium,google / organic,revenue,Revenue,DOWN,122040.0,1619850.0,-1497810.0,-92.4659690712103,10.744406907121029,278.0,319.0,122040.0,1619850.0,3. Organic Traffic,Google,google,organic,-
-source_medium,소스 / 매체 미지정,avg_signup_user_pv,Avg Signup User PV,UP,23.4,16.1,7.299999999999997,45.341614906832284,10.322774327122149,1746.0,1711.0,1877660.0,2291190.0,6. etc,Other,(not set),(not set),-
-source_medium,naverbs / cpc,avg_signup_user_pv,Avg Signup User PV,UP,34.4,27.9,6.5,23.297491039426532,8.053166069295102,1937.0,1676.0,5328250.0,4733770.0,2. Paid Ad,Naver,naverbs,cpc,-
-source_medium,naver / cpc,revenue,Revenue,DOWN,711560.0,1983710.0,-1272150.0,-64.1298375266546,7.685133752665459,524.0,470.0,711560.0,1983710.0,2. Paid Ad,Naver,naver,cpc,-
-source_medium,소스 / 매체 미지정,aov_per_buyer,AOV / Buyer,DOWN,134119.0,190932.0,-56813.0,-29.75561980181426,7.665007986787618,1746.0,1711.0,1877660.0,2291190.0,6. etc,Other,(not set),(not set),-
-source_medium,meta / banner,sessions,Sessions,DOWN,2607.0,3489.0,-882.0,-25.27944969905417,5.4679449699054175,2607.0,3489.0,492360.0,1255530.0,2. Paid Ad,Meta,meta,banner,-
-source_medium,meta / banner,users,Users,DOWN,2412.0,3205.0,-793.0,-24.74258970358815,5.117592303692149,2607.0,3489.0,492360.0,1255530.0,2. Paid Ad,Meta,meta,banner,-
-source_medium,adwords / ppc,sessions,Sessions,DOWN,1286.0,1824.0,-538.0,-29.495614035087712,4.742894736842104,1286.0,1824.0,2077430.0,3197740.0,2. Paid Ad,Other,adwords,ppc,-
-source_medium,adwords / ppc,revenue,Revenue,DOWN,2077430.0,3197740.0,-1120310.0,-35.03443056658765,4.6237530566587655,1286.0,1824.0,2077430.0,3197740.0,2. Paid Ad,Other,adwords,ppc,-
-source_medium,adwords / ppc,users,Users,DOWN,1126.0,1536.0,-410.0,-26.692708333333336,4.0359375,1286.0,1824.0,2077430.0,3197740.0,2. Paid Ad,Other,adwords,ppc,-
-source_medium,google / organic,buy_cvr,Buy CVR,DOWN,0.7,1.9,-1.2,-63.1578947368421,4.0,278.0,319.0,122040.0,1619850.0,3. Organic Traffic,Google,google,organic,-
-source_medium,google / organic,signup_cvr,Signup CVR,DOWN,1.1,1.6,-0.5,-31.25,1.6666666666666667,278.0,319.0,122040.0,1619850.0,3. Organic Traffic,Google,google,organic,-
-source_medium,naver / cpc,signup_cvr,Signup CVR,UP,1.5,1.1,0.3999999999999999,36.36363636363635,1.333333333333333,524.0,470.0,711560.0,1983710.0,2. Paid Ad,Naver,naver,cpc,-
+source_medium,meta / banner,aov_per_buyer,AOV / Buyer,DOWN,123060.0,246180.0,-123120.0,-50.012186205215706,15.64614574701438,3127.0,2607.0,1353660.0,492360.0,2. Paid Ad,Meta,meta,banner,-
+source_medium,meta / banner,avg_signup_user_pv,Avg Signup User PV,UP,24.6,14.5,10.100000000000001,69.65517241379311,14.743678160919542,3127.0,2607.0,1353660.0,492360.0,2. Paid Ad,Meta,meta,banner,-
+source_medium,naverbs / cpc,aov_per_buyer,AOV / Buyer,DOWN,138299.0,177608.0,-39309.0,-22.132448988784294,5.406396599252286,2342.0,1937.0,5808570.0,5328250.0,2. Paid Ad,Naver,naverbs,cpc,-
+source_medium,naverbs / cpc,buyers,Buyers,UP,42.0,30.0,12.0,39.99999999999999,3.8666666666666663,2342.0,1937.0,5808570.0,5328250.0,2. Paid Ad,Naver,naverbs,cpc,-
+source_medium,naverbs / cpc,purchase,Purchase,UP,42.0,30.0,12.0,39.99999999999999,3.8666666666666663,2342.0,1937.0,5808570.0,5328250.0,2. Paid Ad,Naver,naverbs,cpc,-
+source_medium,meta / banner,users,Users,UP,2922.0,2412.0,510.0,21.144278606965173,3.814427860696517,3127.0,2607.0,1353660.0,492360.0,2. Paid Ad,Meta,meta,banner,-
+source_medium,meta / banner,sessions,Sessions,UP,3127.0,2607.0,520.0,19.94629842731108,3.7279631760644416,3127.0,2607.0,1353660.0,492360.0,2. Paid Ad,Meta,meta,banner,-
+source_medium,naverbs / cpc,sessions,Sessions,UP,2342.0,1937.0,405.0,20.90862157976252,3.440862157976252,2342.0,1937.0,5808570.0,5328250.0,2. Paid Ad,Naver,naverbs,cpc,-
+source_medium,google / organic,buy_cvr,Buy CVR,UP,1.6,0.7,0.9000000000000001,128.5714285714286,3.0000000000000004,376.0,278.0,1160900.0,122040.0,3. Organic Traffic,Google,google,organic,-
+source_medium,naverbs / cpc,users,Users,UP,1988.0,1669.0,319.0,19.11324146195326,2.974657479528659,2342.0,1937.0,5808570.0,5328250.0,2. Paid Ad,Naver,naverbs,cpc,-
+source_medium,소스 / 매체 미지정,signup_cvr,Signup CVR,UP,1.1,0.6,0.5000000000000001,83.33333333333334,1.6666666666666672,1868.0,1746.0,2690110.0,1877660.0,6. etc,Other,(not set),(not set),-
+source_medium,naver / cpc,signup_cvr,Signup CVR,UP,2.0,1.5,0.5,33.33333333333333,1.6666666666666667,602.0,524.0,2346010.0,711560.0,2. Paid Ad,Naver,naver,cpc,-
+source_medium,google / organic,signup_cvr,Signup CVR,UP,1.6,1.1,0.5,45.45454545454546,1.6666666666666667,376.0,278.0,1160900.0,122040.0,3. Organic Traffic,Google,google,organic,-
+source_medium,meta / banner,signup_cvr,Signup CVR,UP,0.7,0.3,0.39999999999999997,133.33333333333334,1.3333333333333333,3127.0,2607.0,1353660.0,492360.0,2. Paid Ad,Meta,meta,banner,-
+source_medium,criteo / banner,buy_cvr,Buy CVR,UP,0.4,0.1,0.30000000000000004,300.0,1.0000000000000002,1007.0,1193.0,768250.0,66290.0,2. Paid Ad,Criteo,criteo,banner,-
+source_medium,meta / banner,buy_cvr,Buy CVR,UP,0.4,0.1,0.30000000000000004,300.0,1.0000000000000002,3127.0,2607.0,1353660.0,492360.0,2. Paid Ad,Meta,meta,banner,-
+source_medium,naverbs / cpc,buy_cvr,Buy CVR,UP,1.8,1.5,0.30000000000000004,19.999999999999996,1.0000000000000002,2342.0,1937.0,5808570.0,5328250.0,2. Paid Ad,Naver,naverbs,cpc,-
+source_medium,소스 / 매체 미지정,buy_cvr,Buy CVR,UP,1.1,0.8,0.30000000000000004,37.5,1.0000000000000002,1868.0,1746.0,2690110.0,1877660.0,6. etc,Other,(not set),(not set),-
