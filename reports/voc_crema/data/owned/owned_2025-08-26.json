@@ -2,7 +2,7 @@
   "date": "2025-08-26",
   "selected_date": "2025-08-26",
   "loaded_date": "2025-08-26",
-  "latest_available_date": "2026-12-18",
+  "latest_available_date": "2026-12-20",
   "available_dates": [
     "2025-01-01",
     "2025-01-02",
@@ -720,7 +720,9 @@
     "2026-12-15",
     "2026-12-16",
     "2026-12-17",
-    "2026-12-18"
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20"
   ],
   "campaign_dates": [
     "2025-08-26"
@@ -1497,48 +1499,6 @@
       "send_id": "LMS_ECOM_0821_EFW",
       "campaign": "LMS_ECOM_0821_EFW",
       "term": "LMS_ECOM_0821_EFW",
-      "item_id": "C62XE8841012",
-      "item_name": "Cold Bay Dash™ Short Sleeve Tee",
-      "items": 1,
-      "revenue": 41300.0
-    },
-    {
-      "date": "2025-08-26",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
-      "campaign": "KAKAO_alimtalk",
-      "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
-      "item_id": "C66YU0369010",
-      "item_name": "Bonre Forest™ 20L Packable Backpack",
-      "items": 1,
-      "revenue": 69000.0
-    },
-    {
-      "date": "2025-08-26",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
-      "campaign": "KAKAO_alimtalk",
-      "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
-      "item_id": "C63PM0537125",
-      "item_name": "Lake To Avenue Graphic Ss Tee",
-      "items": 1,
-      "revenue": 69000.0
-    },
-    {
-      "date": "2025-08-26",
-      "year": "2025",
-      "mmdd": "0821",
-      "has_group_mmdd": true,
-      "channel": "LMS",
-      "send_id": "LMS_ECOM_0821_EFW",
-      "campaign": "LMS_ECOM_0821_EFW",
-      "term": "LMS_ECOM_0821_EFW",
       "item_id": "C62XE8841371",
       "item_name": "Cold Bay Dash™ Short Sleeve Tee",
       "items": 1,
@@ -1567,10 +1527,10 @@
       "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
       "campaign": "KAKAO_alimtalk",
       "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
-      "item_id": "C62YM6538100",
-      "item_name": "M’s Pines to Avenue™ Crew",
+      "item_id": "C63PM0537125",
+      "item_name": "Lake To Avenue Graphic Ss Tee",
       "items": 1,
-      "revenue": 55200.0
+      "revenue": 69000.0
     },
     {
       "date": "2025-08-26",
@@ -1585,6 +1545,48 @@
       "item_name": "Cove Beach™ Pant",
       "items": 1,
       "revenue": 87200.0
+    },
+    {
+      "date": "2025-08-26",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
+      "campaign": "KAKAO_alimtalk",
+      "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
+      "item_id": "C62YM6538100",
+      "item_name": "M’s Pines to Avenue™ Crew",
+      "items": 1,
+      "revenue": 55200.0
+    },
+    {
+      "date": "2025-08-26",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
+      "campaign": "KAKAO_alimtalk",
+      "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
+      "item_id": "C66YU0369010",
+      "item_name": "Bonre Forest™ 20L Packable Backpack",
+      "items": 1,
+      "revenue": 69000.0
+    },
+    {
+      "date": "2025-08-26",
+      "year": "2025",
+      "mmdd": "0821",
+      "has_group_mmdd": true,
+      "channel": "LMS",
+      "send_id": "LMS_ECOM_0821_EFW",
+      "campaign": "LMS_ECOM_0821_EFW",
+      "term": "LMS_ECOM_0821_EFW",
+      "item_id": "C62XE8841012",
+      "item_name": "Cold Bay Dash™ Short Sleeve Tee",
+      "items": 1,
+      "revenue": 41300.0
     }
   ],
   "product_users": [
@@ -1599,7 +1601,7 @@
       "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
       "item_id": "C66YU0369010",
       "item_name": "Bonre Forest™ 20L Packable Backpack",
-      "user_id": "masked_b877922bd331",
+      "user_id": "1932213243.1729155786",
       "items": 1,
       "revenue": 69000.0
     },
@@ -1614,9 +1616,24 @@
       "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
       "item_id": "C62YM6538100",
       "item_name": "M’s Pines to Avenue™ Crew",
-      "user_id": "masked_bb245efc1ad0",
+      "user_id": "2051731575.1756158740",
       "items": 1,
       "revenue": 55200.0
+    },
+    {
+      "date": "2025-08-26",
+      "year": "2025",
+      "mmdd": "0821",
+      "has_group_mmdd": true,
+      "channel": "LMS",
+      "send_id": "LMS_ECOM_0821_EFW",
+      "campaign": "LMS_ECOM_0821_EFW",
+      "term": "LMS_ECOM_0821_EFW",
+      "item_id": "C62XE8841012",
+      "item_name": "Cold Bay Dash™ Short Sleeve Tee",
+      "user_id": "1795941530.1754727772",
+      "items": 1,
+      "revenue": 41300.0
     },
     {
       "date": "2025-08-26",
@@ -1629,7 +1646,7 @@
       "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
       "item_id": "C62AE9267625",
       "item_name": "Cove Beach™ Pant",
-      "user_id": "masked_b877922bd331",
+      "user_id": "1932213243.1729155786",
       "items": 1,
       "revenue": 87200.0
     },
@@ -1642,9 +1659,24 @@
       "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
       "campaign": "KAKAO_alimtalk",
       "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
+      "item_id": "C63PM0537125",
+      "item_name": "Lake To Avenue Graphic Ss Tee",
+      "user_id": "2051731575.1756158740",
+      "items": 1,
+      "revenue": 69000.0
+    },
+    {
+      "date": "2025-08-26",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
+      "campaign": "KAKAO_alimtalk",
+      "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
       "item_id": "C44AE8545011",
       "item_name": "Helvetia™ Vest",
-      "user_id": "masked_f7146b3410ae",
+      "user_id": "794617326.1756167981",
       "items": 6,
       "revenue": 210000.0
     },
@@ -1659,37 +1691,7 @@
       "term": "LMS_ECOM_0821_EFW",
       "item_id": "C62XE8841371",
       "item_name": "Cold Bay Dash™ Short Sleeve Tee",
-      "user_id": "masked_628b0be09d24",
-      "items": 1,
-      "revenue": 41300.0
-    },
-    {
-      "date": "2025-08-26",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
-      "campaign": "KAKAO_alimtalk",
-      "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
-      "item_id": "C63PM0537125",
-      "item_name": "Lake To Avenue Graphic Ss Tee",
-      "user_id": "masked_bb245efc1ad0",
-      "items": 1,
-      "revenue": 69000.0
-    },
-    {
-      "date": "2025-08-26",
-      "year": "2025",
-      "mmdd": "0821",
-      "has_group_mmdd": true,
-      "channel": "LMS",
-      "send_id": "LMS_ECOM_0821_EFW",
-      "campaign": "LMS_ECOM_0821_EFW",
-      "term": "LMS_ECOM_0821_EFW",
-      "item_id": "C62XE8841012",
-      "item_name": "Cold Bay Dash™ Short Sleeve Tee",
-      "user_id": "masked_628b0be09d24",
+      "user_id": "1795941530.1754727772",
       "items": 1,
       "revenue": 41300.0
     }

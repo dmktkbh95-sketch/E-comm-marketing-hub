@@ -2,7 +2,7 @@
   "date": "2026-05-24",
   "selected_date": "2026-05-24",
   "loaded_date": "2026-05-24",
-  "latest_available_date": "2026-12-18",
+  "latest_available_date": "2026-12-20",
   "available_dates": [
     "2025-01-01",
     "2025-01-02",
@@ -720,7 +720,9 @@
     "2026-12-15",
     "2026-12-16",
     "2026-12-17",
-    "2026-12-18"
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20"
   ],
   "campaign_dates": [
     "2026-05-24"
@@ -2615,13 +2617,13 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "Restock",
+      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_2",
       "campaign": "KAKAO_alimtalk",
-      "term": "Restock",
-      "item_id": "C65BM0423011",
-      "item_name": "THRIVE REVIVE CLOG",
+      "term": "KAKAO_alimtalk_0623NEWMEMBERS_2",
+      "item_id": "C75YE4769012",
+      "item_name": "TRANS TREKKER™ OUTDRY™ WIDE",
       "items": 1,
-      "revenue": 47000.0
+      "revenue": 132300.0
     },
     {
       "date": "2026-05-24",
@@ -2636,20 +2638,6 @@
       "item_name": "RUDDY LEAF SHORT II",
       "items": 1,
       "revenue": 79000.0
-    },
-    {
-      "date": "2026-05-24",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_2",
-      "campaign": "KAKAO_alimtalk",
-      "term": "KAKAO_alimtalk_0623NEWMEMBERS_2",
-      "item_id": "C75YE4769012",
-      "item_name": "TRANS TREKKER™ OUTDRY™ WIDE",
-      "items": 1,
-      "revenue": 132300.0
     },
     {
       "date": "2026-05-24",
@@ -2664,9 +2652,7 @@
       "item_name": "Clearmont II Jacket",
       "items": 1,
       "revenue": 77000.0
-    }
-  ],
-  "product_users": [
+    },
     {
       "date": "2026-05-24",
       "year": "",
@@ -2678,10 +2664,11 @@
       "term": "Restock",
       "item_id": "C65BM0423011",
       "item_name": "THRIVE REVIVE CLOG",
-      "user_id": "masked_6974e4ffd6a9",
       "items": 1,
       "revenue": 47000.0
-    },
+    }
+  ],
+  "product_users": [
     {
       "date": "2026-05-24",
       "year": "",
@@ -2693,7 +2680,7 @@
       "term": "KAKAO_alimtalk_0623NEWMEMBERS_2",
       "item_id": "C75YE4769012",
       "item_name": "TRANS TREKKER™ OUTDRY™ WIDE",
-      "user_id": "masked_a84d644da41b",
+      "user_id": "306513",
       "items": 1,
       "revenue": 132300.0
     },
@@ -2708,9 +2695,24 @@
       "term": "RAINBOOTS",
       "item_id": "C75YU8771010",
       "item_name": "RUDDY LEAF SHORT II",
-      "user_id": "masked_a58ab91c11cc",
+      "user_id": "225109",
       "items": 1,
       "revenue": 79000.0
+    },
+    {
+      "date": "2026-05-24",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "Restock",
+      "campaign": "KAKAO_alimtalk",
+      "term": "Restock",
+      "item_id": "C65BM0423011",
+      "item_name": "THRIVE REVIVE CLOG",
+      "user_id": "94388",
+      "items": 1,
+      "revenue": 47000.0
     },
     {
       "date": "2026-05-24",
@@ -2723,7 +2725,7 @@
       "term": "-",
       "item_id": "C62XE2326010",
       "item_name": "Clearmont II Jacket",
-      "user_id": "masked_4d06525b9437",
+      "user_id": "303958",
       "items": 1,
       "revenue": 77000.0
     }
