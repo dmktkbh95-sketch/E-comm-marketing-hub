@@ -193292,6 +193292,57 @@
               "alt": ""
             }
           ]
+        },
+        {
+          "brand": "노스페이스",
+          "query": "노스페이스",
+          "status": "ok",
+          "status_label": "수집 성공",
+          "headline": "윈터 클리어런스 세일",
+          "main_copy": "풍성한 연말을 위한 쇼핑 혜택",
+          "sub_copy": "시즌 상품 할인 & 금액대별 추가 혜택까지",
+          "tags": [
+            "신상품",
+            "베스트랭킹",
+            "온라인전용",
+            "액티비티"
+          ],
+          "cards": [
+            "눕시 컬렉션",
+            "솔리스온볼패딩",
+            "프로젝트 다운"
+          ],
+          "keyword_highlights": [
+            "신상품",
+            "베스트랭킹",
+            "온라인전용",
+            "액티비티",
+            "눕시 컬렉션",
+            "솔리스온볼패딩"
+          ],
+          "collected_at": "2026-12-21 15:06:23",
+          "source": "https://search.naver.com/search.naver?query=%EB%85%B8%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4",
+          "capture_path": "reports/daily_digest/data/powerlink_captures/노스페이스.png",
+          "capture_method": "playwright_element:desktop",
+          "hero_image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261211_178%2F1796966204245J56LE_JPEG%2F6b1b873c862a4304f6d0d647.jpg&type=o&size=472x472&ttype=input&autoRotate=true",
+          "thumb_area_image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261211_178%2F1796966204245J56LE_JPEG%2F6b1b873c862a4304f6d0d647.jpg&type=o&size=472x472&ttype=input&autoRotate=true",
+          "cards_detail": [
+            {
+              "name": "눕시 컬렉션",
+              "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261210_267%2F1796866402764bShMF_JPEG%2F6b1a01626840553c39f278dc.jpg&type=o&size=232x152&ttype=input&autoRotate=true",
+              "alt": ""
+            },
+            {
+              "name": "솔리스온볼패딩",
+              "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261218_183%2F1797582163256wYVfS_JPEG%2F6b24ed53462c38e831c98881.jpg&type=o&size=232x152&ttype=input&autoRotate=true",
+              "alt": ""
+            },
+            {
+              "name": "프로젝트 다운",
+              "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261210_136%2F1796866402763C3Kti_JPEG%2F6b1a01626840553c39f278db.jpg&type=o&size=232x152&ttype=input&autoRotate=true",
+              "alt": ""
+            }
+          ]
         }
       ],
       "뉴발란스": [
@@ -193363,6 +193414,57 @@
               "alt": ""
             }
           ]
+        },
+        {
+          "brand": "아크테릭스",
+          "query": "아크테릭스",
+          "status": "ok",
+          "status_label": "수집 성공",
+          "headline": "새로운 시즌, 새로운 기어",
+          "main_copy": "새로운 키트로 모든 턴에서",
+          "sub_copy": "흔들림 없는 몰입을 경험하세요",
+          "tags": [
+            "신상품",
+            "베스트셀러",
+            "매장찾기",
+            "뉴스레터"
+          ],
+          "cards": [
+            "여성",
+            "남성",
+            "액세서리"
+          ],
+          "keyword_highlights": [
+            "신상품",
+            "베스트셀러",
+            "매장찾기",
+            "뉴스레터",
+            "여성",
+            "남성"
+          ],
+          "collected_at": "2026-12-21 15:06:23",
+          "source": "https://search.naver.com/search.naver?query=%EC%95%84%ED%81%AC%ED%85%8C%EB%A6%AD%EC%8A%A4",
+          "capture_path": "reports/daily_digest/data/powerlink_captures/아크테릭스.png",
+          "capture_method": "playwright_element:desktop",
+          "hero_image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261127_104%2F1795761077633p6eDX_JPEG%2F6b0923b56770eaa1a470a556.jpeg&type=o&size=472x472&ttype=input&autoRotate=true",
+          "thumb_area_image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261127_104%2F1795761077633p6eDX_JPEG%2F6b0923b56770eaa1a470a556.jpeg&type=o&size=472x472&ttype=input&autoRotate=true",
+          "cards_detail": [
+            {
+              "name": "여성",
+              "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261127_278%2F1795761077628Vjo0H_JPEG%2F6b0923b56770eaa1a470a554.jpeg&type=o&size=232x152&ttype=input&autoRotate=true",
+              "alt": ""
+            },
+            {
+              "name": "남성",
+              "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261127_298%2F1795761077632urmMW_JPEG%2F6b0923b56770eaa1a470a555.jpeg&type=o&size=232x152&ttype=input&autoRotate=true",
+              "alt": ""
+            },
+            {
+              "name": "액세서리",
+              "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261030_37%2F1793336013221529VF_JPEG%2F6ae422cd79770ef2afa8dd3a.jpeg&type=o&size=232x152&ttype=input&autoRotate=true",
+              "alt": ""
+            }
+          ]
         }
       ],
       "블랙야크": [
@@ -193403,6 +193505,57 @@
             {
               "name": "스톤마스터",
               "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261130_188%2F1796020314325CDgHa_JPEG%2F6b0d185ab77f5ae316ea534e.jpg&type=o&size=232x152&ttype=input&autoRotate=true",
+              "alt": ""
+            },
+            {
+              "name": "히마 WSP",
+              "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261217_172%2F1797501269135E8Tw9_JPEG%2F6b23b1553c36b74812f2e0d6.jpg&type=o&size=232x152&ttype=input&autoRotate=true",
+              "alt": ""
+            },
+            {
+              "name": "방한화",
+              "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261130_268%2F1796020314324wl9wA_JPEG%2F6b0d185ab77f5ae316ea534d.jpg&type=o&size=232x152&ttype=input&autoRotate=true",
+              "alt": ""
+            }
+          ]
+        },
+        {
+          "brand": "블랙야크",
+          "query": "블랙야크",
+          "status": "ok",
+          "status_label": "수집 성공",
+          "headline": "STONE MASTER",
+          "main_copy": "실제 클라이머의 스타일",
+          "sub_copy": "스톤마스터, 가볍고 따뜻하게",
+          "tags": [
+            "남성 의류",
+            "여성 의류",
+            "신발",
+            "등산배낭"
+          ],
+          "cards": [
+            "다이아퓨즈",
+            "히마 WSP",
+            "방한화"
+          ],
+          "keyword_highlights": [
+            "남성 의류",
+            "여성 의류",
+            "신발",
+            "등산배낭",
+            "다이아퓨즈",
+            "히마 WSP"
+          ],
+          "collected_at": "2026-12-21 15:06:23",
+          "source": "https://search.naver.com/search.naver?query=%EB%B8%94%EB%9E%99%EC%95%BC%ED%81%AC",
+          "capture_path": "reports/daily_digest/data/powerlink_captures/블랙야크.png",
+          "capture_method": "playwright_element:desktop",
+          "hero_image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261217_217%2F1797501417181j7m37_PNG%2F6b23b1e9462c38e831c96574.png&type=o&size=472x472&ttype=input&autoRotate=true",
+          "thumb_area_image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261217_217%2F1797501417181j7m37_PNG%2F6b23b1e9462c38e831c96574.png&type=o&size=472x472&ttype=input&autoRotate=true",
+          "cards_detail": [
+            {
+              "name": "다이아퓨즈",
+              "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261130_291%2F1796020354326lsOia_JPEG%2F6b0d1882ba219d225f316121.jpg&type=o&size=232x152&ttype=input&autoRotate=true",
               "alt": ""
             },
             {
@@ -193521,6 +193674,57 @@
               "alt": ""
             }
           ]
+        },
+        {
+          "brand": "K2",
+          "query": "K2",
+          "status": "ok",
+          "status_label": "수집 성공",
+          "headline": "K2 트리니티 퀸",
+          "main_copy": "퀸이 움직이면 추운 겨울이 사라진다.",
+          "sub_copy": "프리미엄 다운 G900 트리니티 퀸",
+          "tags": [
+            "K2패딩",
+            "씬에어",
+            "플라이하이크",
+            "등산화"
+          ],
+          "cards": [
+            "트리니티퀸",
+            "씬에어 아토",
+            "도로시"
+          ],
+          "keyword_highlights": [
+            "K2패딩",
+            "씬에어",
+            "플라이하이크",
+            "등산화",
+            "트리니티퀸",
+            "씬에어 아토"
+          ],
+          "collected_at": "2026-12-21 15:06:23",
+          "source": "https://search.naver.com/search.naver?query=K2",
+          "capture_path": "reports/daily_digest/data/powerlink_captures/K2.png",
+          "capture_method": "playwright_element:desktop",
+          "hero_image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261117_50%2F1794896019152Io5Yn_PNG%2F6afbf09367a9c14020c452cb.png&type=o&size=472x472&ttype=input&autoRotate=true",
+          "thumb_area_image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261117_50%2F1794896019152Io5Yn_PNG%2F6afbf09367a9c14020c452cb.png&type=o&size=472x472&ttype=input&autoRotate=true",
+          "cards_detail": [
+            {
+              "name": "트리니티퀸",
+              "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261117_91%2F1794895142193rL1qK_PNG%2F6afbed26543678f8b80d8baf.png&type=o&size=232x152&ttype=input&autoRotate=true",
+              "alt": ""
+            },
+            {
+              "name": "씬에어 아토",
+              "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261028_156%2F1793174464930kdW5z_PNG%2F6ae1abc07964b9593cff3f45.png&type=o&size=232x152&ttype=input&autoRotate=true",
+              "alt": ""
+            },
+            {
+              "name": "도로시",
+              "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261028_26%2F179317446492709CVE_PNG%2F6ae1abc07964b9593cff3f47.png&type=o&size=232x152&ttype=input&autoRotate=true",
+              "alt": ""
+            }
+          ]
         }
       ],
       "디스커버리": [
@@ -193624,6 +193828,57 @@
               "alt": ""
             }
           ]
+        },
+        {
+          "brand": "밀레",
+          "query": "밀레",
+          "status": "ok",
+          "status_label": "수집 성공",
+          "headline": "ALPINE EXPEDITION",
+          "main_copy": "XTREM -25℃ 극한 탐험을 위한",
+          "sub_copy": "xpeDRY x DYNEEMA 테크놀로지",
+          "tags": [
+            "여성",
+            "남성",
+            "방한용품",
+            "SALE"
+          ],
+          "cards": [
+            "드라이나믹",
+            "방수자켓",
+            "에어볼 다운"
+          ],
+          "keyword_highlights": [
+            "여성",
+            "남성",
+            "방한용품",
+            "SALE",
+            "드라이나믹",
+            "방수자켓"
+          ],
+          "collected_at": "2026-12-21 15:06:23",
+          "source": "https://search.naver.com/search.naver?query=%EB%B0%80%EB%A0%88",
+          "capture_path": "reports/daily_digest/data/powerlink_captures/밀레.png",
+          "capture_method": "playwright_element:desktop",
+          "hero_image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261216_296%2F1797389332106FK5yc_JPEG%2F6b21fc14b0db9960d0d182b5.jpg&type=o&size=472x472&ttype=input&autoRotate=true",
+          "thumb_area_image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261216_296%2F1797389332106FK5yc_JPEG%2F6b21fc14b0db9960d0d182b5.jpg&type=o&size=472x472&ttype=input&autoRotate=true",
+          "cards_detail": [
+            {
+              "name": "드라이나믹",
+              "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261216_256%2F1797389332095m5Trb_JPEG%2F6b21fc14b0db9960d0d182b7.jpg&type=o&size=232x152&ttype=input&autoRotate=true",
+              "alt": ""
+            },
+            {
+              "name": "방수자켓",
+              "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261216_80%2F1797389332095drbie_JPEG%2F6b21fc14b0db9960d0d182b6.jpg&type=o&size=232x152&ttype=input&autoRotate=true",
+              "alt": ""
+            },
+            {
+              "name": "에어볼 다운",
+              "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261216_27%2F1797389332098lzhcI_JPEG%2F6b21fc14b0db9960d0d182b4.jpg&type=o&size=232x152&ttype=input&autoRotate=true",
+              "alt": ""
+            }
+          ]
         }
       ],
       "네파": [
@@ -193681,5 +193936,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-21 07:12:18"
+  "updated_at": "2026-12-21 15:13:55"
 }
