@@ -2005,20 +2005,6 @@
   "products": [
     {
       "date": "2025-03-30",
-      "year": "2025",
-      "mmdd": "1024",
-      "has_group_mmdd": true,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MESSAGE_1024_OHI_5",
-      "campaign": "KAKAO_CH_MESSAGE_1024_OHI_5",
-      "term": "-",
-      "item_id": "C45CU7962010",
-      "item_name": "Escape Thrive™ Cap",
-      "items": 1,
-      "revenue": 19000.0
-    },
-    {
-      "date": "2025-03-30",
       "year": "",
       "mmdd": "",
       "has_group_mmdd": false,
@@ -2037,13 +2023,13 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_2",
-      "campaign": "KAKAO_alimtalk",
-      "term": "KAKAO_alimtalk_0623NEWMEMBERS_2",
-      "item_id": "C65YU2555105",
-      "item_name": "CHADWICK KNIT",
+      "send_id": "KAKAO_CH_MENU_0326_SPRINGHIKE",
+      "campaign": "KAKAO_CH_MENU_0326_SPRINGHIKE",
+      "term": "-",
+      "item_id": "C61AR0356272",
+      "item_name": "Silver Ridge™ 3.0 LS",
       "items": 1,
-      "revenue": 119000.0
+      "revenue": 89000.0
     },
     {
       "date": "2025-03-30",
@@ -2061,17 +2047,31 @@
     },
     {
       "date": "2025-03-30",
+      "year": "2025",
+      "mmdd": "1024",
+      "has_group_mmdd": true,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MESSAGE_1024_OHI_5",
+      "campaign": "KAKAO_CH_MESSAGE_1024_OHI_5",
+      "term": "-",
+      "item_id": "C45CU7962010",
+      "item_name": "Escape Thrive™ Cap",
+      "items": 1,
+      "revenue": 19000.0
+    },
+    {
+      "date": "2025-03-30",
       "year": "",
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MENU_0326_SPRINGHIKE",
-      "campaign": "KAKAO_CH_MENU_0326_SPRINGHIKE",
-      "term": "-",
-      "item_id": "C61AR0356272",
-      "item_name": "Silver Ridge™ 3.0 LS",
+      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_2",
+      "campaign": "KAKAO_alimtalk",
+      "term": "KAKAO_alimtalk_0623NEWMEMBERS_2",
+      "item_id": "C65YU2555105",
+      "item_name": "CHADWICK KNIT",
       "items": 1,
-      "revenue": 89000.0
+      "revenue": 119000.0
     },
     {
       "date": "2025-03-30",
@@ -2106,36 +2106,6 @@
     },
     {
       "date": "2025-03-30",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MENU_0326_SPRINGHIKE",
-      "campaign": "KAKAO_CH_MENU_0326_SPRINGHIKE",
-      "term": "-",
-      "item_id": "C65YU0657010",
-      "item_name": "Bay to Sweep™ Shade Booney",
-      "user_id": "1750150741.1741580990",
-      "items": 1,
-      "revenue": 79000.0
-    },
-    {
-      "date": "2025-03-30",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MENU_0326_SPRINGHIKE",
-      "campaign": "KAKAO_CH_MENU_0326_SPRINGHIKE",
-      "term": "-",
-      "item_id": "C61AR0356272",
-      "item_name": "Silver Ridge™ 3.0 LS",
-      "user_id": "1295708135.1743310467",
-      "items": 1,
-      "revenue": 89000.0
-    },
-    {
-      "date": "2025-03-30",
       "year": "2025",
       "mmdd": "0313",
       "has_group_mmdd": true,
@@ -2148,6 +2118,21 @@
       "user_id": "76087771.1738809078",
       "items": 1,
       "revenue": 11000.0
+    },
+    {
+      "date": "2025-03-30",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MENU_0326_SPRINGHIKE",
+      "campaign": "KAKAO_CH_MENU_0326_SPRINGHIKE",
+      "term": "-",
+      "item_id": "C65YU0657010",
+      "item_name": "Bay to Sweep™ Shade Booney",
+      "user_id": "1750150741.1741580990",
+      "items": 1,
+      "revenue": 79000.0
     },
     {
       "date": "2025-03-30",
@@ -2178,6 +2163,21 @@
       "user_id": "1480150421.1729729899",
       "items": 1,
       "revenue": 19000.0
+    },
+    {
+      "date": "2025-03-30",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MENU_0326_SPRINGHIKE",
+      "campaign": "KAKAO_CH_MENU_0326_SPRINGHIKE",
+      "term": "-",
+      "item_id": "C61AR0356272",
+      "item_name": "Silver Ridge™ 3.0 LS",
+      "user_id": "1295708135.1743310467",
+      "items": 1,
+      "revenue": 89000.0
     }
   ],
   "message_log": [
