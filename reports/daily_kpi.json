@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-19",
-  "sessions": 10615,
-  "orders": 88,
-  "revenue": 13349570.0,
-  "cvr": 0.008290155440414507,
-  "signups": 95,
+  "date": "2026-12-20",
+  "sessions": 12183,
+  "orders": 127,
+  "revenue": 20196260.0,
+  "cvr": 0.010424361815644751,
+  "signups": 145,
   "wow": {
     "sessions": null,
     "orders": null,
@@ -13,13 +13,13 @@
     "cvr_pp": null
   },
   "yoy": {
-    "sessions": -0.010809803373404156,
-    "orders": -0.2845528455284553,
-    "revenue": -0.23768319020984888,
-    "signups": -0.14414414414414414,
-    "cvr_pp": -0.0031719636537985204
+    "sessions": 0.03897322190005117,
+    "orders": -0.16447368421052633,
+    "revenue": -0.11345255649330742,
+    "signups": -0.07051282051282051,
+    "cvr_pp": -0.002538285293343821
   },
-  "updated": "2026.12.20 (Sun) 07:00 KST",
-  "source": "/home/runner/work/E-comm-marketing-hub/E-comm-marketing-hub/reports/daily_digest/data/daily/2026-12-19.json",
+  "updated": "2026.12.22 (Tue) 02:01 KST",
+  "source": "/home/runner/work/E-comm-marketing-hub/E-comm-marketing-hub/reports/daily_digest/data/daily/2026-12-20.json",
   "logic_version": "2026-04-08-kpi-direct-total-v2"
 }
