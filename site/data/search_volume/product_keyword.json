@@ -6,7 +6,7 @@
     "ly_start_date": "2025-11-21",
     "ly_end_date": "2025-12-20",
     "lookback_days": 7,
-    "updated_at_kst": "2026-12-21 02:00 KST",
+    "updated_at_kst": "2026-12-21 11:15 KST",
     "period_text": "2026-11-21 ~ 2026-12-20",
     "source": "GA4 search terms + SQL Server order product mart"
   },
@@ -151763,7 +151763,7 @@
     },
     {
       "period": "LY",
-      "search_term": "masked_687419765cda",
+      "search_term": "010-9389-5896",
       "searches": 1,
       "search_sessions": 1,
       "orders": 0,
@@ -481211,7 +481211,7 @@
     },
     {
       "period": "LY",
-      "search_term": "masked_687419765cda",
+      "search_term": "010-9389-5896",
       "searches": 1,
       "search_users": 1,
       "search_sessions": 1,
