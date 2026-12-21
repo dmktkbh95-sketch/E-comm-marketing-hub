@@ -1,0 +1,712 @@
+{
+  "window_days": 7,
+  "curr_csv": "hero_main_banners_2026-12-22.csv",
+  "summary": {
+    "brands_touched": 9,
+    "events": 153,
+    "added": 52,
+    "removed": 51,
+    "changed": 50,
+    "prev_events": 71,
+    "prev_changed": 48,
+    "event_delta_pct": 115.5,
+    "changed_delta_pct": 4.2
+  },
+  "brands": [
+    {
+      "brand_key": "salomon",
+      "brand_name": "Salomon",
+      "added": 18,
+      "removed": 12,
+      "changed": 8,
+      "events": 38,
+      "last_title": "컨투어 다운 자켓",
+      "last_rank": "16",
+      "last_seen_csv": "hero_main_banners_2026-12-22.csv",
+      "recent_titles": [
+        "컨투어 다운 자켓",
+        "WE ARE SHAPERS",
+        "SNOWCLOG OG",
+        "신제품",
+        "A NEW ERA FOR SALOMON",
+        "HOLIDAY COZINESS"
+      ],
+      "daily": {
+        "2026-12-16": {
+          "added": 0,
+          "removed": 10,
+          "changed": 0,
+          "events": 10,
+          "subtypes": {}
+        },
+        "2026-12-17": {
+          "added": 16,
+          "removed": 0,
+          "changed": 0,
+          "events": 16,
+          "subtypes": {}
+        },
+        "2026-12-18": {
+          "added": 1,
+          "removed": 1,
+          "changed": 1,
+          "events": 3,
+          "subtypes": {
+            "image_changed": 1
+          }
+        },
+        "2026-12-19": {
+          "added": 1,
+          "removed": 1,
+          "changed": 3,
+          "events": 5,
+          "subtypes": {
+            "rank_shift": 2,
+            "image_changed": 2,
+            "landing_text_changed": 1,
+            "extractor_changed": 1
+          }
+        },
+        "2026-12-20": {
+          "added": 0,
+          "removed": 0,
+          "changed": 2,
+          "events": 2,
+          "subtypes": {
+            "link_changed": 1,
+            "title_changed": 1,
+            "extractor_changed": 1,
+            "image_changed": 1
+          }
+        },
+        "2026-12-22": {
+          "added": 0,
+          "removed": 0,
+          "changed": 2,
+          "events": 2,
+          "subtypes": {
+            "link_changed": 2,
+            "title_changed": 1,
+            "extractor_changed": 1,
+            "image_changed": 1
+          }
+        }
+      },
+      "subtypes": {
+        "image_changed": 5,
+        "rank_shift": 2,
+        "landing_text_changed": 1,
+        "extractor_changed": 3,
+        "link_changed": 3,
+        "title_changed": 2
+      },
+      "max_daily_events": 16,
+      "prev_events": 10,
+      "prev_changed": 10,
+      "event_delta_pct": 280.0,
+      "changed_delta_pct": -20.0
+    },
+    {
+      "brand_key": "kolonsport",
+      "brand_name": "Kolon Sport",
+      "added": 9,
+      "removed": 13,
+      "changed": 6,
+      "events": 28,
+      "last_title": "A LITTLE WARMTH, EVERY DAY.",
+      "last_rank": "6",
+      "last_seen_csv": "hero_main_banners_2026-12-19.csv",
+      "recent_titles": [
+        "겨울의 옷차림에 자연스럽게",
+        "WINTER SALE UP TO 30% OFF",
+        "윈터 슈즈 #PUFFY BOOTS_BLACK-a",
+        "메인 배너",
+        "RECOGNIZED FOR EXCELLENCE",
+        "A LITTLE WARMTH, EVERY DAY."
+      ],
+      "daily": {
+        "2026-12-16": {
+          "added": 0,
+          "removed": 1,
+          "changed": 2,
+          "events": 3,
+          "subtypes": {
+            "link_changed": 1,
+            "image_changed": 1
+          }
+        },
+        "2026-12-17": {
+          "added": 0,
+          "removed": 9,
+          "changed": 0,
+          "events": 9,
+          "subtypes": {}
+        },
+        "2026-12-18": {
+          "added": 8,
+          "removed": 0,
+          "changed": 0,
+          "events": 8,
+          "subtypes": {}
+        },
+        "2026-12-19": {
+          "added": 1,
+          "removed": 3,
+          "changed": 4,
+          "events": 8,
+          "subtypes": {
+            "link_changed": 3,
+            "image_changed": 3,
+            "rank_shift": 2
+          }
+        }
+      },
+      "subtypes": {
+        "link_changed": 4,
+        "image_changed": 4,
+        "rank_shift": 2
+      },
+      "max_daily_events": 9,
+      "prev_events": 12,
+      "prev_changed": 6,
+      "event_delta_pct": 133.3,
+      "changed_delta_pct": 0.0
+    },
+    {
+      "brand_key": "discovery",
+      "brand_name": "Discovery Expedition",
+      "added": 7,
+      "removed": 8,
+      "changed": 9,
+      "events": 24,
+      "last_title": "THE WINTER BALANCE 프리미엄 다운의 깊은 온기로 완성하는 윈터 스타일",
+      "last_rank": "7",
+      "last_seen_csv": "hero_main_banners_2026-12-22.csv",
+      "recent_titles": [
+        "Light on You, Right for Today. 가득 담아도 가볍게, 27SS 뉴 라이크 에어 백팩 시리즈",
+        "한겨울 헤비다운의 기준, LEICESTER G 구스다운 충전재와 견고한 보온 설계의 프리미엄 레스터G",
+        "THE WINTER BALANCE 프리미엄 다운의 깊은 온기로 완성하는 윈터 스타일",
+        "Discovery Holiday Gift Store 공식몰의 특별한 혜택과 함께 전하는 따뜻한 겨울 선물",
+        "2026 Discovery DOWN AWARDS 올겨울 가장 많은 사랑을 받은 다운을 소개합니다.",
+        "STEP INTO WINTER, 윈터 슈즈 SMOOTHIE 입체적인 볼륨의 윈터 슈즈, 스무디 컬렉션"
+      ],
+      "daily": {
+        "2026-12-16": {
+          "added": 0,
+          "removed": 1,
+          "changed": 4,
+          "events": 5,
+          "subtypes": {
+            "link_changed": 1,
+            "image_changed": 3,
+            "title_changed": 3
+          }
+        },
+        "2026-12-17": {
+          "added": 1,
+          "removed": 1,
+          "changed": 1,
+          "events": 3,
+          "subtypes": {
+            "rank_shift": 1,
+            "image_changed": 1,
+            "landing_text_changed": 1,
+            "title_changed": 1,
+            "date_changed": 1,
+            "extractor_changed": 1
+          }
+        },
+        "2026-12-18": {
+          "added": 0,
+          "removed": 0,
+          "changed": 2,
+          "events": 2,
+          "subtypes": {
+            "link_changed": 2,
+            "landing_text_changed": 1
+          }
+        },
+        "2026-12-19": {
+          "added": 0,
+          "removed": 6,
+          "changed": 1,
+          "events": 7,
+          "subtypes": {
+            "image_changed": 1,
+            "title_changed": 1
+          }
+        },
+        "2026-12-22": {
+          "added": 6,
+          "removed": 0,
+          "changed": 1,
+          "events": 7,
+          "subtypes": {
+            "rank_shift": 1,
+            "image_changed": 1,
+            "landing_text_changed": 1,
+            "title_changed": 1,
+            "date_changed": 1,
+            "extractor_changed": 1
+          }
+        }
+      },
+      "subtypes": {
+        "link_changed": 3,
+        "image_changed": 6,
+        "title_changed": 6,
+        "rank_shift": 2,
+        "landing_text_changed": 3,
+        "date_changed": 2,
+        "extractor_changed": 2
+      },
+      "max_daily_events": 7,
+      "prev_events": 8,
+      "prev_changed": 7,
+      "event_delta_pct": 200.0,
+      "changed_delta_pct": 28.6
+    },
+    {
+      "brand_key": "snowpeak",
+      "brand_name": "Snow Peak",
+      "added": 3,
+      "removed": 3,
+      "changed": 13,
+      "events": 19,
+      "last_title": "시티캠퍼 여성 부클넥 헤비 다운 자켓 Choco Brown",
+      "last_rank": "9",
+      "last_seen_csv": "hero_main_banners_2026-12-18.csv",
+      "recent_titles": [
+        "에어 플렉스 1000 티타늄 경량 구스 다운 자켓 Black",
+        "26 FW SNOWPEAKER's 스노우피크 X 고어텍스",
+        "메인 배너",
+        "추위는 빈틈없이, 따뜻함은 확실하게 윈터 액세서리 컬렉션",
+        "따뜻한 마음을 담은 연말 기프트 Holiday Special Gift",
+        "시티캠퍼 여성 부클넥 헤비 다운 자켓 Choco Brown"
+      ],
+      "daily": {
+        "2026-12-17": {
+          "added": 0,
+          "removed": 1,
+          "changed": 7,
+          "events": 8,
+          "subtypes": {
+            "rank_shift": 7,
+            "image_changed": 2,
+            "link_changed": 1,
+            "extractor_changed": 1
+          }
+        },
+        "2026-12-18": {
+          "added": 3,
+          "removed": 2,
+          "changed": 6,
+          "events": 11,
+          "subtypes": {
+            "image_changed": 6,
+            "rank_shift": 5,
+            "link_changed": 1,
+            "extractor_changed": 1,
+            "title_changed": 1
+          }
+        }
+      },
+      "subtypes": {
+        "rank_shift": 12,
+        "image_changed": 8,
+        "link_changed": 2,
+        "extractor_changed": 2,
+        "title_changed": 1
+      },
+      "max_daily_events": 11,
+      "prev_events": 13,
+      "prev_changed": 6,
+      "event_delta_pct": 46.2,
+      "changed_delta_pct": 116.7
+    },
+    {
+      "brand_key": "montbell",
+      "brand_name": "Montbell",
+      "added": 8,
+      "removed": 8,
+      "changed": 0,
+      "events": 16,
+      "last_title": "메인 배너",
+      "last_rank": "8",
+      "last_seen_csv": "hero_main_banners_2026-12-18.csv",
+      "recent_titles": [
+        "메인 배너",
+        "montbell",
+        "banner"
+      ],
+      "daily": {
+        "2026-12-17": {
+          "added": 0,
+          "removed": 8,
+          "changed": 0,
+          "events": 8,
+          "subtypes": {}
+        },
+        "2026-12-18": {
+          "added": 8,
+          "removed": 0,
+          "changed": 0,
+          "events": 8,
+          "subtypes": {}
+        }
+      },
+      "subtypes": {},
+      "max_daily_events": 8,
+      "prev_events": 7,
+      "prev_changed": 6,
+      "event_delta_pct": 128.6,
+      "changed_delta_pct": -100.0
+    },
+    {
+      "brand_key": "millet",
+      "brand_name": "Millet",
+      "added": 2,
+      "removed": 1,
+      "changed": 8,
+      "events": 11,
+      "last_title": "LD 레브 팬츠_SET UP_MLVFP631",
+      "last_rank": "7",
+      "last_seen_csv": "hero_main_banners_2026-12-22.csv",
+      "recent_titles": [
+        "26'FW COLD ILLUSION",
+        "MILLET PICK 추천상품",
+        "LD 레브 팬츠_SET UP_MLVFP631",
+        "ESSENTIALS ITEM",
+        "MILLET DRYNAMIC ITEM",
+        "썬더라이트 UH BOA_MXVSB924"
+      ],
+      "daily": {
+        "2026-12-18": {
+          "added": 1,
+          "removed": 0,
+          "changed": 8,
+          "events": 9,
+          "subtypes": {
+            "rank_shift": 7,
+            "image_changed": 8,
+            "landing_text_changed": 1,
+            "date_changed": 1,
+            "extractor_changed": 1
+          }
+        },
+        "2026-12-22": {
+          "added": 1,
+          "removed": 1,
+          "changed": 0,
+          "events": 2,
+          "subtypes": {}
+        }
+      },
+      "subtypes": {
+        "rank_shift": 7,
+        "image_changed": 8,
+        "landing_text_changed": 1,
+        "date_changed": 1,
+        "extractor_changed": 1
+      },
+      "max_daily_events": 9,
+      "prev_events": 8,
+      "prev_changed": 7,
+      "event_delta_pct": 37.5,
+      "changed_delta_pct": 14.3
+    },
+    {
+      "brand_key": "tnf",
+      "brand_name": "The North Face",
+      "added": 5,
+      "removed": 5,
+      "changed": 0,
+      "events": 10,
+      "last_title": "LET THEM PLAY, ALL WINTER 마음껏 뛰어놀 겨울, 스타일도 따뜻하게",
+      "last_rank": "5",
+      "last_seen_csv": "hero_main_banners_2026-12-18.csv",
+      "recent_titles": [
+        "메인 배너",
+        "F26 NUPTSE GUIDE 기획전_PCUIUX_1118",
+        "WINTER SHOES EDITION 가벼운 발걸음, 깊어진 윈터 스타일",
+        "THE NEW CLASSIC 절제된 디테일이 만드는 새로운 클래식",
+        "LET THEM PLAY, ALL WINTER 마음껏 뛰어놀 겨울, 스타일도 따뜻하게"
+      ],
+      "daily": {
+        "2026-12-17": {
+          "added": 5,
+          "removed": 0,
+          "changed": 0,
+          "events": 5,
+          "subtypes": {}
+        },
+        "2026-12-18": {
+          "added": 0,
+          "removed": 5,
+          "changed": 0,
+          "events": 5,
+          "subtypes": {}
+        }
+      },
+      "subtypes": {},
+      "max_daily_events": 5,
+      "prev_events": 0,
+      "prev_changed": 0,
+      "event_delta_pct": 100.0,
+      "changed_delta_pct": 0.0
+    },
+    {
+      "brand_key": "k2",
+      "brand_name": "K2",
+      "added": 0,
+      "removed": 0,
+      "changed": 6,
+      "events": 6,
+      "last_title": "겨울의 실루엣에 담은 따뜻함의 기술 TRINITY GORE DOWN",
+      "last_rank": "1",
+      "last_seen_csv": "hero_main_banners_2026-12-21.csv",
+      "recent_titles": [
+        "K2 KOBOLD BUILD FOR THE EXTREME",
+        "READY FOR THE MOUNTAIN K2 LIGHT DOWN COLLECTION",
+        "프리미엄 유러피안 발열 구스다운 K2 에어로스피어 제로",
+        "겨울의 실루엣에 담은 따뜻함의 기술 TRINITY GORE DOWN"
+      ],
+      "daily": {
+        "2026-12-16": {
+          "added": 0,
+          "removed": 0,
+          "changed": 1,
+          "events": 1,
+          "subtypes": {
+            "image_changed": 1,
+            "title_changed": 1
+          }
+        },
+        "2026-12-17": {
+          "added": 0,
+          "removed": 0,
+          "changed": 1,
+          "events": 1,
+          "subtypes": {
+            "image_changed": 1,
+            "title_changed": 1
+          }
+        },
+        "2026-12-18": {
+          "added": 0,
+          "removed": 0,
+          "changed": 1,
+          "events": 1,
+          "subtypes": {
+            "image_changed": 1,
+            "title_changed": 1
+          }
+        },
+        "2026-12-19": {
+          "added": 0,
+          "removed": 0,
+          "changed": 1,
+          "events": 1,
+          "subtypes": {
+            "image_changed": 1,
+            "title_changed": 1
+          }
+        },
+        "2026-12-20": {
+          "added": 0,
+          "removed": 0,
+          "changed": 1,
+          "events": 1,
+          "subtypes": {
+            "image_changed": 1,
+            "title_changed": 1
+          }
+        },
+        "2026-12-21": {
+          "added": 0,
+          "removed": 0,
+          "changed": 1,
+          "events": 1,
+          "subtypes": {
+            "image_changed": 1,
+            "title_changed": 1
+          }
+        }
+      },
+      "subtypes": {
+        "image_changed": 6,
+        "title_changed": 6
+      },
+      "max_daily_events": 1,
+      "prev_events": 3,
+      "prev_changed": 3,
+      "event_delta_pct": 100.0,
+      "changed_delta_pct": 100.0
+    },
+    {
+      "brand_key": "blackyak",
+      "brand_name": "Black Yak",
+      "added": 0,
+      "removed": 1,
+      "changed": 0,
+      "events": 1,
+      "last_title": "2026 ISPO AWARDS 수상기념 15%가격인하 + 10% 쿠폰",
+      "last_rank": "9",
+      "last_seen_csv": "hero_main_banners_2026-12-18.csv",
+      "recent_titles": [
+        "2026 ISPO AWARDS 수상기념 15%가격인하 + 10% 쿠폰"
+      ],
+      "daily": {
+        "2026-12-18": {
+          "added": 0,
+          "removed": 1,
+          "changed": 0,
+          "events": 1,
+          "subtypes": {}
+        }
+      },
+      "subtypes": {},
+      "max_daily_events": 1,
+      "prev_events": 7,
+      "prev_changed": 3,
+      "event_delta_pct": -85.7,
+      "changed_delta_pct": -100.0
+    }
+  ],
+  "pairs": [
+    {
+      "date": "2026-12-16",
+      "prev_csv": "hero_main_banners_2026-12-15.csv",
+      "curr_csv": "hero_main_banners_2026-12-16.csv",
+      "summary": {
+        "added": 0,
+        "removed": 12,
+        "changed": 7,
+        "brands_touched": 4,
+        "subtypes": {
+          "link_changed": 2,
+          "image_changed": 5
+        }
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "prev_csv": "hero_main_banners_2026-12-16.csv",
+      "curr_csv": "hero_main_banners_2026-12-17.csv",
+      "summary": {
+        "added": 22,
+        "removed": 19,
+        "changed": 9,
+        "brands_touched": 7,
+        "subtypes": {
+          "image_changed": 4,
+          "rank_shift": 5
+        }
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "prev_csv": "hero_main_banners_2026-12-17.csv",
+      "curr_csv": "hero_main_banners_2026-12-18.csv",
+      "summary": {
+        "added": 21,
+        "removed": 9,
+        "changed": 18,
+        "brands_touched": 9,
+        "subtypes": {
+          "link_changed": 2,
+          "image_changed": 16
+        }
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "prev_csv": "hero_main_banners_2026-12-18.csv",
+      "curr_csv": "hero_main_banners_2026-12-19.csv",
+      "summary": {
+        "added": 2,
+        "removed": 10,
+        "changed": 9,
+        "brands_touched": 4,
+        "subtypes": {
+          "image_changed": 7,
+          "link_changed": 1,
+          "rank_shift": 1
+        }
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "prev_csv": "hero_main_banners_2026-12-19.csv",
+      "curr_csv": "hero_main_banners_2026-12-20.csv",
+      "summary": {
+        "added": 0,
+        "removed": 0,
+        "changed": 3,
+        "brands_touched": 2,
+        "subtypes": {
+          "image_changed": 2,
+          "link_changed": 1
+        }
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "prev_csv": "hero_main_banners_2026-12-20.csv",
+      "curr_csv": "hero_main_banners_2026-12-21.csv",
+      "summary": {
+        "added": 0,
+        "removed": 0,
+        "changed": 1,
+        "brands_touched": 1,
+        "subtypes": {
+          "image_changed": 1
+        }
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "prev_csv": "hero_main_banners_2026-12-21.csv",
+      "curr_csv": "hero_main_banners_2026-12-22.csv",
+      "summary": {
+        "added": 7,
+        "removed": 1,
+        "changed": 3,
+        "brands_touched": 3,
+        "subtypes": {
+          "image_changed": 2,
+          "link_changed": 1
+        }
+      }
+    }
+  ],
+  "timeline_days": [
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22"
+  ],
+  "previous_window": {
+    "start_date": "2026-12-09",
+    "end_date": "2026-12-15",
+    "summary": {
+      "brands_touched": 10,
+      "events": 71,
+      "added": 14,
+      "removed": 9,
+      "changed": 48,
+      "subtypes": {
+        "extractor_changed": 3,
+        "image_changed": 45,
+        "landing_text_changed": 5,
+        "rank_shift": 27,
+        "date_changed": 3,
+        "link_changed": 7,
+        "title_changed": 7
+      }
+    }
+  }
+}

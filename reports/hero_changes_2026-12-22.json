@@ -1,0 +1,598 @@
+{
+  "prev_csv": "hero_main_banners_2026-12-21.csv",
+  "curr_csv": "hero_main_banners_2026-12-22.csv",
+  "summary": {
+    "added": 7,
+    "removed": 1,
+    "changed": 3,
+    "brands_touched": 3,
+    "subtypes": {
+      "image_changed": 2,
+      "link_changed": 1
+    }
+  },
+  "by_brand": {
+    "discovery": {
+      "added": 6,
+      "removed": 0,
+      "changed": 1,
+      "subtypes": {
+        "rank_shift": 1,
+        "image_changed": 1,
+        "landing_text_changed": 1,
+        "title_changed": 1,
+        "date_changed": 1,
+        "extractor_changed": 1
+      }
+    },
+    "salomon": {
+      "added": 0,
+      "removed": 0,
+      "changed": 2,
+      "subtypes": {
+        "link_changed": 2,
+        "title_changed": 1,
+        "extractor_changed": 1,
+        "image_changed": 1
+      }
+    },
+    "millet": {
+      "added": 1,
+      "removed": 1,
+      "changed": 0,
+      "subtypes": {}
+    }
+  },
+  "added": [
+    {
+      "date": "2026-12-22",
+      "brand_key": "discovery",
+      "brand_name": "Discovery Expedition",
+      "rank": "1",
+      "title": "Discovery Holiday Gift Store 공식몰의 특별한 혜택과 함께 전하는 따뜻한 겨울 선물",
+      "href": "https://www.discovery-expedition.com/display/promotions/event/2093?gf=A",
+      "href_clean": "https://www.discovery-expedition.com/display/promotions/event/2093?gf=A",
+      "plan_start": "2026-08-16",
+      "plan_end": "2029-08-15",
+      "img_url": "https://cdn-onlinemall.discovery-expedition.com/cdn-cgi/image/q=88,w=2850,format=auto,fit=scale-down,onerror=redirect/images/DXM-a9ac60d059a14967bb2257ead15c3160.png",
+      "img_local": "discovery_1_f1acac8d95.jpg",
+      "img_status": "ok",
+      "img_w": "1100",
+      "img_h": "366",
+      "img_bytes": "40664",
+      "img_signature": "55cf75ba5dab2c50",
+      "brand_resolved_url": "https://www.discovery-expedition.com/?gf=A",
+      "extract_source": "discovery_swiper",
+      "confidence_score": "0.93",
+      "is_fallback": "0",
+      "is_primary_hero": "1",
+      "landing_title": "디스커버리 익스페디션 Holiday Gift Store",
+      "landing_subtitle": "(주) 에프앤에프 사업자 정보",
+      "landing_summary": "신규 회원가입 혜택부터 멤버십 & 온라인 공식몰 전용 특별 혜택까지! 지금 바로 디스커버리 익스페디션의 프로모션을 확인해 보세요.",
+      "landing_keywords": "신발, 다운",
+      "landing_category": "풋웨어",
+      "landing_text_status": "ok"
+    },
+    {
+      "date": "2026-12-22",
+      "brand_key": "discovery",
+      "brand_name": "Discovery Expedition",
+      "rank": "2",
+      "title": "메인 배너",
+      "href": "https://www.discovery-expedition.com/display/promotions/collection/2057?gf=A",
+      "href_clean": "https://www.discovery-expedition.com/display/promotions/collection/2057?gf=A",
+      "plan_start": "",
+      "plan_end": "",
+      "img_url": "https://cdn-onlinemall.discovery-expedition.com/cdn-cgi/image/q=88,w=2850,format=auto,fit=scale-down,onerror=redirect/images/DXM-447a1fd58f6c4ec2877504bceb3f61fd.png",
+      "img_local": "discovery_2_6611f8c50c.jpg",
+      "img_status": "ok",
+      "img_w": "1100",
+      "img_h": "366",
+      "img_bytes": "60551",
+      "img_signature": "4c36b255ed0f9cb9",
+      "brand_resolved_url": "https://www.discovery-expedition.com/?gf=A",
+      "extract_source": "discovery_swiper",
+      "confidence_score": "0.93",
+      "is_fallback": "0",
+      "is_primary_hero": "0",
+      "landing_title": "",
+      "landing_subtitle": "",
+      "landing_summary": "",
+      "landing_keywords": "",
+      "landing_category": "",
+      "landing_text_status": "skipped"
+    },
+    {
+      "date": "2026-12-22",
+      "brand_key": "discovery",
+      "brand_name": "Discovery Expedition",
+      "rank": "3",
+      "title": "2026 Discovery DOWN AWARDS 올겨울 가장 많은 사랑을 받은 다운을 소개합니다.",
+      "href": "https://www.discovery-expedition.com/display/promotions/collection/2055?gf=A",
+      "href_clean": "https://www.discovery-expedition.com/display/promotions/collection/2055?gf=A",
+      "plan_start": "",
+      "plan_end": "",
+      "img_url": "https://cdn-onlinemall.discovery-expedition.com/cdn-cgi/image/q=88,w=2850,format=auto,fit=scale-down,onerror=redirect/images/DXM-bade002821464c6a81a3256c24c274b4.png",
+      "img_local": "discovery_3_7f498d92fd.jpg",
+      "img_status": "ok",
+      "img_w": "1100",
+      "img_h": "366",
+      "img_bytes": "35262",
+      "img_signature": "1e1fd5627ce9b820",
+      "brand_resolved_url": "https://www.discovery-expedition.com/?gf=A",
+      "extract_source": "discovery_swiper",
+      "confidence_score": "0.93",
+      "is_fallback": "0",
+      "is_primary_hero": "0",
+      "landing_title": "",
+      "landing_subtitle": "",
+      "landing_summary": "",
+      "landing_keywords": "",
+      "landing_category": "",
+      "landing_text_status": "skipped"
+    },
+    {
+      "date": "2026-12-22",
+      "brand_key": "discovery",
+      "brand_name": "Discovery Expedition",
+      "rank": "4",
+      "title": "STEP INTO WINTER, 윈터 슈즈 SMOOTHIE 입체적인 볼륨의 윈터 슈즈, 스무디 컬렉션",
+      "href": "https://www.discovery-expedition.com/display/promotions/collection/2092?gf=A",
+      "href_clean": "https://www.discovery-expedition.com/display/promotions/collection/2092?gf=A",
+      "plan_start": "",
+      "plan_end": "",
+      "img_url": "https://cdn-onlinemall.discovery-expedition.com/cdn-cgi/image/q=88,w=2850,format=auto,fit=scale-down,onerror=redirect/images/DXM-c24571920c3f43a0918667b2c6bf0eca.png",
+      "img_local": "discovery_4_99176b2034.jpg",
+      "img_status": "ok",
+      "img_w": "1100",
+      "img_h": "366",
+      "img_bytes": "29876",
+      "img_signature": "0c01a0861461c1d8",
+      "brand_resolved_url": "https://www.discovery-expedition.com/?gf=A",
+      "extract_source": "discovery_swiper",
+      "confidence_score": "0.93",
+      "is_fallback": "0",
+      "is_primary_hero": "0",
+      "landing_title": "",
+      "landing_subtitle": "",
+      "landing_summary": "",
+      "landing_keywords": "",
+      "landing_category": "",
+      "landing_text_status": "skipped"
+    },
+    {
+      "date": "2026-12-22",
+      "brand_key": "discovery",
+      "brand_name": "Discovery Expedition",
+      "rank": "5",
+      "title": "한겨울 헤비다운의 기준, LEICESTER G 구스다운 충전재와 견고한 보온 설계의 프리미엄 레스터G",
+      "href": "https://www.discovery-expedition.com/display/promotions/collection/2054?gf=A",
+      "href_clean": "https://www.discovery-expedition.com/display/promotions/collection/2054?gf=A",
+      "plan_start": "",
+      "plan_end": "",
+      "img_url": "https://cdn-onlinemall.discovery-expedition.com/cdn-cgi/image/q=88,w=2850,format=auto,fit=scale-down,onerror=redirect/images/DXM-391d737770244e14995940252ce07bcb.jpg",
+      "img_local": "discovery_5_3b9b74f2d3.jpg",
+      "img_status": "ok",
+      "img_w": "1100",
+      "img_h": "366",
+      "img_bytes": "23439",
+      "img_signature": "0c6eed829540d087",
+      "brand_resolved_url": "https://www.discovery-expedition.com/?gf=A",
+      "extract_source": "discovery_swiper",
+      "confidence_score": "0.93",
+      "is_fallback": "0",
+      "is_primary_hero": "0",
+      "landing_title": "",
+      "landing_subtitle": "",
+      "landing_summary": "",
+      "landing_keywords": "",
+      "landing_category": "",
+      "landing_text_status": "skipped"
+    },
+    {
+      "date": "2026-12-22",
+      "brand_key": "discovery",
+      "brand_name": "Discovery Expedition",
+      "rank": "6",
+      "title": "Light on You, Right for Today. 가득 담아도 가볍게, 27SS 뉴 라이크 에어 백팩 시리즈",
+      "href": "https://www.discovery-expedition.com/display/promotions/collection/1987?gf=A",
+      "href_clean": "https://www.discovery-expedition.com/display/promotions/collection/1987?gf=A",
+      "plan_start": "",
+      "plan_end": "",
+      "img_url": "https://cdn-onlinemall.discovery-expedition.com/cdn-cgi/image/q=88,w=2850,format=auto,fit=scale-down,onerror=redirect/images/DXM-13548dacb75b44fba35d68ac1d21e75e.jpg",
+      "img_local": "discovery_6_c69dfe8c20.jpg",
+      "img_status": "ok",
+      "img_w": "1100",
+      "img_h": "366",
+      "img_bytes": "38672",
+      "img_signature": "4401c7d1962e64dd",
+      "brand_resolved_url": "https://www.discovery-expedition.com/?gf=A",
+      "extract_source": "discovery_swiper",
+      "confidence_score": "0.93",
+      "is_fallback": "0",
+      "is_primary_hero": "0",
+      "landing_title": "",
+      "landing_subtitle": "",
+      "landing_summary": "",
+      "landing_keywords": "",
+      "landing_category": "",
+      "landing_text_status": "skipped"
+    },
+    {
+      "date": "2026-12-22",
+      "brand_key": "millet",
+      "brand_name": "Millet",
+      "rank": "7",
+      "title": "썬더라이트 UH BOA_MXVSB924",
+      "href": "https://www.millet.co.kr/front/product/29075",
+      "href_clean": "https://www.millet.co.kr/front/product/29075",
+      "plan_start": "",
+      "plan_end": "",
+      "img_url": "https://www.millet.co.kr/data/product/list/20260422/1pD8UxzzpmgPa5.todel3djas81.jpg",
+      "img_local": "millet_9_633b6681df.jpg",
+      "img_status": "ok",
+      "img_w": "1000",
+      "img_h": "1000",
+      "img_bytes": "93572",
+      "img_signature": "4b6856d16da19539",
+      "brand_resolved_url": "https://www.millet.co.kr/front/main",
+      "extract_source": "generic_fallback",
+      "confidence_score": "0.55",
+      "is_fallback": "1",
+      "is_primary_hero": "0",
+      "landing_title": "",
+      "landing_subtitle": "",
+      "landing_summary": "",
+      "landing_keywords": "",
+      "landing_category": "",
+      "landing_text_status": "skipped"
+    }
+  ],
+  "removed": [
+    {
+      "date": "2026-12-21",
+      "brand_key": "millet",
+      "brand_name": "Millet",
+      "rank": "7",
+      "title": "LD 레브 팬츠_SET UP_MLVFP631",
+      "href": "https://www.millet.co.kr/front/product/29463",
+      "href_clean": "https://www.millet.co.kr/front/product/29463",
+      "plan_start": "",
+      "plan_end": "",
+      "img_url": "https://www.millet.co.kr/data/product/list/20261001/1p8skVuKZsByZW.vevwamu8mkvn.jpg",
+      "img_local": "millet_9_bedc6ba6df.jpg",
+      "img_status": "ok",
+      "img_w": "960",
+      "img_h": "960",
+      "img_bytes": "49722",
+      "img_signature": "85c562d2cb12c7d0",
+      "brand_resolved_url": "https://www.millet.co.kr/front/main",
+      "extract_source": "generic_fallback",
+      "confidence_score": "0.55",
+      "is_fallback": "1",
+      "is_primary_hero": "0",
+      "landing_title": "",
+      "landing_subtitle": "",
+      "landing_summary": "",
+      "landing_keywords": "",
+      "landing_category": "",
+      "landing_text_status": "skipped"
+    }
+  ],
+  "changed": [
+    {
+      "identity": "href:https://www.discovery-expedition.com/display/promotions/collection/2058?gf=A",
+      "brand_key": "discovery",
+      "rank": "7",
+      "prev_rank": "1",
+      "subtype": "image_changed",
+      "subtypes": [
+        "rank_shift",
+        "image_changed",
+        "landing_text_changed",
+        "title_changed",
+        "date_changed",
+        "extractor_changed"
+      ],
+      "diffs": {
+        "rank": {
+          "prev": "1",
+          "curr": "7"
+        },
+        "title": {
+          "prev": "Discovery Holiday Gift Store 공식몰의 특별한 혜택과 함께 전하는 따뜻한 겨울 선물",
+          "curr": "THE WINTER BALANCE 프리미엄 다운의 깊은 온기로 완성하는 윈터 스타일"
+        },
+        "img_url": {
+          "prev": "https://cdn-onlinemall.discovery-expedition.com/cdn-cgi/image/q=88,w=2850,format=auto,fit=scale-down,onerror=redirect/images/DXM-a9ac60d059a14967bb2257ead15c3160.png",
+          "curr": "https://cdn-onlinemall.discovery-expedition.com/cdn-cgi/image/q=88,w=2850,format=auto,fit=scale-down,onerror=redirect/images/DXM-39e2c643debd4460a55b2f0c4aca47fa.png"
+        },
+        "img_local": {
+          "prev": "discovery_1_f1acac8d95.jpg",
+          "curr": "discovery_8_af5f474d7b.jpg"
+        },
+        "img_signature": {
+          "prev": "55cf75ba5dab2c50",
+          "curr": "2cebe3c42853f38a"
+        },
+        "plan_start": {
+          "prev": "2026-08-16",
+          "curr": ""
+        },
+        "plan_end": {
+          "prev": "2029-08-15",
+          "curr": ""
+        },
+        "is_primary_hero": {
+          "prev": "1",
+          "curr": "0"
+        },
+        "landing_title": {
+          "prev": "디스커버리 익스페디션 Discover Winter Snow Resort with Airwell Kelly",
+          "curr": ""
+        },
+        "landing_subtitle": {
+          "prev": "(주) 에프앤에프 사업자 정보",
+          "curr": ""
+        },
+        "landing_summary": {
+          "prev": "신규 회원가입 혜택부터 멤버십 & 온라인 공식몰 전용 특별 혜택까지! 지금 바로 디스커버리 익스페디션의 프로모션을 확인해 보세요.",
+          "curr": ""
+        },
+        "landing_keywords": {
+          "prev": "신발",
+          "curr": ""
+        },
+        "landing_category": {
+          "prev": "풋웨어",
+          "curr": ""
+        },
+        "landing_text_status": {
+          "prev": "ok",
+          "curr": "skipped"
+        }
+      },
+      "prev": {
+        "date": "2026-12-21",
+        "brand_key": "discovery",
+        "brand_name": "Discovery Expedition",
+        "rank": "1",
+        "title": "Discovery Holiday Gift Store 공식몰의 특별한 혜택과 함께 전하는 따뜻한 겨울 선물",
+        "href": "https://www.discovery-expedition.com/display/promotions/collection/2058?gf=A",
+        "href_clean": "https://www.discovery-expedition.com/display/promotions/collection/2058?gf=A",
+        "plan_start": "2026-08-16",
+        "plan_end": "2029-08-15",
+        "img_url": "https://cdn-onlinemall.discovery-expedition.com/cdn-cgi/image/q=88,w=2850,format=auto,fit=scale-down,onerror=redirect/images/DXM-a9ac60d059a14967bb2257ead15c3160.png",
+        "img_local": "discovery_1_f1acac8d95.jpg",
+        "img_status": "ok",
+        "img_w": "1100",
+        "img_h": "366",
+        "img_bytes": "40664",
+        "img_signature": "55cf75ba5dab2c50",
+        "brand_resolved_url": "https://www.discovery-expedition.com/?gf=A",
+        "extract_source": "discovery_swiper",
+        "confidence_score": "0.93",
+        "is_fallback": "0",
+        "is_primary_hero": "1",
+        "landing_title": "디스커버리 익스페디션 Discover Winter Snow Resort with Airwell Kelly",
+        "landing_subtitle": "(주) 에프앤에프 사업자 정보",
+        "landing_summary": "신규 회원가입 혜택부터 멤버십 & 온라인 공식몰 전용 특별 혜택까지! 지금 바로 디스커버리 익스페디션의 프로모션을 확인해 보세요.",
+        "landing_keywords": "신발",
+        "landing_category": "풋웨어",
+        "landing_text_status": "ok"
+      },
+      "curr": {
+        "date": "2026-12-22",
+        "brand_key": "discovery",
+        "brand_name": "Discovery Expedition",
+        "rank": "7",
+        "title": "THE WINTER BALANCE 프리미엄 다운의 깊은 온기로 완성하는 윈터 스타일",
+        "href": "https://www.discovery-expedition.com/display/promotions/collection/2058?gf=A",
+        "href_clean": "https://www.discovery-expedition.com/display/promotions/collection/2058?gf=A",
+        "plan_start": "",
+        "plan_end": "",
+        "img_url": "https://cdn-onlinemall.discovery-expedition.com/cdn-cgi/image/q=88,w=2850,format=auto,fit=scale-down,onerror=redirect/images/DXM-39e2c643debd4460a55b2f0c4aca47fa.png",
+        "img_local": "discovery_8_af5f474d7b.jpg",
+        "img_status": "ok",
+        "img_w": "1100",
+        "img_h": "366",
+        "img_bytes": "29263",
+        "img_signature": "2cebe3c42853f38a",
+        "brand_resolved_url": "https://www.discovery-expedition.com/?gf=A",
+        "extract_source": "discovery_swiper",
+        "confidence_score": "0.93",
+        "is_fallback": "0",
+        "is_primary_hero": "0",
+        "landing_title": "",
+        "landing_subtitle": "",
+        "landing_summary": "",
+        "landing_keywords": "",
+        "landing_category": "",
+        "landing_text_status": "skipped"
+      }
+    },
+    {
+      "identity": "href:https://salomon.co.kr/content/content.php?cont=winter_down",
+      "brand_key": "salomon",
+      "rank": "2",
+      "prev_rank": "2",
+      "subtype": "link_changed",
+      "subtypes": [
+        "link_changed",
+        "title_changed",
+        "extractor_changed"
+      ],
+      "diffs": {
+        "title": {
+          "prev": "신제품",
+          "curr": "WE ARE SHAPERS"
+        },
+        "href_clean": {
+          "prev": "https://salomon.co.kr/member/login.php",
+          "curr": "https://salomon.co.kr/content/content.php?cont=winter_down"
+        },
+        "img_status": {
+          "prev": "cached",
+          "curr": "ok"
+        },
+        "extract_source": {
+          "prev": "generic_fallback",
+          "curr": "hero_slider_container"
+        },
+        "confidence_score": {
+          "prev": "0.55",
+          "curr": "0.88"
+        },
+        "is_fallback": {
+          "prev": "1",
+          "curr": "0"
+        }
+      },
+      "prev": {
+        "date": "2026-12-21",
+        "brand_key": "salomon",
+        "brand_name": "Salomon",
+        "rank": "2",
+        "title": "신제품",
+        "href": "https://salomon.co.kr/member/login.php",
+        "href_clean": "https://salomon.co.kr/member/login.php",
+        "plan_start": "",
+        "plan_end": "",
+        "img_url": "https://cdn.salomon.co.kr/_data/banner/user_group_banner/salomon/23/1f2b48f9a10156ea56bf902b7cb71477.jpg",
+        "img_local": "salomon_2_a73f4ebe24.jpg",
+        "img_status": "cached",
+        "img_w": "750",
+        "img_h": "1120",
+        "img_bytes": "137353",
+        "img_signature": "86fbbb797b1ac086",
+        "brand_resolved_url": "https://salomon.co.kr/",
+        "extract_source": "generic_fallback",
+        "confidence_score": "0.55",
+        "is_fallback": "1",
+        "is_primary_hero": "0",
+        "landing_title": "",
+        "landing_subtitle": "",
+        "landing_summary": "",
+        "landing_keywords": "",
+        "landing_category": "",
+        "landing_text_status": "skipped"
+      },
+      "curr": {
+        "date": "2026-12-22",
+        "brand_key": "salomon",
+        "brand_name": "Salomon",
+        "rank": "2",
+        "title": "WE ARE SHAPERS",
+        "href": "https://salomon.co.kr/content/content.php?cont=winter_down",
+        "href_clean": "https://salomon.co.kr/content/content.php?cont=winter_down",
+        "plan_start": "",
+        "plan_end": "",
+        "img_url": "https://cdn.salomon.co.kr/_data/banner/user_group_banner/salomon/23/1f2b48f9a10156ea56bf902b7cb71477.jpg",
+        "img_local": "salomon_2_a73f4ebe24.jpg",
+        "img_status": "ok",
+        "img_w": "750",
+        "img_h": "1120",
+        "img_bytes": "137353",
+        "img_signature": "86fbbb797b1ac086",
+        "brand_resolved_url": "https://salomon.co.kr/",
+        "extract_source": "hero_slider_container",
+        "confidence_score": "0.88",
+        "is_fallback": "0",
+        "is_primary_hero": "0",
+        "landing_title": "",
+        "landing_subtitle": "",
+        "landing_summary": "",
+        "landing_keywords": "",
+        "landing_category": "",
+        "landing_text_status": "skipped"
+      }
+    },
+    {
+      "identity": "href:https://salomon.co.kr/shop/detail.php?pno=3E98410C45EA98ADDEC555019BBAE8EB&ctype=1&cno1=1751",
+      "brand_key": "salomon",
+      "rank": "16",
+      "prev_rank": "16",
+      "subtype": "image_changed",
+      "subtypes": [
+        "image_changed",
+        "link_changed"
+      ],
+      "diffs": {
+        "href_clean": {
+          "prev": "https://salomon.co.kr/shop/detail.php?pno=97AF07A14CACBA681FEACF3012730892&ctype=1&cno1=1751",
+          "curr": "https://salomon.co.kr/shop/detail.php?pno=3E98410C45EA98ADDEC555019BBAE8EB&ctype=1&cno1=1751"
+        },
+        "img_url": {
+          "prev": "https://cdn.salomon.co.kr/_data/product/202611/09/c0a620223058dee1d3e37be3b868737c_w600.webp",
+          "curr": "https://cdn.salomon.co.kr/_data/product/202612/04/0cbf7bd58edf1cb13bbef08c17766b6a_w600.webp"
+        },
+        "img_local": {
+          "prev": "salomon_45_deb12cc28b.jpg",
+          "curr": "salomon_46_b891e1641b.jpg"
+        },
+        "img_signature": {
+          "prev": "e50c0c0911d761a1",
+          "curr": "8ca9d23fafd00cc4"
+        }
+      },
+      "prev": {
+        "date": "2026-12-21",
+        "brand_key": "salomon",
+        "brand_name": "Salomon",
+        "rank": "16",
+        "title": "컨투어 다운 자켓",
+        "href": "https://salomon.co.kr/shop/detail.php?pno=97AF07A14CACBA681FEACF3012730892&ctype=1&cno1=1751",
+        "href_clean": "https://salomon.co.kr/shop/detail.php?pno=97AF07A14CACBA681FEACF3012730892&ctype=1&cno1=1751",
+        "plan_start": "",
+        "plan_end": "",
+        "img_url": "https://cdn.salomon.co.kr/_data/product/202611/09/c0a620223058dee1d3e37be3b868737c_w600.webp",
+        "img_local": "salomon_45_deb12cc28b.jpg",
+        "img_status": "cached",
+        "img_w": "600",
+        "img_h": "600",
+        "img_bytes": "26611",
+        "img_signature": "e50c0c0911d761a1",
+        "brand_resolved_url": "https://salomon.co.kr/",
+        "extract_source": "generic_fallback",
+        "confidence_score": "0.55",
+        "is_fallback": "1",
+        "is_primary_hero": "0",
+        "landing_title": "",
+        "landing_subtitle": "",
+        "landing_summary": "",
+        "landing_keywords": "",
+        "landing_category": "",
+        "landing_text_status": "skipped"
+      },
+      "curr": {
+        "date": "2026-12-22",
+        "brand_key": "salomon",
+        "brand_name": "Salomon",
+        "rank": "16",
+        "title": "컨투어 다운 자켓",
+        "href": "https://salomon.co.kr/shop/detail.php?pno=3E98410C45EA98ADDEC555019BBAE8EB&ctype=1&cno1=1751",
+        "href_clean": "https://salomon.co.kr/shop/detail.php?pno=3E98410C45EA98ADDEC555019BBAE8EB&ctype=1&cno1=1751",
+        "plan_start": "",
+        "plan_end": "",
+        "img_url": "https://cdn.salomon.co.kr/_data/product/202612/04/0cbf7bd58edf1cb13bbef08c17766b6a_w600.webp",
+        "img_local": "salomon_46_b891e1641b.jpg",
+        "img_status": "cached",
+        "img_w": "600",
+        "img_h": "600",
+        "img_bytes": "31362",
+        "img_signature": "8ca9d23fafd00cc4",
+        "brand_resolved_url": "https://salomon.co.kr/",
+        "extract_source": "generic_fallback",
+        "confidence_score": "0.55",
+        "is_fallback": "1",
+        "is_primary_hero": "0",
+        "landing_title": "",
+        "landing_subtitle": "",
+        "landing_summary": "",
+        "landing_keywords": "",
+        "landing_category": "",
+        "landing_text_status": "skipped"
+      }
+    }
+  ]
+}
