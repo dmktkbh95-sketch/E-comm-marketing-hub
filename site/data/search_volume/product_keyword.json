@@ -6,7 +6,7 @@
     "ly_start_date": "2025-11-23",
     "ly_end_date": "2025-12-22",
     "lookback_days": 7,
-    "updated_at_kst": "2026-12-23 00:42 KST",
+    "updated_at_kst": "2026-12-23 06:28 KST",
     "period_text": "2026-11-23 ~ 2026-12-22",
     "source": "GA4 search terms + SQL Server order product mart"
   },
