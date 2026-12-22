@@ -1,23 +1,29 @@
-# CSK Marketing Intelligence 2.0 — 2026-12-20
+# CSK Marketing Intelligence 2.0 — 2026-12-21
 
-데이터 상태: **BLOCKED**
+데이터 상태: **PARTIAL**
 
 ## 주요 지표
+- 세션: 15,675 | 전주 -3.3% | 전년 +44.2%
+- 주문: 172 | 전주 -9.5% | 전년 +4.9%
+- 매출: 27,560,460 | 전주 -7.9% | 전년 +9.7%
+- 구매 CVR: 0 | 전주 -6.4% | 전년 -27.3%
 
 ## QA
-- MISSING_SOURCE (block): 기준일 Daily Digest JSON이 없거나 읽을 수 없습니다.
+- UNASSIGNED_TRAFFIC (block): ETC 23.6% — 미귀속 세션 상세 및 GA4 (not set)/(other) 점검 필요
+- PAID_NOT_VERIFIED (info): Paid 상세 성과와 매체별 ROAS 판단을 보류합니다.
+- ADMIN_UNAVAILABLE (info): 어드민 실적이 0으로 내려왔습니다. 실제 매출 0으로 단정하지 않습니다.
 
 ## PDP 상품 분석 (ready)
-- PDP 상품 분석 종료일 2026-12-21은 Daily Digest 기준일 2026-12-20과 다름. 별도 30일 관측으로만 사용하며 당일 매출 감소의 원인으로 단정하지 않음
+- PDP 상품 분석 종료일 2026-12-22은 Daily Digest 기준일 2026-12-21과 다름. 별도 30일 관측으로만 사용하며 당일 매출 감소의 원인으로 단정하지 않음
 - 상품 퍼널 지표는 30일 GA4 상품별 세션 기준. 재고/광고 원인 및 매출 하락 기여도를 직접 증명하지 않음
-- C74XM8790206 Cassian Yavin 4 Jacket: 2,297 세션 · ATC 0.0% · 구매 0.0%
-- C74XM9937093 Cassian Pullover: 1,406 세션 · ATC 0.0% · 구매 0.0%
-- C54YM3479010 MT.Hood™ Long Down Jacket: 949 세션 · ATC 0.0% · 구매 0.0%
-- C74XM8060117 Cassian Long Sleeve Shirt: 910 세션 · ATC 0.0% · 구매 0.0%
-- C75BM1935063 PFG PRO SPORT BOOT: 424 세션 · ATC 0.0% · 구매 0.0%
-- C73AE2740278 Superior Summit Grid Full Zip M: 243 세션 · ATC 0.0% · 구매 0.0%
-- C73AR3742011 ROC Wide Leg Pant: 169 세션 · ATC 0.0% · 구매 0.0%
-- C71XR6553525 Clearmont Heights Rain Jacket: 159 세션 · ATC 0.0% · 구매 0.0%
+- C74XM8790206 Cassian Yavin 4 Jacket: 2,466 세션 · ATC 0.0% · 구매 0.0%
+- C74XM9937093 Cassian Pullover: 1,524 세션 · ATC 0.0% · 구매 0.0%
+- C74XM8060117 Cassian Long Sleeve Shirt: 978 세션 · ATC 0.0% · 구매 0.0%
+- C54YM3479010 MT.Hood™ Long Down Jacket: 725 세션 · ATC 0.0% · 구매 0.0%
+- C73PG2065465 Bugaboo Light Interchange Jacket: 709 세션 · ATC 0.1% · 구매 0.0%
+- C54YL3482010 Ws Cloud Beach™ Long Down Jacket: 540 세션 · ATC 0.0% · 구매 0.0%
+- C75BM1935063 PFG PRO SPORT BOOT: 416 세션 · ATC 0.0% · 구매 0.0%
+- C66YU4749010 HENRYFORK BOOT OT OHI: 325 세션 · ATC 0.0% · 구매 0.0%
 
 ## 광고 대행사 점검 (blocked)
 - GA4 공통: ETC/(not set)/(other) 비중과 Paid Ad/전체 세션 합계부터 복구해 주세요. 검증 전에는 매체별 ROAS로 예산 조정하지 않겠습니다.
@@ -40,16 +46,16 @@
 - 등록된 개선 실험 없음
 
 ## 미해결 액션
-- [OPEN] P0 · PAID · 대행사 채널 귀속 데이터 우선 점검 (최근 관측 2026-12-20; 담당 데이터/퍼포먼스 대행사)
-- [OPEN] P0 · DATA · MSSQL 실재고 조회 접근 문제 해결 (최근 관측 2026-12-20; 담당 인프라/DBA 담당)
-- [OPEN] P0 · PAID · 광고비 원본 자동 수집 재개 (최근 관측 2026-12-20; 담당 퍼포먼스 대행사/매체 담당)
-- [OPEN] P0 · DATA · MT.Hood™ Long Down Jacket 상품별 이벤트 정합성 검증 (최근 관측 2026-12-20; 담당 데이터/이커머스)
-- [OPEN] P0 · DATA · Cassian Long Sleeve Shirt 상품별 이벤트 정합성 검증 (최근 관측 2026-12-20; 담당 데이터/이커머스)
-- [OPEN] P0 · DATA · Cassian Yavin 4 Jacket 상품별 이벤트 정합성 검증 (최근 관측 2026-12-20; 담당 데이터/이커머스)
-- [OPEN] P0 · DATA · Cassian Pullover 상품별 이벤트 정합성 검증 (최근 관측 2026-12-20; 담당 데이터/이커머스)
-- [OPEN] P0 · DATA · MSSQL → BigQuery 주문·CRM 적재 갱신 (최근 관측 2026-12-20; 담당 데이터 엔지니어/BigQuery 담당)
-- [OPEN] P2 · CRM · CRM 세그먼트 집계 연동 (최근 관측 2026-12-20; 담당 CRM/데이터 담당)
-- [OPEN] P0 · DATA · 채널별 성과 분석 보류 (최근 관측 2026-12-19; 담당 데이터/GA4 담당)
+- [OPEN] P0 · PAID · 대행사 채널 귀속 데이터 우선 점검 (최근 관측 2026-12-21; 담당 데이터/퍼포먼스 대행사)
+- [OPEN] P0 · DATA · 채널별 성과 분석 보류 (최근 관측 2026-12-21; 담당 데이터/GA4 담당)
+- [OPEN] P0 · DATA · MSSQL 실재고 조회 접근 문제 해결 (최근 관측 2026-12-21; 담당 인프라/DBA 담당)
+- [OPEN] P0 · PAID · 광고비 원본 자동 수집 재개 (최근 관측 2026-12-21; 담당 퍼포먼스 대행사/매체 담당)
+- [OPEN] P0 · DATA · MT.Hood™ Long Down Jacket 상품별 이벤트 정합성 검증 (최근 관측 2026-12-21; 담당 데이터/이커머스)
+- [OPEN] P0 · DATA · Cassian Long Sleeve Shirt 상품별 이벤트 정합성 검증 (최근 관측 2026-12-21; 담당 데이터/이커머스)
+- [OPEN] P0 · DATA · Cassian Yavin 4 Jacket 상품별 이벤트 정합성 검증 (최근 관측 2026-12-21; 담당 데이터/이커머스)
+- [OPEN] P0 · DATA · Cassian Pullover 상품별 이벤트 정합성 검증 (최근 관측 2026-12-21; 담당 데이터/이커머스)
+- [OPEN] P0 · DATA · MSSQL → BigQuery 주문·CRM 적재 갱신 (최근 관측 2026-12-21; 담당 데이터 엔지니어/BigQuery 담당)
+- [OPEN] P2 · CRM · CRM 세그먼트 집계 연동 (최근 관측 2026-12-21; 담당 CRM/데이터 담당)
 - [OPEN] P0 · DATA · PDP 일별 조회 데이터 복구 (최근 관측 2026-11-14; 담당 데이터/BigQuery 담당)
 - [OPEN] P0 · DATA · CSC1938 Dually Mountain Outerchange 상품별 이벤트 정합성 검증 (최근 관측 2026-11-18; 담당 데이터/이커머스)
 - [OPEN] P0 · DATA · Amaze Puff Hooded Jacket 상품별 이벤트 정합성 검증 (최근 관측 2026-12-06; 담당 데이터/이커머스)
