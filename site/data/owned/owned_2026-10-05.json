@@ -3089,6 +3089,20 @@
   "products": [
     {
       "date": "2026-10-05",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "PointReminder",
+      "campaign": "KAKAO_alimtalk",
+      "term": "PointReminder",
+      "item_id": "C74AR5760553",
+      "item_name": "Helvetia II Printed Cropped Half Snap",
+      "items": 1,
+      "revenue": 119000.0
+    },
+    {
+      "date": "2026-10-05",
       "year": "2026",
       "mmdd": "1001",
       "has_group_mmdd": true,
@@ -3114,20 +3128,6 @@
       "item_name": "TELLURIX TITANIUM OUTDRY MID BOA WIDE",
       "items": 1,
       "revenue": 299000.0
-    },
-    {
-      "date": "2026-10-05",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MENU_0211_NEW_MEN",
-      "campaign": "KAKAO_CH_MENU_0211_NEW_MEN",
-      "term": "-",
-      "item_id": "C76YI8698096",
-      "item_name": "KONOS FEATHERWEIGHT WATERPROOF BOA WIDE",
-      "items": 1,
-      "revenue": 189000.0
     },
     {
       "date": "2026-10-05",
@@ -3163,13 +3163,13 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "PointReminder",
-      "campaign": "KAKAO_alimtalk",
-      "term": "PointReminder",
-      "item_id": "C74AR5760553",
-      "item_name": "Helvetia II Printed Cropped Half Snap",
+      "send_id": "KAKAO_CH_MENU_0211_NEW_MEN",
+      "campaign": "KAKAO_CH_MENU_0211_NEW_MEN",
+      "term": "-",
+      "item_id": "C76YI8698096",
+      "item_name": "KONOS FEATHERWEIGHT WATERPROOF BOA WIDE",
       "items": 1,
-      "revenue": 119000.0
+      "revenue": 189000.0
     },
     {
       "date": "2026-10-05",
@@ -3187,21 +3187,6 @@
     }
   ],
   "product_users": [
-    {
-      "date": "2026-10-05",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "PointReminder",
-      "campaign": "KAKAO_alimtalk",
-      "term": "PointReminder",
-      "item_id": "C74AR5760553",
-      "item_name": "Helvetia II Printed Cropped Half Snap",
-      "user_id": "231477",
-      "items": 1,
-      "revenue": 119000.0
-    },
     {
       "date": "2026-10-05",
       "year": "",
@@ -3231,6 +3216,21 @@
       "user_id": "289123",
       "items": 1,
       "revenue": 90300.0
+    },
+    {
+      "date": "2026-10-05",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MENU_0211_NEW_MEN",
+      "campaign": "KAKAO_CH_MENU_0211_NEW_MEN",
+      "term": "-",
+      "item_id": "C76YI8698096",
+      "item_name": "KONOS FEATHERWEIGHT WATERPROOF BOA WIDE",
+      "user_id": "252033",
+      "items": 1,
+      "revenue": 189000.0
     },
     {
       "date": "2026-10-05",
@@ -3268,14 +3268,14 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MENU_0211_NEW_MEN",
-      "campaign": "KAKAO_CH_MENU_0211_NEW_MEN",
-      "term": "-",
-      "item_id": "C76YI8698096",
-      "item_name": "KONOS FEATHERWEIGHT WATERPROOF BOA WIDE",
-      "user_id": "252033",
+      "send_id": "PointReminder",
+      "campaign": "KAKAO_alimtalk",
+      "term": "PointReminder",
+      "item_id": "C74AR5760553",
+      "item_name": "Helvetia II Printed Cropped Half Snap",
+      "user_id": "231477",
       "items": 1,
-      "revenue": 189000.0
+      "revenue": 119000.0
     },
     {
       "date": "2026-10-05",

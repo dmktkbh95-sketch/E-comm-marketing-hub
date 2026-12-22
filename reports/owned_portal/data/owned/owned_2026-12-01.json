@@ -3549,13 +3549,13 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MENU_0211_NEW_MEN",
-      "campaign": "KAKAO_CH_MENU_0211_NEW_MEN",
-      "term": "-",
-      "item_id": "C76CT9272342",
-      "item_name": "Provisions Ball Cap",
+      "send_id": "Restock",
+      "campaign": "KAKAO_alimtalk",
+      "term": "Restock",
+      "item_id": "C66YU4947010",
+      "item_name": "SNOWPIA CHUKKA OMNI-TECH",
       "items": 1,
-      "revenue": 35000.0
+      "revenue": 89000.0
     },
     {
       "date": "2026-12-01",
@@ -3570,20 +3570,6 @@
       "item_name": "Price Stream Earphone Case",
       "items": 1,
       "revenue": 10000.0
-    },
-    {
-      "date": "2026-12-01",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "Restock",
-      "campaign": "KAKAO_alimtalk",
-      "term": "Restock",
-      "item_id": "C66YU4947010",
-      "item_name": "SNOWPIA CHUKKA OMNI-TECH",
-      "items": 1,
-      "revenue": 89000.0
     },
     {
       "date": "2026-12-01",
@@ -3612,6 +3598,48 @@
       "item_name": "Price Stream Earphone Case",
       "items": 1,
       "revenue": 10000.0
+    },
+    {
+      "date": "2026-12-01",
+      "year": "2026",
+      "mmdd": "1128",
+      "has_group_mmdd": true,
+      "channel": "LMS",
+      "send_id": "1128_winterfestival_lastcall",
+      "campaign": "1128_winterfestival_lastcall",
+      "term": "MAIN",
+      "item_id": "C66CU1399624",
+      "item_name": "Alder Springs Beanie",
+      "items": 1,
+      "revenue": 21000.0
+    },
+    {
+      "date": "2026-12-01",
+      "year": "2026",
+      "mmdd": "1128",
+      "has_group_mmdd": true,
+      "channel": "LMS",
+      "send_id": "1128_winterfestival_lastcall",
+      "campaign": "1128_winterfestival_lastcall",
+      "term": "MAIN",
+      "item_id": "C73YL5599742",
+      "item_name": "W’s Adventure 365 Softshell Jacket",
+      "items": 1,
+      "revenue": 175200.0
+    },
+    {
+      "date": "2026-12-01",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MENU_0211_NEW_MEN",
+      "campaign": "KAKAO_CH_MENU_0211_NEW_MEN",
+      "term": "-",
+      "item_id": "C76CT9272342",
+      "item_name": "Provisions Ball Cap",
+      "items": 1,
+      "revenue": 35000.0
     },
     {
       "date": "2026-12-01",
@@ -3650,38 +3678,24 @@
       "send_id": "1128_winterfestival_lastcall",
       "campaign": "1128_winterfestival_lastcall",
       "term": "MAIN",
-      "item_id": "C73YL5599742",
-      "item_name": "W’s Adventure 365 Softshell Jacket",
+      "item_id": "C73AR8208551",
+      "item_name": "Blue Point Creek Woven LS Shirt",
       "items": 1,
-      "revenue": 175200.0
+      "revenue": 63200.0
     },
     {
       "date": "2026-12-01",
       "year": "2026",
-      "mmdd": "1128",
+      "mmdd": "1120",
       "has_group_mmdd": true,
-      "channel": "LMS",
-      "send_id": "1128_winterfestival_lastcall",
-      "campaign": "1128_winterfestival_lastcall",
-      "term": "MAIN",
-      "item_id": "C66CU1399624",
-      "item_name": "Alder Springs Beanie",
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MESSAGE_1120_WINTERFESTIVAL_MAIN",
+      "campaign": "KAKAO_CH_MESSAGE_1120_WINTERFESTIVAL_MAIN",
+      "term": "-",
+      "item_id": "C76CU0047023",
+      "item_name": "Trail Shaker Gaiter",
       "items": 1,
-      "revenue": 21000.0
-    },
-    {
-      "date": "2026-12-01",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "LMS",
-      "send_id": "LMS_ECOM_NEWMEMBER",
-      "campaign": "LMS_ECOM_NEWMEMBER",
-      "term": "LMS_ECOM_NEW5000",
-      "item_id": "C76PU2447357",
-      "item_name": "Byside Coin Case",
-      "items": 1,
-      "revenue": 19000.0
+      "revenue": 20000.0
     },
     {
       "date": "2026-12-01",
@@ -3699,17 +3713,34 @@
     },
     {
       "date": "2026-12-01",
-      "year": "2026",
-      "mmdd": "1120",
-      "has_group_mmdd": true,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MESSAGE_1120_WINTERFESTIVAL_MAIN",
-      "campaign": "KAKAO_CH_MESSAGE_1120_WINTERFESTIVAL_MAIN",
-      "term": "-",
-      "item_id": "C76CU0047023",
-      "item_name": "Trail Shaker Gaiter",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "LMS",
+      "send_id": "LMS_ECOM_NEWMEMBER",
+      "campaign": "LMS_ECOM_NEWMEMBER",
+      "term": "LMS_ECOM_NEW5000",
+      "item_id": "C76PU2447357",
+      "item_name": "Byside Coin Case",
       "items": 1,
-      "revenue": 20000.0
+      "revenue": 19000.0
+    }
+  ],
+  "product_users": [
+    {
+      "date": "2026-12-01",
+      "year": "2026",
+      "mmdd": "1128",
+      "has_group_mmdd": true,
+      "channel": "LMS",
+      "send_id": "1128_winterfestival_lastcall",
+      "campaign": "1128_winterfestival_lastcall",
+      "term": "MAIN",
+      "item_id": "C66CU1399624",
+      "item_name": "Alder Springs Beanie",
+      "user_id": "135773",
+      "items": 1,
+      "revenue": 21000.0
     },
     {
       "date": "2026-12-01",
@@ -3722,25 +3753,9 @@
       "term": "MAIN",
       "item_id": "C73AR8208551",
       "item_name": "Blue Point Creek Woven LS Shirt",
+      "user_id": "135773",
       "items": 1,
       "revenue": 63200.0
-    }
-  ],
-  "product_users": [
-    {
-      "date": "2026-12-01",
-      "year": "2026",
-      "mmdd": "1120",
-      "has_group_mmdd": true,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MESSAGE_1120_WINTERFESTIVAL_MAIN",
-      "campaign": "KAKAO_CH_MESSAGE_1120_WINTERFESTIVAL_MAIN",
-      "term": "-",
-      "item_id": "C76CU0047023",
-      "item_name": "Trail Shaker Gaiter",
-      "user_id": "302927",
-      "items": 1,
-      "revenue": 20000.0
     },
     {
       "date": "2026-12-01",
@@ -3759,36 +3774,6 @@
     },
     {
       "date": "2026-12-01",
-      "year": "2026",
-      "mmdd": "1128",
-      "has_group_mmdd": true,
-      "channel": "LMS",
-      "send_id": "1128_winterfestival_lastcall",
-      "campaign": "1128_winterfestival_lastcall",
-      "term": "MAIN",
-      "item_id": "C66CU1399624",
-      "item_name": "Alder Springs Beanie",
-      "user_id": "135773",
-      "items": 1,
-      "revenue": 21000.0
-    },
-    {
-      "date": "2026-12-01",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "CoupounDdayClosed",
-      "campaign": "KAKAO_alimtalk",
-      "term": "CoupounDdayClosed",
-      "item_id": "C73AE9975342",
-      "item_name": "Tech Trail Utility Warm LS Crew",
-      "user_id": "319135",
-      "items": 1,
-      "revenue": 55200.0
-    },
-    {
-      "date": "2026-12-01",
       "year": "",
       "mmdd": "",
       "has_group_mmdd": false,
@@ -3796,11 +3781,11 @@
       "send_id": "LMS_ECOM_NEWMEMBER",
       "campaign": "LMS_ECOM_NEWMEMBER",
       "term": "LMS_ECOM_NEW5000",
-      "item_id": "C76PU2447357",
-      "item_name": "Byside Coin Case",
+      "item_id": "C76YU0369010",
+      "item_name": "Bonre Forest 20L Packable Backpack",
       "user_id": "325197",
       "items": 1,
-      "revenue": 19000.0
+      "revenue": 69000.0
     },
     {
       "date": "2026-12-01",
@@ -3834,6 +3819,36 @@
     },
     {
       "date": "2026-12-01",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "LMS",
+      "send_id": "LMS_ECOM_NEWMEMBER",
+      "campaign": "LMS_ECOM_NEWMEMBER",
+      "term": "LMS_ECOM_NEW5000",
+      "item_id": "C76PU2447357",
+      "item_name": "Byside Coin Case",
+      "user_id": "325197",
+      "items": 1,
+      "revenue": 19000.0
+    },
+    {
+      "date": "2026-12-01",
+      "year": "2026",
+      "mmdd": "1120",
+      "has_group_mmdd": true,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MESSAGE_1120_WINTERFESTIVAL_MAIN",
+      "campaign": "KAKAO_CH_MESSAGE_1120_WINTERFESTIVAL_MAIN",
+      "term": "-",
+      "item_id": "C76CU0047023",
+      "item_name": "Trail Shaker Gaiter",
+      "user_id": "302927",
+      "items": 1,
+      "revenue": 20000.0
+    },
+    {
+      "date": "2026-12-01",
       "year": "2026",
       "mmdd": "1120",
       "has_group_mmdd": true,
@@ -3846,6 +3861,21 @@
       "user_id": "302927",
       "items": 1,
       "revenue": 23200.0
+    },
+    {
+      "date": "2026-12-01",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "CoupounDdayClosed",
+      "campaign": "KAKAO_alimtalk",
+      "term": "CoupounDdayClosed",
+      "item_id": "C73AE9975342",
+      "item_name": "Tech Trail Utility Warm LS Crew",
+      "user_id": "319135",
+      "items": 1,
+      "revenue": 55200.0
     },
     {
       "date": "2026-12-01",
@@ -3871,26 +3901,11 @@
       "send_id": "1128_winterfestival_lastcall",
       "campaign": "1128_winterfestival_lastcall",
       "term": "MAIN",
-      "item_id": "C73AR8208551",
-      "item_name": "Blue Point Creek Woven LS Shirt",
+      "item_id": "C73YL5599742",
+      "item_name": "W’s Adventure 365 Softshell Jacket",
       "user_id": "135773",
       "items": 1,
-      "revenue": 63200.0
-    },
-    {
-      "date": "2026-12-01",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "LMS",
-      "send_id": "LMS_ECOM_NEWMEMBER",
-      "campaign": "LMS_ECOM_NEWMEMBER",
-      "term": "LMS_ECOM_NEW5000",
-      "item_id": "C76YU0369010",
-      "item_name": "Bonre Forest 20L Packable Backpack",
-      "user_id": "325197",
-      "items": 1,
-      "revenue": 69000.0
+      "revenue": 175200.0
     },
     {
       "date": "2026-12-01",
@@ -3906,21 +3921,6 @@
       "user_id": "137657",
       "items": 1,
       "revenue": 107000.0
-    },
-    {
-      "date": "2026-12-01",
-      "year": "2026",
-      "mmdd": "1128",
-      "has_group_mmdd": true,
-      "channel": "LMS",
-      "send_id": "1128_winterfestival_lastcall",
-      "campaign": "1128_winterfestival_lastcall",
-      "term": "MAIN",
-      "item_id": "C73YL5599742",
-      "item_name": "W’s Adventure 365 Softshell Jacket",
-      "user_id": "135773",
-      "items": 1,
-      "revenue": 175200.0
     }
   ],
   "message_log": [
