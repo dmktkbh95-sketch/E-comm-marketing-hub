@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-21T11:07:51.514506+09:00",
-  "date": "2026-12-21",
+  "generated_at": "2026-12-22T10:50:52.736992+09:00",
+  "date": "2026-12-22",
   "timezone": "Asia/Seoul",
   "source": "GA4 BigQuery Export including intraday",
-  "latest_event_ts": "2026-12-21 02:07:29.030660+00:00",
+  "latest_event_ts": "2026-12-22 01:50:32.490065+00:00",
   "metrics": {
-    "sessions": 3552,
-    "users": 3327,
-    "orders": 39,
-    "revenue": 7429510,
-    "cvr": 0.01097972972972973,
-    "aov": 190500.2564102564,
+    "sessions": 4421,
+    "users": 4102,
+    "orders": 36,
+    "revenue": 4760820,
+    "cvr": 0.0081429540827867,
+    "aov": 132245.0,
     "signups": 0
   },
   "funnel": {
-    "view_item_events": 7612,
-    "add_to_cart_events": 351,
-    "checkout_events": 117,
-    "purchase_events": 39
+    "view_item_events": 8776,
+    "add_to_cart_events": 330,
+    "checkout_events": 129,
+    "purchase_events": 36
   },
   "status": "live"
 }
