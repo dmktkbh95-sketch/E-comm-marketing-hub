@@ -2,7 +2,7 @@
   "date": "2026-12-10",
   "selected_date": "2026-12-10",
   "loaded_date": "2026-12-10",
-  "latest_available_date": "2026-12-20",
+  "latest_available_date": "2026-12-21",
   "available_dates": [
     "2025-01-01",
     "2025-01-02",
@@ -722,7 +722,8 @@
     "2026-12-17",
     "2026-12-18",
     "2026-12-19",
-    "2026-12-20"
+    "2026-12-20",
+    "2026-12-21"
   ],
   "campaign_dates": [
     "2026-12-10"
@@ -3316,17 +3317,31 @@
   "products": [
     {
       "date": "2026-12-10",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_alimtalk_point",
+      "campaign": "KAKAO_alimtalk",
+      "term": "KAKAO_alimtalk_point",
+      "item_id": "C76PU2409010",
+      "item_name": "Price Stream Earphone Case",
+      "items": 1,
+      "revenue": 10000.0
+    },
+    {
+      "date": "2026-12-10",
       "year": "2026",
       "mmdd": "1206",
       "has_group_mmdd": true,
       "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MESSAGE_1206_WINTERBOOTS",
-      "campaign": "KAKAO_CH_MESSAGE_1206_WINTERBOOTS",
+      "send_id": "KAKAO_CH_MESSAGE_1206_WINTER_ACC",
+      "campaign": "KAKAO_CH_MESSAGE_1206_WINTER_ACC",
       "term": "-",
-      "item_id": "C76YU2743010",
-      "item_name": "YELLOWTAIL SHORTY WP OH",
+      "item_id": "C74YM8676011",
+      "item_name": "M’s Forest Garden Insulation Straight Pants",
       "items": 1,
-      "revenue": 111200.0
+      "revenue": 153300.0
     },
     {
       "date": "2026-12-10",
@@ -3348,13 +3363,13 @@
       "mmdd": "1206",
       "has_group_mmdd": true,
       "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MESSAGE_1206_WINTER_ACC",
-      "campaign": "KAKAO_CH_MESSAGE_1206_WINTER_ACC",
+      "send_id": "KAKAO_CH_MESSAGE_1206_WINTERBOOTS",
+      "campaign": "KAKAO_CH_MESSAGE_1206_WINTERBOOTS",
       "term": "-",
-      "item_id": "C74YM8676011",
-      "item_name": "M’s Forest Garden Insulation Straight Pants",
+      "item_id": "C76YU2743010",
+      "item_name": "YELLOWTAIL SHORTY WP OH",
       "items": 1,
-      "revenue": 153300.0
+      "revenue": 111200.0
     },
     {
       "date": "2026-12-10",
@@ -3383,23 +3398,39 @@
       "item_name": "M’s Star Range II Down Jacket",
       "items": 1,
       "revenue": 321300.0
-    },
-    {
-      "date": "2026-12-10",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_alimtalk_point",
-      "campaign": "KAKAO_alimtalk",
-      "term": "KAKAO_alimtalk_point",
-      "item_id": "C76PU2409010",
-      "item_name": "Price Stream Earphone Case",
-      "items": 1,
-      "revenue": 10000.0
     }
   ],
   "product_users": [
+    {
+      "date": "2026-12-10",
+      "year": "2026",
+      "mmdd": "1203",
+      "has_group_mmdd": true,
+      "channel": "LMS",
+      "send_id": "1203_WINTER_SEASONOFF",
+      "campaign": "1203_WINTER_SEASONOFF",
+      "term": "-",
+      "item_id": "C74YM3688011",
+      "item_name": "M’s Star Range II Down Jacket",
+      "user_id": "280505",
+      "items": 1,
+      "revenue": 321300.0
+    },
+    {
+      "date": "2026-12-10",
+      "year": "2026",
+      "mmdd": "1206",
+      "has_group_mmdd": true,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MESSAGE_1206_WINTERBOOTS",
+      "campaign": "KAKAO_CH_MESSAGE_1206_WINTERBOOTS",
+      "term": "-",
+      "item_id": "C76YU2743010",
+      "item_name": "YELLOWTAIL SHORTY WP OH",
+      "user_id": "15439",
+      "items": 1,
+      "revenue": 111200.0
+    },
     {
       "date": "2026-12-10",
       "year": "",
@@ -3451,21 +3482,6 @@
       "mmdd": "1206",
       "has_group_mmdd": true,
       "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MESSAGE_1206_WINTERBOOTS",
-      "campaign": "KAKAO_CH_MESSAGE_1206_WINTERBOOTS",
-      "term": "-",
-      "item_id": "C76YU2743010",
-      "item_name": "YELLOWTAIL SHORTY WP OH",
-      "user_id": "15439",
-      "items": 1,
-      "revenue": 111200.0
-    },
-    {
-      "date": "2026-12-10",
-      "year": "2026",
-      "mmdd": "1206",
-      "has_group_mmdd": true,
-      "channel": "KAKAO",
       "send_id": "KAKAO_CH_MESSAGE_1206_SEASONOFF",
       "campaign": "KAKAO_CH_MESSAGE_1206_SEASONOFF",
       "term": "-",
@@ -3474,21 +3490,6 @@
       "user_id": "220999",
       "items": 1,
       "revenue": 63200.0
-    },
-    {
-      "date": "2026-12-10",
-      "year": "2026",
-      "mmdd": "1203",
-      "has_group_mmdd": true,
-      "channel": "LMS",
-      "send_id": "1203_WINTER_SEASONOFF",
-      "campaign": "1203_WINTER_SEASONOFF",
-      "term": "-",
-      "item_id": "C74YM3688011",
-      "item_name": "M’s Star Range II Down Jacket",
-      "user_id": "280505",
-      "items": 1,
-      "revenue": 321300.0
     }
   ],
   "message_log": [
