@@ -3200,20 +3200,6 @@
       "year": "",
       "mmdd": "",
       "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_2",
-      "campaign": "KAKAO_alimtalk",
-      "term": "KAKAO_alimtalk_0623NEWMEMBERS_2",
-      "item_id": "C74YL8696278",
-      "item_name": "W’s Hocking Creek Fleece Wide Pant",
-      "items": 1,
-      "revenue": 135200.0
-    },
-    {
-      "date": "2026-12-09",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
       "channel": "EDM",
       "send_id": "Email_Birthday",
       "campaign": "Email_mkt",
@@ -3229,13 +3215,55 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
+      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_2",
+      "campaign": "KAKAO_alimtalk",
+      "term": "KAKAO_alimtalk_0623NEWMEMBERS_2",
+      "item_id": "C74YL8696278",
+      "item_name": "W’s Hocking Creek Fleece Wide Pant",
+      "items": 1,
+      "revenue": 135200.0
+    },
+    {
+      "date": "2026-12-09",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MENU_1130_WINTERBOOTS",
+      "campaign": "KAKAO_CH_MENU_1130_WINTERBOOTS",
+      "term": "-",
+      "item_id": "C76BK9165012",
+      "item_name": "SNOWTROT MID WIDE",
+      "items": 1,
+      "revenue": 127200.0
+    },
+    {
+      "date": "2026-12-09",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
       "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
       "campaign": "KAKAO_alimtalk",
       "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
-      "item_id": "C76PU5737191",
-      "item_name": "Kendrick Park Fur Flap Cap",
+      "item_id": "C76BM7354010",
+      "item_name": "KONOS TRS OUTDRY MID",
       "items": 1,
-      "revenue": 55000.0
+      "revenue": 139300.0
+    },
+    {
+      "date": "2026-12-09",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
+      "campaign": "KAKAO_alimtalk",
+      "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
+      "item_id": "C76YU2743010",
+      "item_name": "YELLOWTAIL SHORTY WP OH",
+      "items": 1,
+      "revenue": 111200.0
     },
     {
       "date": "2026-12-09",
@@ -3260,10 +3288,10 @@
       "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
       "campaign": "KAKAO_alimtalk",
       "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
-      "item_id": "C76BM7354010",
-      "item_name": "KONOS TRS OUTDRY MID",
+      "item_id": "C76PU5737191",
+      "item_name": "Kendrick Park Fur Flap Cap",
       "items": 1,
-      "revenue": 139300.0
+      "revenue": 55000.0
     },
     {
       "date": "2026-12-09",
@@ -3278,34 +3306,6 @@
       "item_name": "Parabolism Creek Fleece Cap",
       "items": 1,
       "revenue": 29000.0
-    },
-    {
-      "date": "2026-12-09",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
-      "campaign": "KAKAO_alimtalk",
-      "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
-      "item_id": "C76YU2743010",
-      "item_name": "YELLOWTAIL SHORTY WP OH",
-      "items": 1,
-      "revenue": 111200.0
-    },
-    {
-      "date": "2026-12-09",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MENU_1130_WINTERBOOTS",
-      "campaign": "KAKAO_CH_MENU_1130_WINTERBOOTS",
-      "term": "-",
-      "item_id": "C76BK9165012",
-      "item_name": "SNOWTROT MID WIDE",
-      "items": 1,
-      "revenue": 127200.0
     }
   ],
   "product_users": [
@@ -3314,30 +3314,15 @@
       "year": "",
       "mmdd": "",
       "has_group_mmdd": false,
-      "channel": "EDM",
-      "send_id": "Email_Birthday",
-      "campaign": "Email_mkt",
-      "term": "Email_Birthday",
-      "item_id": "C76YU0615211",
-      "item_name": "Reserve to Dome Insulation Bucket",
-      "user_id": "311766",
-      "items": 1,
-      "revenue": 45500.0
-    },
-    {
-      "date": "2026-12-09",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_2",
+      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
       "campaign": "KAKAO_alimtalk",
-      "term": "KAKAO_alimtalk_0623NEWMEMBERS_2",
-      "item_id": "C74YL8696278",
-      "item_name": "W’s Hocking Creek Fleece Wide Pant",
-      "user_id": "masked_ba6acfb93e96",
+      "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
+      "item_id": "C76PU5737191",
+      "item_name": "Kendrick Park Fur Flap Cap",
+      "user_id": "326370",
       "items": 1,
-      "revenue": 135200.0
+      "revenue": 55000.0
     },
     {
       "date": "2026-12-09",
@@ -3345,15 +3330,29 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-<<<<<<< Updated upstream
       "send_id": "KAKAO_CH_MENU_1130_WINTERBOOTS",
       "campaign": "KAKAO_CH_MENU_1130_WINTERBOOTS",
       "term": "-",
       "item_id": "C76BK9165012",
       "item_name": "SNOWTROT MID WIDE",
-      "user_id": "masked_5be3310e3081",
+      "user_id": "326173",
       "items": 1,
       "revenue": 127200.0
+    },
+    {
+      "date": "2026-12-09",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "PointDdayClosed",
+      "campaign": "KAKAO_alimtalk",
+      "term": "PointDdayClosed",
+      "item_id": "C76YU9622100",
+      "item_name": "Quillayute Butte Ⅱ Socks",
+      "user_id": "290505",
+      "items": 4,
+      "revenue": 40000.0
     },
     {
       "date": "2026-12-09",
@@ -3366,26 +3365,9 @@
       "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
       "item_id": "C76YU2743010",
       "item_name": "YELLOWTAIL SHORTY WP OH",
-      "user_id": "masked_66a346173256",
+      "user_id": "326368",
       "items": 1,
       "revenue": 111200.0
-    },
-    {
-      "date": "2026-12-09",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-=======
->>>>>>> Stashed changes
-      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
-      "campaign": "KAKAO_alimtalk",
-      "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
-      "item_id": "C76PU5737191",
-      "item_name": "Kendrick Park Fur Flap Cap",
-      "user_id": "masked_0c0c99b001ad",
-      "items": 1,
-      "revenue": 55000.0
     },
     {
       "date": "2026-12-09",
@@ -3413,9 +3395,24 @@
       "term": "Email_Birthday",
       "item_id": "C66PU5736478",
       "item_name": "Parabolism Creek Fleece Cap",
-      "user_id": "masked_94b8d29f4976",
+      "user_id": "311766",
       "items": 1,
       "revenue": 29000.0
+    },
+    {
+      "date": "2026-12-09",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_2",
+      "campaign": "KAKAO_alimtalk",
+      "term": "KAKAO_alimtalk_0623NEWMEMBERS_2",
+      "item_id": "C74YL8696278",
+      "item_name": "W’s Hocking Creek Fleece Wide Pant",
+      "user_id": "326384",
+      "items": 1,
+      "revenue": 135200.0
     },
     {
       "date": "2026-12-09",
@@ -3428,7 +3425,7 @@
       "term": "Email_Birthday",
       "item_id": "C76YU0615010",
       "item_name": "Reserve to Dome Insulation Bucket",
-      "user_id": "masked_94b8d29f4976",
+      "user_id": "311766",
       "items": 1,
       "revenue": 45500.0
     },
@@ -3437,64 +3434,15 @@
       "year": "",
       "mmdd": "",
       "has_group_mmdd": false,
-<<<<<<< Updated upstream
       "channel": "EDM",
       "send_id": "Email_Birthday",
       "campaign": "Email_mkt",
       "term": "Email_Birthday",
       "item_id": "C76YU0615211",
       "item_name": "Reserve to Dome Insulation Bucket",
-      "user_id": "masked_94b8d29f4976",
-=======
-      "channel": "KAKAO",
-      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
-      "campaign": "KAKAO_alimtalk",
-      "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
-      "item_id": "C76YU2743010",
-      "item_name": "YELLOWTAIL SHORTY WP OH",
-      "user_id": "326368",
->>>>>>> Stashed changes
+      "user_id": "311766",
       "items": 1,
-      "revenue": 111200.0
-    },
-    {
-      "date": "2026-12-09",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "PointDdayClosed",
-      "campaign": "KAKAO_alimtalk",
-      "term": "PointDdayClosed",
-      "item_id": "C76YU9622100",
-      "item_name": "Quillayute Butte Ⅱ Socks",
-      "user_id": "masked_53feea706efc",
-      "items": 4,
-      "revenue": 40000.0
-    },
-    {
-      "date": "2026-12-09",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-<<<<<<< Updated upstream
-      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
-      "campaign": "KAKAO_alimtalk",
-      "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
-      "item_id": "C76BM7354010",
-      "item_name": "KONOS TRS OUTDRY MID",
-      "user_id": "masked_d8b40bc1326d",
-=======
-      "send_id": "KAKAO_CH_MENU_1130_WINTERBOOTS",
-      "campaign": "KAKAO_CH_MENU_1130_WINTERBOOTS",
-      "term": "-",
-      "item_id": "C76BK9165012",
-      "item_name": "SNOWTROT MID WIDE",
-      "user_id": "326173",
->>>>>>> Stashed changes
-      "items": 1,
-      "revenue": 127200.0
+      "revenue": 45500.0
     }
   ],
   "message_log": [

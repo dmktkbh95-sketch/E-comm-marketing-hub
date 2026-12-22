@@ -2693,34 +2693,6 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MENU_260406_LIGHTJACKET",
-      "campaign": "KAKAO_CH_MENU_260406_LIGHTJACKET",
-      "term": "-",
-      "item_id": "C62YL3533125",
-      "item_name": "W’s Sun Lake Jacket",
-      "items": 1,
-      "revenue": 101000.0
-    },
-    {
-      "date": "2026-04-13",
-      "year": "2026",
-      "mmdd": "0410",
-      "has_group_mmdd": true,
-      "channel": "LMS",
-      "send_id": "LMS_ECOM_0410pants1",
-      "campaign": "LMS_ECOM_0410pants1",
-      "term": "LMS_ECOM_0410pants1",
-      "item_id": "C75YM5970010",
-      "item_name": "THRIVE REVIVE MX BREEZE",
-      "items": 1,
-      "revenue": 159000.0
-    },
-    {
-      "date": "2026-04-13",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
       "send_id": "KAKAO_CH_MENU_0211_NEW_MEN",
       "campaign": "KAKAO_CH_MENU_0211_NEW_MEN",
       "term": "-",
@@ -2745,17 +2717,17 @@
     },
     {
       "date": "2026-04-13",
-      "year": "2026",
-      "mmdd": "0410",
-      "has_group_mmdd": true,
-      "channel": "LMS",
-      "send_id": "LMS_ECOM_0410exclusive2",
-      "campaign": "LMS_ECOM_0410exclusive2",
-      "term": "LMS_ECOM_0410exclusive2",
-      "item_id": "C72YM3631010",
-      "item_name": "M’s Cross Forest Seersucker Jacket",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MENU_260406_LIGHTJACKET",
+      "campaign": "KAKAO_CH_MENU_260406_LIGHTJACKET",
+      "term": "-",
+      "item_id": "C75BK0998096",
+      "item_name": "CRESTWOOD™ MID WATERPROOF WIDE",
       "items": 1,
-      "revenue": 169000.0
+      "revenue": 127200.0
     },
     {
       "date": "2026-04-13",
@@ -2774,16 +2746,16 @@
     {
       "date": "2026-04-13",
       "year": "2026",
-      "mmdd": "0311",
+      "mmdd": "0410",
       "has_group_mmdd": true,
-      "channel": "EDM",
-      "send_id": "C71AM8728271",
-      "campaign": "EDM_0311",
-      "term": "C71AM8728271",
-      "item_id": "C71AM8728271",
-      "item_name": "Landroamer Scout Pant",
+      "channel": "LMS",
+      "send_id": "LMS_ECOM_0410pants1",
+      "campaign": "LMS_ECOM_0410pants1",
+      "term": "LMS_ECOM_0410pants1",
+      "item_id": "C75YM5970010",
+      "item_name": "THRIVE REVIVE MX BREEZE",
       "items": 1,
-      "revenue": 119000.0
+      "revenue": 159000.0
     },
     {
       "date": "2026-04-13",
@@ -2794,13 +2766,11 @@
       "send_id": "KAKAO_CH_MENU_260406_LIGHTJACKET",
       "campaign": "KAKAO_CH_MENU_260406_LIGHTJACKET",
       "term": "-",
-      "item_id": "C75BK0998096",
-      "item_name": "CRESTWOOD™ MID WATERPROOF WIDE",
+      "item_id": "C62YL3533125",
+      "item_name": "W’s Sun Lake Jacket",
       "items": 1,
-      "revenue": 127200.0
-    }
-  ],
-  "product_users": [
+      "revenue": 101000.0
+    },
     {
       "date": "2026-04-13",
       "year": "2026",
@@ -2812,7 +2782,52 @@
       "term": "C71AM8728271",
       "item_id": "C71AM8728271",
       "item_name": "Landroamer Scout Pant",
-      "user_id": "masked_bd85f0b8dc8d",
+      "items": 1,
+      "revenue": 119000.0
+    },
+    {
+      "date": "2026-04-13",
+      "year": "2026",
+      "mmdd": "0410",
+      "has_group_mmdd": true,
+      "channel": "LMS",
+      "send_id": "LMS_ECOM_0410exclusive2",
+      "campaign": "LMS_ECOM_0410exclusive2",
+      "term": "LMS_ECOM_0410exclusive2",
+      "item_id": "C72YM3631010",
+      "item_name": "M’s Cross Forest Seersucker Jacket",
+      "items": 1,
+      "revenue": 169000.0
+    }
+  ],
+  "product_users": [
+    {
+      "date": "2026-04-13",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MENU_260406_LIGHTJACKET",
+      "campaign": "KAKAO_CH_MENU_260406_LIGHTJACKET",
+      "term": "-",
+      "item_id": "C62YL3533125",
+      "item_name": "W’s Sun Lake Jacket",
+      "user_id": "304369",
+      "items": 1,
+      "revenue": 101000.0
+    },
+    {
+      "date": "2026-04-13",
+      "year": "2026",
+      "mmdd": "0311",
+      "has_group_mmdd": true,
+      "channel": "EDM",
+      "send_id": "C71AM8728271",
+      "campaign": "EDM_0311",
+      "term": "C71AM8728271",
+      "item_id": "C71AM8728271",
+      "item_name": "Landroamer Scout Pant",
+      "user_id": "117459",
       "items": 1,
       "revenue": 119000.0
     },
@@ -2822,30 +2837,12 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-<<<<<<< Updated upstream
-      "send_id": "KAKAO_CH_MENU_0211_NEW_MEN",
-      "campaign": "KAKAO_CH_MENU_0211_NEW_MEN",
-      "term": "-",
-      "item_id": "C72AE1387011",
-      "item_name": "CSC Outdoor Back Graphic Tee",
-      "user_id": "masked_e92eea46a98e",
-      "items": 1,
-      "revenue": 39000.0
-    },
-    {
-      "date": "2026-04-13",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-=======
->>>>>>> Stashed changes
       "send_id": "KAKAO_CH_MENU_260406_LIGHTJACKET",
       "campaign": "KAKAO_CH_MENU_260406_LIGHTJACKET",
       "term": "-",
       "item_id": "C75BK0998096",
       "item_name": "CRESTWOOD™ MID WATERPROOF WIDE",
-      "user_id": "masked_b71cf1378836",
+      "user_id": "304369",
       "items": 1,
       "revenue": 127200.0
     },
@@ -2866,21 +2863,6 @@
     },
     {
       "date": "2026-04-13",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MENU_260406_LIGHTJACKET",
-      "campaign": "KAKAO_CH_MENU_260406_LIGHTJACKET",
-      "term": "-",
-      "item_id": "C62YL3533125",
-      "item_name": "W’s Sun Lake Jacket",
-      "user_id": "masked_b71cf1378836",
-      "items": 1,
-      "revenue": 101000.0
-    },
-    {
-      "date": "2026-04-13",
       "year": "2026",
       "mmdd": "0410",
       "has_group_mmdd": true,
@@ -2890,37 +2872,9 @@
       "term": "LMS_ECOM_0410pants1",
       "item_id": "C75YM5970010",
       "item_name": "THRIVE REVIVE MX BREEZE",
-      "user_id": "masked_d3a709d5f454",
+      "user_id": "195579",
       "items": 1,
       "revenue": 159000.0
-    },
-    {
-      "date": "2026-04-13",
-<<<<<<< Updated upstream
-      "year": "2026",
-      "mmdd": "0410",
-      "has_group_mmdd": true,
-      "channel": "LMS",
-      "send_id": "LMS_ECOM_0410exclusive2",
-      "campaign": "LMS_ECOM_0410exclusive2",
-      "term": "LMS_ECOM_0410exclusive2",
-      "item_id": "C72YM3631010",
-      "item_name": "M’s Cross Forest Seersucker Jacket",
-      "user_id": "masked_8f1305a9b5f3",
-=======
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MENU_0211_NEW_MEN",
-      "campaign": "KAKAO_CH_MENU_0211_NEW_MEN",
-      "term": "-",
-      "item_id": "C75YU0707010",
-      "item_name": "Dark Hill OFZ ICE Booney",
-      "user_id": "241730",
->>>>>>> Stashed changes
-      "items": 1,
-      "revenue": 75000.0
     },
     {
       "date": "2026-04-13",
@@ -2933,13 +2887,12 @@
       "term": "-",
       "item_id": "C75YL9726MUL",
       "item_name": "W’s Columbia Mid Length Mix Socks 5 Pack",
-      "user_id": "masked_b71cf1378836",
+      "user_id": "304369",
       "items": 1,
       "revenue": 29000.0
     },
     {
       "date": "2026-04-13",
-<<<<<<< Updated upstream
       "year": "",
       "mmdd": "",
       "has_group_mmdd": false,
@@ -2949,8 +2902,12 @@
       "term": "-",
       "item_id": "C75YU0707010",
       "item_name": "Dark Hill OFZ ICE Booney",
-      "user_id": "masked_13518645fd1a",
-=======
+      "user_id": "241730",
+      "items": 1,
+      "revenue": 75000.0
+    },
+    {
+      "date": "2026-04-13",
       "year": "2026",
       "mmdd": "0410",
       "has_group_mmdd": true,
@@ -2961,7 +2918,6 @@
       "item_id": "C72YM3631010",
       "item_name": "M’s Cross Forest Seersucker Jacket",
       "user_id": "292246",
->>>>>>> Stashed changes
       "items": 1,
       "revenue": 169000.0
     }
