@@ -1118,25 +1118,6 @@
       "text_image_path": "/E-comm-marketing-hub/site/assets/text_images/3c31cfff258cf6fb224248bdbe32ee6db511b912.png"
     },
     {
-      "id": 32070,
-      "product_code": "C66YU5200681",
-      "product_name": "HOVERTUBER OMNI-TECH",
-      "product_url": "https://www.columbiakorea.co.kr/product/view.asp?pno=20843",
-      "rating": 4,
-      "created_at": "2025-12-22T09:18:27+09:00",
-      "text": "짱짱하고 좋습니다.  보온력도 좋아고 눈길에도 미끄러지지 않을거 같아요",
-      "source": "Official",
-      "option_size": "230",
-      "option_color": "Spice",
-      "tags": [
-        "pos"
-      ],
-      "size_direction": "other",
-      "local_product_image": "/E-comm-marketing-hub/site/assets/products/1a79d05b4674d0bd884ff2cdbf1deacf9ad408b1.jpg",
-      "local_review_thumb": "",
-      "text_image_path": ""
-    },
-    {
       "id": 32447,
       "product_code": "C66YU4947100",
       "product_name": "SNOWPIA CHUKKA OMNI-TECH",
@@ -2491,27 +2472,6 @@
       "size_direction": "other",
       "local_product_image": "/E-comm-marketing-hub/site/assets/products/6221f26f1fda2ab63e70d26a91e38ad818a41049.jpg",
       "local_review_thumb": "/E-comm-marketing-hub/site/assets/reviews/e2f76683ff09e550085b76243557514067160ff5.webp",
-      "text_image_path": ""
-    },
-    {
-      "id": 32071,
-      "product_code": "C56CU0185396",
-      "product_name": "City Trek™ Heavyweight Beanie",
-      "product_url": "https://www.columbiakorea.co.kr/product/view.asp?pno=18552",
-      "rating": 5,
-      "created_at": "2025-12-22T09:35:29+09:00",
-      "text": "최근에 '공용 알더 스프링 비니' 구입 후 너무 타이트해서 교환하고 금회 공용 시티 트렉 헤비웨이트 비니/Citrus\r\n를 구입했습니다.사이즈도 편안하고 좋습니다.",
-      "source": "Official",
-      "option_size": "OS",
-      "option_color": "CITRUS",
-      "tags": [
-        "size",
-        "req",
-        "pos"
-      ],
-      "size_direction": "too_small",
-      "local_product_image": "/E-comm-marketing-hub/site/assets/products/6221f26f1fda2ab63e70d26a91e38ad818a41049.jpg",
-      "local_review_thumb": "/E-comm-marketing-hub/site/assets/reviews/5fa18d0c62d61e1c5bf8a10378a5656fe5e0c639.webp",
       "text_image_path": ""
     },
     {
@@ -88200,6 +88160,104 @@
       "size_direction": "other",
       "local_product_image": "/E-comm-marketing-hub/site/assets/products/1f2691b4fcc443c1923b133c9c5334bfd6345bcb.jpg",
       "local_review_thumb": "",
+      "text_image_path": ""
+    },
+    {
+      "id": 45806,
+      "product_code": "C74AE5780342",
+      "product_name": "Helvetia II Half Snap Fleece",
+      "product_url": "https://www.columbiakorea.co.kr/product/view.asp?pno=22176",
+      "rating": 5,
+      "created_at": "2026-12-22T23:38:01+09:00",
+      "text": "색이 너무 예쁘고 생각보다 따뜻해서 맘에 듭니다. 가격 대비 매우 만족하며 커플티로도 좋을 것 같아요!",
+      "source": "Official",
+      "option_size": "L",
+      "option_color": "Sedona Sage",
+      "tags": [
+        "pos"
+      ],
+      "size_direction": "other",
+      "local_product_image": "/E-comm-marketing-hub/site/assets/products/4e7cd0e0e26f0c10b7a69103aa46bc12f36bf0a4.jpg",
+      "local_review_thumb": "/E-comm-marketing-hub/site/assets/reviews/3feda7bebf20334bff12ad9a259374b2bce41c87.webp",
+      "text_image_path": ""
+    },
+    {
+      "id": 45788,
+      "product_code": "C74AE5780632",
+      "product_name": "Helvetia II Half Snap Fleece",
+      "product_url": "https://www.columbiakorea.co.kr/product/view.asp?pno=22178",
+      "rating": 5,
+      "created_at": "2026-12-22T15:59:53+09:00",
+      "text": "지인분께서 구입후 추천해주셨는데 역시 제품이좋습니다.\n착용시 가볍고. 몸에 부디끼없이 편하게입을수있어 더욱 맘에들어요. 올해겨울은 춥지않아서 이제품으로 잘 보낼수있을꺼같습니다.다른옷과 코디하기도좋고 일상생활하는데 \n가정,회사에서도 무난하게 데일리 착용가능해서 좋아요",
+      "source": "Official",
+      "option_size": "XL",
+      "option_color": "Red Oxide",
+      "tags": [
+        "pos",
+        "size"
+      ],
+      "size_direction": "other",
+      "local_product_image": "/E-comm-marketing-hub/site/assets/products/319e5a1fd863ff55f5743ff2797a89c609f9ea0a.jpg",
+      "local_review_thumb": "/E-comm-marketing-hub/site/assets/reviews/c69c570644347cc98664410b4977c6e2027bb1c4.webp",
+      "text_image_path": "/E-comm-marketing-hub/site/assets/text_images/6e4b04e171bddf95a0609f6027a62ddfe47bb5c0.png"
+    },
+    {
+      "id": 45795,
+      "product_code": "C76YU2743063",
+      "product_name": "YELLOWTAIL SHORTY WP OH",
+      "product_url": "https://www.columbiakorea.co.kr/product/view.asp?pno=22107",
+      "rating": 5,
+      "created_at": "2026-12-22T11:54:40+09:00",
+      "text": "방수 방한되는 신발을 찾았어요. 아이슬란드 여행 잘 다녀왔습니다!",
+      "source": "Official",
+      "option_size": "",
+      "option_color": "",
+      "tags": [
+        "pos"
+      ],
+      "size_direction": "other",
+      "local_product_image": "/E-comm-marketing-hub/site/assets/products/063a641876b767b25abdb88fbf414c8e2bbfacf3.jpg",
+      "local_review_thumb": "",
+      "text_image_path": ""
+    },
+    {
+      "id": 45802,
+      "product_code": "C74XR9092278",
+      "product_name": "Misty Trees II Interchange Jacket",
+      "product_url": "https://www.columbiakorea.co.kr/product/view.asp?pno=21612",
+      "rating": 5,
+      "created_at": "2026-12-22T17:31:00+09:00",
+      "text": "평소 진한색상만 입다가 밝은색상 입어보고 싶어서 고민끝에 구매했어요. 자켓이랑 경량패딩이 한 세트여서 두루두루 활용이 가능해서 좋아요.  초겨울까지 경량패딩 입으면 될 것 같고, 한겨울에는 겹쳐서 입으면 따뜻할 것 같아요. 여행때 입었는데 살짝 비가와도 모자 쓰니까 방수도 되고 많이 춥지 않아서 좋았고, 카페 들어가기 전에 툭툭 털면 빗방울이 떨어져서 좋네요.",
+      "source": "Official",
+      "option_size": "L",
+      "option_color": "Dark Stone",
+      "tags": [
+        "pos"
+      ],
+      "size_direction": "other",
+      "local_product_image": "/E-comm-marketing-hub/site/assets/products/4beb7314906e1ad615a5b68227005199c83c3c9b.jpg",
+      "local_review_thumb": "/E-comm-marketing-hub/site/assets/reviews/f47ccc46faf4d450962ab2314868258bec9c9ebb.webp",
+      "text_image_path": "/E-comm-marketing-hub/site/assets/text_images/ba1a8c35196eb137c41f81eebb3b241d17b30682.png"
+    },
+    {
+      "id": 45797,
+      "product_code": "C64XR9092010",
+      "product_name": "Misty Trees II Interchange Jacket",
+      "product_url": "https://www.columbiakorea.co.kr/product/view.asp?pno=20183",
+      "rating": 4,
+      "created_at": "2026-12-22T11:12:41+09:00",
+      "text": "네이비 색이 뭔가 작업복 같은 느낌이 있어서 반품 할까 고민 했는데 하얀 패딩이 또 살짝살짝 화사함을 주기도 해서 할인 가에 샀으니 일단 입어보는 걸로 결정 합니다.",
+      "source": "Official",
+      "option_size": "",
+      "option_color": "",
+      "tags": [
+        "pos",
+        "size",
+        "req"
+      ],
+      "size_direction": "other",
+      "local_product_image": "/E-comm-marketing-hub/site/assets/products/7566e9b1cd3a7ce4f7cee2eea5c2a435000b15b5.jpg",
+      "local_review_thumb": "/E-comm-marketing-hub/site/assets/reviews/a6aeac3d52d575683a2d5902de7f7b05b65736a6.webp",
       "text_image_path": ""
     }
   ]
