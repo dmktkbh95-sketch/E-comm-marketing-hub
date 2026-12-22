@@ -1,23 +1,23 @@
 {
   "schema": 1,
-  "report_date": "2026-12-19",
-  "period": "2026-12-13 ~ 2026-12-19",
+  "report_date": "2026-12-21",
+  "period": "2026-12-15 ~ 2026-12-21",
   "status": "partial",
   "method": "관측 사실, 산술 분해, 검증 전 가설 구분. 단순 동시 발생을 원인으로 선언하지 않음.",
   "finance": {
     "status": "source_required",
-    "period": "2026-12-13 ~ 2026-12-19",
-    "compare_period": "2026-12-06 ~ 2026-12-12",
-    "revenue": null,
+    "period": "2026-12-15 ~ 2026-12-21",
+    "compare_period": "2026-12-08 ~ 2026-12-14",
+    "revenue": 175389190.0,
     "revenue_prior": null,
     "revenue_pct": null,
-    "orders": null,
+    "orders": 930.0,
     "orders_prior": null,
     "orders_pct": null,
-    "sessions": null,
+    "sessions": 87393.0,
     "sessions_prior": null,
     "sessions_pct": null,
-    "aov": null,
+    "aov": 188590.53,
     "aov_prior": null,
     "aov_pct": null,
     "order_effect_krw": null,
@@ -70,8 +70,8 @@
     "order_mart_accessible": true,
     "coupon_column_present": true,
     "order_mart_last_modified": "2026-06-05T06:07:21.605000+00:00",
-    "order_mart_lag_days": 197,
-    "admin_mart_lag_days": 116
+    "order_mart_lag_days": 199,
+    "admin_mart_lag_days": 118
   },
   "problems": [
     {
@@ -101,7 +101,7 @@
       "priority": "P0",
       "status": "source_required",
       "title": "PDP 급등과 실제 판매 전환이 연결되지 않음",
-      "finding": "상품 카드 4개 중 판매량 확인 0개 · PDP 상승 관측 1개",
+      "finding": "상품 카드 3개 중 판매량 확인 0개 · PDP 상승 관측 0개",
       "cause_component": "현재 데이터는 상품 관심의 증가만 관측하며 판매 전환 변화는 판단할 수 없음",
       "cause_hypotheses": [
         "측정 이벤트/상품명 연결 누락",
@@ -114,9 +114,7 @@
       "blocked_by": [
         "상품별 완전한 판매 집계"
       ],
-      "sample_products": [
-        "Sunrise Cabin Down Jacket"
-      ],
+      "sample_products": [],
       "sources": [
         "reports/daily_intelligence/latest.json"
       ]
@@ -126,8 +124,8 @@
       "priority": "P0",
       "status": "source_error_confirmed",
       "title": "광고비·주문·CRM·재고 원천의 최신성이 부족함",
-      "finding": "paid_cost: stale / order_mart: stale / crm: stale / inventory: connection_error · 주문마트 197일, 관리자마트 116일 갱신 지연",
-      "cause_component": "주문상품마트 마지막 수정 2026-06-05T06:07:21.605000+00:00 (197일 지연); 관리자 일별마트 마지막 수정 2026-08-25T01:23:53.290000+00:00 (116일 지연). BigQuery 테이블 메타데이터로 직접 확인함.",
+      "finding": "paid_cost: stale / order_mart: stale / crm: stale / inventory: connection_error · 주문마트 199일, 관리자마트 118일 갱신 지연",
+      "cause_component": "주문상품마트 마지막 수정 2026-06-05T06:07:21.605000+00:00 (199일 지연); 관리자 일별마트 마지막 수정 2026-08-25T01:23:53.290000+00:00 (118일 지연). BigQuery 테이블 메타데이터로 직접 확인함.",
       "cause_hypotheses": [],
       "hypothesis_status": "confirmed_metadata_staleness",
       "causal_confirmed": false,
@@ -306,7 +304,6 @@
         "run_status": "not_scheduled",
         "error_types": {
           "other": 1,
-          "timeout": 1,
           "navigation_race": 1
         },
         "policy_or_access_blockers": [],
