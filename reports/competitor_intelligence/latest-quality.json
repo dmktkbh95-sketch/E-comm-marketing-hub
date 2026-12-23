@@ -13,7 +13,7 @@
   "owned_discount_pair_available": true,
   "accessible_brands": 10,
   "accessible_pct": 90.91,
-  "collected_pages": 202,
+  "collected_pages": 215,
   "strict_candidate_brands": 3,
   "strict_candidate_pct": 27.27,
   "target_met_strict_candidate": false,
@@ -25,7 +25,7 @@
   "verified_success_pct": null,
   "verified_sample_count": null,
   "target_met_verified": null,
-  "checked_at_kst": "2026-12-22T06:57:35.716693+09:00",
+  "checked_at_kst": "2026-12-23T10:29:32.627757+09:00",
   "target": 11,
   "denominator": 11,
   "candidate_usable": 6,
@@ -112,9 +112,9 @@
     },
     {
       "brand": "BLACKYAK",
-      "pages": 24,
+      "pages": 36,
       "promotion_pages": 0,
-      "price_pages": 9,
+      "price_pages": 20,
       "candidate_usable": false,
       "strict_candidate": false,
       "dated_promotion_pages": 0,
@@ -123,24 +123,7 @@
       "verified_sample_count": null,
       "verified_correct_count": null,
       "verified_accuracy_pct": null,
-      "errors": [
-        {
-          "url": "https://www.byn.kr/blackyak/shop/detail.php?pno=65666FB67EB93A76F6F9422B46943C50&rURL=https%3A%2F%2Fwww.byn.kr%2Fshop%2Fbig_section.php%3Fhta_brand%3Dblackyak%26cno1%3D1612&ctype=1&cno1=1612",
-          "error": "Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.byn.kr/blackyak/shop/detail.php?pno=65666FB67EB93A76F6F9422B46943C50&rURL=https%3A%2F%2Fwww.byn.kr%2Fshop%2Fbig_section.php%3Fhta_brand%3Dblackyak%26cno1%3D1612&ctype=1&cno1=1612\", waiting until \"domcontentloaded\"\n"
-        },
-        {
-          "url": "https://www.byn.kr/blackyak/shop/detail.php?pno=60ACF4751963420390FC8F2CF2F3705F&rURL=https%3A%2F%2Fwww.byn.kr%2Fshop%2Fbig_section.php%3Fhta_brand%3Dblackyak%26cno1%3D1612&ctype=1&cno1=1612",
-          "error": "Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.byn.kr/blackyak/shop/detail.php?pno=60ACF4751963420390FC8F2CF2F3705F&rURL=https%3A%2F%2Fwww.byn.kr%2Fshop%2Fbig_section.php%3Fhta_brand%3Dblackyak%26cno1%3D1612&ctype=1&cno1=1612\", waiting until \"domcontentloaded\"\n"
-        },
-        {
-          "url": "https://www.byn.kr/blackyak/shop/detail.php?pno=B6B6898FC35E971153AF26A60558BB8D&rURL=https%3A%2F%2Fwww.byn.kr%2Fshop%2Fbig_section.php%3Fhta_brand%3Dblackyak%26cno1%3D1612&ctype=1&cno1=1612",
-          "error": "Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.byn.kr/blackyak/shop/detail.php?pno=B6B6898FC35E971153AF26A60558BB8D&rURL=https%3A%2F%2Fwww.byn.kr%2Fshop%2Fbig_section.php%3Fhta_brand%3Dblackyak%26cno1%3D1612&ctype=1&cno1=1612\", waiting until \"domcontentloaded\"\n"
-        },
-        {
-          "url": "https://www.byn.kr/blackyak/shop/detail.php?pno=41B2B0D58D94EB0485213F31F0BAA0D5&rURL=https%3A%2F%2Fwww.byn.kr%2Fshop%2Fbig_section.php%3Fhta_brand%3Dblackyak%26cno1%3D1612&ctype=1&cno1=1612",
-          "error": "Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.byn.kr/blackyak/shop/detail.php?pno=41B2B0D58D94EB0485213F31F0BAA0D5&rURL=https%3A%2F%2Fwww.byn.kr%2Fshop%2Fbig_section.php%3Fhta_brand%3Dblackyak%26cno1%3D1612&ctype=1&cno1=1612\", waiting until \"domcontentloaded\"\n"
-        }
-      ],
+      "errors": [],
       "paired_discount_cards_count": 0,
       "structured_product_prices_count": 0
     },
@@ -163,24 +146,19 @@
     },
     {
       "brand": "KOLON SPORT",
-      "pages": 35,
-      "promotion_pages": 9,
+      "pages": 36,
+      "promotion_pages": 10,
       "price_pages": 32,
       "candidate_usable": true,
       "strict_candidate": true,
-      "dated_promotion_pages": 9,
+      "dated_promotion_pages": 10,
       "structured_price_pair_count": 0,
-      "discount_candidate_count": 617,
+      "discount_candidate_count": 616,
       "verified_sample_count": null,
       "verified_correct_count": null,
       "verified_accuracy_pct": null,
-      "errors": [
-        {
-          "url": "https://www.kolonsport.com/Event",
-          "error": "Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.kolonsport.com/Event\", waiting until \"domcontentloaded\"\n"
-        }
-      ],
-      "paired_discount_cards_count": 617,
+      "errors": [],
+      "paired_discount_cards_count": 616,
       "structured_product_prices_count": 7
     },
     {
@@ -348,9 +326,9 @@
   ],
   "owned": {
     "brand": "COLUMBIA",
-    "pages": 30,
-    "promotion_pages": 29,
-    "price_pages": 24,
+    "pages": 33,
+    "promotion_pages": 32,
+    "price_pages": 27,
     "candidate_usable": true,
     "strict_candidate": true,
     "paired_discount_cards": [
@@ -379,18 +357,6 @@
         "error": "navigation failed HTTP 404"
       },
       {
-        "url": "https://www.columbiakorea.co.kr/event/261120/winter_festival.asp",
-        "error": "Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.columbiakorea.co.kr/event/261120/winter_festival.asp\", waiting until \"domcontentloaded\"\n"
-      },
-      {
-        "url": "https://www.columbiakorea.co.kr/event/261015/seasonoff.asp",
-        "error": "Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.columbiakorea.co.kr/event/261015/seasonoff.asp\", waiting until \"domcontentloaded\"\n"
-      },
-      {
-        "url": "https://www.columbiakorea.co.kr/event/261109/winter_acc.asp",
-        "error": "Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.columbiakorea.co.kr/event/261109/winter_acc.asp\", waiting until \"domcontentloaded\"\n"
-      },
-      {
         "url": "https://www.columbiakorea.co.kr/product/view.asp?pno=19322",
         "error": "navigation failed HTTP 200"
       },
@@ -401,8 +367,8 @@
     ]
   },
   "note": "Candidate coverage only; human verification of dates and paired prices still required.",
-  "run_id": "50908640941",
-  "source_sha": "294606d6148d1a1c06d92e94a70dbe64544e856a",
+  "run_id": "51218635983",
+  "source_sha": "9ff480d8fe1968eb1c8a36da098b7b2644dcaf1d",
   "job_status": "failure",
-  "published_at": "2026-12-21T22:13:49.621326+00:00"
+  "published_at": "2026-12-23T01:44:07.061179+00:00"
 }
