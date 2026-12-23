@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-23",
-  "generated_at_kst": "2026-12-23T12:38:49+09:00",
+  "as_of": "2026-12-24",
+  "generated_at_kst": "2026-12-24T00:58:37+09:00",
   "status": "fresh",
   "freshness": {
     "last_snapshot": "2026-12-23",
-    "lag_days": 0,
-    "snapshot_days": 54,
+    "lag_days": 1,
+    "snapshot_days": 53,
     "lookback_days": 65
   },
   "counts": {
@@ -501,7 +501,6 @@
       "end_date": null,
       "date_status": "observed_only",
       "observed_on": [
-        "2026-10-19",
         "2026-10-20",
         "2026-10-21",
         "2026-10-22",
@@ -516,7 +515,7 @@
       "source_type": "hero_banner_csv",
       "channel": "공식몰 배너",
       "note": "해당 수집일에 할인 문구가 포착됨. 실제 행사 시작/종료일은 확인되지 않음",
-      "first_seen": "2026-10-19",
+      "first_seen": "2026-10-20",
       "last_seen": "2026-10-27"
     },
     {
@@ -645,7 +644,7 @@
     }
   ],
   "provenance": {
-    "snapshots": 54,
+    "snapshots": 53,
     "registry_events": 12,
     "disclaimer": "관측일≠실제 세일 시작일. 종료일 확인이 안 된 세일은 미래일까지 칠하지 않습니다.",
     "discounts": "상품/브랜드별 할인율이 아닌 프로모션 홍보 문구만 반영할 수 있습니다.",
