@@ -1,0 +1,1080 @@
+{
+  "prev_csv": "hero_main_banners_2026-12-22.csv",
+  "curr_csv": "hero_main_banners_2026-12-23.csv",
+  "summary": {
+    "added": 0,
+    "removed": 1,
+    "changed": 12,
+    "brands_touched": 4,
+    "subtypes": {
+      "image_changed": 9,
+      "landing_text_changed": 2,
+      "link_changed": 1
+    }
+  },
+  "by_brand": {
+    "k2": {
+      "added": 0,
+      "removed": 0,
+      "changed": 1,
+      "subtypes": {
+        "image_changed": 1,
+        "title_changed": 1
+      }
+    },
+    "montbell": {
+      "added": 0,
+      "removed": 0,
+      "changed": 1,
+      "subtypes": {
+        "landing_text_changed": 1
+      }
+    },
+    "salomon": {
+      "added": 0,
+      "removed": 1,
+      "changed": 9,
+      "subtypes": {
+        "link_changed": 3,
+        "title_changed": 1,
+        "extractor_changed": 1,
+        "image_changed": 8,
+        "rank_shift": 7
+      }
+    },
+    "snowpeak": {
+      "added": 0,
+      "removed": 0,
+      "changed": 1,
+      "subtypes": {
+        "landing_text_changed": 1
+      }
+    }
+  },
+  "added": [],
+  "removed": [
+    {
+      "date": "2026-12-22",
+      "brand_key": "salomon",
+      "brand_name": "Salomon",
+      "rank": "13",
+      "title": "메인 배너",
+      "href": "https://salomon.co.kr/shop/big_section.php?cno1=2146",
+      "href_clean": "https://salomon.co.kr/shop/big_section.php?cno1=2146",
+      "plan_start": "",
+      "plan_end": "",
+      "img_url": "https://cdn.salomon.co.kr/_data/banner/user_group_banner/salomon/50/e00c74289cef780a7edb0cee5ba16c73.webp",
+      "img_local": "salomon_36_9732beed2d.jpg",
+      "img_status": "ok",
+      "img_w": "920",
+      "img_h": "476",
+      "img_bytes": "109694",
+      "img_signature": "77e5bba8a47d2589",
+      "brand_resolved_url": "https://salomon.co.kr/",
+      "extract_source": "generic_fallback",
+      "confidence_score": "0.55",
+      "is_fallback": "1",
+      "is_primary_hero": "0",
+      "landing_title": "",
+      "landing_subtitle": "",
+      "landing_summary": "",
+      "landing_keywords": "",
+      "landing_category": "",
+      "landing_text_status": "skipped"
+    }
+  ],
+  "changed": [
+    {
+      "identity": "href:javascript:void(0)",
+      "brand_key": "k2",
+      "rank": "1",
+      "prev_rank": "1",
+      "subtype": "image_changed",
+      "subtypes": [
+        "image_changed",
+        "title_changed"
+      ],
+      "diffs": {
+        "title": {
+          "prev": "겨울의 실루엣에 담은 따뜻함의 기술 TRINITY GORE DOWN",
+          "curr": "프리미엄 유러피안 발열 구스다운 K2 에어로스피어 제로"
+        },
+        "img_url": {
+          "prev": "https://contents.k-village.co.kr/VSL_con/20261210/img/1796893505299.jpg/k2dims/optimize",
+          "curr": "https://contents.k-village.co.kr/VSL_con/20261014/img/1791961059889.jpg/k2dims/optimize"
+        },
+        "img_local": {
+          "prev": "k2_1_ecc953b52f.jpg",
+          "curr": "k2_1_d431b128b6.jpg"
+        },
+        "img_signature": {
+          "prev": "6878f66eedc53cc0",
+          "curr": "60a3eb9272dd5e8b"
+        }
+      },
+      "prev": {
+        "date": "2026-12-22",
+        "brand_key": "k2",
+        "brand_name": "K2",
+        "rank": "1",
+        "title": "겨울의 실루엣에 담은 따뜻함의 기술 TRINITY GORE DOWN",
+        "href": "javascript:void(0)",
+        "href_clean": "javascript:void(0)",
+        "plan_start": "",
+        "plan_end": "",
+        "img_url": "https://contents.k-village.co.kr/VSL_con/20261210/img/1796893505299.jpg/k2dims/optimize",
+        "img_local": "k2_1_ecc953b52f.jpg",
+        "img_status": "ok",
+        "img_w": "1100",
+        "img_h": "401",
+        "img_bytes": "36782",
+        "img_signature": "6878f66eedc53cc0",
+        "brand_resolved_url": "https://www.k-village.co.kr/K2",
+        "extract_source": "hero_slider_container",
+        "confidence_score": "0.88",
+        "is_fallback": "0",
+        "is_primary_hero": "1",
+        "landing_title": "",
+        "landing_subtitle": "",
+        "landing_summary": "",
+        "landing_keywords": "",
+        "landing_category": "",
+        "landing_text_status": "exception"
+      },
+      "curr": {
+        "date": "2026-12-23",
+        "brand_key": "k2",
+        "brand_name": "K2",
+        "rank": "1",
+        "title": "프리미엄 유러피안 발열 구스다운 K2 에어로스피어 제로",
+        "href": "javascript:void(0)",
+        "href_clean": "javascript:void(0)",
+        "plan_start": "",
+        "plan_end": "",
+        "img_url": "https://contents.k-village.co.kr/VSL_con/20261014/img/1791961059889.jpg/k2dims/optimize",
+        "img_local": "k2_1_d431b128b6.jpg",
+        "img_status": "ok",
+        "img_w": "1100",
+        "img_h": "401",
+        "img_bytes": "79116",
+        "img_signature": "60a3eb9272dd5e8b",
+        "brand_resolved_url": "https://www.k-village.co.kr/K2",
+        "extract_source": "hero_slider_container",
+        "confidence_score": "0.88",
+        "is_fallback": "0",
+        "is_primary_hero": "1",
+        "landing_title": "",
+        "landing_subtitle": "",
+        "landing_summary": "",
+        "landing_keywords": "",
+        "landing_category": "",
+        "landing_text_status": "exception"
+      }
+    },
+    {
+      "identity": "href:https://www.montbell.co.kr/shop/event.php?ev_id=1788145393",
+      "brand_key": "montbell",
+      "rank": "1",
+      "prev_rank": "1",
+      "subtype": "landing_text_changed",
+      "subtypes": [
+        "landing_text_changed"
+      ],
+      "diffs": {
+        "landing_subtitle": {
+          "prev": "최고 사양의 초경량 퍼포먼스부터 일상의 따뜻함까지. 몽벨을 대표하는 두 개의 다운 시리즈를 만나보세요.",
+          "curr": "1000FP EX 다운과 7D 초경량 원단으로 완성한 Light & Fast 다운."
+        }
+      },
+      "prev": {
+        "date": "2026-12-22",
+        "brand_key": "montbell",
+        "brand_name": "Montbell",
+        "rank": "1",
+        "title": "메인 배너",
+        "href": "https://www.montbell.co.kr/shop/event.php?ev_id=1788145393",
+        "href_clean": "https://www.montbell.co.kr/shop/event.php?ev_id=1788145393",
+        "plan_start": "",
+        "plan_end": "",
+        "img_url": "https://www.montbell.co.kr/data/apms/background/2612_1920x800.jpg",
+        "img_local": "montbell_1_51014e2e95.jpg",
+        "img_status": "ok",
+        "img_w": "1100",
+        "img_h": "458",
+        "img_bytes": "104460",
+        "img_signature": "67058cecd081e17a",
+        "brand_resolved_url": "https://www.montbell.co.kr/",
+        "extract_source": "hero_slider_container",
+        "confidence_score": "0.88",
+        "is_fallback": "0",
+        "is_primary_hero": "1",
+        "landing_title": "몽벨을 대표하는 베스트셀러 다운 시리즈 몽벨",
+        "landing_subtitle": "최고 사양의 초경량 퍼포먼스부터 일상의 따뜻함까지. 몽벨을 대표하는 두 개의 다운 시리즈를 만나보세요.",
+        "landing_summary": "몽벨 브랜드 공식 사이트, 등산복, 등산화, 등산용품, 아웃도어 등 제품소개, 매장.",
+        "landing_keywords": "다운",
+        "landing_category": "하이킹",
+        "landing_text_status": "ok"
+      },
+      "curr": {
+        "date": "2026-12-23",
+        "brand_key": "montbell",
+        "brand_name": "Montbell",
+        "rank": "1",
+        "title": "메인 배너",
+        "href": "https://www.montbell.co.kr/shop/event.php?ev_id=1788145393",
+        "href_clean": "https://www.montbell.co.kr/shop/event.php?ev_id=1788145393",
+        "plan_start": "",
+        "plan_end": "",
+        "img_url": "https://www.montbell.co.kr/data/apms/background/2612_1920x800.jpg",
+        "img_local": "montbell_1_51014e2e95.jpg",
+        "img_status": "ok",
+        "img_w": "1100",
+        "img_h": "458",
+        "img_bytes": "104460",
+        "img_signature": "67058cecd081e17a",
+        "brand_resolved_url": "https://www.montbell.co.kr/",
+        "extract_source": "hero_slider_container",
+        "confidence_score": "0.88",
+        "is_fallback": "0",
+        "is_primary_hero": "1",
+        "landing_title": "몽벨을 대표하는 베스트셀러 다운 시리즈 몽벨",
+        "landing_subtitle": "1000FP EX 다운과 7D 초경량 원단으로 완성한 Light & Fast 다운.",
+        "landing_summary": "몽벨 브랜드 공식 사이트, 등산복, 등산화, 등산용품, 아웃도어 등 제품소개, 매장.",
+        "landing_keywords": "다운",
+        "landing_category": "하이킹",
+        "landing_text_status": "ok"
+      }
+    },
+    {
+      "identity": "href:https://salomon.co.kr/member/login.php",
+      "brand_key": "salomon",
+      "rank": "2",
+      "prev_rank": "2",
+      "subtype": "link_changed",
+      "subtypes": [
+        "link_changed",
+        "title_changed",
+        "extractor_changed"
+      ],
+      "diffs": {
+        "title": {
+          "prev": "WE ARE SHAPERS",
+          "curr": "신제품"
+        },
+        "href_clean": {
+          "prev": "https://salomon.co.kr/content/content.php?cont=winter_down",
+          "curr": "https://salomon.co.kr/member/login.php"
+        },
+        "img_status": {
+          "prev": "ok",
+          "curr": "cached"
+        },
+        "extract_source": {
+          "prev": "hero_slider_container",
+          "curr": "generic_fallback"
+        },
+        "confidence_score": {
+          "prev": "0.88",
+          "curr": "0.55"
+        },
+        "is_fallback": {
+          "prev": "0",
+          "curr": "1"
+        }
+      },
+      "prev": {
+        "date": "2026-12-22",
+        "brand_key": "salomon",
+        "brand_name": "Salomon",
+        "rank": "2",
+        "title": "WE ARE SHAPERS",
+        "href": "https://salomon.co.kr/content/content.php?cont=winter_down",
+        "href_clean": "https://salomon.co.kr/content/content.php?cont=winter_down",
+        "plan_start": "",
+        "plan_end": "",
+        "img_url": "https://cdn.salomon.co.kr/_data/banner/user_group_banner/salomon/23/1f2b48f9a10156ea56bf902b7cb71477.jpg",
+        "img_local": "salomon_2_a73f4ebe24.jpg",
+        "img_status": "ok",
+        "img_w": "750",
+        "img_h": "1120",
+        "img_bytes": "137353",
+        "img_signature": "86fbbb797b1ac086",
+        "brand_resolved_url": "https://salomon.co.kr/",
+        "extract_source": "hero_slider_container",
+        "confidence_score": "0.88",
+        "is_fallback": "0",
+        "is_primary_hero": "0",
+        "landing_title": "",
+        "landing_subtitle": "",
+        "landing_summary": "",
+        "landing_keywords": "",
+        "landing_category": "",
+        "landing_text_status": "skipped"
+      },
+      "curr": {
+        "date": "2026-12-23",
+        "brand_key": "salomon",
+        "brand_name": "Salomon",
+        "rank": "2",
+        "title": "신제품",
+        "href": "https://salomon.co.kr/member/login.php",
+        "href_clean": "https://salomon.co.kr/member/login.php",
+        "plan_start": "",
+        "plan_end": "",
+        "img_url": "https://cdn.salomon.co.kr/_data/banner/user_group_banner/salomon/23/1f2b48f9a10156ea56bf902b7cb71477.jpg",
+        "img_local": "salomon_2_a73f4ebe24.jpg",
+        "img_status": "cached",
+        "img_w": "750",
+        "img_h": "1120",
+        "img_bytes": "137353",
+        "img_signature": "86fbbb797b1ac086",
+        "brand_resolved_url": "https://salomon.co.kr/",
+        "extract_source": "generic_fallback",
+        "confidence_score": "0.55",
+        "is_fallback": "1",
+        "is_primary_hero": "0",
+        "landing_title": "",
+        "landing_subtitle": "",
+        "landing_summary": "",
+        "landing_keywords": "",
+        "landing_category": "",
+        "landing_text_status": "skipped"
+      }
+    },
+    {
+      "identity": "href:https://salomon.co.kr/shop/big_section.php?cno1=1853",
+      "brand_key": "salomon",
+      "rank": "8",
+      "prev_rank": "8",
+      "subtype": "image_changed",
+      "subtypes": [
+        "image_changed"
+      ],
+      "diffs": {
+        "img_url": {
+          "prev": "https://cdn.salomon.co.kr/_data/banner/user_group_banner/salomon/48/c72746726e9586af47e79c5072053324.webp",
+          "curr": "https://cdn.salomon.co.kr/_data/banner/user_group_banner/salomon/48/50e1384f6836011eb774f35e9f9ac011.webp"
+        },
+        "img_local": {
+          "prev": "salomon_12_126568988e.jpg",
+          "curr": "salomon_12_7b5de791ec.jpg"
+        },
+        "img_signature": {
+          "prev": "4cbdabb423e1b416",
+          "curr": "9d153a044bc4c116"
+        }
+      },
+      "prev": {
+        "date": "2026-12-22",
+        "brand_key": "salomon",
+        "brand_name": "Salomon",
+        "rank": "8",
+        "title": "닫기 여성",
+        "href": "https://salomon.co.kr/shop/big_section.php?cno1=1853",
+        "href_clean": "https://salomon.co.kr/shop/big_section.php?cno1=1853",
+        "plan_start": "",
+        "plan_end": "",
+        "img_url": "https://cdn.salomon.co.kr/_data/banner/user_group_banner/salomon/48/c72746726e9586af47e79c5072053324.webp",
+        "img_local": "salomon_12_126568988e.jpg",
+        "img_status": "ok",
+        "img_w": "920",
+        "img_h": "476",
+        "img_bytes": "75288",
+        "img_signature": "4cbdabb423e1b416",
+        "brand_resolved_url": "https://salomon.co.kr/",
+        "extract_source": "generic_fallback",
+        "confidence_score": "0.55",
+        "is_fallback": "1",
+        "is_primary_hero": "0",
+        "landing_title": "",
+        "landing_subtitle": "",
+        "landing_summary": "",
+        "landing_keywords": "",
+        "landing_category": "",
+        "landing_text_status": "skipped"
+      },
+      "curr": {
+        "date": "2026-12-23",
+        "brand_key": "salomon",
+        "brand_name": "Salomon",
+        "rank": "8",
+        "title": "닫기 여성",
+        "href": "https://salomon.co.kr/shop/big_section.php?cno1=1853",
+        "href_clean": "https://salomon.co.kr/shop/big_section.php?cno1=1853",
+        "plan_start": "",
+        "plan_end": "",
+        "img_url": "https://cdn.salomon.co.kr/_data/banner/user_group_banner/salomon/48/50e1384f6836011eb774f35e9f9ac011.webp",
+        "img_local": "salomon_12_7b5de791ec.jpg",
+        "img_status": "ok",
+        "img_w": "920",
+        "img_h": "476",
+        "img_bytes": "64724",
+        "img_signature": "9d153a044bc4c116",
+        "brand_resolved_url": "https://salomon.co.kr/",
+        "extract_source": "generic_fallback",
+        "confidence_score": "0.55",
+        "is_fallback": "1",
+        "is_primary_hero": "0",
+        "landing_title": "",
+        "landing_subtitle": "",
+        "landing_summary": "",
+        "landing_keywords": "",
+        "landing_category": "",
+        "landing_text_status": "skipped"
+      }
+    },
+    {
+      "identity": "href:https://salomon.co.kr/shop/big_section.php?cno1=2145",
+      "brand_key": "salomon",
+      "rank": "10",
+      "prev_rank": "9",
+      "subtype": "image_changed",
+      "subtypes": [
+        "rank_shift",
+        "image_changed",
+        "link_changed"
+      ],
+      "diffs": {
+        "rank": {
+          "prev": "9",
+          "curr": "10"
+        },
+        "href_clean": {
+          "prev": "https://salomon.co.kr/shop/big_section.php?cno1=2143",
+          "curr": "https://salomon.co.kr/shop/big_section.php?cno1=2145"
+        },
+        "img_url": {
+          "prev": "https://cdn.salomon.co.kr/_data/banner/user_group_banner/salomon/48/50e1384f6836011eb774f35e9f9ac011.webp",
+          "curr": "https://cdn.salomon.co.kr/_data/banner/user_group_banner/salomon/49/0992e8f31dc0266b82c59de50de205d1.webp"
+        },
+        "img_local": {
+          "prev": "salomon_19_7b5de791ec.jpg",
+          "curr": "salomon_26_a43754e260.jpg"
+        },
+        "img_signature": {
+          "prev": "9d153a044bc4c116",
+          "curr": "e39926dc3a6542f7"
+        }
+      },
+      "prev": {
+        "date": "2026-12-22",
+        "brand_key": "salomon",
+        "brand_name": "Salomon",
+        "rank": "9",
+        "title": "메인 배너",
+        "href": "https://salomon.co.kr/shop/big_section.php?cno1=2143",
+        "href_clean": "https://salomon.co.kr/shop/big_section.php?cno1=2143",
+        "plan_start": "",
+        "plan_end": "",
+        "img_url": "https://cdn.salomon.co.kr/_data/banner/user_group_banner/salomon/48/50e1384f6836011eb774f35e9f9ac011.webp",
+        "img_local": "salomon_19_7b5de791ec.jpg",
+        "img_status": "ok",
+        "img_w": "920",
+        "img_h": "476",
+        "img_bytes": "64724",
+        "img_signature": "9d153a044bc4c116",
+        "brand_resolved_url": "https://salomon.co.kr/",
+        "extract_source": "generic_fallback",
+        "confidence_score": "0.55",
+        "is_fallback": "1",
+        "is_primary_hero": "0",
+        "landing_title": "",
+        "landing_subtitle": "",
+        "landing_summary": "",
+        "landing_keywords": "",
+        "landing_category": "",
+        "landing_text_status": "skipped"
+      },
+      "curr": {
+        "date": "2026-12-23",
+        "brand_key": "salomon",
+        "brand_name": "Salomon",
+        "rank": "10",
+        "title": "메인 배너",
+        "href": "https://salomon.co.kr/shop/big_section.php?cno1=2145",
+        "href_clean": "https://salomon.co.kr/shop/big_section.php?cno1=2145",
+        "plan_start": "",
+        "plan_end": "",
+        "img_url": "https://cdn.salomon.co.kr/_data/banner/user_group_banner/salomon/49/0992e8f31dc0266b82c59de50de205d1.webp",
+        "img_local": "salomon_26_a43754e260.jpg",
+        "img_status": "ok",
+        "img_w": "920",
+        "img_h": "476",
+        "img_bytes": "41587",
+        "img_signature": "e39926dc3a6542f7",
+        "brand_resolved_url": "https://salomon.co.kr/",
+        "extract_source": "generic_fallback",
+        "confidence_score": "0.55",
+        "is_fallback": "1",
+        "is_primary_hero": "0",
+        "landing_title": "",
+        "landing_subtitle": "",
+        "landing_summary": "",
+        "landing_keywords": "",
+        "landing_category": "",
+        "landing_text_status": "skipped"
+      }
+    },
+    {
+      "identity": "href:https://salomon.co.kr/shop/big_section.php?cno1=1934",
+      "brand_key": "salomon",
+      "rank": "9",
+      "prev_rank": "10",
+      "subtype": "image_changed",
+      "subtypes": [
+        "rank_shift",
+        "image_changed"
+      ],
+      "diffs": {
+        "rank": {
+          "prev": "10",
+          "curr": "9"
+        },
+        "img_local": {
+          "prev": "salomon_20_39df6d6697.jpg",
+          "curr": "salomon_19_39df6d6697.jpg"
+        }
+      },
+      "prev": {
+        "date": "2026-12-22",
+        "brand_key": "salomon",
+        "brand_name": "Salomon",
+        "rank": "10",
+        "title": "닫기 신발",
+        "href": "https://salomon.co.kr/shop/big_section.php?cno1=1934",
+        "href_clean": "https://salomon.co.kr/shop/big_section.php?cno1=1934",
+        "plan_start": "",
+        "plan_end": "",
+        "img_url": "https://cdn.salomon.co.kr/_data/banner/user_group_banner/salomon/49/c935499fae84946f4861a2f6f8e2afc0.webp",
+        "img_local": "salomon_20_39df6d6697.jpg",
+        "img_status": "ok",
+        "img_w": "920",
+        "img_h": "476",
+        "img_bytes": "84974",
+        "img_signature": "9189bae61b5d47be",
+        "brand_resolved_url": "https://salomon.co.kr/",
+        "extract_source": "generic_fallback",
+        "confidence_score": "0.55",
+        "is_fallback": "1",
+        "is_primary_hero": "0",
+        "landing_title": "",
+        "landing_subtitle": "",
+        "landing_summary": "",
+        "landing_keywords": "",
+        "landing_category": "",
+        "landing_text_status": "skipped"
+      },
+      "curr": {
+        "date": "2026-12-23",
+        "brand_key": "salomon",
+        "brand_name": "Salomon",
+        "rank": "9",
+        "title": "닫기 신발",
+        "href": "https://salomon.co.kr/shop/big_section.php?cno1=1934",
+        "href_clean": "https://salomon.co.kr/shop/big_section.php?cno1=1934",
+        "plan_start": "",
+        "plan_end": "",
+        "img_url": "https://cdn.salomon.co.kr/_data/banner/user_group_banner/salomon/49/c935499fae84946f4861a2f6f8e2afc0.webp",
+        "img_local": "salomon_19_39df6d6697.jpg",
+        "img_status": "ok",
+        "img_w": "920",
+        "img_h": "476",
+        "img_bytes": "84974",
+        "img_signature": "9189bae61b5d47be",
+        "brand_resolved_url": "https://salomon.co.kr/",
+        "extract_source": "generic_fallback",
+        "confidence_score": "0.55",
+        "is_fallback": "1",
+        "is_primary_hero": "0",
+        "landing_title": "",
+        "landing_subtitle": "",
+        "landing_summary": "",
+        "landing_keywords": "",
+        "landing_category": "",
+        "landing_text_status": "skipped"
+      }
+    },
+    {
+      "identity": "href:https://salomon.co.kr/shop/big_section.php?cno1=2146",
+      "brand_key": "salomon",
+      "rank": "12",
+      "prev_rank": "11",
+      "subtype": "image_changed",
+      "subtypes": [
+        "rank_shift",
+        "image_changed",
+        "link_changed"
+      ],
+      "diffs": {
+        "rank": {
+          "prev": "11",
+          "curr": "12"
+        },
+        "href_clean": {
+          "prev": "https://salomon.co.kr/shop/big_section.php?cno1=2145",
+          "curr": "https://salomon.co.kr/shop/big_section.php?cno1=2146"
+        },
+        "img_url": {
+          "prev": "https://cdn.salomon.co.kr/_data/banner/user_group_banner/salomon/49/0992e8f31dc0266b82c59de50de205d1.webp",
+          "curr": "https://cdn.salomon.co.kr/_data/banner/user_group_banner/salomon/50/e00c74289cef780a7edb0cee5ba16c73.webp"
+        },
+        "img_local": {
+          "prev": "salomon_27_a43754e260.jpg",
+          "curr": "salomon_35_9732beed2d.jpg"
+        },
+        "img_signature": {
+          "prev": "e39926dc3a6542f7",
+          "curr": "77e5bba8a47d2589"
+        }
+      },
+      "prev": {
+        "date": "2026-12-22",
+        "brand_key": "salomon",
+        "brand_name": "Salomon",
+        "rank": "11",
+        "title": "메인 배너",
+        "href": "https://salomon.co.kr/shop/big_section.php?cno1=2145",
+        "href_clean": "https://salomon.co.kr/shop/big_section.php?cno1=2145",
+        "plan_start": "",
+        "plan_end": "",
+        "img_url": "https://cdn.salomon.co.kr/_data/banner/user_group_banner/salomon/49/0992e8f31dc0266b82c59de50de205d1.webp",
+        "img_local": "salomon_27_a43754e260.jpg",
+        "img_status": "ok",
+        "img_w": "920",
+        "img_h": "476",
+        "img_bytes": "41587",
+        "img_signature": "e39926dc3a6542f7",
+        "brand_resolved_url": "https://salomon.co.kr/",
+        "extract_source": "generic_fallback",
+        "confidence_score": "0.55",
+        "is_fallback": "1",
+        "is_primary_hero": "0",
+        "landing_title": "",
+        "landing_subtitle": "",
+        "landing_summary": "",
+        "landing_keywords": "",
+        "landing_category": "",
+        "landing_text_status": "skipped"
+      },
+      "curr": {
+        "date": "2026-12-23",
+        "brand_key": "salomon",
+        "brand_name": "Salomon",
+        "rank": "12",
+        "title": "메인 배너",
+        "href": "https://salomon.co.kr/shop/big_section.php?cno1=2146",
+        "href_clean": "https://salomon.co.kr/shop/big_section.php?cno1=2146",
+        "plan_start": "",
+        "plan_end": "",
+        "img_url": "https://cdn.salomon.co.kr/_data/banner/user_group_banner/salomon/50/e00c74289cef780a7edb0cee5ba16c73.webp",
+        "img_local": "salomon_35_9732beed2d.jpg",
+        "img_status": "ok",
+        "img_w": "920",
+        "img_h": "476",
+        "img_bytes": "109694",
+        "img_signature": "77e5bba8a47d2589",
+        "brand_resolved_url": "https://salomon.co.kr/",
+        "extract_source": "generic_fallback",
+        "confidence_score": "0.55",
+        "is_fallback": "1",
+        "is_primary_hero": "0",
+        "landing_title": "",
+        "landing_subtitle": "",
+        "landing_summary": "",
+        "landing_keywords": "",
+        "landing_category": "",
+        "landing_text_status": "skipped"
+      }
+    },
+    {
+      "identity": "href:https://salomon.co.kr/shop/big_section.php?cno1=1994",
+      "brand_key": "salomon",
+      "rank": "11",
+      "prev_rank": "12",
+      "subtype": "image_changed",
+      "subtypes": [
+        "rank_shift",
+        "image_changed"
+      ],
+      "diffs": {
+        "rank": {
+          "prev": "12",
+          "curr": "11"
+        },
+        "img_local": {
+          "prev": "salomon_28_89dae11a93.jpg",
+          "curr": "salomon_27_89dae11a93.jpg"
+        }
+      },
+      "prev": {
+        "date": "2026-12-22",
+        "brand_key": "salomon",
+        "brand_name": "Salomon",
+        "rank": "12",
+        "title": "닫기 액티비티",
+        "href": "https://salomon.co.kr/shop/big_section.php?cno1=1994",
+        "href_clean": "https://salomon.co.kr/shop/big_section.php?cno1=1994",
+        "plan_start": "",
+        "plan_end": "",
+        "img_url": "https://cdn.salomon.co.kr/_data/banner/user_group_banner/salomon/50/8eb793f5684208fdea238bf89a027ad0.webp",
+        "img_local": "salomon_28_89dae11a93.jpg",
+        "img_status": "ok",
+        "img_w": "920",
+        "img_h": "476",
+        "img_bytes": "117202",
+        "img_signature": "eb55b57974767a17",
+        "brand_resolved_url": "https://salomon.co.kr/",
+        "extract_source": "generic_fallback",
+        "confidence_score": "0.55",
+        "is_fallback": "1",
+        "is_primary_hero": "0",
+        "landing_title": "",
+        "landing_subtitle": "",
+        "landing_summary": "",
+        "landing_keywords": "",
+        "landing_category": "",
+        "landing_text_status": "skipped"
+      },
+      "curr": {
+        "date": "2026-12-23",
+        "brand_key": "salomon",
+        "brand_name": "Salomon",
+        "rank": "11",
+        "title": "닫기 액티비티",
+        "href": "https://salomon.co.kr/shop/big_section.php?cno1=1994",
+        "href_clean": "https://salomon.co.kr/shop/big_section.php?cno1=1994",
+        "plan_start": "",
+        "plan_end": "",
+        "img_url": "https://cdn.salomon.co.kr/_data/banner/user_group_banner/salomon/50/8eb793f5684208fdea238bf89a027ad0.webp",
+        "img_local": "salomon_27_89dae11a93.jpg",
+        "img_status": "ok",
+        "img_w": "920",
+        "img_h": "476",
+        "img_bytes": "117202",
+        "img_signature": "eb55b57974767a17",
+        "brand_resolved_url": "https://salomon.co.kr/",
+        "extract_source": "generic_fallback",
+        "confidence_score": "0.55",
+        "is_fallback": "1",
+        "is_primary_hero": "0",
+        "landing_title": "",
+        "landing_subtitle": "",
+        "landing_summary": "",
+        "landing_keywords": "",
+        "landing_category": "",
+        "landing_text_status": "skipped"
+      }
+    },
+    {
+      "identity": "href:https://salomon.co.kr/content/content.php?cont=who_we_are",
+      "brand_key": "salomon",
+      "rank": "13",
+      "prev_rank": "14",
+      "subtype": "image_changed",
+      "subtypes": [
+        "rank_shift",
+        "image_changed"
+      ],
+      "diffs": {
+        "rank": {
+          "prev": "14",
+          "curr": "13"
+        },
+        "img_local": {
+          "prev": "salomon_37_cf21f8a5a7.jpg",
+          "curr": "salomon_36_cf21f8a5a7.jpg"
+        }
+      },
+      "prev": {
+        "date": "2026-12-22",
+        "brand_key": "salomon",
+        "brand_name": "Salomon",
+        "rank": "14",
+        "title": "WHO WE ARE",
+        "href": "https://salomon.co.kr/content/content.php?cont=who_we_are",
+        "href_clean": "https://salomon.co.kr/content/content.php?cont=who_we_are",
+        "plan_start": "",
+        "plan_end": "",
+        "img_url": "https://cdn.salomon.co.kr/_data/banner/user_group_banner/salomon/43/e045fac067835da27d0e368967484cec.webp",
+        "img_local": "salomon_37_cf21f8a5a7.jpg",
+        "img_status": "ok",
+        "img_w": "920",
+        "img_h": "476",
+        "img_bytes": "76219",
+        "img_signature": "fb1bdecfcd42180b",
+        "brand_resolved_url": "https://salomon.co.kr/",
+        "extract_source": "generic_fallback",
+        "confidence_score": "0.55",
+        "is_fallback": "1",
+        "is_primary_hero": "0",
+        "landing_title": "",
+        "landing_subtitle": "",
+        "landing_summary": "",
+        "landing_keywords": "",
+        "landing_category": "",
+        "landing_text_status": "skipped"
+      },
+      "curr": {
+        "date": "2026-12-23",
+        "brand_key": "salomon",
+        "brand_name": "Salomon",
+        "rank": "13",
+        "title": "WHO WE ARE",
+        "href": "https://salomon.co.kr/content/content.php?cont=who_we_are",
+        "href_clean": "https://salomon.co.kr/content/content.php?cont=who_we_are",
+        "plan_start": "",
+        "plan_end": "",
+        "img_url": "https://cdn.salomon.co.kr/_data/banner/user_group_banner/salomon/43/e045fac067835da27d0e368967484cec.webp",
+        "img_local": "salomon_36_cf21f8a5a7.jpg",
+        "img_status": "ok",
+        "img_w": "920",
+        "img_h": "476",
+        "img_bytes": "76219",
+        "img_signature": "fb1bdecfcd42180b",
+        "brand_resolved_url": "https://salomon.co.kr/",
+        "extract_source": "generic_fallback",
+        "confidence_score": "0.55",
+        "is_fallback": "1",
+        "is_primary_hero": "0",
+        "landing_title": "",
+        "landing_subtitle": "",
+        "landing_summary": "",
+        "landing_keywords": "",
+        "landing_category": "",
+        "landing_text_status": "skipped"
+      }
+    },
+    {
+      "identity": "href:https://salomon.co.kr/content/content.php?cont=s_lab",
+      "brand_key": "salomon",
+      "rank": "14",
+      "prev_rank": "15",
+      "subtype": "image_changed",
+      "subtypes": [
+        "rank_shift",
+        "image_changed"
+      ],
+      "diffs": {
+        "rank": {
+          "prev": "15",
+          "curr": "14"
+        },
+        "img_local": {
+          "prev": "salomon_38_b583b48b0b.jpg",
+          "curr": "salomon_37_b583b48b0b.jpg"
+        }
+      },
+      "prev": {
+        "date": "2026-12-22",
+        "brand_key": "salomon",
+        "brand_name": "Salomon",
+        "rank": "15",
+        "title": "S/LAB",
+        "href": "https://salomon.co.kr/content/content.php?cont=s_lab",
+        "href_clean": "https://salomon.co.kr/content/content.php?cont=s_lab",
+        "plan_start": "",
+        "plan_end": "",
+        "img_url": "https://cdn.salomon.co.kr/_data/banner/user_group_banner/salomon/43/b8b7c91d5a61ef7c64380ab37cfbe894.webp",
+        "img_local": "salomon_38_b583b48b0b.jpg",
+        "img_status": "ok",
+        "img_w": "920",
+        "img_h": "476",
+        "img_bytes": "32122",
+        "img_signature": "9a81646705f6afe3",
+        "brand_resolved_url": "https://salomon.co.kr/",
+        "extract_source": "generic_fallback",
+        "confidence_score": "0.55",
+        "is_fallback": "1",
+        "is_primary_hero": "0",
+        "landing_title": "",
+        "landing_subtitle": "",
+        "landing_summary": "",
+        "landing_keywords": "",
+        "landing_category": "",
+        "landing_text_status": "skipped"
+      },
+      "curr": {
+        "date": "2026-12-23",
+        "brand_key": "salomon",
+        "brand_name": "Salomon",
+        "rank": "14",
+        "title": "S/LAB",
+        "href": "https://salomon.co.kr/content/content.php?cont=s_lab",
+        "href_clean": "https://salomon.co.kr/content/content.php?cont=s_lab",
+        "plan_start": "",
+        "plan_end": "",
+        "img_url": "https://cdn.salomon.co.kr/_data/banner/user_group_banner/salomon/43/b8b7c91d5a61ef7c64380ab37cfbe894.webp",
+        "img_local": "salomon_37_b583b48b0b.jpg",
+        "img_status": "ok",
+        "img_w": "920",
+        "img_h": "476",
+        "img_bytes": "32122",
+        "img_signature": "9a81646705f6afe3",
+        "brand_resolved_url": "https://salomon.co.kr/",
+        "extract_source": "generic_fallback",
+        "confidence_score": "0.55",
+        "is_fallback": "1",
+        "is_primary_hero": "0",
+        "landing_title": "",
+        "landing_subtitle": "",
+        "landing_summary": "",
+        "landing_keywords": "",
+        "landing_category": "",
+        "landing_text_status": "skipped"
+      }
+    },
+    {
+      "identity": "href:https://salomon.co.kr/shop/detail.php?pno=3E98410C45EA98ADDEC555019BBAE8EB&ctype=1&cno1=1751",
+      "brand_key": "salomon",
+      "rank": "15",
+      "prev_rank": "16",
+      "subtype": "image_changed",
+      "subtypes": [
+        "rank_shift",
+        "image_changed"
+      ],
+      "diffs": {
+        "rank": {
+          "prev": "16",
+          "curr": "15"
+        },
+        "img_local": {
+          "prev": "salomon_46_b891e1641b.jpg",
+          "curr": "salomon_44_b891e1641b.jpg"
+        }
+      },
+      "prev": {
+        "date": "2026-12-22",
+        "brand_key": "salomon",
+        "brand_name": "Salomon",
+        "rank": "16",
+        "title": "컨투어 다운 자켓",
+        "href": "https://salomon.co.kr/shop/detail.php?pno=3E98410C45EA98ADDEC555019BBAE8EB&ctype=1&cno1=1751",
+        "href_clean": "https://salomon.co.kr/shop/detail.php?pno=3E98410C45EA98ADDEC555019BBAE8EB&ctype=1&cno1=1751",
+        "plan_start": "",
+        "plan_end": "",
+        "img_url": "https://cdn.salomon.co.kr/_data/product/202612/04/0cbf7bd58edf1cb13bbef08c17766b6a_w600.webp",
+        "img_local": "salomon_46_b891e1641b.jpg",
+        "img_status": "cached",
+        "img_w": "600",
+        "img_h": "600",
+        "img_bytes": "31362",
+        "img_signature": "8ca9d23fafd00cc4",
+        "brand_resolved_url": "https://salomon.co.kr/",
+        "extract_source": "generic_fallback",
+        "confidence_score": "0.55",
+        "is_fallback": "1",
+        "is_primary_hero": "0",
+        "landing_title": "",
+        "landing_subtitle": "",
+        "landing_summary": "",
+        "landing_keywords": "",
+        "landing_category": "",
+        "landing_text_status": "skipped"
+      },
+      "curr": {
+        "date": "2026-12-23",
+        "brand_key": "salomon",
+        "brand_name": "Salomon",
+        "rank": "15",
+        "title": "컨투어 다운 자켓",
+        "href": "https://salomon.co.kr/shop/detail.php?pno=3E98410C45EA98ADDEC555019BBAE8EB&ctype=1&cno1=1751",
+        "href_clean": "https://salomon.co.kr/shop/detail.php?pno=3E98410C45EA98ADDEC555019BBAE8EB&ctype=1&cno1=1751",
+        "plan_start": "",
+        "plan_end": "",
+        "img_url": "https://cdn.salomon.co.kr/_data/product/202612/04/0cbf7bd58edf1cb13bbef08c17766b6a_w600.webp",
+        "img_local": "salomon_44_b891e1641b.jpg",
+        "img_status": "cached",
+        "img_w": "600",
+        "img_h": "600",
+        "img_bytes": "31362",
+        "img_signature": "8ca9d23fafd00cc4",
+        "brand_resolved_url": "https://salomon.co.kr/",
+        "extract_source": "generic_fallback",
+        "confidence_score": "0.55",
+        "is_fallback": "1",
+        "is_primary_hero": "0",
+        "landing_title": "",
+        "landing_subtitle": "",
+        "landing_summary": "",
+        "landing_keywords": "",
+        "landing_category": "",
+        "landing_text_status": "skipped"
+      }
+    },
+    {
+      "identity": "href:http://snowpeakstore.co.kr/goods/event_sale.php?sno=713",
+      "brand_key": "snowpeak",
+      "rank": "1",
+      "prev_rank": "1",
+      "subtype": "landing_text_changed",
+      "subtypes": [
+        "landing_text_changed"
+      ],
+      "diffs": {
+        "landing_title": {
+          "prev": "에어 플렉스 1000 티타늄 경량 구스 다운 자켓 Black",
+          "curr": "고어텍스 방수 미들 구스 다운 자켓 Black"
+        }
+      },
+      "prev": {
+        "date": "2026-12-22",
+        "brand_key": "snowpeak",
+        "brand_name": "Snow Peak",
+        "rank": "1",
+        "title": "도시와 자연의 겨울을 입다 시티캠퍼 다운 컬렉션",
+        "href": "http://snowpeakstore.co.kr/goods/event_sale.php?sno=713",
+        "href_clean": "http://snowpeakstore.co.kr/goods/event_sale.php?sno=713",
+        "plan_start": "",
+        "plan_end": "",
+        "img_url": "https://snowpetr1909.cdn-nhncommerce.com/data/skin/front/pc_261217/img/banner/ab9f271b211fd5ef2b85c68c5ebb5d29_98285.jpg",
+        "img_local": "snowpeak_1_f234cf72b9.jpg",
+        "img_status": "ok",
+        "img_w": "1100",
+        "img_h": "575",
+        "img_bytes": "106652",
+        "img_signature": "12984e74531112de",
+        "brand_resolved_url": "https://www.snowpeakstore.co.kr/",
+        "extract_source": "hero_slider_container",
+        "confidence_score": "0.88",
+        "is_fallback": "0",
+        "is_primary_hero": "1",
+        "landing_title": "에어 플렉스 1000 티타늄 경량 구스 다운 자켓 Black",
+        "landing_subtitle": "",
+        "landing_summary": "헤리티지 프리미엄 아웃도어 & 라이프스타일 웨어 스노우피크 어패럴 공식 온라인몰",
+        "landing_keywords": "다운, 자켓, 플리스, 슈즈",
+        "landing_category": "라이프스타일",
+        "landing_text_status": "ok"
+      },
+      "curr": {
+        "date": "2026-12-23",
+        "brand_key": "snowpeak",
+        "brand_name": "Snow Peak",
+        "rank": "1",
+        "title": "도시와 자연의 겨울을 입다 시티캠퍼 다운 컬렉션",
+        "href": "http://snowpeakstore.co.kr/goods/event_sale.php?sno=713",
+        "href_clean": "http://snowpeakstore.co.kr/goods/event_sale.php?sno=713",
+        "plan_start": "",
+        "plan_end": "",
+        "img_url": "https://snowpetr1909.cdn-nhncommerce.com/data/skin/front/pc_261217/img/banner/ab9f271b211fd5ef2b85c68c5ebb5d29_98285.jpg",
+        "img_local": "snowpeak_1_f234cf72b9.jpg",
+        "img_status": "ok",
+        "img_w": "1100",
+        "img_h": "575",
+        "img_bytes": "106652",
+        "img_signature": "12984e74531112de",
+        "brand_resolved_url": "https://www.snowpeakstore.co.kr/",
+        "extract_source": "hero_slider_container",
+        "confidence_score": "0.88",
+        "is_fallback": "0",
+        "is_primary_hero": "1",
+        "landing_title": "고어텍스 방수 미들 구스 다운 자켓 Black",
+        "landing_subtitle": "",
+        "landing_summary": "헤리티지 프리미엄 아웃도어 & 라이프스타일 웨어 스노우피크 어패럴 공식 온라인몰",
+        "landing_keywords": "다운, 자켓, 플리스, 슈즈",
+        "landing_category": "라이프스타일",
+        "landing_text_status": "ok"
+      }
+    }
+  ]
+}

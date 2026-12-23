@@ -77,7 +77,7 @@
     "landing_keywords": [],
     "landing_category": "",
     "landing_text_status": "ok",
-    "checked_at": "2026-12-15T14:01:24.307380Z"
+    "checked_at": "2026-12-22T23:16:58.467150Z"
   },
   "https://www.kolonsport.com/WEATHERMONSTER": {
     "plan_start": "2026-10-04",
@@ -90,7 +90,7 @@
     ],
     "landing_category": "",
     "landing_text_status": "ok",
-    "checked_at": "2026-12-15T14:49:32.393602Z"
+    "checked_at": "2026-12-22T23:48:56.640598Z"
   },
   "javascript:void(0)": {
     "plan_start": "",
@@ -101,7 +101,7 @@
     "landing_keywords": [],
     "landing_category": "",
     "landing_text_status": "exception",
-    "checked_at": "2026-12-15T15:03:16.777217Z"
+    "checked_at": "2026-12-23T00:02:31.668507Z"
   },
   "https://www.montbell.co.kr/shop/event.php?ev_id=1770970086": {
     "plan_start": "",
@@ -1909,7 +1909,7 @@
     ],
     "landing_category": "풋웨어",
     "landing_text_status": "ok",
-    "checked_at": "2026-12-15T15:38:59.271152Z"
+    "checked_at": "2026-12-23T00:35:30.710208Z"
   },
   "http://snowpeakstore.co.kr/goods/event_sale.php?sno=697": {
     "plan_start": "",
@@ -2133,7 +2133,7 @@
     ],
     "landing_category": "풋웨어",
     "landing_text_status": "ok",
-    "checked_at": "2026-12-15T13:45:33.727127Z"
+    "checked_at": "2026-12-22T23:01:43.280796Z"
   },
   "https://www.discovery-expedition.com/display/promotions/collection/2086?gf=A": {
     "plan_start": "2026-11-25",
@@ -2197,7 +2197,7 @@
     "landing_keywords": [],
     "landing_category": "",
     "landing_text_status": "ok",
-    "checked_at": "2026-12-15T12:49:01.965198Z"
+    "checked_at": "2026-12-22T21:28:46.800379Z"
   },
   "https://arcteryx.co.kr/products/view/686808": {
     "plan_start": "",
@@ -2211,12 +2211,12 @@
     ],
     "landing_category": "러닝",
     "landing_text_status": "ok",
-    "checked_at": "2026-12-15T12:54:57.501497Z"
+    "checked_at": "2026-12-22T21:34:39.450462Z"
   },
   "http://snowpeakstore.co.kr/goods/event_sale.php?sno=713": {
     "plan_start": "",
     "plan_end": "",
-    "landing_title": "에어 플렉스 1000 티타늄 경량 구스 다운 자켓 Black",
+    "landing_title": "고어텍스 방수 미들 구스 다운 자켓 Black",
     "landing_subtitle": "",
     "landing_summary": "헤리티지 프리미엄 아웃도어 & 라이프스타일 웨어 스노우피크 어패럴 공식 온라인몰",
     "landing_keywords": [
@@ -2227,20 +2227,20 @@
     ],
     "landing_category": "라이프스타일",
     "landing_text_status": "ok",
-    "checked_at": "2026-12-15T13:44:40.958926Z"
+    "checked_at": "2026-12-22T23:00:52.844239Z"
   },
   "https://www.montbell.co.kr/shop/event.php?ev_id=1788145393": {
     "plan_start": "",
     "plan_end": "",
     "landing_title": "몽벨을 대표하는 베스트셀러 다운 시리즈 몽벨",
-    "landing_subtitle": "최고 사양의 초경량 퍼포먼스부터 일상의 따뜻함까지. 몽벨을 대표하는 두 개의 다운 시리즈를 만나보세요.",
+    "landing_subtitle": "1000FP EX 다운과 7D 초경량 원단으로 완성한 Light & Fast 다운.",
     "landing_summary": "몽벨 브랜드 공식 사이트, 등산복, 등산화, 등산용품, 아웃도어 등 제품소개, 매장.",
     "landing_keywords": [
       "다운"
     ],
     "landing_category": "하이킹",
     "landing_text_status": "ok",
-    "checked_at": "2026-12-15T15:25:00.180298Z"
+    "checked_at": "2026-12-23T00:21:33.969734Z"
   },
   "https://www.millet.co.kr/front/promo/event/352": {
     "plan_start": "2026-12-03",
