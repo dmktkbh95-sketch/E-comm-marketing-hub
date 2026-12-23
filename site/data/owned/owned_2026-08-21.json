@@ -2,7 +2,7 @@
   "date": "2026-08-21",
   "selected_date": "2026-08-21",
   "loaded_date": "2026-08-21",
-  "latest_available_date": "2026-12-21",
+  "latest_available_date": "2026-12-22",
   "available_dates": [
     "2025-01-01",
     "2025-01-02",
@@ -723,7 +723,8 @@
     "2026-12-18",
     "2026-12-19",
     "2026-12-20",
-    "2026-12-21"
+    "2026-12-21",
+    "2026-12-22"
   ],
   "campaign_dates": [
     "2026-08-21"
@@ -2652,17 +2653,17 @@
   "products": [
     {
       "date": "2026-08-21",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MENU_260603_SEASONOFF",
-      "campaign": "KAKAO_CH_MENU_260603_SEASONOFF",
-      "term": "-",
-      "item_id": "C73YM6669464",
-      "item_name": "Donne Bowl SS Tee (2pack)",
+      "year": "2026",
+      "mmdd": "0818",
+      "has_group_mmdd": true,
+      "channel": "LMS",
+      "send_id": "0818_BRANDTALK_JONAS",
+      "campaign": "0818_BRANDTALK_JONAS",
+      "term": "1YEAR_PURCHASE",
+      "item_id": "C66YU0428010",
+      "item_name": "HOVERTUBER II WATERPROOF",
       "items": 1,
-      "revenue": 69000.0
+      "revenue": 77400.0
     },
     {
       "date": "2026-08-21",
@@ -2680,17 +2681,17 @@
     },
     {
       "date": "2026-08-21",
-      "year": "2026",
-      "mmdd": "0818",
-      "has_group_mmdd": true,
-      "channel": "LMS",
-      "send_id": "0818_BRANDTALK_JONAS",
-      "campaign": "0818_BRANDTALK_JONAS",
-      "term": "1YEAR_PURCHASE",
-      "item_id": "C66YU0428010",
-      "item_name": "HOVERTUBER II WATERPROOF",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MENU_260603_SEASONOFF",
+      "campaign": "KAKAO_CH_MENU_260603_SEASONOFF",
+      "term": "-",
+      "item_id": "C73YM6669464",
+      "item_name": "Donne Bowl SS Tee (2pack)",
       "items": 1,
-      "revenue": 77400.0
+      "revenue": 69000.0
     },
     {
       "date": "2026-08-21",
@@ -2724,6 +2725,51 @@
   "product_users": [
     {
       "date": "2026-08-21",
+      "year": "2026",
+      "mmdd": "0823",
+      "has_group_mmdd": true,
+      "channel": "EDM",
+      "send_id": "0823_JONAS",
+      "campaign": "0823_JONAS",
+      "term": "MAIN",
+      "item_id": "C73PG2044020",
+      "item_name": "Lake to Avenue SS Shirt",
+      "user_id": "167784",
+      "items": 1,
+      "revenue": 139000.0
+    },
+    {
+      "date": "2026-08-21",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_2",
+      "campaign": "KAKAO_alimtalk",
+      "term": "KAKAO_alimtalk_0623NEWMEMBERS_2",
+      "item_id": "C76YU0369060",
+      "item_name": "Bonre Forest 20L Packable Backpack",
+      "user_id": "311650",
+      "items": 1,
+      "revenue": 69000.0
+    },
+    {
+      "date": "2026-08-21",
+      "year": "2026",
+      "mmdd": "0823",
+      "has_group_mmdd": true,
+      "channel": "EDM",
+      "send_id": "0823_JONAS",
+      "campaign": "0823_JONAS",
+      "term": "MAIN",
+      "item_id": "C73PG2040466",
+      "item_name": "Lake to Avenue Graphic SS",
+      "user_id": "215893",
+      "items": 1,
+      "revenue": 69000.0
+    },
+    {
+      "date": "2026-08-21",
       "year": "",
       "mmdd": "",
       "has_group_mmdd": false,
@@ -2733,7 +2779,7 @@
       "term": "-",
       "item_id": "C73YM6669464",
       "item_name": "Donne Bowl SS Tee (2pack)",
-      "user_id": "masked_c5dd2602fcaf",
+      "user_id": "132559658.1775714674",
       "items": 1,
       "revenue": 69000.0
     },
@@ -2748,54 +2794,9 @@
       "term": "1YEAR_PURCHASE",
       "item_id": "C66YU0428010",
       "item_name": "HOVERTUBER II WATERPROOF",
-      "user_id": "masked_fbc8930072b4",
+      "user_id": "284493",
       "items": 1,
       "revenue": 77400.0
-    },
-    {
-      "date": "2026-08-21",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_2",
-      "campaign": "KAKAO_alimtalk",
-      "term": "KAKAO_alimtalk_0623NEWMEMBERS_2",
-      "item_id": "C76YU0369060",
-      "item_name": "Bonre Forest 20L Packable Backpack",
-      "user_id": "masked_42d28c59cf12",
-      "items": 1,
-      "revenue": 69000.0
-    },
-    {
-      "date": "2026-08-21",
-      "year": "2026",
-      "mmdd": "0823",
-      "has_group_mmdd": true,
-      "channel": "EDM",
-      "send_id": "0823_JONAS",
-      "campaign": "0823_JONAS",
-      "term": "MAIN",
-      "item_id": "C73PG2044020",
-      "item_name": "Lake to Avenue SS Shirt",
-      "user_id": "masked_d83df88fd827",
-      "items": 1,
-      "revenue": 139000.0
-    },
-    {
-      "date": "2026-08-21",
-      "year": "2026",
-      "mmdd": "0823",
-      "has_group_mmdd": true,
-      "channel": "EDM",
-      "send_id": "0823_JONAS",
-      "campaign": "0823_JONAS",
-      "term": "MAIN",
-      "item_id": "C73PG2040466",
-      "item_name": "Lake to Avenue Graphic SS",
-      "user_id": "masked_e7ff47f33679",
-      "items": 1,
-      "revenue": 69000.0
     }
   ],
   "message_log": [
