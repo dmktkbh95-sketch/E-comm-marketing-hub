@@ -1,7 +1,7 @@
 {
   "version": "3.0",
-  "report_date": "2026-12-22",
-  "generated_at_kst": "2026-12-23T16:18:20+09:00",
+  "report_date": "2026-12-23",
+  "generated_at_kst": "2026-12-24T16:15:09+09:00",
   "status": "PARTIAL",
   "executive": {
     "headline": "원천 복구 우선",
@@ -23,23 +23,22 @@
     "decision": "복구 및 원천 정합성 확인이 최우선. Paid 예산 재배분이나 상품 예상 매출액은 데이터 검증 전 실행하지 않음."
   },
   "weekly": {
-    "period": "2026-12-16 ~ 2026-12-22",
-    "comparison_period": "2026-12-09 ~ 2026-12-15",
+    "period": "2026-12-17 ~ 2026-12-23",
+    "comparison_period": "2026-12-10 ~ 2026-12-16",
     "status": "incomplete",
     "current": {
       "status": "complete",
       "missing_dates": [],
       "total": {
-        "sessions": 91354.0,
-        "orders": 978.0,
-        "revenue": 180600640.0,
-        "cvr": 0.010705606760514044
+        "sessions": 92942.0,
+        "orders": 1002.0,
+        "revenue": 181653400.0,
+        "cvr": 0.010780917131114029
       }
     },
     "previous": {
       "status": "incomplete",
       "missing_dates": [
-        "2026-12-09",
         "2026-12-10",
         "2026-12-11",
         "2026-12-12",
@@ -50,42 +49,27 @@
     "wow_pct": {},
     "yoy": {
       "status": "ready",
-      "period": "2025-12-17 ~ 2025-12-23",
+      "period": "2025-12-18 ~ 2025-12-24",
       "alignment": "same_weekday_364_days",
       "source": "ga4_bigquery_session_key_v1",
       "reference": {
         "status": "complete",
         "total": {
-          "sessions": 83725.0,
-          "orders": 1081.0,
-          "revenue": 167665070.0,
-          "cvr": 0.012911316810988355,
-          "aov": 155101.822386679
+          "sessions": 82801.0,
+          "orders": 1049.0,
+          "revenue": 152786970.0,
+          "cvr": 0.012668929119213536,
+          "aov": 145650.1143946616
         }
       },
       "yoy_pct": {
-        "sessions": 9.11,
-        "orders": -9.53,
-        "revenue": 7.72,
-        "cvr": -17.08,
-        "aov": 19.06
+        "sessions": 12.25,
+        "orders": -4.48,
+        "revenue": 18.89,
+        "cvr": -14.9,
+        "aov": 24.47
       },
       "daily_comparison": [
-        {
-          "date": "2026-12-16",
-          "ly_date": "2025-12-17",
-          "current": {
-            "sessions": 10309.0,
-            "orders": 109.0,
-            "revenue": 16195330.0
-          },
-          "last_year": {
-            "sessions": 11600.0,
-            "orders": 147.0,
-            "revenue": 28974630.0
-          },
-          "revenue_yoy_pct": -44.11
-        },
         {
           "date": "2026-12-17",
           "ly_date": "2025-12-18",
@@ -165,7 +149,7 @@
           "date": "2026-12-22",
           "ly_date": "2025-12-23",
           "current": {
-            "sessions": 13894.0,
+            "sessions": 13895.0,
             "orders": 190.0,
             "revenue": 26271290.0
           },
@@ -175,6 +159,21 @@
             "revenue": 32559050.0
           },
           "revenue_yoy_pct": -19.31
+        },
+        {
+          "date": "2026-12-23",
+          "ly_date": "2025-12-24",
+          "current": {
+            "sessions": 11896.0,
+            "orders": 133.0,
+            "revenue": 17248090.0
+          },
+          "last_year": {
+            "sessions": 10676.0,
+            "orders": 115.0,
+            "revenue": 14096530.0
+          },
+          "revenue_yoy_pct": 22.36
         }
       ],
       "missing_dates": [],
@@ -185,8 +184,8 @@
   "calendar": {
     "status": "available",
     "current_status": "not_connected",
-    "yoy_window": "2025-12-17 ~ 2025-12-23",
-    "current_window": "2026-12-16 ~ 2026-12-22",
+    "yoy_window": "2025-12-18 ~ 2025-12-24",
+    "current_window": "2026-12-17 ~ 2026-12-23",
     "current": [],
     "last_year_confirmed": [
       {
@@ -305,13 +304,13 @@
       {
         "code": "C74XM8790206",
         "name": "Cassian Yavin 4 Jacket",
-        "sessions": 2623,
+        "sessions": 2730,
         "cart_rate_pct": 0.0,
         "purchase_sessions": 0,
         "state": "MEASUREMENT_QA",
         "reason": "구매 이벤트와 어드민 상품코드 일치 여부 검증 필요",
         "verification": "동기간 GA4 purchase.item_id·view_item.item_id·어드민 상품별 주문을 먼저 대조",
-        "period": "2026-11-24 ~ 2026-12-23",
+        "period": "2026-11-25 ~ 2026-12-24",
         "stock_evidence": "unknown",
         "order_reconciliation": "blocked",
         "margin_evidence": "not_connected",
@@ -320,13 +319,13 @@
       {
         "code": "C74XM9937093",
         "name": "Cassian Pullover",
-        "sessions": 1638,
+        "sessions": 1696,
         "cart_rate_pct": 0.0,
         "purchase_sessions": 0,
         "state": "MEASUREMENT_QA",
         "reason": "구매 이벤트와 어드민 상품코드 일치 여부 검증 필요",
         "verification": "동기간 GA4 purchase.item_id·view_item.item_id·어드민 상품별 주문을 먼저 대조",
-        "period": "2026-11-24 ~ 2026-12-23",
+        "period": "2026-11-25 ~ 2026-12-24",
         "stock_evidence": "unknown",
         "order_reconciliation": "blocked",
         "margin_evidence": "not_connected",
@@ -335,13 +334,13 @@
       {
         "code": "C74XM8060117",
         "name": "Cassian Long Sleeve Shirt",
-        "sessions": 1032,
+        "sessions": 1067,
         "cart_rate_pct": 0.0,
         "purchase_sessions": 0,
         "state": "MEASUREMENT_QA",
         "reason": "구매 이벤트와 어드민 상품코드 일치 여부 검증 필요",
         "verification": "동기간 GA4 purchase.item_id·view_item.item_id·어드민 상품별 주문을 먼저 대조",
-        "period": "2026-11-24 ~ 2026-12-23",
+        "period": "2026-11-25 ~ 2026-12-24",
         "stock_evidence": "unknown",
         "order_reconciliation": "blocked",
         "margin_evidence": "not_connected",
@@ -350,13 +349,13 @@
       {
         "code": "C73PG2065465",
         "name": "Bugaboo Light Interchange Jacket",
-        "sessions": 710,
+        "sessions": 709,
         "cart_rate_pct": 0.14,
         "purchase_sessions": 0,
         "state": "MEASUREMENT_QA",
         "reason": "구매 이벤트와 어드민 상품코드 일치 여부 검증 필요",
         "verification": "동기간 GA4 purchase.item_id·view_item.item_id·어드민 상품별 주문을 먼저 대조",
-        "period": "2026-11-24 ~ 2026-12-23",
+        "period": "2026-11-25 ~ 2026-12-24",
         "stock_evidence": "unknown",
         "order_reconciliation": "blocked",
         "margin_evidence": "not_connected",
@@ -365,43 +364,28 @@
       {
         "code": "C54YM3479010",
         "name": "MT.Hood™ Long Down Jacket",
-        "sessions": 543,
+        "sessions": 334,
         "cart_rate_pct": 0.0,
         "purchase_sessions": 0,
-        "state": "MEASUREMENT_QA",
-        "reason": "구매 이벤트와 어드민 상품코드 일치 여부 검증 필요",
-        "verification": "동기간 GA4 purchase.item_id·view_item.item_id·어드민 상품별 주문을 먼저 대조",
-        "period": "2026-11-24 ~ 2026-12-23",
+        "state": "CRO_HYPOTHESIS",
+        "reason": "PDP→Cart 이탈 후보. 유입 매체·재고·상세페이지 요인 검증 전",
+        "verification": "동기간 재고·사이즈 품절·가격·프로모션과 유입 매체를 확인해야 원인 판단 가능",
+        "period": "2026-11-25 ~ 2026-12-24",
         "stock_evidence": "unknown",
         "order_reconciliation": "blocked",
         "margin_evidence": "not_connected",
         "revenue_opportunity_krw": null
       },
       {
-        "code": "C75BM1935063",
-        "name": "PFG PRO SPORT BOOT",
-        "sessions": 417,
+        "code": "C74YL3790224",
+        "name": "W’s Adventure 365 Omni-tech Down Jacket",
+        "sessions": 332,
         "cart_rate_pct": 0.0,
         "purchase_sessions": 0,
         "state": "CRO_HYPOTHESIS",
         "reason": "PDP→Cart 이탈 후보. 유입 매체·재고·상세페이지 요인 검증 전",
         "verification": "동기간 재고·사이즈 품절·가격·프로모션과 유입 매체를 확인해야 원인 판단 가능",
-        "period": "2026-11-24 ~ 2026-12-23",
-        "stock_evidence": "unknown",
-        "order_reconciliation": "blocked",
-        "margin_evidence": "not_connected",
-        "revenue_opportunity_krw": null
-      },
-      {
-        "code": "C54YL3482010",
-        "name": "Ws Cloud Beach™ Long Down Jacket",
-        "sessions": 371,
-        "cart_rate_pct": 0.0,
-        "purchase_sessions": 0,
-        "state": "CRO_HYPOTHESIS",
-        "reason": "PDP→Cart 이탈 후보. 유입 매체·재고·상세페이지 요인 검증 전",
-        "verification": "동기간 재고·사이즈 품절·가격·프로모션과 유입 매체를 확인해야 원인 판단 가능",
-        "period": "2026-11-24 ~ 2026-12-23",
+        "period": "2026-11-25 ~ 2026-12-24",
         "stock_evidence": "unknown",
         "order_reconciliation": "blocked",
         "margin_evidence": "not_connected",
@@ -410,13 +394,28 @@
       {
         "code": "C76PU8662191",
         "name": "Castle Rock 25L Backpack II",
-        "sessions": 278,
+        "sessions": 276,
         "cart_rate_pct": 0.0,
         "purchase_sessions": 0,
         "state": "CRO_HYPOTHESIS",
         "reason": "PDP→Cart 이탈 후보. 유입 매체·재고·상세페이지 요인 검증 전",
         "verification": "동기간 재고·사이즈 품절·가격·프로모션과 유입 매체를 확인해야 원인 판단 가능",
-        "period": "2026-11-24 ~ 2026-12-23",
+        "period": "2026-11-25 ~ 2026-12-24",
+        "stock_evidence": "unknown",
+        "order_reconciliation": "blocked",
+        "margin_evidence": "not_connected",
+        "revenue_opportunity_krw": null
+      },
+      {
+        "code": "C73YM5599735",
+        "name": "M’s Adventure 365 Softshell Jacket",
+        "sessions": 264,
+        "cart_rate_pct": 0.0,
+        "purchase_sessions": 0,
+        "state": "CRO_HYPOTHESIS",
+        "reason": "PDP→Cart 이탈 후보. 유입 매체·재고·상세페이지 요인 검증 전",
+        "verification": "동기간 재고·사이즈 품절·가격·프로모션과 유입 매체를 확인해야 원인 판단 가능",
+        "period": "2026-11-25 ~ 2026-12-24",
         "stock_evidence": "unknown",
         "order_reconciliation": "blocked",
         "margin_evidence": "not_connected",
@@ -440,7 +439,7 @@
           "active": 5751,
           "avg_price_krw": 61018,
           "listed_sale_share_pct": 46.3,
-          "checkpoint_date": "2026-12-22",
+          "checkpoint_date": "2026-12-23",
           "status": "recent"
         },
         {
@@ -449,7 +448,7 @@
           "active": 5149,
           "avg_price_krw": 113699,
           "listed_sale_share_pct": 1.8,
-          "checkpoint_date": "2026-12-22",
+          "checkpoint_date": "2026-12-23",
           "status": "recent"
         },
         {
@@ -458,25 +457,25 @@
           "active": 3602,
           "avg_price_krw": 144729,
           "listed_sale_share_pct": 0.0,
-          "checkpoint_date": "2026-12-22",
+          "checkpoint_date": "2026-12-23",
           "status": "recent"
         },
         {
           "brand": "NEPA",
-          "products": 3370,
-          "active": 3360,
-          "avg_price_krw": 91941,
+          "products": 3382,
+          "active": 3372,
+          "avg_price_krw": 91958,
           "listed_sale_share_pct": 0.0,
-          "checkpoint_date": "2026-12-22",
+          "checkpoint_date": "2026-12-23",
           "status": "recent"
         },
         {
           "brand": "MILLET",
-          "products": 2365,
-          "active": 2365,
-          "avg_price_krw": 117723,
-          "listed_sale_share_pct": 92.4,
-          "checkpoint_date": "2026-12-22",
+          "products": 2371,
+          "active": 2371,
+          "avg_price_krw": 117739,
+          "listed_sale_share_pct": 92.5,
+          "checkpoint_date": "2026-12-23",
           "status": "recent"
         },
         {
@@ -485,7 +484,7 @@
           "active": 1343,
           "avg_price_krw": 132477,
           "listed_sale_share_pct": 0.0,
-          "checkpoint_date": "2026-12-22",
+          "checkpoint_date": "2026-12-23",
           "status": "recent"
         },
         {
@@ -494,7 +493,7 @@
           "active": 677,
           "avg_price_krw": 220000,
           "listed_sale_share_pct": 0.0,
-          "checkpoint_date": "2026-12-22",
+          "checkpoint_date": "2026-12-23",
           "status": "recent"
         }
       ],
