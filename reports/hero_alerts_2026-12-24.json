@@ -1,0 +1,169 @@
+{
+  "count": 16,
+  "items": [
+    {
+      "brand_key": "salomon",
+      "brand_name": "Salomon",
+      "date": "2026-12-24",
+      "events": 13,
+      "changed": 10,
+      "added": 2,
+      "removed": 1,
+      "last_title": "컨투어 다운 자켓"
+    },
+    {
+      "brand_key": "salomon",
+      "brand_name": "Salomon",
+      "date": "2026-12-23",
+      "events": 10,
+      "changed": 9,
+      "added": 0,
+      "removed": 1,
+      "last_title": "컨투어 다운 자켓"
+    },
+    {
+      "brand_key": "millet",
+      "brand_name": "Millet",
+      "date": "2026-12-18",
+      "events": 9,
+      "changed": 8,
+      "added": 1,
+      "removed": 0,
+      "last_title": "LD 레브 팬츠_SET UP_MLVFP631"
+    },
+    {
+      "brand_key": "snowpeak",
+      "brand_name": "Snow Peak",
+      "date": "2026-12-18",
+      "events": 11,
+      "changed": 6,
+      "added": 3,
+      "removed": 2,
+      "last_title": "고어텍스 방수 미들 구스 다운 자켓 Black"
+    },
+    {
+      "brand_key": "kolonsport",
+      "brand_name": "Kolon Sport",
+      "date": "2026-12-19",
+      "events": 8,
+      "changed": 4,
+      "added": 1,
+      "removed": 3,
+      "last_title": "무브 2 GTX_IVORY-a"
+    },
+    {
+      "brand_key": "salomon",
+      "brand_name": "Salomon",
+      "date": "2026-12-19",
+      "events": 5,
+      "changed": 3,
+      "added": 1,
+      "removed": 1,
+      "last_title": "컨투어 다운 자켓"
+    },
+    {
+      "brand_key": "discovery",
+      "brand_name": "Discovery Expedition",
+      "date": "2026-12-18",
+      "events": 2,
+      "changed": 2,
+      "added": 0,
+      "removed": 0,
+      "last_title": "THE WINTER BALANCE 프리미엄 다운의 깊은 온기로 완성하는 윈터 스타일"
+    },
+    {
+      "brand_key": "salomon",
+      "brand_name": "Salomon",
+      "date": "2026-12-20",
+      "events": 2,
+      "changed": 2,
+      "added": 0,
+      "removed": 0,
+      "last_title": "컨투어 다운 자켓"
+    },
+    {
+      "brand_key": "salomon",
+      "brand_name": "Salomon",
+      "date": "2026-12-22",
+      "events": 2,
+      "changed": 2,
+      "added": 0,
+      "removed": 0,
+      "last_title": "컨투어 다운 자켓"
+    },
+    {
+      "brand_key": "discovery",
+      "brand_name": "Discovery Expedition",
+      "date": "2026-12-19",
+      "events": 7,
+      "changed": 1,
+      "added": 0,
+      "removed": 6,
+      "last_title": "THE WINTER BALANCE 프리미엄 다운의 깊은 온기로 완성하는 윈터 스타일"
+    },
+    {
+      "brand_key": "discovery",
+      "brand_name": "Discovery Expedition",
+      "date": "2026-12-22",
+      "events": 7,
+      "changed": 1,
+      "added": 6,
+      "removed": 0,
+      "last_title": "THE WINTER BALANCE 프리미엄 다운의 깊은 온기로 완성하는 윈터 스타일"
+    },
+    {
+      "brand_key": "salomon",
+      "brand_name": "Salomon",
+      "date": "2026-12-18",
+      "events": 3,
+      "changed": 1,
+      "added": 1,
+      "removed": 1,
+      "last_title": "컨투어 다운 자켓"
+    },
+    {
+      "brand_key": "kolonsport",
+      "brand_name": "Kolon Sport",
+      "date": "2026-12-18",
+      "events": 8,
+      "changed": 0,
+      "added": 8,
+      "removed": 0,
+      "last_title": "무브 2 GTX_IVORY-a"
+    },
+    {
+      "brand_key": "montbell",
+      "brand_name": "Montbell",
+      "date": "2026-12-18",
+      "events": 8,
+      "changed": 0,
+      "added": 8,
+      "removed": 0,
+      "last_title": "몽벨을 대표하는 베스트셀러 다운 시리즈 몽벨"
+    },
+    {
+      "brand_key": "tnf",
+      "brand_name": "The North Face",
+      "date": "2026-12-18",
+      "events": 5,
+      "changed": 0,
+      "added": 0,
+      "removed": 5,
+      "last_title": "LET THEM PLAY, ALL WINTER 마음껏 뛰어놀 겨울, 스타일도 따뜻하게"
+    },
+    {
+      "brand_key": "millet",
+      "brand_name": "Millet",
+      "date": "2026-12-22",
+      "events": 2,
+      "changed": 0,
+      "added": 1,
+      "removed": 1,
+      "last_title": "LD 레브 팬츠_SET UP_MLVFP631"
+    }
+  ],
+  "thresholds": {
+    "events": 2,
+    "changed": 2
+  }
+}
