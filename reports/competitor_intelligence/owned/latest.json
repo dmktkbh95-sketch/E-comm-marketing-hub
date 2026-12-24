@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-23",
-  "checked_at_kst": "2026-12-23T10:29:32.627757+09:00",
+  "date": "2026-12-24",
+  "checked_at_kst": "2026-12-24T10:34:35.733635+09:00",
   "brand": "COLUMBIA",
   "status": "partial",
   "pages_checked": 33,
@@ -84,16 +84,22 @@
       "title": "극강 추위 반사<BR>최강 한파 반사 배너 이미지"
     },
     {
-      "local_image": "ca9f3e4e4b081831defa.png",
-      "image": "https://assetscdn49.styleship.com/assets/columbia/data/event/261022_BUGABOO_list.jpg",
-      "url": "https://www.columbiakorea.co.kr/event/261116/bugaboo.asp",
-      "title": "BUGABOO™\nIS BACK"
+      "local_image": "89a650090e7370fbe8f1.png",
+      "image": "https://assetscdn49.styleship.com/assets/columbia/data/event/261201_list.jpg",
+      "url": "https://www.columbiakorea.co.kr/event/261201/new_members.asp",
+      "title": "12월 신규회원 혜택"
     },
     {
       "local_image": "0b681b23a6531ab97014.png",
       "image": "https://assetscdn49.styleship.com/assets/columbia/data/event/261130_ski_list.jpg",
       "url": "https://www.columbiakorea.co.kr/event/261130/ski_collection.asp",
       "title": "WHEN NATURE\nCOMES OUT\nSWINGING."
+    },
+    {
+      "local_image": "ca9f3e4e4b081831defa.png",
+      "image": "https://assetscdn49.styleship.com/assets/columbia/data/event/261022_BUGABOO_list.jpg",
+      "url": "https://www.columbiakorea.co.kr/event/261116/bugaboo.asp",
+      "title": "BUGABOO™\nIS BACK"
     },
     {
       "local_image": "062a8e04df53ee71b569.png",
@@ -118,12 +124,6 @@
       "image": "https://assetscdn49.styleship.com/assets/columbia/data/event/261015_list.jpg",
       "url": "https://www.columbiakorea.co.kr/event/261015/seasonoff.asp",
       "title": "FALL SEASON OFF"
-    },
-    {
-      "local_image": "89a650090e7370fbe8f1.png",
-      "image": "https://assetscdn49.styleship.com/assets/columbia/data/event/261201_list.jpg",
-      "url": "https://www.columbiakorea.co.kr/event/261201/new_members.asp",
-      "title": "12월 신규회원 혜택"
     },
     {
       "local_image": "cd5abd1b81c10347c921.png",
@@ -310,8 +310,8 @@
       "date_mentions": []
     },
     {
-      "title": "ALL-DAY COMFORT | 컬럼비아 COLUMBIA",
-      "url": "https://www.columbiakorea.co.kr/event/261013/helvetia-solid.asp",
+      "title": "FALL SEASON OFF UP TO 30% | 컬럼비아 COLUMBIA",
+      "url": "https://www.columbiakorea.co.kr/event/261015/seasonoff.asp",
       "evidence": [
         "Sale"
       ],
@@ -367,8 +367,8 @@
       "date_mentions": []
     },
     {
-      "title": "FALL SEASON OFF UP TO 30% | 컬럼비아 COLUMBIA",
-      "url": "https://www.columbiakorea.co.kr/event/261015/seasonoff.asp",
+      "title": "ALL-DAY COMFORT | 컬럼비아 COLUMBIA",
+      "url": "https://www.columbiakorea.co.kr/event/261013/helvetia-solid.asp",
       "evidence": [
         "Sale"
       ],

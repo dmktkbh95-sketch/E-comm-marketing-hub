@@ -25,7 +25,7 @@
   "verified_success_pct": null,
   "verified_sample_count": null,
   "target_met_verified": null,
-  "checked_at_kst": "2026-12-23T10:29:32.627757+09:00",
+  "checked_at_kst": "2026-12-24T10:34:35.733635+09:00",
   "target": 11,
   "denominator": 11,
   "candidate_usable": 6,
@@ -35,13 +35,13 @@
     {
       "brand": "TNF",
       "pages": 33,
-      "promotion_pages": 10,
+      "promotion_pages": 12,
       "price_pages": 31,
       "candidate_usable": true,
       "strict_candidate": true,
-      "dated_promotion_pages": 10,
+      "dated_promotion_pages": 12,
       "structured_price_pair_count": 0,
-      "discount_candidate_count": 17,
+      "discount_candidate_count": 19,
       "verified_sample_count": null,
       "verified_correct_count": null,
       "verified_accuracy_pct": null,
@@ -59,7 +59,7 @@
           "error": "robots HTTP 403"
         }
       ],
-      "paired_discount_cards_count": 17,
+      "paired_discount_cards_count": 19,
       "structured_product_prices_count": 0
     },
     {
@@ -71,7 +71,7 @@
       "strict_candidate": false,
       "dated_promotion_pages": 0,
       "structured_price_pair_count": 0,
-      "discount_candidate_count": 76,
+      "discount_candidate_count": 74,
       "verified_sample_count": null,
       "verified_correct_count": null,
       "verified_accuracy_pct": null,
@@ -85,7 +85,7 @@
           "error": "navigation failed HTTP 200"
         }
       ],
-      "paired_discount_cards_count": 76,
+      "paired_discount_cards_count": 74,
       "structured_product_prices_count": 0
     },
     {
@@ -153,12 +153,12 @@
       "strict_candidate": true,
       "dated_promotion_pages": 10,
       "structured_price_pair_count": 0,
-      "discount_candidate_count": 616,
+      "discount_candidate_count": 618,
       "verified_sample_count": null,
       "verified_correct_count": null,
       "verified_accuracy_pct": null,
       "errors": [],
-      "paired_discount_cards_count": 616,
+      "paired_discount_cards_count": 618,
       "structured_product_prices_count": 7
     },
     {
@@ -214,7 +214,7 @@
       "strict_candidate": false,
       "dated_promotion_pages": 0,
       "structured_price_pair_count": 0,
-      "discount_candidate_count": 22,
+      "discount_candidate_count": 25,
       "verified_sample_count": null,
       "verified_correct_count": null,
       "verified_accuracy_pct": null,
@@ -232,7 +232,7 @@
           "error": "robots disallowed path"
         }
       ],
-      "paired_discount_cards_count": 22,
+      "paired_discount_cards_count": 25,
       "structured_product_prices_count": 0
     },
     {
@@ -367,8 +367,8 @@
     ]
   },
   "note": "Candidate coverage only; human verification of dates and paired prices still required.",
-  "run_id": "51218635983",
-  "source_sha": "9ff480d8fe1968eb1c8a36da098b7b2644dcaf1d",
+  "run_id": "51483430174",
+  "source_sha": "17f0b6824136fde3ba56813773fd881949169252",
   "job_status": "failure",
-  "published_at": "2026-12-23T01:44:07.061179+00:00"
+  "published_at": "2026-12-24T01:49:08.899584+00:00"
 }
