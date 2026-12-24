@@ -1,4 +1,537 @@
 ﻿event_dt,channel_group,media_family,source,medium,campaign,content,term,sessions,users,signups,signup_cvr,avg_signup_user_pv,signup_to_buyers,buyers,buy_cvr,purchase_events,purchase,revenue,aov_per_buyer,pv_per_user
+2026-12-23,1. Awareness,Meta,qr_mkt,qr_mkt,s23_spring_campaign_mkt,(not set),qr_mkt_hss,2,1,0,0.0,,0,0,0.0,0,0,0.0,,2.0
+2026-12-23,1. Awareness,Meta,meta_bd,meta_bd,META_BD_JDS_RIGHTDOWN,120254632407680440,PROMOTION,1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
+2026-12-23,1. Awareness,Meta,meta_bd,meta_bd,META_BD_ROCKDOWN,120255291704330440,120255291686240440,1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
+2026-12-23,2. Paid Ad,Criteo,criteo,banner,da,(not set),(not set),1129,993,2,0.2,29.0,1,7,0.6,7,7,799510.0,114216.0,3.7
+2026-12-23,2. Paid Ad,Criteo,criteo,display,방문_하이브리드 오디언스,(not set),(not set),7,7,0,0.0,,0,0,0.0,0,0,0.0,,5.4
+2026-12-23,2. Paid Ad,Criteo,criteo,(none),(direct),(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
+2026-12-23,2. Paid Ad,Criteo,criteo,banner,da,(not set),lf_coupon,1,1,0,0.0,,0,0,0.0,0,0,0.0,,15.0
+2026-12-23,2. Paid Ad,Criteo,criteo,(none),(not set),(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
+2026-12-23,2. Paid Ad,Google,google,cpc,[PF_Pmax] 컬럼비아 상시,(not set),(not set),9,7,0,0.0,,0,0,0.0,0,0,0.0,,5.9
+2026-12-23,2. Paid Ad,Google,google,cpc,sa,(not set),columbia,6,1,0,0.0,,0,0,0.0,0,0,0.0,,29.0
+2026-12-23,2. Paid Ad,Google,google,cpc,sa,(not set),콜럼비아,5,2,0,0.0,,0,1,20.0,1,1,25340.0,25340.0,45.0
+2026-12-23,2. Paid Ad,Google,google,cpc,[PF_SA] 컬럼비아 상시,(not set),(not set),4,3,0,0.0,,0,0,0.0,0,0,0.0,,4.7
+2026-12-23,2. Paid Ad,Google,google,cpc,sa,(not set),컬럼비아,3,3,0,0.0,,0,0,0.0,0,0,0.0,,8.7
+2026-12-23,2. Paid Ad,Google,google,cpc,sa,(not set),콜롬비아,2,1,0,0.0,,0,0,0.0,0,0,0.0,,10.0
+2026-12-23,2. Paid Ad,Google,naverbs,cpc,[PF_GDN] 컬럼비아,(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
+2026-12-23,2. Paid Ad,Google,google,cpc,sa,(not set),컬럼비아아울렛,1,1,0,0.0,,0,0,0.0,0,0,0.0,,4.0
+2026-12-23,2. Paid Ad,Google,google,cpc,sa,(not set),컬럼비아스포츠웨어코리아,1,1,0,0.0,,0,0,0.0,0,0,0.0,,10.0
+2026-12-23,2. Paid Ad,Google,google,cpc,sa,(not set),컬럼비아등산화,1,1,0,0.0,,0,0,0.0,0,0,0.0,,6.0
+2026-12-23,2. Paid Ad,Kakao,kakao,da,kakaobizboard_winterfestival,winterfestival,(not set),3,3,0,0.0,,0,0,0.0,0,0,0.0,,6.3
+2026-12-23,2. Paid Ad,Kakao,place.map.kakao.com,referral,(referral),(not set),(not set),3,2,0,0.0,,0,0,0.0,0,0,0.0,,1.5
+2026-12-23,2. Paid Ad,Meta,meta,banner,"[PF]전환_신상품 카탈로그(1865,관심사)",26년 신상품,120245390860620427,283,261,0,0.0,,0,1,0.4,1,1,175200.0,175200.0,3.0
+2026-12-23,2. Paid Ad,Meta,meta,banner,"[PF]전환_상시(2565MF,방문자180일)",261002_meta_전환_n_pf_공식몰단독_2,120254093631020427,275,265,0,0.0,,0,1,0.4,1,1,73980.0,73980.0,2.9
+2026-12-23,2. Paid Ad,Meta,meta,banner,"[PF]전환_상시(2565MF,방문자180일)",261214_meta_전환_n_pf_홀리데이_이미지_2,120254093631020427,273,257,2,0.7,10.5,0,2,0.7,2,2,72500.0,36250.0,3.4
+2026-12-23,2. Paid Ad,Meta,meta,banner,[PF]A+SC_상시(논타겟),260819_meta_A+SC_n_pf_NEWARRIVAL_모델_제품_이미지_1,120253025709500427,232,214,2,0.9,32.5,1,1,0.4,1,1,27100.0,27100.0,3.9
+2026-12-23,2. Paid Ad,Meta,meta,banner,"[PF]전환_상시(2565MF,방문자180일)",261203_meta_전환_n_pf_윈터시즌오프_이미지_3,120254093631020427,153,138,0,0.0,,0,1,0.7,1,1,58050.0,58050.0,3.0
+2026-12-23,2. Paid Ad,Meta,meta,banner,"[PF]전환_회원가입(1865MF,유사0-1%)",회원가입_10월_헬베시아,120254854219740427,141,138,1,0.7,14.0,0,0,0.0,0,0,0.0,,2.9
+2026-12-23,2. Paid Ad,Meta,meta,banner,"[PF]전환_상시(2565MF,방문자180일)",261214_meta_전환_n_pf_홀리데이_이미지_1,120254093631020427,125,109,2,1.6,7.0,0,0,0.0,0,0,0.0,,4.7
+2026-12-23,2. Paid Ad,Meta,meta,banner,"[PF]전환_회원가입(1865MF,브랜드관심사)",회원가입_12월_패딩,120254854283830427,119,113,3,2.5,17.0,1,1,0.8,1,1,72400.0,72400.0,4.1
+2026-12-23,2. Paid Ad,Meta,ig,social,(referral),link_in_bio,(not set),112,109,1,0.9,17.0,0,0,0.0,0,0,0.0,,5.9
+2026-12-23,2. Paid Ad,Meta,meta,banner,"[PF]전환_상시(2565MF,방문자180일)",261117_meta_전환_n_pf_부가부_모델_이미지_1,120254093631020427,109,99,1,0.9,58.0,0,0,0.0,0,0,0.0,,3.0
+2026-12-23,2. Paid Ad,Meta,meta,banner,[PF]A+SC_상시(논타겟),261203_meta_A+SC_n_pf_윈터시즌오프_이미지_2,120253025709500427,71,70,0,0.0,,0,0,0.0,0,0,0.0,,2.1
+2026-12-23,2. Paid Ad,Meta,meta,banner,"[PF]전환_상시(2565MF,방문자180일)",260910_meta_전환_n_pf_EFW 1차_제품_제품_이미지_2 - 사본,120254093631020427,67,60,0,0.0,,0,0,0.0,0,0,0.0,,2.4
+2026-12-23,2. Paid Ad,Meta,meta,banner,[PF]A SC_상시(논타겟),261203_meta_A SC_n_pf_윈터시즌오프_이미지_2,120253025709500427,50,42,1,2.0,19.0,0,0,0.0,0,0,0.0,,2.1
+2026-12-23,2. Paid Ad,Meta,meta,banner,[PF]A+SC_상시(논타겟),261203_meta_A+SC_n_pf_윈터시즌오프_이미지_5,120253025709500427,38,37,1,2.6,90.0,1,1,2.6,1,1,209670.0,209670.0,4.7
+2026-12-23,2. Paid Ad,Meta,meta,banner,"[PF]전환_상시(2565MF,방문자180일)",261216_meta_전환_n_pf_스타워즈_이미지_1,120254093631020427,37,33,0,0.0,,0,0,0.0,0,0,0.0,,3.4
+2026-12-23,2. Paid Ad,Meta,meta,banner,[PF]A+SC_상시(논타겟),261217_meta_A+SC_n_pf_스타워즈_이미지_1,120253025709500427,33,31,0,0.0,,0,0,0.0,0,0,0.0,,2.2
+2026-12-23,2. Paid Ad,Meta,meta,banner,[PF]A SC_상시(논타겟),260819_meta_A SC_n_pf_NEWARRIVAL_모델_제품_이미지_1,120253025709500427,32,28,0,0.0,,0,0,0.0,0,0,0.0,,3.9
+2026-12-23,2. Paid Ad,Meta,meta,banner,[PF]A+SC_상시(논타겟),261203_meta_A+SC_n_pf_윈터시즌오프_이미지_3,120253025709500427,24,23,0,0.0,,0,0,0.0,0,0,0.0,,2.7
+2026-12-23,2. Paid Ad,Meta,meta,banner,[PF]A SC_상시(논타겟),261217_meta_A SC_n_pf_스타워즈_이미지_1,120253025709500427,23,21,0,0.0,,0,0,0.0,0,0,0.0,,2.8
+2026-12-23,2. Paid Ad,Meta,meta,banner,[PF]A+SC_상시(논타겟),260819_meta_A+SC_n_pf_NEWARRIVAL_모델_제품_이미지_1,(not set),19,14,0,0.0,,0,0,0.0,0,0,0.0,,8.5
+2026-12-23,2. Paid Ad,Meta,meta,banner,"[PF]전환_상시(2565MF,방문자180일)",261203_meta_전환_n_pf_윈터시즌오프_이미지_2,120254093631020427,18,18,0,0.0,,0,0,0.0,0,0,0.0,,2.3
+2026-12-23,2. Paid Ad,Meta,meta,banner,"[PF]전환_상시(2565MF,방문자180일)",260819_meta_전환_n_pf_NEWARRIVAL_모델_제품_이미지_1,120254093631020427,18,16,0,0.0,,0,0,0.0,0,0,0.0,,8.4
+2026-12-23,2. Paid Ad,Meta,meta,banner,"[PF]전환_상시(2565MF,방문자180일)",261217_meta_전환_n_pf_스타워즈_이미지_2,120254093631020427,13,10,0,0.0,,0,0,0.0,0,0,0.0,,2.9
+2026-12-23,2. Paid Ad,Meta,meta,banner,"[PF]전환_상시(2565MF,방문자180일)",261203_meta_전환_n_pf_윈터부츠_이미지_2,120254093631020427,12,10,0,0.0,,0,0,0.0,0,0,0.0,,3.4
+2026-12-23,2. Paid Ad,Meta,meta,banner,[PF]A SC_상시(논타겟),261203_meta_A SC_n_pf_윈터시즌오프_이미지_3,120253025709500427,11,9,0,0.0,,0,0,0.0,0,0,0.0,,3.1
+2026-12-23,2. Paid Ad,Meta,meta,banner,[PF]A SC_상시(논타겟),261203_meta_A SC_n_pf_윈터시즌오프_이미지_5,120253025709500427,10,9,0,0.0,,0,0,0.0,0,0,0.0,,1.9
+2026-12-23,2. Paid Ad,Meta,meta,banner,"[PF]전환_상시(2565MF,방문자180일)",260930_meta_전환_n_pf_플리스풀집_이미지_1,120254093631020427,9,6,0,0.0,,0,0,0.0,0,0,0.0,,3.7
+2026-12-23,2. Paid Ad,Meta,meta,banner,"[PF]전환_상시(2565MF,방문자180일)",261117_meta_전환_n_pf_부가부_모델_이미지_2,120254093631020427,8,8,0,0.0,,0,0,0.0,0,0,0.0,,3.5
+2026-12-23,2. Paid Ad,Meta,meta,banner,{{adset.name}},{{ad.name}},(not set),8,7,0,0.0,,0,1,12.5,1,1,78480.0,78480.0,3.4
+2026-12-23,2. Paid Ad,Meta,meta,banner,"[PF]전환_상시(2565MF,방문자180일)",(not set),(not set),7,5,0,0.0,,0,0,0.0,0,0,0.0,,2.8
+2026-12-23,2. Paid Ad,Meta,meta,banner,"[PF]전환_상시(2565MF,방문자180일)",261203_meta_전환_n_pf_윈터시즌오프_이미지_5,120254093631020427,7,6,0,0.0,,0,0,0.0,0,0,0.0,,1.3
+2026-12-23,2. Paid Ad,Meta,meta,banner,"[PF]전환_상시(2565MF,방문자180일)",261118_meta_전환_n_pf_어메이즈퍼프_모델_이미지_1,120254093631020427,6,6,0,0.0,,0,0,0.0,0,0,0.0,,0.8
+2026-12-23,2. Paid Ad,Meta,meta,banner,"[PF]전환_상시(2565MF,방문자180일)",261027_meta_전환_n_pf_BOA등산화_이미지_2,120254093631020427,5,4,0,0.0,,0,0,0.0,0,0,0.0,,2.3
+2026-12-23,2. Paid Ad,Meta,ig,social,(not set),link_in_bio,(not set),5,4,0,0.0,,0,0,0.0,0,0,0.0,,3.0
+2026-12-23,2. Paid Ad,Meta,meta,banner,[PF]A SC_상시(논타겟),261116_meta_A SC_n_pf_옴니히트_모델_이미지_2,120253025709500427,4,3,0,0.0,,0,0,0.0,0,0,0.0,,3.3
+2026-12-23,2. Paid Ad,Meta,meta,banner,[PF]A SC_상시(논타겟),260930_meta_A SC_n_pf_헬베시아(솔리드)_이미지_1,120253025709500427,4,4,0,0.0,,0,0,0.0,0,0,0.0,,1.8
+2026-12-23,2. Paid Ad,Meta,meta,banner,[PF]A SC_상시(논타겟),261217_meta_A SC_n_pf_스타워즈_이미지_2,120253025709500427,4,3,0,0.0,,0,0,0.0,0,0,0.0,,2.3
+2026-12-23,2. Paid Ad,Meta,meta,banner,[PF]A+SC_상시(논타겟),261203_meta_A+SC_n_pf_윈터부츠_이미지_2,120253025709500427,4,4,0,0.0,,0,0,0.0,0,0,0.0,,5.8
+2026-12-23,2. Paid Ad,Meta,meta,banner,[PF]A+SC_상시(논타겟),261214_meta_A+SC_n_pf_홀리데이_이미지_1,120253025709500427,4,4,0,0.0,,0,0,0.0,0,0,0.0,,8.8
+2026-12-23,2. Paid Ad,Meta,meta,banner,[PF]A SC_상시(논타겟),261203_meta_A SC_n_pf_윈터부츠_이미지_2,120253025709500427,3,2,0,0.0,,0,0,0.0,0,0,0.0,,6.0
+2026-12-23,2. Paid Ad,Meta,meta,banner,"[PF]전환_상시(2565MF,방문자180일",(not set),(not set),3,3,0,0.0,,0,0,0.0,0,0,0.0,,1.0
+2026-12-23,2. Paid Ad,Meta,meta,banner,"[PF]전환_상시(2565MF,방문자180일)",261120_meta_전환_n_pf_윈터페스티벌_이미지_4(라스트콜),120254093631020427,3,2,0,0.0,,0,0,0.0,0,0,0.0,,5.0
+2026-12-23,2. Paid Ad,Meta,meta,banner,"[PF]전환_상시(2565MF,방문자180일)",261203_meta_전환_n_pf_윈터부츠_이미지_1,120254093631020427,3,3,0,0.0,,0,0,0.0,0,0,0.0,,7.3
+2026-12-23,2. Paid Ad,Meta,meta,banner,"[PF]전환_상시(2565MF,방문자180일)",261203_meta_전환_n_pf_윈터시즌오프_이미지_1,120254093631020427,3,3,0,0.0,,0,0,0.0,0,0,0.0,,1.0
+2026-12-23,2. Paid Ad,Meta,meta,banner,"[PF]전환_상시(2565MF,방문자180일)",260831_meta_전환_n_pf_경량백팩_제품_제품_동영상,120254093631020427,3,3,0,0.0,,0,0,0.0,0,0,0.0,,1.3
+2026-12-23,2. Paid Ad,Meta,meta,banner,[PF]A+SC_상시(논타겟),260930_meta_A+SC_n_pf_헬베시아(솔리드)_이미지_1,120253025709500427,3,3,0,0.0,,0,0,0.0,0,0,0.0,,6.3
+2026-12-23,2. Paid Ad,Meta,meta,banner,[PF]A+SC_상시(논타겟),261217_meta_A+SC_n_pf_스타워즈_이미지_2,120253025709500427,3,3,0,0.0,,0,0,0.0,0,0,0.0,,1.7
+2026-12-23,2. Paid Ad,Meta,meta,banner,"[PF]A SC_상시(1865MF,논타겟)",(not set),(not set),2,1,0,0.0,,0,0,0.0,0,0,0.0,,2.0
+2026-12-23,2. Paid Ad,Meta,meta,banner,"[PF]전환_신상품 카탈로그(1865,관심사)",(not set),(not set),2,2,0,0.0,,0,0,0.0,0,0,0.0,,12.5
+2026-12-23,2. Paid Ad,Meta,meta,banner,"[PF]전환_상시(2565MF,방문자180일)",261022_meta_전환_n_pf_온라인단독_이미지_1,120254093631020427,2,2,0,0.0,,0,0,0.0,0,0,0.0,,2.5
+2026-12-23,2. Paid Ad,Meta,meta,banner,"[PF]전환_회원가입(1865MF,유사0-1%)",회원가입_12월_패딩,120254854219740427,2,2,0,0.0,,0,0,0.0,0,0,0.0,,2.0
+2026-12-23,2. Paid Ad,Meta,meta,banner,[PF]A SC_상시(논타겟),260819_meta_A SC_n_pf_NEWARRIVAL_모델_제품_이미지_1,(not set),2,1,0,0.0,,0,0,0.0,0,0,0.0,,21.0
+2026-12-23,2. Paid Ad,Meta,meta,banner,[PF]A+SC_상시(논타겟),260910_meta_A+SC_n_pf_헬베시아_이미지_1,120253025709500427,2,2,0,0.0,,0,0,0.0,0,0,0.0,,1.0
+2026-12-23,2. Paid Ad,Meta,meta,banner,[PF]A+SC_상시(논타겟),261118_meta_A+SC_n_pf_어메이즈 퍼프_모델_이미지_2,120253025709500427,2,2,0,0.0,,0,0,0.0,0,0,0.0,,1.5
+2026-12-23,2. Paid Ad,Meta,meta,banner,[PF]A+SC_상시(논타겟),260721_meta_A+SC_n_pf_자외선차단_이미지_1,120253025709500427,2,2,0,0.0,,0,0,0.0,0,0,0.0,,1.0
+2026-12-23,2. Paid Ad,Meta,meta,banner,"[PF]전환_상시(2565MF,방문자180일)",260831_meta_전환_n_pf_경량다운_제품_제품_이미지_1,120254093631020427,2,2,0,0.0,,0,0,0.0,0,0,0.0,,5.5
+2026-12-23,2. Paid Ad,Meta,meta,banner,컬럼비아_DPA_240530,(not set),(not set),2,1,0,0.0,,0,0,0.0,0,0,0.0,,2.0
+2026-12-23,2. Paid Ad,Meta,meta,paid,120255256210880385,(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
+2026-12-23,2. Paid Ad,Meta,meta,banner,"[PF]전환_상시(2565MF,비구매자14일)",(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,5.0
+2026-12-23,2. Paid Ad,Meta,meta,cpc,[PF_Pmax] 컬럼비아 상시,(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,4.0
+2026-12-23,2. Paid Ad,Meta,meta,banner,"[PF]A SC_상시(1865MF,구매 장바구니)",(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
+2026-12-23,2. Paid Ad,Meta,meta,banner,[PF]A SC_상시(논타겟),261120_meta_A SC_n_pf_윈터페스티벌_이미지5,120253025709500427,1,1,0,0.0,,0,0,0.0,0,0,0.0,,4.0
+2026-12-23,2. Paid Ad,Meta,meta,banner,[PF]A SC_상시(논타겟),261022_meta_A SC_n_pf_온라인단독_이미지_1,120253025709500427,1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
+2026-12-23,2. Paid Ad,Meta,meta,banner,[PF]A SC_상시(논타겟),261030_meta_A SC_n_pf_EFW4차_모델_이미지_2,120253025709500427,1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
+2026-12-23,2. Paid Ad,Meta,meta,banner,[PF]A SC_상시(논타겟),260831_meta_A SC_n_pf_경량다운_제품_제품_이미지_1,120253025709500427,1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
+2026-12-23,2. Paid Ad,Meta,meta,banner,[PF]A SC_상시(논타겟),(not set),120253025709500427,1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
+2026-12-23,2. Paid Ad,Meta,meta,banner,"[PF]전환_상시(2565MF,방문자180일)",261118_meta_전환_n_pf_어메이즈퍼프_모델_이미지_2,120254093631020427,1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
+2026-12-23,2. Paid Ad,Meta,meta,banner,"[PF]전환_상시(2565MF,방문자180일)",261120_meta_전환_n_pf_윈터페스티벌_이미지_5(라스트콜),120254093631020427,1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
+2026-12-23,2. Paid Ad,Meta,meta,cpc,naver_brandsearch_mobile,(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
+2026-12-23,2. Paid Ad,Meta,meta,banner,[PF]A+SC_상시(논타겟),260831_meta_A+SC_n_pf_경량다운_제품_제품_이미지_2,120253025709500427,1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
+2026-12-23,2. Paid Ad,Meta,meta,banner,[PF]A+SC_상시(논타겟),261116_meta_A+SC_n_pf_옴니히트_모델_이미지_2,120253025709500427,1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
+2026-12-23,2. Paid Ad,Meta,meta,banner,"[PF]전환_상시(2565MF,방문자180일)",261214_meta_전환_n_pf_홀리데이_이미지_1,(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
+2026-12-23,2. Paid Ad,Meta,meta,banner,"[PF]전환_신상품+카탈로그(1865,관심사)",26년+신상품,120245390860620427,1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
+2026-12-23,2. Paid Ad,Meta,meta,banner,"[PF]전환_회원가입(1865MF,브랜드관심사)",회원가입_10월_헬베시아 - 사본,120254854283830427,1,1,0,0.0,,0,0,0.0,0,0,0.0,,2.0
+2026-12-23,2. Paid Ad,Meta,meta,banner,"[PF]전환_회원가입(1865MF,유사0-1%)",261029_meta_전환_n_pf_래플이벤트_이미지_1 - 사본,120254854219740427,1,1,0,0.0,,0,0,0.0,0,0,0.0,,2.0
+2026-12-23,2. Paid Ad,Meta,facebook,banner,da,catalog,120240489573740427,1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
+2026-12-23,2. Paid Ad,Meta,l.meta.ai,referral,(referral),(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
+2026-12-23,2. Paid Ad,Meta,facebook,banner,da,catalog,(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
+2026-12-23,2. Paid Ad,Meta,meta,banner,[PF]A+SC_상시(논타겟),(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,9.0
+2026-12-23,2. Paid Ad,Meta,meta,banner,"[PF]전환_상시(2565MF,비구매자30일)",(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
+2026-12-23,2. Paid Ad,Meta,meta,banner,[PF]A SC_상시(논타겟),261203_meta_A SC_n_pf_윈터시즌오프_이미지_4,120253025709500427,1,1,0,0.0,,0,0,0.0,0,0,0.0,,10.0
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,homelink,컬럼비아,548,449,6,1.1,24.8,3,13,2.4,14,14,1888990.0,145307.0,12.3
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_pc,homelink,컬럼비아,294,232,4,1.4,25.3,1,7,2.4,7,7,918630.0,131233.0,10.3
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,homelink,콜롬비아패딩,116,102,0,0.0,,0,3,2.6,3,3,408000.0,136000.0,10.0
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,image,컬럼비아,113,93,1,0.9,20.0,0,1,0.9,1,1,71980.0,71980.0,11.2
+2026-12-23,2. Paid Ad,Naver,naver,cpc,naversa_mo,brand,콜롬비아,102,87,1,1.0,11.0,0,3,2.9,3,3,358200.0,119400.0,9.2
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,image,콜롬비아패딩,61,51,1,1.6,23.0,0,1,1.6,1,1,286300.0,286300.0,10.3
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,homelink,콜럼비아,59,54,1,1.7,17.0,1,2,3.4,2,2,128560.0,64280.0,11.7
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_pc,title,컬럼비아,51,43,1,2.0,73.0,1,1,2.0,2,2,610740.0,610740.0,10.9
+2026-12-23,2. Paid Ad,Naver,naver,cpc,naversa_mo,imgsub,imgsub3,44,44,0,0.0,,0,0,0.0,0,0,0.0,,4.0
+2026-12-23,2. Paid Ad,Naver,naver,cpc,naversa_pc,brand,(not set),43,36,1,2.3,26.0,1,1,2.3,1,1,162970.0,162970.0,11.1
+2026-12-23,2. Paid Ad,Naver,naver,cpc,naversa_mo,ski,{keyword},42,39,1,2.4,28.0,0,1,2.4,1,1,93000.0,93000.0,8.1
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,homelink,컬럼비아패딩,41,36,0,0.0,,0,0,0.0,0,0,0.0,,7.2
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,image,컬럼비아패딩,40,39,0,0.0,,0,0,0.0,0,0,0.0,,5.4
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_pc,homelink,콜롬비아패딩,37,32,0,0.0,,0,0,0.0,0,0,0.0,,6.4
+2026-12-23,2. Paid Ad,Naver,naver,cpc,naversa_mo,brand,(not set),37,35,0,0.0,,0,0,0.0,0,0,0.0,,5.1
+2026-12-23,2. Paid Ad,Naver,naver,cpc,naversa_pc,brand,콜롬비아,31,30,0,0.0,,0,0,0.0,0,0,0.0,,8.4
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_pc,homelink,콜럼비아,28,24,0,0.0,,0,0,0.0,0,0,0.0,,11.5
+2026-12-23,2. Paid Ad,Naver,naver,cpc,naversa_mo,down,(not set),25,22,0,0.0,,0,0,0.0,0,0,0.0,,6.3
+2026-12-23,2. Paid Ad,Naver,naver,cpc,naversa_mo,brand,콜롬비아홈페이지,22,17,3,13.6,27.3,1,2,9.1,2,2,387050.0,193525.0,15.8
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_pc,homelink,컬럼비아패딩,21,17,1,4.8,50.0,0,0,0.0,0,0,0.0,,9.9
+2026-12-23,2. Paid Ad,Naver,naver,cpc,naversa_mo,imgsub,imgsub2,21,17,0,0.0,,0,1,4.8,1,1,71980.0,71980.0,5.5
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_pc,title,콜롬비아패딩,21,19,0,0.0,,0,0,0.0,0,0,0.0,,4.2
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,image,콜럼비아,20,17,1,5.0,57.0,0,0,0.0,0,0,0.0,,8.9
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,thumbnail1,컬럼비아,20,18,0,0.0,,0,1,5.0,1,1,141980.0,141980.0,8.3
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,thumbnail2,컬럼비아,19,18,0,0.0,,0,0,0.0,0,0,0.0,,8.6
+2026-12-23,2. Paid Ad,Naver,naver,cpc,naversa_mo,imgsub,imgsub1,15,15,0,0.0,,0,0,0.0,0,0,0.0,,4.9
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,homelink,COLUMBIA,15,15,0,0.0,,0,0,0.0,0,0,0.0,,5.3
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,homelink,컬럼비아등산화,14,11,0,0.0,,0,0,0.0,0,0,0.0,,20.2
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,homelink,콜롬비아등산화,13,12,1,7.7,33.0,1,1,7.7,1,1,120870.0,120870.0,16.0
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,homelink,콜롬비아후리스,13,12,0,0.0,,0,0,0.0,0,0,0.0,,6.8
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,thumbnail1,콜롬비아패딩,13,12,0,0.0,,0,0,0.0,0,0,0.0,,4.7
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_pc,image,컬럼비아,12,11,1,8.3,12.0,0,0,0.0,0,0,0.0,,5.9
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,homelink,콜롬비아백팩,11,10,0,0.0,,0,0,0.0,0,0,0.0,,6.7
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,homelink,(not set),(not set),11,4,0,0.0,,0,0,0.0,0,0,0.0,,5.3
+2026-12-23,2. Paid Ad,Naver,naver,cpc,naversa_pc,goods,(not set),10,8,0,0.0,,0,0,0.0,0,0,0.0,,11.3
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,(not set),(not set),9,8,0,0.0,,0,0,0.0,0,0,0.0,,3.8
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,homelink,컬럼비아백팩,9,9,0,0.0,,0,0,0.0,0,0,0.0,,7.2
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,homelink,컬럼비아경량패딩,9,9,0,0.0,,0,0,0.0,0,0,0.0,,9.2
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_pc,title,컬럼비아패딩,9,7,0,0.0,,0,0,0.0,0,0,0.0,,3.9
+2026-12-23,2. Paid Ad,Naver,naverbs,(none),(direct),(not set),(not set),8,5,0,0.0,,0,0,0.0,0,0,0.0,,12.0
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,thumbnail2,콜롬비아패딩,8,8,0,0.0,,0,0,0.0,0,0,0.0,,6.3
+2026-12-23,2. Paid Ad,Naver,naver,cpc,naversa_mo,down,컬럼비아패딩,8,7,0,0.0,,0,0,0.0,0,0,0.0,,3.6
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,thumbnail1,컬럼비아패딩,8,8,0,0.0,,0,0,0.0,0,0,0.0,,5.3
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_pc,thumbnail1,컬럼비아,8,4,0,0.0,,0,0,0.0,0,0,0.0,,11.0
+2026-12-23,2. Paid Ad,Naver,naver,cpc,naversa_pc,brand,컬럼비아,8,5,1,12.5,22.0,1,1,12.5,1,1,84400.0,84400.0,7.0
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,homelink,컬럼비아플리스,7,6,0,0.0,,0,0,0.0,0,0,0.0,,5.3
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_pc,homelink,콜롬비아후리스,7,6,0,0.0,,0,0,0.0,0,0,0.0,,4.0
+2026-12-23,2. Paid Ad,Naver,naver,cpc,naversa_mo,brand,컬럼비아롱패딩,7,4,0,0.0,,0,0,0.0,0,0,0.0,,39.5
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_pc,homelink,콜롬비아등산화,7,6,0,0.0,,0,0,0.0,0,0,0.0,,7.3
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,thumbnail3,컬럼비아,6,6,1,16.7,32.0,1,1,16.7,1,1,377000.0,377000.0,14.5
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,image,콜롬비아경량패딩,6,5,0,0.0,,0,0,0.0,0,0,0.0,,3.0
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,homelink,콜롬비아경량패딩,6,6,0,0.0,,0,0,0.0,0,0,0.0,,10.8
+2026-12-23,2. Paid Ad,Naver,naver,cpc,naversa_mo,brand,콜럼비아패딩,6,5,0,0.0,,0,0,0.0,0,0,0.0,,9.2
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_pc,title,콜럼비아,6,6,0,0.0,,0,0,0.0,0,0,0.0,,4.5
+2026-12-23,2. Paid Ad,Naver,naver,cpc,naversa_pc,brand,콜롬비아홈페이지,6,3,0,0.0,,0,0,0.0,0,0,0.0,,16.7
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,brandnews,컬럼비아,5,5,0,0.0,,0,0,0.0,0,0,0.0,,11.8
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,image,컬럼비아경량패딩,5,3,0,0.0,,0,0,0.0,0,0,0.0,,13.3
+2026-12-23,2. Paid Ad,Naver,m.search.naver.com,cpc,naversa_mo,fleece,(not set),5,5,0,0.0,,0,0,0.0,0,0,0.0,,9.4
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,image,콜롬비아후리스,5,5,0,0.0,,0,0,0.0,0,0,0.0,,7.6
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_pc,(not set),(not set),5,5,0,0.0,,0,0,0.0,0,0,0.0,,1.4
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_pc,title,콜럼비아패딩,5,3,0,0.0,,0,0,0.0,0,0,0.0,,3.3
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_pc,title,콜롬비아경량패딩,5,5,0,0.0,,0,0,0.0,0,0,0.0,,4.6
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,brandnews,콜럼비아,4,4,0,0.0,,0,0,0.0,0,0,0.0,,8.0
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,image,컬럼비아플리스,4,4,0,0.0,,0,0,0.0,0,0,0.0,,6.3
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,homelink,(keyword},4,1,0,0.0,,0,0,0.0,0,0,0.0,,29.0
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,homelink,콜롬비아플리스,4,4,1,25.0,41.0,1,1,25.0,1,1,79180.0,79180.0,19.3
+2026-12-23,2. Paid Ad,Naver,naver,cpc,naversa_mo,down,콜롬비아여성패딩,4,4,0,0.0,,0,0,0.0,0,0,0.0,,3.8
+2026-12-23,2. Paid Ad,Naver,naver,cpc,naversa_mo,pants,(not set),4,4,0,0.0,,0,0,0.0,0,0,0.0,,3.8
+2026-12-23,2. Paid Ad,Naver,naver,cpc,naversa_mo,brand,콜롬비아아울렛,4,3,0,0.0,,0,0,0.0,0,0,0.0,,16.0
+2026-12-23,2. Paid Ad,Naver,naver,cpc,naversa_mo,down,컬럼비아롱패딩,4,4,0,0.0,,0,0,0.0,0,0,0.0,,7.5
+2026-12-23,2. Paid Ad,Naver,m.search.naver.com,cpc,naversa_mo,(not set),backpack,4,4,0,0.0,,0,0,0.0,0,0,0.0,,5.8
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_pc,image,콜롬비아패딩,4,4,0,0.0,,0,0,0.0,0,0,0.0,,4.3
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_pc,title,콜롬비아후리스,4,3,0,0.0,,0,0,0.0,0,0,0.0,,3.7
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_pc,thumbnail2,컬럼비아,4,4,0,0.0,,0,0,0.0,0,0,0.0,,5.0
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_pc,subcontent1,컬럼비아,4,4,0,0.0,,0,0,0.0,0,0,0.0,,9.3
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_pc,homelink,COLUMBIA,4,4,0,0.0,,0,0,0.0,0,0,0.0,,9.0
+2026-12-23,2. Paid Ad,Naver,naver,cpc,naversa_pc,(not set),backpack,4,4,0,0.0,,0,0,0.0,0,0,0.0,,1.8
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_pc,homelink,컬럼비아경량패딩,4,4,1,25.0,25.0,0,0,0.0,0,0,0.0,,10.3
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,homelink,콜롬비아신발,4,4,1,25.0,261.0,1,1,25.0,1,1,210060.0,210060.0,76.3
+2026-12-23,2. Paid Ad,Naver,naverbs,referral,(referral),(not set),(not set),3,3,0,0.0,,0,0,0.0,0,0,0.0,,2.0
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,thumbnail2,콜롬비아등산화,3,2,0,0.0,,0,0,0.0,0,0,0.0,,4.0
+2026-12-23,2. Paid Ad,Naver,naver,cpc,naversa_mo,brand,컬럼비아,3,3,0,0.0,,0,0,0.0,0,0,0.0,,4.0
+2026-12-23,2. Paid Ad,Naver,naver,cpc,naversa_mo,brand,콜롬비아아웃도어,3,3,0,0.0,,0,0,0.0,0,0,0.0,,8.0
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,image,콜롬비아백팩,3,3,0,0.0,,0,0,0.0,0,0,0.0,,5.0
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,image,컬럼비아바람막이,3,2,1,33.3,19.0,0,0,0.0,0,0,0.0,,10.5
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,homelink,컬럼비아후리스,3,3,0,0.0,,0,0,0.0,0,0,0.0,,10.3
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,thumbnail3,콜롬비아패딩,3,3,0,0.0,,0,0,0.0,0,0,0.0,,2.0
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,thumbnail2,컬럼비아패딩,3,3,0,0.0,,0,0,0.0,0,0,0.0,,10.3
+2026-12-23,2. Paid Ad,Naver,naver,cpc,naversa_mo,goods,(not set),3,3,0,0.0,,0,0,0.0,0,0,0.0,,3.7
+2026-12-23,2. Paid Ad,Naver,naver,cpc,naversa_mo,down,컬럼비아옴니히트,3,2,1,33.3,28.0,0,0,0.0,0,0,0.0,,17.0
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_pc,homelink,콜럼비아등산화,3,2,0,0.0,,0,0,0.0,0,0,0.0,,8.0
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_pc,homelink,콜럼비아패딩,3,3,0,0.0,,0,0,0.0,0,0,0.0,,5.3
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_pc,homelink,콜롬비아경량패딩,3,3,0,0.0,,0,0,0.0,0,0,0.0,,6.7
+2026-12-23,2. Paid Ad,Naver,naver,cpc,naversa_pc,brand,컬럼비아아울렛,3,3,0,0.0,,0,0,0.0,0,0,0.0,,4.7
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_pc,thumbnail3,콜럼비아패딩,3,1,0,0.0,,0,0,0.0,0,0,0.0,,12.0
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_pc,title,컬럼비아경량패딩,3,3,0,0.0,,0,0,0.0,0,0,0.0,,2.0
+2026-12-23,2. Paid Ad,Naver,bing,cpc,naversa_pc,(not set),backpack,3,2,0,0.0,,0,0,0.0,0,0,0.0,,1.5
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naversa_mo,(not set),(not set),3,1,0,0.0,,0,0,0.0,0,0,0.0,,19.0
+2026-12-23,2. Paid Ad,Naver,m.search.naver.com,cpc,naver_brandsearch_mobile,thumbnail1,콜롬비아패딩,3,1,0,0.0,,0,0,0.0,0,0,0.0,,30.0
+2026-12-23,2. Paid Ad,Naver,naver,cpc,naversa_mo,hikingshoes,콜롬비아등산화,3,2,0,0.0,,0,0,0.0,0,0,0.0,,2.0
+2026-12-23,2. Paid Ad,Naver,naver,cpc,naversa_mo,hikingshoes,(not set),3,3,0,0.0,,0,0,0.0,0,0,0.0,,4.0
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,image,콜롬비아바람막이,2,2,0,0.0,,0,0,0.0,0,0,0.0,,3.5
+2026-12-23,2. Paid Ad,Naver,naver,cpc,naversa_mo,grouporder,(not set),2,2,0,0.0,,0,0,0.0,0,0,0.0,,19.0
+2026-12-23,2. Paid Ad,Naver,naver,cpc,sa,(not set),(not set),2,2,0,0.0,,0,0,0.0,0,0,0.0,,8.5
+2026-12-23,2. Paid Ad,Naver,naverbs,social,(not set),(not set),(not set),2,1,0,0.0,,0,0,0.0,0,0,0.0,,5.0
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,MOhomelink,(not set),(not set),2,2,0,0.0,,0,0,0.0,0,0,0.0,,3.5
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,image,콜롬비아신발,2,2,0,0.0,,0,0,0.0,0,0,0.0,,7.0
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,thumbnail2,컬럼비아등산화,2,2,0,0.0,,0,0,0.0,0,0,0.0,,2.0
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,thumbnail2,콜롬비아후리스,2,2,1,50.0,42.0,0,0,0.0,0,0,0.0,,25.5
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,brandnews,컬럼비아패딩,2,2,0,0.0,,0,0,0.0,0,0,0.0,,4.5
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,image,컬럼비아백팩,2,2,0,0.0,,0,0,0.0,0,0,0.0,,7.5
+2026-12-23,2. Paid Ad,Naver,naver,cpc,naversa_mo,down,컬럼비아패딩남성,2,2,0,0.0,,0,0,0.0,0,0,0.0,,3.0
+2026-12-23,2. Paid Ad,Naver,naver,cpc,naversa_mo,brand,컬럼비아코리아,2,2,0,0.0,,0,0,0.0,0,0,0.0,,4.5
+2026-12-23,2. Paid Ad,Naver,naver,cpc,naversa_mo,down,콜롬비아패딩,2,2,0,0.0,,0,0,0.0,0,0,0.0,,6.5
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_pc,homelink,콜럼비아백팩,2,1,0,0.0,,0,0,0.0,0,0,0.0,,9.0
+2026-12-23,2. Paid Ad,Naver,naver,cpc,naversa_pc,grouporder,(not set),2,2,0,0.0,,0,0,0.0,0,0,0.0,,10.5
+2026-12-23,2. Paid Ad,Naver,naver,cpc,naversa_pc,hikingshoes,(not set),2,2,0,0.0,,0,0,0.0,0,0,0.0,,21.5
+2026-12-23,2. Paid Ad,Naver,naver,cpc,naversa_pc,helvetia,콜럼비아후리스,2,1,0,0.0,,0,0,0.0,0,0,0.0,,8.0
+2026-12-23,2. Paid Ad,Naver,naver,cpc,sa,0,{keyword},2,2,0,0.0,,0,0,0.0,0,0,0.0,,6.0
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_pc,thumbnail3,컬럼비아등산화,2,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_pc,image,컬럼비아패딩,2,1,0,0.0,,0,0,0.0,0,0,0.0,,9.0
+2026-12-23,2. Paid Ad,Naver,naver,cpc,naversa_pc,helvetia,콜롬비아후리스,2,1,0,0.0,,0,0,0.0,0,0,0.0,,3.0
+2026-12-23,2. Paid Ad,Naver,naver,cpc,naversa_pc,brand,컬럼비아스포츠,2,1,0,0.0,,0,0,0.0,0,0,0.0,,9.0
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,homelink,콜롬비아바람막이,2,2,0,0.0,,0,0,0.0,0,0,0.0,,4.0
+2026-12-23,2. Paid Ad,Naver,naver,cpc,naversa_mo,sub_link3,brand,2,2,0,0.0,,0,0,0.0,0,0,0.0,,8.5
+2026-12-23,2. Paid Ad,Naver,naver,cpc,naversa_mo,down,컬럼비아락다운,2,1,0,0.0,,0,0,0.0,0,0,0.0,,3.0
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,homelink,컬럼비아바지,1,1,0,0.0,,0,0,0.0,0,0,0.0,,9.0
+2026-12-23,2. Paid Ad,Naver,naver,cpc,naversa_mo,brand,컬럼비아스포츠,1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
+2026-12-23,2. Paid Ad,Naver,naverbs,ppc,[PF_Pmax] 컬럼비아 상시,(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,44.0
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,thumbnail4,컬럼비아,1,1,1,100.0,29.0,1,0,0.0,0,0,0.0,,29.0
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,thumbnail3,콜럼비아,1,1,0,0.0,,0,0,0.0,0,0,0.0,,15.0
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,brandnews,COLUMBIA,1,1,0,0.0,,0,0,0.0,0,0,0.0,,44.0
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,homelink,컬럼비아바람막이,1,1,0,0.0,,0,0,0.0,0,0,0.0,,9.0
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,thumbnail1,콜롬비아후리스,1,1,0,0.0,,0,0,0.0,0,0,0.0,,26.0
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,brandnews,콜롬비아경량패딩,1,1,0,0.0,,0,0,0.0,0,0,0.0,,5.0
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,thumbnail1,콜롬비아백팩,1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,image,컬럼비아후리스,1,1,0,0.0,,0,0,0.0,0,0,0.0,,3.0
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,brandnews,콜롬비아후리스,1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,image,COLUMBIA,1,1,0,0.0,,0,0,0.0,0,0,0.0,,2.0
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,image,콜롬비아플리스,1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,thumbnail1,콜럼비아,1,1,0,0.0,,0,0,0.0,0,0,0.0,,12.0
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,thumbnail2,컬럼비아경량패딩,1,1,0,0.0,,0,0,0.0,0,0,0.0,,3.0
+2026-12-23,2. Paid Ad,Naver,naver,cpc,naversa_mo,brand,옴니히트,1,1,0,0.0,,0,0,0.0,0,0,0.0,,3.0
+2026-12-23,2. Paid Ad,Naver,naver,cpc,naversa_mo,down,컬럼비아다운패딩,1,1,0,0.0,,0,0,0.0,0,0,0.0,,10.0
+2026-12-23,2. Paid Ad,Naver,m.search.daum.net,cpc,naversa_mo,컬럼비아가방,backpack,1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
+2026-12-23,2. Paid Ad,Naver,naver,cpc,naversa_mo,brand,컬럼비아아울렛,1,1,0,0.0,,0,0,0.0,0,0,0.0,,3.0
+2026-12-23,2. Paid Ad,Naver,m.search.naver.com,cpc,naversa_mo,fleece,컬럼비아후리스,1,1,0,0.0,,0,1,100.0,1,1,71980.0,71980.0,17.0
+2026-12-23,2. Paid Ad,Naver,naver,cpc,naversa_mo,brand,COLUMBIA,1,1,0,0.0,,0,0,0.0,0,0,0.0,,2.0
+2026-12-23,2. Paid Ad,Naver,naver,cpc,naversa_mo,brand,콜럼비아경량패딩,1,1,0,0.0,,0,0,0.0,0,0,0.0,,2.0
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_pc,thumbnail1,컬럼비아등산화,1,1,0,0.0,,0,0,0.0,0,0,0.0,,2.0
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_pc,thumbnail1,콜롬비아후리스,1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_pc,thumbnail1,컬럼비아경량패딩,1,1,0,0.0,,0,0,0.0,0,0,0.0,,2.0
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_pc,thumbnail1,콜롬비아패딩,1,1,0,0.0,,0,0,0.0,0,0,0.0,,20.0
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_pc,subcontent2,콜럼비아등산화,1,1,0,0.0,,0,0,0.0,0,0,0.0,,9.0
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_pc,image,콜롬비아경량패딩,1,1,0,0.0,,0,0,0.0,0,0,0.0,,18.0
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_pc,image,콜럼비아패딩,1,1,0,0.0,,0,0,0.0,0,0,0.0,,2.0
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_pc,thumbnail3,컬럼비아,1,1,0,0.0,,0,0,0.0,0,0,0.0,,2.0
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_pc,title,컬럼비아바지,1,1,0,0.0,,0,0,0.0,0,0,0.0,,9.0
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_pc,subcontent2,컬럼비아바지,1,1,0,0.0,,0,0,0.0,0,0,0.0,,0.0
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_pc,homelink,컬럼비아백팩,1,1,0,0.0,,0,0,0.0,0,0,0.0,,14.0
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_pc,subcontent1,콜럼비아,1,1,0,0.0,,0,0,0.0,0,0,0.0,,9.0
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_pc,homelink,{keyword},1,1,0,0.0,,0,0,0.0,0,0,0.0,,4.0
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_pc,homelink,컬럼비아등산화,1,1,0,0.0,,0,0,0.0,0,0,0.0,,3.0
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_pc,brandnews,컬럼비아,1,1,0,0.0,,0,1,100.0,1,1,57050.0,57050.0,31.0
+2026-12-23,2. Paid Ad,Naver,naver,cpc,naversa_pc,DISNEY,(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,4.0
+2026-12-23,2. Paid Ad,Naver,naver,cpc,naversa_pc,brand,콜롬비아패딩,1,1,0,0.0,,0,0,0.0,0,0,0.0,,17.0
+2026-12-23,2. Paid Ad,Naver,naver,cpc,naversa_pc,goods,콜롬비아모자,1,1,0,0.0,,0,0,0.0,0,0,0.0,,2.0
+2026-12-23,2. Paid Ad,Naver,naver,cpc,naversa_pc,brand,COLUMBIA,1,1,0,0.0,,0,0,0.0,0,0,0.0,,11.0
+2026-12-23,2. Paid Ad,Naver,naver,cpc,naversa_pc,brand,콜럼비아경량패딩,1,1,0,0.0,,0,0,0.0,0,0,0.0,,5.0
+2026-12-23,2. Paid Ad,Naver,naver,cpc,naversa_pc,grouporder,컬럼비아단체복,1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_pc,image,컬럼비아후리스,1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_pc,title,COLUMBIA,1,1,0,0.0,,0,0,0.0,0,0,0.0,,34.0
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_pc,title,콜롬비아플리스,1,1,0,0.0,,0,0,0.0,0,0,0.0,,2.0
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_pc,thumbnail2,콜럼비아,1,1,0,0.0,,0,0,0.0,0,0,0.0,,4.0
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_pc,homelink,컬럼비아바람막이,1,1,0,0.0,,0,0,0.0,0,0,0.0,,13.0
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_pc,homelink,컬럼비아플리스,1,1,0,0.0,,0,0,0.0,0,0,0.0,,4.0
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_pc,title,컬럼비아후리스,1,1,0,0.0,,0,0,0.0,0,0,0.0,,10.0
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_pc,homelink,콜롬비아백팩,1,1,0,0.0,,0,0,0.0,0,0,0.0,,3.0
+2026-12-23,2. Paid Ad,Naver,naver,cpc,naversa_pc,brand,콜럼비아스포츠,1,1,0,0.0,,0,0,0.0,0,0,0.0,,9.0
+2026-12-23,2. Paid Ad,Naver,naver,cpc,naversa_pc,컬럼비아페퍼락,backpack,1,1,0,0.0,,0,0,0.0,0,0,0.0,,2.0
+2026-12-23,2. Paid Ad,Naver,bing,cpc,naversa_pc,컬럼비아경량백팩,backpack,1,1,0,0.0,,0,0,0.0,0,0,0.0,,9.0
+2026-12-23,2. Paid Ad,Naver,naver,cpc,naversa_pc,goods,컬럼비아모자,1,1,0,0.0,,0,0,0.0,0,0,0.0,,9.0
+2026-12-23,2. Paid Ad,Naver,naver,cpc,naversa_pc,brand,콜럼비아,1,1,0,0.0,,0,0,0.0,0,0,0.0,,3.0
+2026-12-23,2. Paid Ad,Naver,naver,cpc,naversa_pc,hikingshoes,콜롬비아트레킹화,1,1,0,0.0,,0,0,0.0,0,0,0.0,,2.0
+2026-12-23,2. Paid Ad,Naver,naver,cpc,naversa_pc,hikingshoes,컬럼비아등산화,1,1,0,0.0,,0,0,0.0,0,0,0.0,,3.0
+2026-12-23,2. Paid Ad,Naver,chatgpt.com,cpc,naver_brandsearch_mobile,(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,9.0
+2026-12-23,2. Paid Ad,Naver,naver,cpc,naversa_mo,(not set),(not set),1,1,0,0.0,,0,1,100.0,1,1,793940.0,793940.0,62.0
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,thumbnail3,컬럼비아패딩,1,1,0,0.0,,0,0,0.0,0,0,0.0,,12.0
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,thumbnail4,컬럼비아플리스,1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,thumbnail2,콜롬비아경량패딩,1,1,0,0.0,,0,0,0.0,0,0,0.0,,5.0
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,homelink,콜롬비아바지,1,1,0,0.0,,0,0,0.0,0,0,0.0,,8.0
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,thumbnail4,콜롬비아패딩,1,1,0,0.0,,0,0,0.0,0,0,0.0,,3.0
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,image,컬럼비아헬베시아,1,1,0,0.0,,0,0,0.0,0,0,0.0,,29.0
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,image,콜롬비아등산화,1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,image,콜롬비아바지,1,1,0,0.0,,0,0,0.0,0,0,0.0,,6.0
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,thumbnail1,콜롬비아신발,1,1,0,0.0,,0,0,0.0,0,0,0.0,,4.0
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,thumbnail3,콜롬비아바람막이,1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,thumbnail1,컬럼비아바람막이,1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,thumbnail1,컬럼비아플리스,1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,brandnews,컬럼비아후리스,1,1,0,0.0,,0,0,0.0,0,0,0.0,,2.0
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,brandnews,콜롬비아패딩,1,1,0,0.0,,0,0,0.0,0,0,0.0,,3.0
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,thumbnail2,콜롬비아플리스,1,1,0,0.0,,0,0,0.0,0,0,0.0,,3.0
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,thumbnail1,컬럼비아등산화,1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,image,콜럼비아등산화,1,1,1,100.0,74.0,1,1,100.0,1,1,118170.0,118170.0,74.0
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,brandnews,콜롬비아백팩,1,1,0,0.0,,0,0,0.0,0,0,0.0,,49.0
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,thumbnail1,콜롬비아경량패딩,1,1,0,0.0,,0,0,0.0,0,0,0.0,,9.0
+2026-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,thumbnail1,콜롬비아등산화,1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
+2026-12-23,2. Paid Ad,Naver,m.search.naver.com,cpc,naversa_mo,fleece,콜롬비아헬베시아,1,1,0,0.0,,0,0,0.0,0,0,0.0,,65.0
+2026-12-23,2. Paid Ad,Naver,naver,cpc,naversa_mo,sub_link2,brand,1,1,0,0.0,,0,0,0.0,0,0,0.0,,23.0
+2026-12-23,2. Paid Ad,Naver,naver,cpc,naversa_mo,brand,콜롬비아세일,1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
+2026-12-23,2. Paid Ad,Naver,naver,cpc,naversa_mo,DISNEY,(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,5.0
+2026-12-23,2. Paid Ad,Naver,m.search.naver.com,cpc,naversa_mo,컬럼비아가방,backpack,1,1,0,0.0,,0,0,0.0,0,0,0.0,,3.0
+2026-12-23,2. Paid Ad,Naver,naver,cpc,naversa_mo,down,콜럼비아패딩,1,1,0,0.0,,0,0,0.0,0,0,0.0,,9.0
+2026-12-23,2. Paid Ad,Naver,naver,cpc,naversa_mo,hikingshoes,컬럼비아등산화,1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
+2026-12-23,2. Paid Ad,Naver,naver,cpc,naversa_mo,brand,컬럼비아세일,1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
+2026-12-23,2. Paid Ad,Naver,naver,cpc,naversa_mo,down,콜럼비아롱패딩,1,1,0,0.0,,0,0,0.0,0,0,0.0,,3.0
+2026-12-23,2. Paid Ad,Naver,m.search.naver.com,cpc,naversa_mo,fleece,컬럼비아플리스,1,1,0,0.0,,0,0,0.0,0,0,0.0,,4.0
+2026-12-23,2. Paid Ad,Naver,naver,cpc,naversa_mo,hikingshoes,컬럼비아트레킹화,1,1,0,0.0,,0,0,0.0,0,0,0.0,,3.0
+2026-12-23,2. Paid Ad,Naver,naver,cpc,naversa_mo,brand,컬럼비아몰,1,1,0,0.0,,0,0,0.0,0,0,0.0,,6.0
+2026-12-23,2. Paid Ad,Naver,naver,cpc,naversa_mo,hikingshoes,컬럼비아트래킹화,1,1,0,0.0,,0,0,0.0,0,0,0.0,,6.0
+2026-12-23,2. Paid Ad,Naver,naver,cpc,naversa_mo,down,옴니히트,1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
+2026-12-23,2. Paid Ad,Naver,naver,cpc,naversa_mo,hikingshoes,컬럼비아트레킹화남성,1,1,0,0.0,,0,0,0.0,0,0,0.0,,10.0
+2026-12-23,2. Paid Ad,Naver,naver,cpc,naversa_mo,hikingshoes,콜롬비아트레킹화,1,1,0,0.0,,0,0,0.0,0,0,0.0,,12.0
+2026-12-23,2. Paid Ad,Naver,naver,cpc,naversa_mo,down,콜롬비아옴니히트,1,1,0,0.0,,0,0,0.0,0,0,0.0,,3.0
+2026-12-23,2. Paid Ad,Naver,naver,cpc,naversa_pc,ski,스키자켓,1,1,0,0.0,,0,0,0.0,0,0,0.0,,2.0
+2026-12-23,2. Paid Ad,Other,adwords,ppc,[PF_Pmax] 컬럼비아 상시,(not set),(not set),1847,1629,7,0.4,21.6,2,8,0.4,8,8,514860.0,64358.0,4.1
+2026-12-23,2. Paid Ad,Other,adwords,ppc,[PF_SA] 컬럼비아 상시,(not set),컬럼비아,85,70,0,0.0,,0,3,3.5,3,3,386170.0,128723.0,11.0
+2026-12-23,2. Paid Ad,Other,adwords,ppc,[PF_SA] 컬럼비아 상시,(not set),columbia,79,66,1,1.3,31.0,0,0,0.0,0,0,0.0,,5.4
+2026-12-23,2. Paid Ad,Other,adwords,ppc,[PF_SA] 컬럼비아 상시,(not set),컬럼비아패딩,61,50,0,0.0,,0,0,0.0,0,0,0.0,,5.8
+2026-12-23,2. Paid Ad,Other,chatgpt.com,ai-assistant,(ai-assistant),(not set),(not set),58,54,1,1.7,9.0,0,0,0.0,0,0,0.0,,3.1
+2026-12-23,2. Paid Ad,Other,adwords,ppc,[PF_SA] 컬럼비아 상시,(not set),콜롬비아,35,26,1,2.9,16.0,0,0,0.0,0,0,0.0,,8.7
+2026-12-23,2. Paid Ad,Other,adwords,ppc,[PF_SA] 컬럼비아 상시,(not set),컬럼비아아울렛,16,10,0,0.0,,0,0,0.0,0,0,0.0,,4.3
+2026-12-23,2. Paid Ad,Other,adwords,ppc,[PF_SA] 컬럼비아 상시,(not set),콜럼비아,12,8,0,0.0,,0,0,0.0,0,0,0.0,,5.5
+2026-12-23,2. Paid Ad,Other,adwords,ppc,[PF_SA] 컬럼비아 상시,(not set),컬럼비아후리스,8,4,0,0.0,,0,0,0.0,0,0,0.0,,4.8
+2026-12-23,2. Paid Ad,Other,adwords,ppc,[PF_SA] 컬럼비아 상시,(not set),콜롬비아아웃도어,8,7,0,0.0,,0,0,0.0,0,0,0.0,,4.9
+2026-12-23,2. Paid Ad,Other,mpointadmin.hyundaicard.com,referral,(referral),(not set),(not set),8,1,0,0.0,,0,0,0.0,0,0,0.0,,83.0
+2026-12-23,2. Paid Ad,Other,chatgpt.com,(none),(direct),(not set),(not set),7,4,0,0.0,,0,0,0.0,0,0,0.0,,3.0
+2026-12-23,2. Paid Ad,Other,adwords,ppc,[PF_SA] 컬럼비아 상시,(not set),콜롬비아몰,7,7,0,0.0,,0,0,0.0,0,0,0.0,,4.1
+2026-12-23,2. Paid Ad,Other,adwords,ppc,[PF_SA] 컬럼비아 상시,(not set),컬럼비아등산화,6,5,1,16.7,11.0,1,1,16.7,1,1,160380.0,160380.0,8.0
+2026-12-23,2. Paid Ad,Other,adwords,ppc,[PF_SA] 컬럼비아 상시,(not set),(not set),3,3,0,0.0,,0,0,0.0,0,0,0.0,,1.0
+2026-12-23,2. Paid Ad,Other,adwords,ppc,[PF_SA] 컬럼비아 상시,(not set),컬럼비아경량패딩,2,2,0,0.0,,0,0,0.0,0,0,0.0,,5.0
+2026-12-23,2. Paid Ad,Other,openai,cpc,[PF_SA] 컬럼비아 상시,(not set),(not set),2,1,1,50.0,76.0,0,0,0.0,0,0,0.0,,98.0
+2026-12-23,2. Paid Ad,Other,daangn,da,daangn_winterfestival,winterfestival,(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
+2026-12-23,2. Paid Ad,Other,m.danawa.com,referral,(referral),(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
+2026-12-23,2. Paid Ad,Other,adwords,ppc,[PF_SA] 컬럼비아 상시,(not set),콜롬비아코리아,1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
+2026-12-23,2. Paid Ad,Other,adwords,ppc,[PF_SA] 컬럼비아 상시,(not set),컬럼비아몰,1,1,0,0.0,,0,0,0.0,0,0,0.0,,24.0
+2026-12-23,2. Paid Ad,Other,adwords,ppc,[PF_SA] 컬럼비아 상시,(not set),컬럼비아플리스,1,1,0,0.0,,0,0,0.0,0,0,0.0,,5.0
+2026-12-23,2. Paid Ad,Other,adwords,ppc,[PF_SA] 컬럼비아 상시,(not set),컬럼비아온라인,1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
+2026-12-23,2. Paid Ad,Other,chatgpt.com,organic,(organic),(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
+2026-12-23,2. Paid Ad,Other,adwords,ppc,[PF_SA] 컬럼비아 상시,(not set),컬럼비아바람막이,1,1,0,0.0,,0,0,0.0,0,0,0.0,,0.0
+2026-12-23,2. Paid Ad,Other,adwords,ppc,[PF_SA] 컬럼비아 상시,(not set),콜롬비아등산화,1,1,0,0.0,,0,0,0.0,0,0,0.0,,2.0
+2026-12-23,3. Organic Traffic,Google,google,organic,(organic),(not set),(not provided),311,264,4,1.3,52.0,3,5,1.6,5,5,674330.0,134866.0,6.4
+2026-12-23,3. Organic Traffic,Google,gemini.google.com,ai-assistant,(ai-assistant),(not set),(not set),5,3,0,0.0,,0,0,0.0,0,0,0.0,,5.3
+2026-12-23,3. Organic Traffic,Google,google,referral,(referral),(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,5.0
+2026-12-23,3. Organic Traffic,Google,google,ppc,[PF_Pmax] 컬럼비아 상시,(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,6.0
+2026-12-23,3. Organic Traffic,Google,google,banner,[PF]A+SC_상시(논타겟),(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,2.0
+2026-12-23,3. Organic Traffic,Google,google,(none),(direct),(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
+2026-12-23,3. Organic Traffic,Google,youtube,cpc,pfg,mimjigo,(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
+2026-12-23,3. Organic Traffic,Google,google,organic,(organic),(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
+2026-12-23,3. Organic Traffic,Meta,facebook.com,referral,(referral),(not set),(not set),4,4,0,0.0,,0,0,0.0,0,0,0.0,,1.8
+2026-12-23,3. Organic Traffic,Meta,m.facebook.com,referral,(referral),(not set),(not set),2,2,0,0.0,,0,0,0.0,0,0,0.0,,1.0
+2026-12-23,3. Organic Traffic,Meta,lm.facebook.com,referral,(referral),(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
+2026-12-23,3. Organic Traffic,Meta,l.instagram.com,referral,(referral),(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,4.0
+2026-12-23,3. Organic Traffic,Naver,m.search.naver.com,referral,(referral),(not set),(not set),166,134,2,1.2,23.5,0,1,0.6,1,1,225170.0,225170.0,6.9
+2026-12-23,3. Organic Traffic,Naver,naver,organic,(organic),(not set),(not provided),80,68,1,1.3,67.0,1,0,0.0,0,0,0.0,,7.7
+2026-12-23,3. Organic Traffic,Naver,cr.shopping.naver.com,referral,(referral),(not set),(not set),76,73,1,1.3,33.0,1,3,3.9,3,3,804760.0,268253.0,6.2
+2026-12-23,3. Organic Traffic,Naver,cr2.shopping.naver.com,referral,(referral),(not set),(not set),41,35,1,2.4,9.0,0,0,0.0,0,0,0.0,,4.1
+2026-12-23,3. Organic Traffic,Naver,pcmap.place.naver.com,referral,(referral),(not set),(not set),6,4,0,0.0,,0,0,0.0,0,0,0.0,,6.5
+2026-12-23,3. Organic Traffic,Naver,m.blog.naver.com,referral,(referral),(not set),(not set),4,4,0,0.0,,0,0,0.0,0,0,0.0,,7.3
+2026-12-23,3. Organic Traffic,Naver,m.place.naver.com,referral,(referral),(not set),(not set),3,2,0,0.0,,0,0,0.0,0,0,0.0,,2.0
+2026-12-23,3. Organic Traffic,Naver,search.shopping.naver.com,referral,(referral),(not set),(not set),3,2,0,0.0,,0,0,0.0,0,0,0.0,,4.0
+2026-12-23,3. Organic Traffic,Naver,naver,(none),(direct),(not set),(not set),2,1,0,0.0,,0,0,0.0,0,0,0.0,,2.0
+2026-12-23,3. Organic Traffic,Naver,naver.com,referral,(referral),(not set),(not set),2,2,0,0.0,,0,0,0.0,0,0,0.0,,9.0
+2026-12-23,3. Organic Traffic,Naver,link.naver.com,referral,(referral),(not set),(not set),2,2,0,0.0,,0,0,0.0,0,0,0.0,,3.5
+2026-12-23,3. Organic Traffic,Naver,naver,referral,(referral),(not set),(not set),2,1,0,0.0,,0,0,0.0,0,0,0.0,,6.0
+2026-12-23,3. Organic Traffic,Naver,m.keep.naver.com,referral,(referral),(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,8.0
+2026-12-23,3. Organic Traffic,Naver,m.naver.com,referral,(referral),(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
+2026-12-23,3. Organic Traffic,Naver,naver,organic,(organic),(not set),스타워즈,1,1,0,0.0,,0,0,0.0,0,0,0.0,,25.0
+2026-12-23,3. Organic Traffic,Other,daum,organic,(organic),(not set),컬럼비아,53,38,0,0.0,,0,1,1.9,1,1,139300.0,139300.0,12.4
+2026-12-23,3. Organic Traffic,Other,daum,organic,(organic),(not set),컬럼비아 스포츠웨어 코리아,23,17,0,0.0,,0,0,0.0,0,0,0.0,,18.2
+2026-12-23,3. Organic Traffic,Other,m.search.daum.net,referral,(referral),(not set),(not set),22,18,0,0.0,,0,0,0.0,0,0,0.0,,15.4
+2026-12-23,3. Organic Traffic,Other,ntp.msn.com,referral,(referral),(not set),(not set),18,6,0,0.0,,0,0,0.0,0,0,0.0,,10.8
+2026-12-23,3. Organic Traffic,Other,bing,organic,(organic),(not set),(not provided),15,12,0,0.0,,0,1,6.7,1,1,14500.0,14500.0,9.8
+2026-12-23,3. Organic Traffic,Other,teams.public.onecdn.static.microsoft,referral,(referral),(not set),(not set),8,2,0,0.0,,0,0,0.0,0,0,0.0,,6.5
+2026-12-23,3. Organic Traffic,Other,daum,organic,(organic),(not set),콜롬비아 아웃도어,7,7,0,0.0,,0,0,0.0,0,0,0.0,,5.0
+2026-12-23,3. Organic Traffic,Other,daum,organic,(organic),(not set),콜롬비아,6,5,0,0.0,,0,0,0.0,0,0,0.0,,7.4
+2026-12-23,3. Organic Traffic,Other,bit.ly,referral,(referral),(not set),(not set),4,4,0,0.0,,0,0,0.0,0,0,0.0,,11.5
+2026-12-23,3. Organic Traffic,Other,namu.wiki,referral,(referral),(not set),(not set),3,3,0,0.0,,0,0,0.0,0,0,0.0,,3.7
+2026-12-23,3. Organic Traffic,Other,weberp.columbia.com,referral,(referral),(not set),(not set),3,3,0,0.0,,0,0,0.0,0,0,0.0,,1.3
+2026-12-23,3. Organic Traffic,Other,dev.columbia.ngrok.app,referral,(referral),(not set),(not set),2,1,0,0.0,,0,0,0.0,0,0,0.0,,3.0
+2026-12-23,3. Organic Traffic,Other,tmg1554.cafe24.com,referral,(referral),(not set),(not set),2,1,0,0.0,,0,0,0.0,0,0,0.0,,67.0
+2026-12-23,3. Organic Traffic,Other,buyma.com,referral,(referral),(not set),(not set),2,1,0,0.0,,0,0,0.0,0,0,0.0,,10.0
+2026-12-23,3. Organic Traffic,Other,inhouse_purchase,inhouse_purchase,inhouse_purchase,(not set),(not set),2,1,0,0.0,,0,0,0.0,0,0,0.0,,10.0
+2026-12-23,3. Organic Traffic,Other,hk.search.yahoo.com,referral,(referral),(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
+2026-12-23,3. Organic Traffic,Other,yahoo,organic,(organic),(not set),(not provided),1,1,0,0.0,,0,0,0.0,0,0,0.0,,59.0
+2026-12-23,3. Organic Traffic,Other,columbiasportswear.ch,referral,(referral),(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,4.0
+2026-12-23,3. Organic Traffic,Other,fit8.cre.ma,referral,(referral),(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
+2026-12-23,3. Organic Traffic,Other,daum,organic,(organic),(not set),columbia,1,1,0,0.0,,0,0,0.0,0,0,0.0,,7.0
+2026-12-23,3. Organic Traffic,Other,columbiamall.co.kr,referral,(referral),(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
+2026-12-23,3. Organic Traffic,Other,m.columbiamall.co.kr,referral,(referral),(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
+2026-12-23,3. Organic Traffic,Other,quasarzone.com,referral,(referral),(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
+2026-12-23,3. Organic Traffic,Other,super-admin.shopfully.com,referral,(referral),(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,2.0
+2026-12-23,3. Organic Traffic,Other,risk-bpo.shizhuang-inc.com,referral,(referral),(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
+2026-12-23,3. Organic Traffic,Other,benz,partnership,benz_running_program_2026​,(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
+2026-12-23,3. Organic Traffic,Other,daum,organic,(organic),(not set),콜롬비아패딩,1,1,0,0.0,,0,0,0.0,0,0,0.0,,19.0
+2026-12-23,3. Organic Traffic,Other,daum,organic,(organic),(not set),컬럼비아 아웃도어,1,1,0,0.0,,0,0,0.0,0,0,0.0,,13.0
+2026-12-23,3. Organic Traffic,Other,theriver.columbia.com,referral,(referral),(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,16.0
+2026-12-23,3. Organic Traffic,Other,daum,organic,(organic),(not set),콜롬비아 패딩,1,1,0,0.0,,0,0,0.0,0,0,0.0,,2.0
+2026-12-23,3. Organic Traffic,Other,m.shopma.net,referral,(referral),(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
+2026-12-23,3. Organic Traffic,Other,m.dcinside.com,referral,(referral),(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
+2026-12-23,3. Organic Traffic,Other,valuu.net,referral,(referral),(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
+2026-12-23,5. Owned Channel,EDM,edm,edm,1224_HolidayGift,(not set),Main,153,141,0,0.0,,0,1,0.7,1,1,194120.0,194120.0,6.8
+2026-12-23,5. Owned Channel,EDM,edm,edm,1224_HolidayGift,(not set),Benefit,79,73,0,0.0,,0,2,2.5,2,2,89320.0,44660.0,6.9
+2026-12-23,5. Owned Channel,EDM,edm,edm,1224_HolidayGift,(not set),LOGO,14,14,0,0.0,,0,0,0.0,0,0,0.0,,3.5
+2026-12-23,5. Owned Channel,EDM,edm,edm,1224_HolidayGift,(not set),MEN,12,12,0,0.0,,0,0,0.0,0,0,0.0,,4.4
+2026-12-23,5. Owned Channel,EDM,email_mkt,email_mkt,Email_mkt,(not set),Email_Birthday,11,11,0,0.0,,0,1,9.1,1,1,214300.0,214300.0,10.5
+2026-12-23,5. Owned Channel,EDM,edm,edm,1217_Starwars_launch_1,(not set),(not set),7,7,0,0.0,,0,0,0.0,0,0,0.0,,2.7
+2026-12-23,5. Owned Channel,EDM,email_mkt,(none),(direct),(not set),(not set),7,1,0,0.0,,0,0,0.0,0,0,0.0,,28.0
+2026-12-23,5. Owned Channel,EDM,edm,edm,1203_WinterSeasonOff,(not set),main,5,2,0,0.0,,0,0,0.0,0,0,0.0,,16.5
+2026-12-23,5. Owned Channel,EDM,edm,edm,1224_HolidayGift,(not set),Ambassador,4,4,0,0.0,,0,0,0.0,0,0,0.0,,8.3
+2026-12-23,5. Owned Channel,EDM,edm,edm,1224_HolidayGift,(not set),(not set),4,4,0,0.0,,0,0,0.0,0,0,0.0,,2.3
+2026-12-23,5. Owned Channel,EDM,edm,edm,1224_HolidayGift,(not set),NEW,3,2,0,0.0,,0,0,0.0,0,0,0.0,,22.0
+2026-12-23,5. Owned Channel,EDM,edm,edm,1120_Winter_seasonoff,(not set),(not set),2,2,0,0.0,,0,0,0.0,0,0,0.0,,0.5
+2026-12-23,5. Owned Channel,EDM,edm,edm,1022_ONLINE_EXCLUSIVE,(not set),MTR,2,1,0,0.0,,0,0,0.0,0,0,0.0,,14.0
+2026-12-23,5. Owned Channel,EDM,edm,edm,1120_Winter_seasonoff,(not set),coupon,2,2,0,0.0,,0,0,0.0,0,0,0.0,,6.5
+2026-12-23,5. Owned Channel,EDM,edm,edm,1209_Starwars_teaser,(not set),(not set),2,2,0,0.0,,0,0,0.0,0,0,0.0,,4.5
+2026-12-23,5. Owned Channel,EDM,edm,(none),(not set),(not set),(not set),2,2,0,0.0,,0,0,0.0,0,0,0.0,,1.0
+2026-12-23,5. Owned Channel,EDM,edm,edm,1224_HolidayGift,(not set),WOMEN,2,2,0,0.0,,0,0,0.0,0,0,0.0,,6.0
+2026-12-23,5. Owned Channel,EDM,edm,edm,1224_HolidayGift,(not set),FOOTWEAR,2,2,0,0.0,,0,0,0.0,0,0,0.0,,1.0
+2026-12-23,5. Owned Channel,EDM,edm,edm,EDM_Bottom,(not set),EDM_GroupPurchases,2,2,0,0.0,,0,0,0.0,0,0,0.0,,1.0
+2026-12-23,5. Owned Channel,EDM,edm,edm,EDM_Bottom,(not set),EDM_FindStore,2,2,0,0.0,,0,0,0.0,0,0,0.0,,1.0
+2026-12-23,5. Owned Channel,EDM,edm,edm,EDM_Bottom,(not set),EDM_logo,2,2,0,0.0,,0,0,0.0,0,0,0.0,,7.5
+2026-12-23,5. Owned Channel,EDM,edm,edm,EDM_TOP,(not set),EDM_Logo,2,2,0,0.0,,0,0,0.0,0,0,0.0,,2.5
+2026-12-23,5. Owned Channel,EDM,edm,banner,da,(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
+2026-12-23,5. Owned Channel,EDM,edm,edm,1004_EFW,(not set),PRODUCT,1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
+2026-12-23,5. Owned Channel,EDM,lms_ecom,edm,1008_ONLINE_EXCLUSIVE,(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,4.0
+2026-12-23,5. Owned Channel,EDM,edm,edm,0908_ROC_PANTS,(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,0.0
+2026-12-23,5. Owned Channel,EDM,email_mkt,(none),(not set),(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,2.0
+2026-12-23,5. Owned Channel,EDM,edm,edm,1224_HolidayGift,(not set),BAG,1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
+2026-12-23,5. Owned Channel,EDM,edm,edm,1228_Newyear,MAIN,CTA,1,1,0,0.0,,0,0,0.0,0,0,0.0,,5.0
+2026-12-23,5. Owned Channel,EDM,edm,edm,1228_Newyear,(not set),LOGO,1,1,0,0.0,,0,0,0.0,0,0,0.0,,15.0
+2026-12-23,5. Owned Channel,EDM,edm,edm,EDM_Bottom,(not set),EDM_Sale,1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
+2026-12-23,5. Owned Channel,EDM,edm,edm,EDM_TOP,(not set),EDM_Footwear,1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
+2026-12-23,5. Owned Channel,EDM,edm,edm,EDM_TOP,(not set),EDM_Bag,1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
+2026-12-23,5. Owned Channel,EDM,edm,organic,(organic),(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,0.0
+2026-12-23,5. Owned Channel,EDM,edm,edm,1015_FALL_SEASONOFFF,(not set),MAIN,1,1,0,0.0,,0,0,0.0,0,0,0.0,,9.0
+2026-12-23,5. Owned Channel,EDM,edm,lms_ecom,LMS_ECOM_0214_newyear,(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,0.0
+2026-12-23,5. Owned Channel,EDM,edm,edm,EDM_TOP,(not set),EDM_MEN,1,1,0,0.0,,0,0,0.0,0,0,0.0,,8.0
+2026-12-23,5. Owned Channel,EDM,dm,email,mail,(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,65.0
+2026-12-23,5. Owned Channel,Google,google,edm,1029_RAFFLE,(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,16.0
+2026-12-23,5. Owned Channel,Kakao,kakao_ch,kakao_ch,KAKAO_CH_MENU_0211_NEW_MEN,(not set),(not set),38,31,0,0.0,,0,0,0.0,0,0,0.0,,12.9
+2026-12-23,5. Owned Channel,Kakao,kakao_ch,kakao_ch,KAKAO_CH_MENU_1130_WINTERBOOTS,(not set),(not set),30,28,0,0.0,,0,0,0.0,0,0,0.0,,7.8
+2026-12-23,5. Owned Channel,Kakao,kakao_alimtalk,kakao_alimtalk,KAKAO_alimtalk,(not set),Birthday,23,23,0,0.0,,0,1,4.3,1,1,55870.0,55870.0,5.9
+2026-12-23,5. Owned Channel,Kakao,kakao_alimtalk,kakao_alimtalk,KAKAO_alimtalk,(not set),PointReminder,19,17,0,0.0,,0,3,15.8,3,3,81500.0,27167.0,13.8
+2026-12-23,5. Owned Channel,Kakao,kakao_ch,kakao_ch,KAKAO_CH_MENU_1119_OHI,(not set),(not set),16,16,0,0.0,,0,1,6.3,1,1,24000.0,24000.0,9.3
+2026-12-23,5. Owned Channel,Kakao,kakao_ch,kakao_ch,KAKAO_CH_MENU_0211_NEW_WOMEN,(not set),(not set),16,13,0,0.0,,0,0,0.0,0,0,0.0,,13.8
+2026-12-23,5. Owned Channel,Kakao,kakao_alimtalk,kakao_alimtalk,KAKAO_alimtalk,(not set),KAKAO_alimtalk_0623NEWMEMBERS_2,12,8,0,0.0,,0,4,33.3,4,4,760440.0,190110.0,29.6
+2026-12-23,5. Owned Channel,Kakao,kakao_alimtalk,kakao_alimtalk,KAKAO_alimtalk,(not set),KAKAO_alimtalk_COUPONCLOSE,11,11,0,0.0,,0,1,9.1,1,1,33220.0,33220.0,7.4
+2026-12-23,5. Owned Channel,Kakao,kakao_alimtalk,kakao_alimtalk,KAKAO_alimtalk,(not set),KAKAO_alimtalk_0623NEWMEMBERS_1,9,9,0,0.0,,0,2,22.2,2,2,205270.0,102635.0,7.8
+2026-12-23,5. Owned Channel,Kakao,kakao_alimtalk,kakao_alimtalk,KAKAO_alimtalk,(not set),PointDdayClosed,7,6,0,0.0,,0,2,28.6,2,2,230800.0,115400.0,28.7
+2026-12-23,5. Owned Channel,Kakao,kakao_alimtalk,kakao_alimtalk,KAKAO_alimtalk,(not set),KAKAO_alimtalk_point,7,6,0,0.0,,0,1,14.3,1,1,144230.0,144230.0,34.7
+2026-12-23,5. Owned Channel,Kakao,kakao_ch,kakao_ch,KAKAO_CH_MESSAGE_261214_HOLIDAY_CTA,(not set),(not set),6,6,1,16.7,6.0,0,0,0.0,0,0,0.0,,8.7
+2026-12-23,5. Owned Channel,Kakao,kakao_ch,kakao_ch,KAKAO_CH_MENU_0728_AMBASSADOR,(not set),(not set),6,6,0,0.0,,0,0,0.0,0,0,0.0,,3.8
+2026-12-23,5. Owned Channel,Kakao,kakao_coupon,kakao_coupon_welcom,KAKAO_CH_event,(not set),kakao_coupon_welcom,5,5,0,0.0,,0,0,0.0,0,0,0.0,,5.8
+2026-12-23,5. Owned Channel,Kakao,kakao_alimtalk,kakao_alimtalk,KAKAO_alimtalk,(not set),CoupounDdayClosed,5,5,0,0.0,,0,0,0.0,0,0,0.0,,7.0
+2026-12-23,5. Owned Channel,Kakao,kakao_ch,kakao_ch,KAKAO_CH_MESSAGE_261214_HOLIDAY_MAIN,(not set),(not set),5,4,0,0.0,,0,0,0.0,0,0,0.0,,8.3
+2026-12-23,5. Owned Channel,Kakao,kakao_ch,(none),(direct),(not set),(not set),4,3,0,0.0,,0,1,25.0,1,1,8750.0,8750.0,20.7
+2026-12-23,5. Owned Channel,Kakao,kakao_alimtalk,(none),(direct),(not set),(not set),4,4,0,0.0,,0,0,0.0,0,0,0.0,,5.0
+2026-12-23,5. Owned Channel,Kakao,kakao_ch,kakao_ch,KAKAO_CH_MESSAGE_261214_HOLIDAY_2,(not set),(not set),4,4,0,0.0,,0,0,0.0,0,0,0.0,,1.5
+2026-12-23,5. Owned Channel,Kakao,lms_ecom,kakao_ch,KAKAO_CH_MESSAGE_261214_HOLIDAY_3,(not set),(not set),4,1,0,0.0,,0,0,0.0,0,0,0.0,,43.0
+2026-12-23,5. Owned Channel,Kakao,kakao_alimtalk,kakao_alimtalk,KAKAO_alimtalk,(not set),KAKAO_alimtalk_pointreview,4,3,0,0.0,,0,0,0.0,0,0,0.0,,15.0
+2026-12-23,5. Owned Channel,Kakao,kakao_alimtalk,kakao_alimtalk,KAKAO_alimtalk,(not set),(not set),3,3,0,0.0,,0,0,0.0,0,0,0.0,,7.3
+2026-12-23,5. Owned Channel,Kakao,kakao_ch,kakao_ch,KAKAO_CH_MESSAGE_261214_HOLIDAY_1,(not set),(not set),3,3,0,0.0,,0,0,0.0,0,0,0.0,,3.0
+2026-12-23,5. Owned Channel,Kakao,kakao_alimtalk,kakao_alimtalk,KAKAO_alimtalk,(not set),Restock,3,2,0,0.0,,0,0,0.0,0,0,0.0,,5.0
+2026-12-23,5. Owned Channel,Kakao,kakao_ch,kakao_ch,KAKAO_CH_MESSAGE_1206_SEASONOFF,(not set),(not set),2,2,0,0.0,,0,0,0.0,0,0,0.0,,4.5
+2026-12-23,5. Owned Channel,Kakao,lms_ecom,kakao_ch,KAKAO_CH_MESSAGE_1105_RAFFLE,(not set),(not set),2,1,0,0.0,,0,0,0.0,0,0,0.0,,7.0
+2026-12-23,5. Owned Channel,Kakao,kakao_ch,kakao_ch,KAKAO_CH_MESSAGE_1206_WINTERBOOTS,(not set),(not set),2,2,0,0.0,,0,0,0.0,0,0,0.0,,5.0
+2026-12-23,5. Owned Channel,Kakao,kakao_ch,lms_ecom,0916_FLLECE,(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,2.0
+2026-12-23,5. Owned Channel,Kakao,kakao_coupon,(none),(direct),(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,10.0
+2026-12-23,5. Owned Channel,Kakao,kakao_alimtalk,banner,"[PF]전환_회원가입(1865MF,유사1-3%)",(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,2.0
+2026-12-23,5. Owned Channel,Kakao,kakao_ch,referral,(referral),(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
+2026-12-23,5. Owned Channel,Kakao,kakao_chatbot,kakao_chatbot,KAKAO_chatbot_AS_FAQ,(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,4.0
+2026-12-23,5. Owned Channel,Kakao,kakao_ch,kakao_ch,KAKAO_CH_MESSAGE_1105_RAFFLE,(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,5.0
+2026-12-23,5. Owned Channel,Kakao,kakao_ch,edm,1015_FALL_SEASONOFFF,(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,0.0
+2026-12-23,5. Owned Channel,Kakao,lms_ecom,kakao_ch,KAKAO_CH_MESSAGE_1031_NEWPRODUCT,(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,7.0
+2026-12-23,5. Owned Channel,Kakao,kakao_alimtalk,kakao_ch,KAKAO_CH_MESSAGE_260612_SEASONOFF,(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,63.0
+2026-12-23,5. Owned Channel,Kakao,lms_ecom,kakao_ch,KAKAO_CH_MESSAGE_0113_NEWYEAR,(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,63.0
+2026-12-23,5. Owned Channel,Kakao,kakao_alimtalk,kakao_ch,KAKAO_CH_MESSAGE_260626_RAINBOOTS,(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,10.0
+2026-12-23,5. Owned Channel,Kakao,kakao_ch,kakao_ch,KAKAO_CH_MESSAGE_1206_FLEECE,(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,26.0
+2026-12-23,5. Owned Channel,Kakao,lms_ecom,kakao_ch,KAKAO_CH_MESSAGE_0507_EFW_STYLE2,(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,10.0
+2026-12-23,5. Owned Channel,Kakao,lms_ecom,kakao_ch,KAKAO_CH_MENU_1130_WINTERBOOTS,(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,66.0
+2026-12-23,5. Owned Channel,Kakao,kakao_ch,kakao_ch,KAKAO_CH_MESSAGE_1001,(not set),DISNEY,1,1,0,0.0,,0,0,0.0,0,0,0.0,,27.0
+2026-12-23,5. Owned Channel,Kakao,kakao_ch,kakao_ch,KAKAO_CH_MESSAGE_1120_WINTERFESTIVAL_1,(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,2.0
+2026-12-23,5. Owned Channel,Kakao,kakao_ch,kakao_ch,KAKAO_CH_MESSAGE_261214_HOLIDAY_3,(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,10.0
+2026-12-23,5. Owned Channel,Kakao,kakao_fridnstalk,kakao_fridnstalk,KAKAO_FridnsTalk_CartSale,(not set),KAKAO_FridnsTalk_CartSale,1,1,0,0.0,,0,0,0.0,0,0,0.0,,9.0
+2026-12-23,5. Owned Channel,Kakao,kakao_alimtalk,kakao_alimtalk,KAKAO_alimtalk,(not set),2ndPurchase,1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
+2026-12-23,5. Owned Channel,LMS,lms_ecom,lms_ecom,LMS_ECOM_1221_snow_winter,(not set),LMS_ECOM_1221_snow_winter,111,93,0,0.0,,0,2,1.8,2,2,154900.0,77450.0,8.5
+2026-12-23,5. Owned Channel,LMS,lms_ecom,(none),(direct),(not set),(not set),12,8,0,0.0,,0,0,0.0,0,0,0.0,,5.6
+2026-12-23,5. Owned Channel,LMS,lms_ecom,lms_ecom,LMS_ECOM_1217starwars,(not set),LMS_ECOM_1217starwars,8,6,0,0.0,,0,0,0.0,0,0,0.0,,3.8
+2026-12-23,5. Owned Channel,LMS,lms_ecom,lms_ecom,1026_ONLINE_EXCLUSIVE,(not set),PURCHASE,4,3,0,0.0,,0,0,0.0,0,0,0.0,,8.7
+2026-12-23,5. Owned Channel,LMS,lms_ecom,lms_ecom,1122_WinterSeasonOFF,(not set),1year_login,4,2,0,0.0,,0,0,0.0,0,0,0.0,,3.5
+2026-12-23,5. Owned Channel,LMS,lms_ecom,lms_ecom,1203_WINTER_SEASONOFF,(not set),1YEARPURCHASE,3,3,0,0.0,,0,0,0.0,0,0,0.0,,6.3
+2026-12-23,5. Owned Channel,LMS,lms_ecom,lms_ecom,LMS_ECOM_NEWMEMBER,(not set),LMS_ECOM_NEW5000,3,2,0,0.0,,0,0,0.0,0,0,0.0,,3.0
+2026-12-23,5. Owned Channel,LMS,lms_ecom,lms_ecom,1128_winterfestival_lastcall,(not set),MAIN,3,1,0,0.0,,0,0,0.0,0,0,0.0,,42.0
+2026-12-23,5. Owned Channel,LMS,lms_ecom,lms_ecom,1107_ONLINE_PROMOTION,(not set),MAIN,2,2,0,0.0,,0,0,0.0,0,0,0.0,,1.5
+2026-12-23,5. Owned Channel,LMS,lms_ecom,lms_ecom,1122_WinterSeasonOFF,(not set),1month,2,2,0,0.0,,0,0,0.0,0,0,0.0,,1.5
+2026-12-23,5. Owned Channel,LMS,lms_ecom,lms_ecom,1203_WINTER_SEASONOFF,(not set),1YEARLOGIN,2,2,0,0.0,,0,0,0.0,0,0,0.0,,0.5
+2026-12-23,5. Owned Channel,LMS,lms_ecom,lms_ecom,LMS_ECOM_1221_snow_winter,(not set),(not set),2,1,0,0.0,,0,0,0.0,0,0,0.0,,19.0
+2026-12-23,5. Owned Channel,LMS,lms_ecom,lms_ecom,1021_FREEZE_BRANDTALK,(not set),FLEECE,2,1,0,0.0,,0,0,0.0,0,0,0.0,,12.0
+2026-12-23,5. Owned Channel,LMS,lms_ecom,lms_ecom,LMS_ECOM_NEWMEMBER,(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,27.0
+2026-12-23,5. Owned Channel,LMS,lms_ecom,lms_ecom,1118_Winter_seasonoff_teaser,(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,12.0
+2026-12-23,5. Owned Channel,LMS,lms_ecom,lms_ecom,1112_HEAVY_DOWN,(not set),DOWN_PURCHASE_MAIN,1,1,0,0.0,,0,0,0.0,0,0,0.0,,0.0
+2026-12-23,5. Owned Channel,LMS,lms_ecom,lms_ecom,1203_WINTER_SEASONOFF,(not set),2YEARPURCHASE,1,1,0,0.0,,0,0,0.0,0,0,0.0,,4.0
+2026-12-23,5. Owned Channel,LMS,lms_ecom,lms_ecom,offline_point_disappear_noticed,(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
+2026-12-23,5. Owned Channel,LMS,lms_ecom,(none),(not set),(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
+2026-12-23,5. Owned Channel,LMS,lms_ecom,lms_ecom,1118_Winter_seasonoff_teaser,(not set),main,1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
+2026-12-23,5. Owned Channel,LMS,lms_ecom,lms_ecom,LMS_ECOM_0401_springhiking,(not set),LMS_ECOM_0401_springhiking,1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
+2026-12-23,5. Owned Channel,LMS,ecom,ecom,LMS_ECOM_0403_packable,(not set),LMS_ECOM_0403_packable?cmpmid=hasonmon,1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
+2026-12-23,5. Owned Channel,LMS,lms_ecom,lms_ecom_0424_familygift,LMS_ECOM_0424_FamilyGift,(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
+2026-12-23,5. Owned Channel,LMS,lms_ecom,lms_ecom,LMS_ECOM_0529,(not set),BAHAMA30th,1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
+2026-12-23,5. Owned Channel,LMS,lms_ecom,lms_ecom,LMS_ECOM_0821_EFW,(not set),LMS_ECOM_0821_EFW,1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
+2026-12-23,5. Owned Channel,LMS,lms_ecom,lms_ecom,LMS_ECOM_1020_FallSeasonOff,(not set),LMS_ECOM_1020_FallSeasonOff,1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
+2026-12-23,5. Owned Channel,LMS,lms_ecom,lms_ecom,LMS_ECOM_1020_fleece,(not set),LMS_ECOM_1020_fleece,1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
+2026-12-23,5. Owned Channel,LMS,lms_ecom,lms_ecom,LMS_ECOM_1027_Raffle,(not set),LMS_ECOM_1027_Raffle,1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
+2026-12-23,5. Owned Channel,LMS,lms_ecom,lms_ecom,1003_DISNEY,(not set),DISNEY_PURCHASE,1,1,0,0.0,,0,0,0.0,0,0,0.0,,2.0
+2026-12-23,5. Owned Channel,Meta,meta,lms_ecom_0416_family,LMS_ECOM_200416_family,(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
+2026-12-23,5. Owned Channel,Meta,meta,lms_ecom,LMS_ECOM_1215_holiday,(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,23.0
+2026-12-23,5. Owned Channel,Meta,lms_ecom,kakao_ch,KAKAO_CH_MESSAGE_0831_lightdown,(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,4.0
+2026-12-23,5. Owned Channel,Naver,lms_ecom,cpc,naver_brandsearch_mobile,(not set),(not set),2,1,0,0.0,,0,0,0.0,0,0,0.0,,2.0
+2026-12-23,5. Owned Channel,Naver,naverbs,lms_ecom,LMS_ECOM_1217starwars,(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,0.0
+2026-12-23,5. Owned Channel,Naver,kakao_ch,cpc,naver_brandsearch_mobile,thumbnail3,컬럼비아바지,1,1,0,0.0,,0,0,0.0,0,0,0.0,,8.0
+2026-12-23,6. etc,Other,(not set),(not set),(not set),(not set),(not set),1920,1721,14,0.7,28.2,5,23,1.2,23,23,3098640.0,134723.0,4.6
 2026-12-22,1. Awareness,Meta,meta_bd,meta_bd,META_BD_HEAVYDOWN,120255429848910440,PROMOTION,1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
 2026-12-22,2. Paid Ad,Criteo,criteo,banner,da,(not set),(not set),1155,1017,2,0.2,62.5,2,5,0.4,5,5,479120.0,95824.0,4.0
 2026-12-22,2. Paid Ad,Criteo,criteo,display,방문_하이브리드 오디언스,(not set),(not set),9,7,0,0.0,,0,0,0.0,0,0,0.0,,3.6
@@ -106,7 +639,7 @@
 2026-12-22,2. Paid Ad,Meta,meta,banner,"[PF]전환_상시(2565MF,방문자180일)",261015_meta_전환_n_pf_시즌오프_이미지_5,120254093631020427,1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
 2026-12-22,2. Paid Ad,Meta,meta,banner,"[PF]전환_상시(2565MF,방문자180일)",261120_meta_전환_n_pf_윈터페스티벌_이미지_5,120254093631020427,1,1,0,0.0,,0,0,0.0,0,0,0.0,,4.0
 2026-12-22,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,homelink,컬럼비아,607,500,6,1.0,41.3,2,14,2.3,15,15,1667990.0,119142.0,13.1
-2026-12-22,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_pc,homelink,컬럼비아,366,279,7,1.9,32.3,5,7,1.9,8,8,1066540.0,152363.0,10.2
+2026-12-22,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_pc,homelink,컬럼비아,366,279,7,1.9,32.3,6,7,1.9,8,8,1066540.0,152363.0,10.2
 2026-12-22,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,homelink,콜롬비아패딩,128,113,1,0.8,18.0,0,1,0.8,1,1,269100.0,269100.0,11.8
 2026-12-22,2. Paid Ad,Naver,naver,cpc,naversa_mo,brand,콜롬비아,119,98,8,6.7,45.0,5,5,4.2,6,6,1007130.0,201426.0,13.7
 2026-12-22,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,image,컬럼비아,89,81,2,2.2,23.0,1,2,2.2,2,2,280100.0,140050.0,9.5
@@ -223,7 +756,7 @@
 2026-12-22,2. Paid Ad,Naver,naver,cpc,naversa_pc,(not set),컬럼비아스포츠웨어코리아,2,1,0,0.0,,0,0,0.0,0,0,0.0,,31.0
 2026-12-22,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,homelink,콜럼비아등산화,2,1,0,0.0,,0,0,0.0,0,0,0.0,,6.0
 2026-12-22,2. Paid Ad,Naver,naver,cpc,naversa_mo,hikingshoes,콜롬비아등산화,2,1,0,0.0,,0,0,0.0,0,0,0.0,,6.0
-2026-12-22,2. Paid Ad,Naver,naver,cpc,naversa_mo,down,컬럼비아롱패딩,2,2,1,50.0,28.0,0,0,0.0,0,0,0.0,,16.5
+2026-12-22,2. Paid Ad,Naver,naver,cpc,naversa_mo,down,컬럼비아롱패딩,2,2,1,50.0,28.0,1,0,0.0,0,0,0.0,,16.5
 2026-12-22,2. Paid Ad,Naver,naver,cpc,naversa_mo,sub_link2,brand,2,1,0,0.0,,0,0,0.0,0,0,0.0,,32.0
 2026-12-22,2. Paid Ad,Naver,naver,cpc,naversa_mo,down,컬럼비아남성패딩,2,2,0,0.0,,0,0,0.0,0,0,0.0,,6.0
 2026-12-22,2. Paid Ad,Naver,naver,cpc,naversa_mo,down,컬럼비아패딩,2,2,0,0.0,,0,0,0.0,0,0,0.0,,4.0
@@ -321,7 +854,7 @@
 2026-12-22,2. Paid Ad,Naver,naver,cpc,naversa_mo,pants,(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,55.0
 2026-12-22,2. Paid Ad,Naver,m.search.daum.net,cpc,naversa_mo,(not set),backpack,1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
 2026-12-22,2. Paid Ad,Other,adwords,ppc,[PF_Pmax] 컬럼비아 상시,(not set),(not set),2485,2215,5,0.2,37.4,1,9,0.4,12,12,2138720.0,237636.0,3.9
-2026-12-22,2. Paid Ad,Other,adwords,ppc,[PF_SA] 컬럼비아 상시,(not set),컬럼비아,97,75,2,2.1,26.5,0,3,3.1,3,3,359420.0,119807.0,10.2
+2026-12-22,2. Paid Ad,Other,adwords,ppc,[PF_SA] 컬럼비아 상시,(not set),컬럼비아,97,75,2,2.1,26.5,1,3,3.1,3,3,359420.0,119807.0,10.2
 2026-12-22,2. Paid Ad,Other,adwords,ppc,[PF_SA] 컬럼비아 상시,(not set),columbia,78,66,0,0.0,,0,0,0.0,0,0,0.0,,5.9
 2026-12-22,2. Paid Ad,Other,adwords,ppc,[PF_SA] 컬럼비아 상시,(not set),컬럼비아패딩,66,54,0,0.0,,0,1,1.5,1,1,23410.0,23410.0,7.6
 2026-12-22,2. Paid Ad,Other,chatgpt.com,ai-assistant,(ai-assistant),(not set),(not set),65,54,1,1.5,9.0,0,1,1.5,1,1,160380.0,160380.0,3.3
@@ -349,7 +882,7 @@
 2026-12-22,2. Paid Ad,Other,adwords,ppc,[PF_SA] 컬럼비아 상시,(not set),콜롬비아코리아,1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
 2026-12-22,2. Paid Ad,Other,adwords,ppc,pmax,(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,3.0
 2026-12-22,2. Paid Ad,Other,m.danawa.com,referral,(referral),(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
-2026-12-22,3. Organic Traffic,Google,google,organic,(organic),(not set),(not provided),309,260,4,1.3,16.5,1,2,0.6,2,2,222190.0,111095.0,5.4
+2026-12-22,3. Organic Traffic,Google,google,organic,(organic),(not set),(not provided),309,260,4,1.3,16.5,2,2,0.6,2,2,222190.0,111095.0,5.4
 2026-12-22,3. Organic Traffic,Google,youtube.com,referral,(referral),(not set),(not set),7,5,0,0.0,,0,0,0.0,0,0,0.0,,1.4
 2026-12-22,3. Organic Traffic,Google,gemini.google.com,ai-assistant,(ai-assistant),(not set),(not set),5,5,0,0.0,,0,0,0.0,0,0,0.0,,5.6
 2026-12-22,3. Organic Traffic,Google,google,(none),(direct),(not set),(not set),4,4,0,0.0,,0,0,0.0,0,0,0.0,,6.5
@@ -130956,584 +131489,3 @@
 2025-12-24,5. Owned Channel,Naver,lms_ecom,shopping_ad,(referral),(not set),(not set),2,1,0,0.0,,0,1,50.0,1,1,110480.0,110480.0,31.0
 2025-12-24,5. Owned Channel,Naver,lms_ecom,cpc,naver_brandsearch_mobile,(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,15.0
 2025-12-24,6. etc,Other,(not set),(not set),(not set),(not set),(not set),975,854,13,1.3,23.6,7,12,1.2,12,12,1496680.0,124723.0,4.6
-2025-12-23,1. Awareness,Google,youtube_bd,yt,EFW_WINTER,EFW_WINTER,(not set),3,2,0,0.0,,0,0,0.0,0,0,0.0,,4.0
-2025-12-23,1. Awareness,Meta,meta_bd,mt,EFW_WINTER,EFW_WINTER,(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
-2025-12-23,2. Paid Ad,Blind,blind,da,blind_onedayspecial,winterfestival,winterfestival,1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
-2025-12-23,2. Paid Ad,Criteo,criteo,banner,lf,(not set),lf_wso,336,316,0,0.0,,0,3,0.9,3,3,260160.0,86720.0,5.0
-2025-12-23,2. Paid Ad,Criteo,criteo,banner,da,(not set),(not set),301,264,0,0.0,,0,1,0.3,1,1,77400.0,77400.0,3.7
-2025-12-23,2. Paid Ad,Criteo,ads.as.criteo.com,banner,lf,(not set),lf_wso,21,21,0,0.0,,0,0,0.0,0,0,0.0,,7.6
-2025-12-23,2. Paid Ad,Criteo,criteo,banner,da,(not set),lf_coupon,1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
-2025-12-23,2. Paid Ad,Google,google,cpc,pmax,(not set),(not set),720,625,1,0.1,66.0,1,7,1.0,8,8,1010640.0,144377.0,5.6
-2025-12-23,2. Paid Ad,Google,google,cpc,sa,(not set),컬럼비아,234,195,3,1.3,18.3,1,8,3.4,14,14,676340.0,84543.0,10.6
-2025-12-23,2. Paid Ad,Google,google,cpc,sa,(not set),콜럼비아,43,39,0,0.0,,0,0,0.0,0,0,0.0,,8.8
-2025-12-23,2. Paid Ad,Google,google,cpc,sa,(not set),컬럼비아아울렛,34,30,0,0.0,,0,1,2.9,1,1,93580.0,93580.0,8.2
-2025-12-23,2. Paid Ad,Google,google,cpc,sa,(not set),columbia,31,25,0,0.0,,0,1,3.2,4,4,356200.0,356200.0,13.2
-2025-12-23,2. Paid Ad,Google,google,cpc,sa,(not set),남성패딩,21,20,0,0.0,,0,0,0.0,0,0,0.0,,2.7
-2025-12-23,2. Paid Ad,Google,google,cpc,sa,(not set),(not set),16,14,1,6.3,23.0,0,0,0.0,0,0,0.0,,8.6
-2025-12-23,2. Paid Ad,Google,google,cpc,demand,(not set),(not set),13,13,0,0.0,,0,0,0.0,0,0,0.0,,4.5
-2025-12-23,2. Paid Ad,Google,google,cpc,sa,(not set),여성패딩,12,9,1,8.3,19.0,1,1,8.3,1,1,280780.0,280780.0,5.8
-2025-12-23,2. Paid Ad,Google,google,cpc,sa,(not set),블랙야크,8,8,0,0.0,,0,0,0.0,0,0,0.0,,2.1
-2025-12-23,2. Paid Ad,Google,google,cpc,[PF_SA] 컬럼비아 상시,(not set),(not set),7,5,0,0.0,,0,0,0.0,0,0,0.0,,7.2
-2025-12-23,2. Paid Ad,Google,google,cpc,sa,(not set),컬럼비아스포츠,6,6,0,0.0,,0,0,0.0,0,0,0.0,,6.7
-2025-12-23,2. Paid Ad,Google,google,cpc,[PF_Pmax] 컬럼비아 상시,(not set),(not set),5,3,0,0.0,,0,0,0.0,0,0,0.0,,8.7
-2025-12-23,2. Paid Ad,Google,google,cpc,sa,(not set),후리스,4,4,0,0.0,,0,0,0.0,0,0,0.0,,1.3
-2025-12-23,2. Paid Ad,Google,google,cpc,sa,(not set),코오롱,4,4,0,0.0,,0,0,0.0,0,0,0.0,,3.5
-2025-12-23,2. Paid Ad,Google,google,cpc,sa,(not set),컬럼비아코리아,4,4,1,25.0,24.0,0,0,0.0,0,0,0.0,,10.5
-2025-12-23,2. Paid Ad,Google,google,cpc,sa,(not set),케이투,3,3,0,0.0,,0,0,0.0,0,0,0.0,,9.7
-2025-12-23,2. Paid Ad,Google,google,cpc,sa,(not set),네파,3,3,0,0.0,,0,0,0.0,0,0,0.0,,2.0
-2025-12-23,2. Paid Ad,Google,google,cpc,sa,(not set),코오롱스포츠,2,2,0,0.0,,0,0,0.0,0,0,0.0,,3.0
-2025-12-23,2. Paid Ad,Google,google,cpc,sa,(not set),스노우피크,2,2,0,0.0,,0,0,0.0,0,0,0.0,,41.0
-2025-12-23,2. Paid Ad,Google,google,cpc,sa,(not set),머렐,2,2,0,0.0,,0,0,0.0,0,0,0.0,,5.5
-2025-12-23,2. Paid Ad,Google,google,cpc,sa,(not set),남성등산화,2,2,0,0.0,,0,0,0.0,0,0,0.0,,12.5
-2025-12-23,2. Paid Ad,Google,google,cpc,sa,(not set),컬럼비아온라인,2,2,0,0.0,,0,0,0.0,0,0,0.0,,3.5
-2025-12-23,2. Paid Ad,Google,google,cpc,sa,(not set),파타고니아,1,1,0,0.0,,0,0,0.0,0,0,0.0,,3.0
-2025-12-23,2. Paid Ad,Google,google,cpc,sa,(not set),몽벨,1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
-2025-12-23,2. Paid Ad,Google,google,cpc,sa,(not set),콜롬비아아울렛,1,1,0,0.0,,0,0,0.0,0,0,0.0,,3.0
-2025-12-23,2. Paid Ad,Google,google,cpc,sa,(not set),콜롬비아몰,1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
-2025-12-23,2. Paid Ad,Google,google,cpc,sa,(not set),아이더,1,1,0,0.0,,0,0,0.0,0,0,0.0,,2.0
-2025-12-23,2. Paid Ad,Google,google,cpc,sa,(not set),sa_sublink,1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
-2025-12-23,2. Paid Ad,Google,google,cpc,sa,(not set),아크테릭스,1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
-2025-12-23,2. Paid Ad,Google,google,cpc,sa,(not set),컬럼비아등산화,1,1,0,0.0,,0,0,0.0,0,0,0.0,,8.0
-2025-12-23,2. Paid Ad,Kakao,kakao,da,bizboard,(not set),winseasonoff,482,463,0,0.0,,0,0,0.0,0,0,0.0,,3.3
-2025-12-23,2. Paid Ad,Kakao,kakao,da,bizboard,(not set),holiday,276,255,0,0.0,,0,3,1.1,3,3,528650.0,176217.0,4.6
-2025-12-23,2. Paid Ad,Kakao,kakao,da,bizboard,(not set),winterfestival,5,4,0,0.0,,0,0,0.0,0,0,0.0,,4.0
-2025-12-23,2. Paid Ad,Kakao,kakao,banner,lf,(not set),lf_wso,2,2,0,0.0,,0,0,0.0,0,0,0.0,,5.0
-2025-12-23,2. Paid Ad,Meta,meta,banner,컬럼비아_DPA_240530,카탈로그_240530,120212662727070427,377,347,4,1.1,9.5,1,2,0.5,2,2,62630.0,31315.0,3.3
-2025-12-23,2. Paid Ad,Meta,meta,banner,"[PF]전환_상시(2565MF,논타겟)",251215_meta_A+SC_n_pf_홀리데이_혜택_혜택_이미지_1 - 사본,120216081105180427,121,120,0,0.0,,0,0,0.0,0,0,0.0,,2.5
-2025-12-23,2. Paid Ad,Meta,ig,social,(referral),link_in_bio,(not set),94,94,0,0.0,,0,0,0.0,0,0,0.0,,6.1
-2025-12-23,2. Paid Ad,Meta,meta,banner,"[PF]A+SC_상시(1865MF,구매+장바구니)",251215_meta_A+SC_n_pf_홀리데이_혜택_혜택_이미지_1 - 사본 - 사본,120240426619600427,92,89,1,1.1,14.0,0,0,0.0,0,0,0.0,,3.5
-2025-12-23,2. Paid Ad,Meta,ig,paid,6920270726332,6920270800332,6920270739132,84,84,0,0.0,,0,0,0.0,0,0,0.0,,2.5
-2025-12-23,2. Paid Ad,Meta,meta,banner,"[PF]A SC_상시(1865MF,구매 장바구니)",251215_meta_A SC_n_pf_홀리데이_혜택_혜택_이미지_1 - 사본 - 사본,120240426619600427,77,65,0,0.0,,0,0,0.0,0,0,0.0,,2.2
-2025-12-23,2. Paid Ad,Meta,meta,banner,"[PF]A+SC_상시(1865MF,논타겟)",251215_meta_A+SC_n_pf_홀리데이_혜택_혜택_이미지_1,120219108884710427,62,60,0,0.0,,0,0,0.0,0,0,0.0,,2.3
-2025-12-23,2. Paid Ad,Meta,ig,paid,6921519774332,6921519774132,6921519774532,60,53,1,1.7,63.0,1,1,1.7,1,1,57000.0,57000.0,5.1
-2025-12-23,2. Paid Ad,Meta,ig,paid,6920272129332,6920272205332,6920272143132,49,49,0,0.0,,0,0,0.0,0,0,0.0,,1.8
-2025-12-23,2. Paid Ad,Meta,meta,banner,"[PF]전환_상시(2565MF,논타겟)",251215_meta_A SC_n_pf_홀리데이_혜택_혜택_이미지_1 - 사본,120216081105180427,42,37,1,2.4,8.0,0,0,0.0,0,0,0.0,,3.6
-2025-12-23,2. Paid Ad,Meta,meta,banner,"[PF]A SC_상시(1865MF,논타겟)",251215_meta_A SC_n_pf_홀리데이_혜택_혜택_이미지_1,120219108884710427,26,25,0,0.0,,0,0,0.0,0,0,0.0,,2.0
-2025-12-23,2. Paid Ad,Meta,meta,banner,"[PF]전환_상시(2565MF,논타겟)",251204_meta_A+SC_n_pf_윈터시즌오프_제품_혜택_이미지_2 - 사본,120216081105180427,26,26,0,0.0,,0,0,0.0,0,0,0.0,,2.3
-2025-12-23,2. Paid Ad,Meta,meta,banner,"[PF]A+SC_상시(1865MF,논타겟)",250924_meta_A+SC_n_pf_플리스_연출_제품_이미지_2,120219108884710427,25,24,0,0.0,,0,0,0.0,0,0,0.0,,2.8
-2025-12-23,2. Paid Ad,Meta,meta,banner,"[PF]전환_상시(2565MF,논타겟)",251204_meta_A+SC_n_pf_윈터시즌오프_제품_혜택_이미지_5 - 사본,120216081105180427,25,24,0,0.0,,0,0,0.0,0,0,0.0,,2.0
-2025-12-23,2. Paid Ad,Meta,meta,banner,"[PF]A SC_스타워즈(1865MF,관심사T)",251212_meta_A SC_n_pf_스타워즈_제품_제품_이미지_2,120241686802160427,24,19,0,0.0,,0,0,0.0,0,0,0.0,,2.7
-2025-12-23,2. Paid Ad,Meta,meta,banner,"[PF]전환_상시(2565MF,논타겟)",250924_meta_A+SC_n_pf_플리스_연출_제품_이미지_2 - 사본 - 사본,120216081105180427,22,20,0,0.0,,0,0,0.0,0,0,0.0,,3.5
-2025-12-23,2. Paid Ad,Meta,meta,banner,"[PF]A+SC_스타워즈(1865MF,관심사T)",251212_meta_A+SC_n_pf_스타워즈_제품_제품_이미지_2,120241686802160427,21,21,0,0.0,,0,0,0.0,0,0,0.0,,2.0
-2025-12-23,2. Paid Ad,Meta,meta,banner,"[PF]A+SC_상시(1865MF,논타겟)",251204_meta_A+SC_n_pf_윈터시즌오프_제품_혜택_이미지_2,120219108884710427,20,17,0,0.0,,0,0,0.0,0,0,0.0,,3.7
-2025-12-23,2. Paid Ad,Meta,meta,banner,"[PF]전환_상시(2565MF,논타겟)",251027_meta_A+SC_n_pf_팬츠_제품_제품_이미지_1 - 사본,120216081105180427,20,19,0,0.0,,0,0,0.0,0,0,0.0,,3.5
-2025-12-23,2. Paid Ad,Meta,meta,banner,"[PF]A+SC_상시(1865MF,구매+장바구니)",251027_meta_A+SC_n_pf_팬츠_제품_제품_이미지_1 - 사본,120240426619600427,18,18,0,0.0,,0,0,0.0,0,0,0.0,,2.4
-2025-12-23,2. Paid Ad,Meta,meta,banner,"[PF]A+SC_스타워즈(1865MF,관심사T)",251212_meta_A+SC_n_pf_스타워즈_모델_제품_이미지_2,120241686802160427,17,16,0,0.0,,0,0,0.0,0,0,0.0,,1.3
-2025-12-23,2. Paid Ad,Meta,meta,banner,"[PF]A SC_상시(1865MF,논타겟)",250924_meta_A SC_n_pf_플리스_연출_제품_이미지_2,120219108884710427,16,13,0,0.0,,0,0,0.0,0,0,0.0,,3.8
-2025-12-23,2. Paid Ad,Meta,meta,banner,"[PF]A+SC_상시(1865MF,구매+장바구니)",251204_meta_A+SC_n_pf_윈터시즌오프_제품_혜택_이미지_7 - 사본,120240426619600427,16,16,0,0.0,,0,0,0.0,0,0,0.0,,2.1
-2025-12-23,2. Paid Ad,Meta,meta,banner,"[PF]A+SC_상시(1865MF,구매+장바구니)",250924_meta_A+SC_n_pf_플리스_연출_제품_이미지_2 - 사본,120240426619600427,16,15,0,0.0,,0,0,0.0,0,0,0.0,,2.9
-2025-12-23,2. Paid Ad,Meta,meta,banner,"[PF]A+SC_상시(1865MF,논타겟)",251117_meta_A+SC_n_pf_그래놀라_모델_제품_이미지_1,120219108884710427,16,15,0,0.0,,0,0,0.0,0,0,0.0,,3.5
-2025-12-23,2. Paid Ad,Meta,meta,banner,"[PF]A+SC_상시(1865MF,논타겟)",251204_meta_A+SC_n_pf_윈터시즌오프_제품_혜택_이미지_5,120219108884710427,15,15,0,0.0,,0,0,0.0,0,0,0.0,,2.5
-2025-12-23,2. Paid Ad,Meta,meta,banner,"[PF]전환_상시(2565MF,논타겟)",251204_meta_A SC_n_pf_윈터시즌오프_제품_혜택_이미지_5 - 사본,120216081105180427,14,14,0,0.0,,0,0,0.0,0,0,0.0,,1.2
-2025-12-23,2. Paid Ad,Meta,meta,banner,"[PF]A+SC_상시(1865MF,구매+장바구니)",251204_meta_A+SC_n_pf_윈터시즌오프_제품_혜택_이미지_4 - 사본,120240426619600427,13,13,0,0.0,,0,0,0.0,0,0,0.0,,1.4
-2025-12-23,2. Paid Ad,Meta,meta,banner,"[PF]A+SC_상시(1865MF,논타겟)",251027_meta_A+SC_n_pf_팬츠_제품_제품_이미지_2,120219108884710427,13,13,0,0.0,,0,0,0.0,0,0,0.0,,2.8
-2025-12-23,2. Paid Ad,Meta,meta,banner,"[PF]A+SC_상시(1865MF,논타겟)",251204_meta_A+SC_n_pf_윈터시즌오프_혜택_혜택_이미지,120219108884710427,12,12,0,0.0,,0,1,8.3,1,1,62300.0,62300.0,8.2
-2025-12-23,2. Paid Ad,Meta,meta,banner,"[PF]A+SC_상시(1865MF,논타겟)",251204_meta_A+SC_n_pf_윈터시즌오프_제품_혜택_이미지_1,120219108884710427,11,11,0,0.0,,0,0,0.0,0,0,0.0,,2.5
-2025-12-23,2. Paid Ad,Meta,meta,banner,"[PF]A SC_상시(1865MF,구매 장바구니)",251027_meta_A SC_n_pf_팬츠_제품_제품_이미지_1 - 사본,120240426619600427,11,11,0,0.0,,0,0,0.0,0,0,0.0,,1.1
-2025-12-23,2. Paid Ad,Meta,meta,banner,"[PF]A SC_상시(1865MF,구매 장바구니)",251204_meta_A SC_n_pf_윈터시즌오프_제품_혜택_이미지_7 - 사본,120240426619600427,11,8,0,0.0,,0,0,0.0,0,0,0.0,,1.4
-2025-12-23,2. Paid Ad,Meta,meta,banner,"[PF]A+SC_스타워즈(1865MF,관심사T)",251212_meta_A+SC_n_pf_스타워즈_모델_제품_이미지_3,120241686802160427,11,10,0,0.0,,0,0,0.0,0,0,0.0,,2.2
-2025-12-23,2. Paid Ad,Meta,meta,banner,"[PF]전환_상시(2565MF,논타겟)",251204_meta_전환_n_pf_윈터시즌오프_제품_혜택_이미지_1,120216081105180427,10,10,0,0.0,,0,0,0.0,0,0,0.0,,2.1
-2025-12-23,2. Paid Ad,Meta,meta,banner,"[PF]A+SC_상시(1865MF,구매+장바구니)",251125_meta_A+SC_n_pf_어메이즈퍼프_제품_혜택_이미지_2 - 사본,120240426619600427,10,10,0,0.0,,0,0,0.0,0,0,0.0,,4.0
-2025-12-23,2. Paid Ad,Meta,meta,banner,"[PF]A+SC_상시(1865MF,구매+장바구니)",251204_meta_A+SC_n_pf_윈터시즌오프_제품_혜택_이미지_5 - 사본,120240426619600427,10,10,0,0.0,,0,0,0.0,0,0,0.0,,1.2
-2025-12-23,2. Paid Ad,Meta,meta,banner,"[PF]A+SC_상시(1865MF,논타겟)",251219_meta_A+SC_n_pf_윈터시즌오프_혜택_혜택_이미지_2,120219108884710427,9,9,0,0.0,,0,1,11.1,1,1,101390.0,101390.0,2.6
-2025-12-23,2. Paid Ad,Meta,meta,banner,"[PF]A SC_스타워즈(1865MF,관심사T)",251212_meta_A SC_n_pf_스타워즈_모델_제품_이미지_2,120241686802160427,8,6,0,0.0,,0,0,0.0,0,0,0.0,,4.3
-2025-12-23,2. Paid Ad,Meta,meta,banner,"[PF]A SC_스타워즈(1865MF,관심사T)",251212_meta_A SC_n_pf_스타워즈_제품_제품_이미지_1,120241686802160427,8,7,0,0.0,,0,0,0.0,0,0,0.0,,8.9
-2025-12-23,2. Paid Ad,Meta,meta,banner,"[PF]전환_상시(2565MF,논타겟)",251219_meta_전환_n_pf_윈터시즌오프_혜택_혜택_이미지_2,120216081105180427,8,8,0,0.0,,0,0,0.0,0,0,0.0,,2.8
-2025-12-23,2. Paid Ad,Meta,meta,banner,"[PF]A SC_스타워즈(1865MF,관심사T)",251212_meta_A SC_n_pf_스타워즈_모델_제품_이미지_3,120241686802160427,8,8,0,0.0,,0,0,0.0,0,0,0.0,,2.3
-2025-12-23,2. Paid Ad,Meta,meta,banner,"[PF]A+SC_상시(1865MF,구매+장바구니)",251219_meta_A+SC_n_pf_윈터시즌오프_혜택_혜택_이미지_2,120240426619600427,8,8,0,0.0,,0,0,0.0,0,0,0.0,,2.6
-2025-12-23,2. Paid Ad,Meta,meta,banner,"[PF]전환_상시(2565MF,논타겟)",251204_meta_A SC_n_pf_윈터시즌오프_제품_혜택_이미지_2 - 사본,120216081105180427,7,5,0,0.0,,0,0,0.0,0,0,0.0,,3.2
-2025-12-23,2. Paid Ad,Meta,meta,banner,"[PF]A+SC_상시(1865MF,논타겟)",251204_meta_A+SC_n_pf_윈터시즌오프_제품_혜택_이미지_4,120219108884710427,7,7,0,0.0,,0,0,0.0,0,0,0.0,,3.4
-2025-12-23,2. Paid Ad,Meta,meta,banner,"[PF]A+SC_스타워즈(1865MF,관심사T)",251212_meta_A+SC_n_pf_스타워즈_제품_제품_이미지_1,120241686802160427,7,7,1,14.3,11.0,0,0,0.0,0,0,0.0,,2.6
-2025-12-23,2. Paid Ad,Meta,meta,banner,"[PF]A SC_상시(1865MF,구매 장바구니)",250924_meta_A SC_n_pf_플리스_연출_제품_이미지_2 - 사본,120240426619600427,7,7,2,28.6,52.0,0,0,0.0,0,0,0.0,,16.0
-2025-12-23,2. Paid Ad,Meta,meta,banner,"[PF]A SC_상시(1865MF,구매 장바구니)",251125_meta_A SC_n_pf_어메이즈퍼프_제품_혜택_이미지_2 - 사본,120240426619600427,6,4,0,0.0,,0,0,0.0,0,0,0.0,,3.5
-2025-12-23,2. Paid Ad,Meta,meta,banner,"[PF]A SC_상시(1865MF,논타겟)",251204_meta_A SC_n_pf_윈터시즌오프_제품_혜택_이미지_1,120219108884710427,5,4,0,0.0,,0,0,0.0,0,0,0.0,,3.0
-2025-12-23,2. Paid Ad,Meta,meta,banner,"[PF]A SC_상시(1865MF,구매 장바구니)",251204_meta_A SC_n_pf_윈터시즌오프_제품_혜택_이미지_4 - 사본,120240426619600427,5,5,0,0.0,,0,0,0.0,0,0,0.0,,3.0
-2025-12-23,2. Paid Ad,Meta,meta,banner,"[PF]전환_상시(2565MF,논타겟)",251204_meta_A+SC_n_pf_윈터시즌오프_제품_혜택_이미지_4 - 사본,120216081105180427,5,5,0,0.0,,0,0,0.0,0,0,0.0,,2.4
-2025-12-23,2. Paid Ad,Meta,meta,banner,"[PF]A SC_상시(1865MF,논타겟)",251204_meta_A SC_n_pf_윈터시즌오프_제품_혜택_이미지_5,120219108884710427,5,5,0,0.0,,0,0,0.0,0,0,0.0,,2.4
-2025-12-23,2. Paid Ad,Meta,facebook,banner,da,catalog,(not set),5,5,0,0.0,,0,0,0.0,0,0,0.0,,1.0
-2025-12-23,2. Paid Ad,Meta,meta,banner,"[PF]A SC_상시(1865MF,구매 장바구니)",251219_meta_A SC_n_pf_윈터시즌오프_혜택_혜택_이미지_2,120240426619600427,5,5,0,0.0,,0,0,0.0,0,0,0.0,,4.8
-2025-12-23,2. Paid Ad,Meta,meta,banner,"[PF]전환_상시(2565MF,논타겟)",251204_meta_A+SC_n_pf_윈터시즌오프_제품_혜택_이미지_7 - 사본,120216081105180427,5,5,0,0.0,,0,0,0.0,0,0,0.0,,1.0
-2025-12-23,2. Paid Ad,Meta,meta,banner,"[PF]전환_상시(2565MF,논타겟)",251204_meta_A+SC_n_pf_윈터시즌오프_제품_혜택_이미지_5 - 사본,(not set),4,3,0,0.0,,0,0,0.0,0,0,0.0,,2.7
-2025-12-23,2. Paid Ad,Meta,meta,banner,"[PF]A SC_상시(1865MF,구매 장바구니)",251204_meta_A SC_n_pf_윈터시즌오프_제품_혜택_이미지_5 - 사본,120240426619600427,4,4,0,0.0,,0,0,0.0,0,0,0.0,,1.8
-2025-12-23,2. Paid Ad,Meta,meta,banner,"[PF]전환_상시(2565MF,논타겟)",250924_meta_A SC_n_pf_플리스_연출_제품_이미지_2 - 사본 - 사본,120216081105180427,4,3,0,0.0,,0,0,0.0,0,0,0.0,,1.7
-2025-12-23,2. Paid Ad,Meta,meta,banner,"[PF]A SC_상시(1865MF,논타겟)",251117_meta_A SC_n_pf_그래놀라_모델_제품_이미지_1,120219108884710427,4,3,0,0.0,,0,0,0.0,0,0,0.0,,3.0
-2025-12-23,2. Paid Ad,Meta,meta,banner,"[PF]전환_상시(2565MF,논타겟)",251204_meta_A SC_n_pf_윈터시즌오프_제품_혜택_이미지_4 - 사본,120216081105180427,3,2,0,0.0,,0,0,0.0,0,0,0.0,,4.0
-2025-12-23,2. Paid Ad,Meta,meta,banner,{{adset.name}},{{ad.name}},(not set),3,3,0,0.0,,0,0,0.0,0,0,0.0,,5.3
-2025-12-23,2. Paid Ad,Meta,ig,social,(not set),link_in_bio,(not set),3,2,0,0.0,,0,0,0.0,0,0,0.0,,10.0
-2025-12-23,2. Paid Ad,Meta,meta,banner,"[PF]전환_상시(2565MF,논타겟)",251204_meta_A SC_n_pf_윈터시즌오프_제품_혜택_이미지_7 - 사본,120216081105180427,3,2,0,0.0,,0,0,0.0,0,0,0.0,,2.5
-2025-12-23,2. Paid Ad,Meta,meta,banner,"[PF]A+SC_상시(1865MF,논타겟)",251204_meta_A+SC_n_pf_윈터시즌오프_제품_혜택_이미지_2,(not set),3,3,0,0.0,,0,0,0.0,0,0,0.0,,1.0
-2025-12-23,2. Paid Ad,Meta,meta,banner,"[PF]전환_상시(2565MF,논타겟)",251027_meta_A SC_n_pf_팬츠_제품_제품_이미지_1 - 사본,120216081105180427,3,3,0,0.0,,0,0,0.0,0,0,0.0,,2.0
-2025-12-23,2. Paid Ad,Meta,meta,banner,"[PF]A SC_상시(1865MF,논타겟)",251204_meta_A SC_n_pf_윈터시즌오프_제품_혜택_이미지_2,120219108884710427,3,3,0,0.0,,0,0,0.0,0,0,0.0,,2.3
-2025-12-23,2. Paid Ad,Meta,meta,banner,"[PF]A+SC_상시(1865MF,논타겟)",250924_meta_A+SC_n_pf_플리스_연출_제품_이미지_2,(not provided),3,3,0,0.0,,0,0,0.0,0,0,0.0,,1.0
-2025-12-23,2. Paid Ad,Meta,meta,banner,"[PF]A SC_상시(1865MF,논타겟)",251027_meta_A SC_n_pf_팬츠_제품_제품_이미지_2,120219108884710427,3,3,0,0.0,,0,0,0.0,0,0,0.0,,1.3
-2025-12-23,2. Paid Ad,Meta,meta,banner,"[PF]A+SC_상시(1865MF,논타겟)",251204_meta_A+SC_n_pf_윈터시즌오프_제품_혜택_이미지_5,(not set),3,3,0,0.0,,0,0,0.0,0,0,0.0,,1.7
-2025-12-23,2. Paid Ad,Meta,meta,banner,"[PF]전환_상시(2565MF,논타겟)",251204_meta_A+SC_n_pf_윈터시즌오프_제품_혜택_이미지_2 - 사본,(not set),3,3,0,0.0,,0,0,0.0,0,0,0.0,,1.3
-2025-12-23,2. Paid Ad,Meta,meta,banner,"[PF]A SC_상시(1865MF,논타겟)",(not set),(not set),2,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
-2025-12-23,2. Paid Ad,Meta,ig,paid,6919038907332,6919038907532,6919038907132,2,2,0,0.0,,0,0,0.0,0,0,0.0,,1.5
-2025-12-23,2. Paid Ad,Meta,meta,banner,"[PF]A+SC_상시(1865MF,구매+장바구니)",251204_meta_A+SC_n_pf_윈터시즌오프_제품_혜택_이미지_3 - 사본,120240426619600427,2,2,0,0.0,,0,0,0.0,0,0,0.0,,4.0
-2025-12-23,2. Paid Ad,Meta,meta,banner,"[PF]A+SC_상시(1865MF,구매+장바구니)",251204_meta_A+SC_n_pf_윈터시즌오프_제품_혜택_이미지_5 - 사본,(not set),2,2,0,0.0,,0,0,0.0,0,0,0.0,,5.5
-2025-12-23,2. Paid Ad,Meta,meta,banner,"[PF]A+SC_상시(1865MF,구매+장바구니)",251204_meta_A+SC_n_pf_윈터시즌오프_혜택_혜택_이미지,120240426619600427,2,2,0,0.0,,0,0,0.0,0,0,0.0,,1.0
-2025-12-23,2. Paid Ad,Meta,meta,banner,"[PF]A+SC_상시(1865MF,논타겟)",251113_meta_전환_n_pf_윈터부츠_제품_제품_이미지_2 - 사본,120219108884710427,2,2,0,0.0,,0,0,0.0,0,0,0.0,,1.0
-2025-12-23,2. Paid Ad,Meta,ig,social,naver_brandsearch_mobile,link_in_bio,(not set),2,1,0,0.0,,0,0,0.0,0,0,0.0,,17.0
-2025-12-23,2. Paid Ad,Meta,meta,banner,"[PF]A+SC_상시(1865MF,구매+장바구니)",251204_meta_A+SC_n_pf_윈터시즌오프_제품_혜택_이미지_1,120240426619600427,2,2,0,0.0,,0,0,0.0,0,0,0.0,,1.0
-2025-12-23,2. Paid Ad,Meta,meta,banner,"[PF]A SC_상시(1865MF,논타겟)",251204_meta_A SC_n_pf_윈터시즌오프_제품_혜택_이미지_4,120219108884710427,2,2,0,0.0,,0,0,0.0,0,0,0.0,,2.0
-2025-12-23,2. Paid Ad,Meta,meta,banner,"[PF]전환_상시(2565MF,논타겟)",251219_meta_전환_n_pf_윈터시즌오프_혜택_혜택_이미지_2,(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
-2025-12-23,2. Paid Ad,Meta,meta,banner,"[PF]전환_상시(2565MF,논타겟)",251204_meta_A SC_n_pf_윈터시즌오프_제품_혜택_이미지_1 - 사본,120216081105180427,1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
-2025-12-23,2. Paid Ad,Meta,meta,banner,"[PF]A SC_상시(1865MF,논타겟)",251113_meta_전환_n_pf_윈터다운_제품_제품_이미지_1 - 사본,120219108884710427,1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
-2025-12-23,2. Paid Ad,Meta,meta,banner,[컬럼비아] 도달 캠페인_wf,251121_meta_reach_n_pf_윈터페스티벌_혜택_혜택_이미지_2 - 사본,120240418400210427,1,1,0,0.0,,0,0,0.0,0,0,0.0,,2.0
-2025-12-23,2. Paid Ad,Meta,meta,banner,"[PF]A SC_상시(1865MF,논타겟)",251204_meta_A SC_n_pf_윈터시즌오프_혜택_혜택_이미지,120219108884710427,1,1,0,0.0,,0,0,0.0,0,0,0.0,,4.0
-2025-12-23,2. Paid Ad,Meta,meta,banner,"[PF]A SC_상시(1865MF,논타겟)",251215_meta_A SC_n_pf_홀리데이_혜택_혜택_이미지_2,120219108884710427,1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
-2025-12-23,2. Paid Ad,Meta,meta,banner,"[PF]A+SC_상시(1865MF,논타겟)",251204_meta_A+SC_n_pf_윈터시즌오프_제품_혜택_이미지_3,120219108884710427,1,1,0,0.0,,0,0,0.0,0,0,0.0,,2.0
-2025-12-23,2. Paid Ad,Meta,meta,banner,"[PF]A SC_상시(1865MF,논타겟)",251204_meta_A SC_n_pf_윈터시즌오프_제품_혜택_이미지_3,120219108884710427,1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
-2025-12-23,2. Paid Ad,Meta,meta,banner,"[PF]A+SC_스타워즈(1865MF,관심사T)",251212_meta_A+SC_n_pf_스타워즈_모델_제품_이미지_1,120241686802160427,1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
-2025-12-23,2. Paid Ad,Meta,meta,banner,"[PF]A+SC_상시(1865MF,구매+장바구니)",251204_meta_A+SC_n_pf_윈터시즌오프_제품_혜택_이미지_7 - 사본,(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,6.0
-2025-12-23,2. Paid Ad,Meta,meta,banner,"[PF]A SC_상시(1865MF,구매 장바구니)",251204_meta_A SC_n_pf_윈터시즌오프_혜택_혜택_이미지,120240426619600427,1,1,0,0.0,,0,0,0.0,0,0,0.0,,4.0
-2025-12-23,2. Paid Ad,Meta,meta,banner,"[PF]A+SC_상시(1865MF,구매+장바구니)",251204_meta_A+SC_n_pf_윈터시즌오프_제품_혜택_이미지_3 - 사본,(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,homelink,컬럼비아,747,577,10,1.3,26.5,4,22,2.9,30,30,3942780.0,179217.0,13.9
-2025-12-23,2. Paid Ad,Naver,naver,shopping_ad,(referral),(not set),(not set),650,620,5,0.8,17.2,2,2,0.3,2,2,993560.0,496780.0,2.8
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_pc,homelink,컬럼비아,341,290,3,0.9,37.3,2,8,2.3,8,8,1264760.0,158095.0,11.0
-2025-12-23,2. Paid Ad,Naver,m.search.naver.com,cpc,naversa_mo,lightweight_padded,콜롬비아패딩,145,132,3,2.1,24.7,0,2,1.4,2,2,441700.0,220850.0,8.1
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,homelink,콜럼비아,110,98,3,2.7,31.0,2,5,4.5,5,5,321130.0,64226.0,11.6
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_pc,title,컬럼비아,91,87,2,2.2,52.0,2,3,3.3,3,3,412260.0,137420.0,9.2
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,image,컬럼비아,91,76,2,2.2,12.5,0,2,2.2,2,2,530620.0,265310.0,11.9
-2025-12-23,2. Paid Ad,Naver,naver,shopping_ad,(not set),(not set),(not set),62,61,0,0.0,,0,0,0.0,0,0,0.0,,1.3
-2025-12-23,2. Paid Ad,Naver,naver,shopping_ad,(organic),(not set),(not provided),59,54,2,3.4,58.5,2,2,3.4,3,3,417800.0,208900.0,6.4
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,homelink,컬럼비아패딩,56,50,1,1.8,19.0,0,2,3.6,2,2,387000.0,193500.0,9.9
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_pc,homelink,콜럼비아,42,36,0,0.0,,0,1,2.4,1,1,68640.0,68640.0,11.2
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,tab1-thumbnail2,컬럼비아,39,30,0,0.0,,0,0,0.0,0,0,0.0,,8.0
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,(not set),(not set),35,14,0,0.0,,0,0,0.0,0,0,0.0,,12.1
-2025-12-23,2. Paid Ad,Naver,m.search.naver.com,cpc,naversa_mo,img_sub_wso_2,brand,33,32,0,0.0,,0,0,0.0,0,0,0.0,,3.1
-2025-12-23,2. Paid Ad,Naver,naver,cpc,naversa_pc,lightweight_padded,콜롬비아패딩,33,27,0,0.0,,0,0,0.0,0,0,0.0,,7.6
-2025-12-23,2. Paid Ad,Naver,m.search.naver.com,cpc,naversa_mo,img_sub_wso_3,brand,25,22,0,0.0,,0,1,4.0,1,1,18000.0,18000.0,4.9
-2025-12-23,2. Paid Ad,Naver,m.search.naver.com,cpc,naversa_mo,img_sub_wso_1,brand,23,23,0,0.0,,0,0,0.0,0,0,0.0,,2.5
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,tab1-thumbnail2,컬럼비아패딩,22,21,1,4.5,19.0,1,0,0.0,0,0,0.0,,7.5
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,sub1,컬럼비아,21,21,1,4.8,9.0,0,1,4.8,1,1,40000.0,40000.0,7.8
-2025-12-23,2. Paid Ad,Naver,m.search.naver.com,cpc,naver_brandsearch_mobile,tab1-thumbnail3,컬럼비아,20,19,1,5.0,57.0,1,1,5.0,1,1,143980.0,143980.0,16.5
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_pc,homelink,컬럼비아패딩,19,16,0,0.0,,0,0,0.0,0,0,0.0,,9.3
-2025-12-23,2. Paid Ad,Naver,m.search.naver.com,cpc,naversa_mo,lightweight_padded,콜럼비아패딩,18,13,0,0.0,,0,0,0.0,0,0,0.0,,10.1
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_pc,title,콜럼비아,17,14,0,0.0,,0,0,0.0,0,0,0.0,,6.7
-2025-12-23,2. Paid Ad,Naver,naver,cpc,naversa_mo,컬럼비아,brand,16,15,0,0.0,,0,0,0.0,0,0,0.0,,4.5
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,homelink,콜롬비아경량패딩,14,13,0,0.0,,0,0,0.0,0,0,0.0,,7.0
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,image,컬럼비아패딩,13,13,0,0.0,,0,0,0.0,0,0,0.0,,3.5
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_pc,image,컬럼비아,13,13,0,0.0,,0,0,0.0,0,0,0.0,,7.8
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,image,콜롬비아경량패딩,13,10,0,0.0,,0,0,0.0,0,0,0.0,,5.4
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_pc,title,컬럼비아패딩,13,12,0,0.0,,0,0,0.0,0,0,0.0,,11.9
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,brandnews,컬럼비아,12,11,0,0.0,,0,0,0.0,0,0,0.0,,14.5
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,homelink,컬럼비아롱패딩,12,11,0,0.0,,0,0,0.0,0,0,0.0,,5.0
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,homelink,COLUMBIA,10,10,0,0.0,,0,0,0.0,0,0,0.0,,4.9
-2025-12-23,2. Paid Ad,Naver,m.search.naver.com,cpc,naversa_mo,fleece,콜롬비아후리스,10,9,0,0.0,,0,0,0.0,0,0,0.0,,3.9
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,image,콜럼비아,10,9,0,0.0,,0,0,0.0,0,0,0.0,,5.0
-2025-12-23,2. Paid Ad,Naver,naver,cpc,naversa_mo,(not set),brand,9,9,1,11.1,45.0,1,2,22.2,2,2,199680.0,99840.0,14.8
-2025-12-23,2. Paid Ad,Naver,naverbs,banner,lf,(not set),lf_wso,9,7,0,0.0,,0,0,0.0,0,0,0.0,,2.4
-2025-12-23,2. Paid Ad,Naver,naver,cpc,naversa_pc,(not set),brand,9,7,0,0.0,,0,0,0.0,0,0,0.0,,10.6
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,tab2-thumbnail2,컬럼비아,9,8,0,0.0,,0,0,0.0,0,0,0.0,,11.3
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,MOhomelink,(not set),(not set),8,4,0,0.0,,0,0,0.0,0,0,0.0,,7.3
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,tab2-thumbnail3,컬럼비아,8,7,0,0.0,,0,1,12.5,1,1,80100.0,80100.0,5.1
-2025-12-23,2. Paid Ad,Naver,m.search.naver.com,cpc,naversa_mo,lightweight_padded,컬럼비아패딩,8,8,0,0.0,,0,0,0.0,0,0,0.0,,6.0
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,homelink,컬럼비아후리스,8,8,1,12.5,36.0,1,1,12.5,1,1,73600.0,73600.0,8.8
-2025-12-23,2. Paid Ad,Naver,naver,cpc,naversa_pc,컬럼비아,brand,7,7,0,0.0,,0,0,0.0,0,0,0.0,,5.9
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,sub1,콜럼비아,7,7,0,0.0,,0,1,14.3,1,1,111000.0,111000.0,8.4
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,tab1-thumbnail1,컬럼비아,7,5,0,0.0,,0,0,0.0,0,0,0.0,,12.4
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,homelink,컬럼비아경량패딩,7,7,0,0.0,,0,0,0.0,0,0,0.0,,6.4
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,homelink,콜롬비아신발,7,5,0,0.0,,0,0,0.0,0,0,0.0,,9.4
-2025-12-23,2. Paid Ad,Naver,m.search.naver.com,cpc,naversa_mo,lightweight_padded,(not set),7,7,0,0.0,,0,0,0.0,0,0,0.0,,3.0
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,homelink,(not set),(not set),7,3,0,0.0,,0,0,0.0,0,0,0.0,,7.0
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,brandnews,콜럼비아,6,5,1,16.7,35.0,1,2,33.3,2,2,167600.0,83800.0,12.8
-2025-12-23,2. Paid Ad,Naver,m.search.naver.com,cpc,naversa_mo,콜롬비아등산화,hikingshoes,6,5,0,0.0,,0,0,0.0,0,0,0.0,,4.8
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,homelink,콜롬비아백팩,6,5,0,0.0,,0,0,0.0,0,0,0.0,,10.0
-2025-12-23,2. Paid Ad,Naver,m.search.naver.com,cpc,naver_brandsearch_mobile,tab1-thumbnail3,컬럼비아방한화,6,6,0,0.0,,0,0,0.0,0,0,0.0,,4.2
-2025-12-23,2. Paid Ad,Naver,m.search.naver.com,cpc,naver_brandsearch_mobile,tab1-thumbnail3,컬럼비아등산화,6,3,0,0.0,,0,0,0.0,0,0,0.0,,14.0
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,homelink,컬럼비아등산화,5,4,1,20.0,18.0,0,0,0.0,0,0,0.0,,14.3
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_pc,(not set),(not set),5,4,0,0.0,,0,1,20.0,1,1,24100.0,24100.0,5.5
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_pc,homelink,COLUMBIA,5,5,0,0.0,,0,0,0.0,0,0,0.0,,12.8
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_pc,title,콜롬비아경량패딩,5,4,0,0.0,,0,0,0.0,0,0,0.0,,5.0
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,homelink,컬럼비아방한화,5,2,1,20.0,51.0,1,1,20.0,1,1,181980.0,181980.0,42.5
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_pc,homelink,콜롬비아백팩,5,4,0,0.0,,0,0,0.0,0,0,0.0,,3.5
-2025-12-23,2. Paid Ad,Naver,naver,cpc,naversa_mo,brand,콜롬비아세일,5,4,0,0.0,,0,0,0.0,0,0,0.0,,17.5
-2025-12-23,2. Paid Ad,Naver,m.search.naver.com,cpc,naversa_mo,콜롬비아백팩,backpack,5,1,1,20.0,68.0,0,0,0.0,0,0,0.0,,93.0
-2025-12-23,2. Paid Ad,Naver,naver,cpc,naversa_pc,fleece,콜롬비아후리스,4,3,0,0.0,,0,0,0.0,0,0,0.0,,13.7
-2025-12-23,2. Paid Ad,Naver,naver,cpc,naversa_pc,fleece,(not set),4,4,0,0.0,,0,0,0.0,0,0,0.0,,1.5
-2025-12-23,2. Paid Ad,Naver,m.search.naver.com,cpc,naversa_mo,컬럼비아등산화,hikingshoes,4,4,0,0.0,,0,0,0.0,0,0,0.0,,1.3
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,tab1-thumbnail2,콜롬비아경량패딩,4,4,0,0.0,,0,0,0.0,0,0,0.0,,2.8
-2025-12-23,2. Paid Ad,Naver,naver,cpc,naversa_mo,sub_link3,brand,4,4,0,0.0,,0,0,0.0,0,0,0.0,,10.3
-2025-12-23,2. Paid Ad,Naver,naver,cpc,naversa_mo,콜럼비아,brand,4,3,0,0.0,,0,0,0.0,0,0,0.0,,9.7
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,sub1,컬럼비아패딩,4,4,0,0.0,,0,0,0.0,0,0,0.0,,6.8
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_pc,thumbnail2,컬럼비아,4,4,0,0.0,,0,0,0.0,0,0,0.0,,4.8
-2025-12-23,2. Paid Ad,Naver,naver,cpc,naversa_pc,fleece,컬럼비아헬베시아,4,1,0,0.0,,0,0,0.0,0,0,0.0,,29.0
-2025-12-23,2. Paid Ad,Naver,m.search.naver.com,cpc,naver_brandsearch_mobile,tab1-thumbnail3,콜럼비아,4,2,0,0.0,,0,0,0.0,0,0,0.0,,8.5
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,tab1-thumbnail2,콜럼비아,4,4,0,0.0,,0,0,0.0,0,0,0.0,,9.8
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,image,컬럼비아롱패딩,4,4,0,0.0,,0,0,0.0,0,0,0.0,,2.0
-2025-12-23,2. Paid Ad,Naver,m.search.naver.com,cpc,naver_brandsearch_mobile,tab2-thumbnail1,컬럼비아패딩,4,4,0,0.0,,0,0,0.0,0,0,0.0,,3.3
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,image,컬럼비아등산화,4,2,1,25.0,68.0,0,0,0.0,0,0,0.0,,37.5
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,image,컬럼비아후리스,4,3,0,0.0,,0,0,0.0,0,0,0.0,,8.3
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,homelink,콜롬비아바람막이,3,3,0,0.0,,0,0,0.0,0,0,0.0,,8.3
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,maintitle,(not set),(not set),3,1,0,0.0,,0,0,0.0,0,0,0.0,,13.0
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_pc,homelink,컬럼비아롱패딩,3,3,0,0.0,,0,0,0.0,0,0,0.0,,4.3
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_pc,homelink,컬럼비아백팩,3,2,0,0.0,,0,0,0.0,0,0,0.0,,2.0
-2025-12-23,2. Paid Ad,Naver,m.search.naver.com,cpc,naversa_mo,lightweight_padded,컬럼비아경량패딩,3,3,0,0.0,,0,0,0.0,0,0,0.0,,3.0
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_pc,homelink,컬럼비아등산화,3,3,0,0.0,,0,0,0.0,0,0,0.0,,4.0
-2025-12-23,2. Paid Ad,Naver,naver,cpc,naversa_mo,lightweight_padded,(not set),3,3,0,0.0,,0,0,0.0,0,0,0.0,,3.3
-2025-12-23,2. Paid Ad,Naver,naver,cpc,naversa_mo,컬럼비아스포츠,brand,3,3,0,0.0,,0,0,0.0,0,0,0.0,,6.3
-2025-12-23,2. Paid Ad,Naver,naver,cpc,naversa_mo,ski,{keyword},3,3,0,0.0,,0,0,0.0,0,0,0.0,,8.3
-2025-12-23,2. Paid Ad,Naver,naver,cpc,naversa_mo,img_sub_wso_2,brand,3,3,0,0.0,,0,0,0.0,0,0,0.0,,1.0
-2025-12-23,2. Paid Ad,Naver,naver,cpc,naversa_mo,img_sub_wso_1,brand,3,3,0,0.0,,0,0,0.0,0,0,0.0,,3.0
-2025-12-23,2. Paid Ad,Naver,naver,cpc,naversa_pc,콜롬비아등산화,hikingshoes,3,3,0,0.0,,0,0,0.0,0,0,0.0,,17.3
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_pc,image,컬럼비아패딩,3,3,0,0.0,,0,0,0.0,0,0,0.0,,7.7
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_pc,thumbnail3,컬럼비아,3,3,0,0.0,,0,0,0.0,0,0,0.0,,2.7
-2025-12-23,2. Paid Ad,Naver,naver,cpc,naversa_mo,brand,(not set),3,3,0,0.0,,0,0,0.0,0,0,0.0,,2.3
-2025-12-23,2. Paid Ad,Naver,m.search.naver.com,cpc,naver_brandsearch_mobile,tab2-thumbnail1,컬럼비아,3,3,0,0.0,,0,0,0.0,0,0,0.0,,6.7
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,tab1-thumbnail2,컬럼비아롱패딩,3,3,0,0.0,,0,0,0.0,0,0,0.0,,5.0
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,tab2-thumbnail2,컬럼비아패딩,3,3,0,0.0,,0,0,0.0,0,0,0.0,,5.0
-2025-12-23,2. Paid Ad,Naver,naverbs,organic,(organic),(not set),(not set),3,2,0,0.0,,0,0,0.0,0,0,0.0,,11.5
-2025-12-23,2. Paid Ad,Naver,m.search.naver.com,cpc,naversa_mo,lightweight_padded,COLUMBIA패딩,3,2,0,0.0,,0,0,0.0,0,0,0.0,,4.5
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,image,컬럼비아경량패딩,3,3,0,0.0,,0,0,0.0,0,0,0.0,,6.3
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,homelink,콜롬비아트레킹화,3,2,0,0.0,,0,0,0.0,0,0,0.0,,6.0
-2025-12-23,2. Paid Ad,Naver,m.search.naver.com,cpc,naversa_mo,(not set),backpack,3,3,1,33.3,60.0,0,0,0.0,0,0,0.0,,26.7
-2025-12-23,2. Paid Ad,Naver,m.search.naver.com,cpc,naver_brandsearch_mobile,tab1-thumbnail3,콜롬비아신발,3,3,0,0.0,,0,0,0.0,0,0,0.0,,3.3
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_pc,title,컬럼비아후리스,3,3,0,0.0,,0,0,0.0,0,0,0.0,,4.3
-2025-12-23,2. Paid Ad,Naver,m.search.naver.com,cpc,naversa_mo,fleece,콜럼비아후리스,3,3,0,0.0,,0,0,0.0,0,0,0.0,,20.7
-2025-12-23,2. Paid Ad,Naver,m.search.naver.com,cpc,naversa_mo,컬럼비아백팩,backpack,3,3,0,0.0,,0,0,0.0,0,0,0.0,,1.0
-2025-12-23,2. Paid Ad,Naver,naver,cpc,naversa_pc,컬럼비아아울렛,brand,3,2,0,0.0,,0,0,0.0,0,0,0.0,,2.5
-2025-12-23,2. Paid Ad,Naver,m.search.naver.com,cpc,naversa_mo,fleece,(not set),3,3,0,0.0,,0,0,0.0,0,0,0.0,,2.3
-2025-12-23,2. Paid Ad,Naver,naver,cpc,naversa_pc,lightweight_padded,콜럼비아패딩,3,3,0,0.0,,0,0,0.0,0,0,0.0,,6.0
-2025-12-23,2. Paid Ad,Naver,naverbs,(none),(direct),(not set),(not set),2,2,0,0.0,,0,0,0.0,0,0,0.0,,10.5
-2025-12-23,2. Paid Ad,Naver,naver,cpc,naversa_pc,lightweight_padded,(not set),2,2,0,0.0,,0,0,0.0,0,0,0.0,,4.0
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,tab1-thumbnail2,컬럼비아방한화,2,2,0,0.0,,0,0,0.0,0,0,0.0,,1.5
-2025-12-23,2. Paid Ad,Naver,naver,cpc,naversa_pc,lightweight_padded,컬럼비아패딩,2,2,0,0.0,,0,0,0.0,0,0,0.0,,2.5
-2025-12-23,2. Paid Ad,Naver,m.search.naver.com,cpc,naversa_mo,lightweight_padded,콜롬비아여성패딩,2,1,0,0.0,,0,0,0.0,0,0,0.0,,7.0
-2025-12-23,2. Paid Ad,Naver,naver,cpc,naversa_pc,컬럼비아스포츠,brand,2,2,0,0.0,,0,0,0.0,0,0,0.0,,5.0
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_pc,thumbnail2,컬럼비아패딩,2,2,0,0.0,,0,0,0.0,0,0,0.0,,1.5
-2025-12-23,2. Paid Ad,Naver,naverbs,referral,(referral),(not set),(not set),2,2,1,50.0,1.0,1,0,0.0,0,0,0.0,,3.0
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_pc,homelink,콜롬비아바람막이,2,2,0,0.0,,0,0,0.0,0,0,0.0,,13.0
-2025-12-23,2. Paid Ad,Naver,m.search.naver.com,cpc,naversa_mo,(not set),hikingshoes,2,2,0,0.0,,0,0,0.0,0,0,0.0,,12.5
-2025-12-23,2. Paid Ad,Naver,naver,cpc,naversa_mo,img_sub_wso_3,brand,2,2,0,0.0,,0,0,0.0,0,0,0.0,,11.0
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,homelink,콜럼비아등산화,2,2,0,0.0,,0,0,0.0,0,0,0.0,,9.0
-2025-12-23,2. Paid Ad,Naver,m.search.naver.com,cpc,naversa_mo,컬럼비아등산바지,pants,2,2,1,50.0,32.0,0,0,0.0,0,0,0.0,,36.0
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,tab2-thumbnail3,컬럼비아방한화,2,2,0,0.0,,0,0,0.0,0,0,0.0,,5.5
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,homelink,컬럼비아자켓,2,2,0,0.0,,0,0,0.0,0,0,0.0,,14.0
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,homelink,콜럼비아백팩,2,2,0,0.0,,0,0,0.0,0,0,0.0,,4.5
-2025-12-23,2. Paid Ad,Naver,m.search.naver.com,cpc,naversa_mo,fleece,콜롬비아헬베시아,2,1,0,0.0,,0,0,0.0,0,0,0.0,,4.0
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_pc,brandnews,컬럼비아,2,2,0,0.0,,0,0,0.0,0,0,0.0,,47.0
-2025-12-23,2. Paid Ad,Naver,m.search.naver.com,cpc,naver_brandsearch_mobile,tab1-thumbnail3,콜럼비아등산화,2,2,0,0.0,,0,0,0.0,0,0,0.0,,1.5
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,image,컬럼비아여성패딩,2,2,0,0.0,,0,0,0.0,0,0,0.0,,1.5
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,sub1,컬럼비아롱패딩,2,2,0,0.0,,0,0,0.0,0,0,0.0,,1.0
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_pc,homelink,컬럼비아트레킹화,2,1,0,0.0,,0,0,0.0,0,0,0.0,,8.0
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_pc,title,콜롬비아백팩,2,2,0,0.0,,0,0,0.0,0,0,0.0,,7.0
-2025-12-23,2. Paid Ad,Naver,naver,cpc,naversa_mo,컬럼비아몰,brand,2,1,1,50.0,31.0,0,0,0.0,0,0,0.0,,32.0
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_pc,thumbnail3,컬럼비아방한화,2,2,0,0.0,,0,0,0.0,0,0,0.0,,5.0
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_pc,homelink,컬럼비아경량패딩,2,1,0,0.0,,0,0,0.0,0,0,0.0,,14.0
-2025-12-23,2. Paid Ad,Naver,naver,cpc,naversa_mo,sub_link1,brand,2,2,0,0.0,,0,0,0.0,0,0,0.0,,11.0
-2025-12-23,2. Paid Ad,Naver,m.search.naver.com,cpc,naversa_mo,lightweight_padded,콜롬비아패딩남성,2,2,0,0.0,,0,0,0.0,0,0,0.0,,17.5
-2025-12-23,2. Paid Ad,Naver,naver,cpc,naversa_pc,lightweight_padded,콜롬비아경량패딩,2,2,0,0.0,,0,0,0.0,0,0,0.0,,5.0
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,homelink,콜롬비아바지,2,2,0,0.0,,0,0,0.0,0,0,0.0,,9.5
-2025-12-23,2. Paid Ad,Naver,naver,cpc,naversa_pc,컬럼비아온라인,brand,2,1,0,0.0,,0,0,0.0,0,0,0.0,,4.0
-2025-12-23,2. Paid Ad,Naver,naver,cpc,naversa_mo,콜롬비아홈페이지,brand,2,2,0,0.0,,0,0,0.0,0,0,0.0,,6.5
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_pc,homelink,콜롬비아경량패딩,2,2,0,0.0,,0,0,0.0,0,0,0.0,,27.5
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_pc,title,컬럼비아경량패딩,2,2,0,0.0,,0,0,0.0,0,0,0.0,,12.5
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_pc,brandnews,콜럼비아,2,2,0,0.0,,0,0,0.0,0,0,0.0,,23.5
-2025-12-23,2. Paid Ad,Naver,m.search.naver.com,cpc,naversa_mo,lightweight_padded,콜롬비아경량패딩,2,2,0,0.0,,0,0,0.0,0,0,0.0,,7.0
-2025-12-23,2. Paid Ad,Naver,m.search.naver.com,cpc,naversa_mo,콜럼비아등산화,hikingshoes,2,2,0,0.0,,0,0,0.0,0,0,0.0,,2.5
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,image,컬럼비아백팩,2,2,0,0.0,,0,0,0.0,0,0,0.0,,9.0
-2025-12-23,2. Paid Ad,Naver,naver,cpc,naversa_pc,콜롬비아홈페이지,brand,2,2,0,0.0,,0,0,0.0,0,0,0.0,,13.5
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,homelink,컬럼비아백팩,2,2,1,50.0,47.0,1,1,50.0,2,2,106200.0,106200.0,26.5
-2025-12-23,2. Paid Ad,Naver,m.search.naver.com,cpc,naver_brandsearch_mobile,tab1-thumbnail3,컬럼비아신발,2,1,0,0.0,,0,0,0.0,0,0,0.0,,44.0
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_pc,homelink,콜롬비아등산화,2,1,0,0.0,,0,0,0.0,0,0,0.0,,2.0
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_pc,title,컬럼비아롱패딩,2,1,0,0.0,,0,0,0.0,0,0,0.0,,0.0
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_pc,homelink,콜럼비아등산화,2,1,0,0.0,,0,0,0.0,0,0,0.0,,36.0
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,tab3-thumbnail2,컬럼비아등산화,1,1,0,0.0,,0,0,0.0,0,0,0.0,,13.0
-2025-12-23,2. Paid Ad,Naver,naver,cpc,naversa_pc,컬럼비아코리아,brand,1,1,0,0.0,,0,0,0.0,0,0,0.0,,6.0
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_pc,homelink,컬럼비아부츠,1,1,0,0.0,,0,0,0.0,0,0,0.0,,2.0
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,sub1,컬럼비아바람막이,1,1,0,0.0,,0,0,0.0,0,0,0.0,,8.0
-2025-12-23,2. Paid Ad,Naver,m.search.naver.com,cpc,naver_brandsearch_mobile,tab1-thumbnail1,컬럼비아롱패딩,1,1,0,0.0,,0,0,0.0,0,0,0.0,,8.0
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,brandnews,컬럼비아백팩,1,1,0,0.0,,0,0,0.0,0,0,0.0,,11.0
-2025-12-23,2. Paid Ad,Naver,naver,cpc,sa,0,{keyword},1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
-2025-12-23,2. Paid Ad,Naver,m.search.naver.com,cpc,naversa_mo,fleece,콜롬비아플리스,1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,tab3-thumbnail1,컬럼비아후리스,1,1,0,0.0,,0,0,0.0,0,0,0.0,,8.0
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,tab3-thumbnail1,COLUMBIA,1,1,1,100.0,22.0,0,0,0.0,0,0,0.0,,22.0
-2025-12-23,2. Paid Ad,Naver,naver,cpc,naversa_mo,콜롬비아몰,brand,1,1,0,0.0,,0,0,0.0,0,0,0.0,,5.0
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,tab1-thumbnail2,컬럼비아숏패딩,1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_pc,thumbnail1,컬럼비아,1,1,0,0.0,,0,0,0.0,0,0,0.0,,4.0
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,tab1-thumbnail2,컬럼비아후리스,1,1,0,0.0,,0,0,0.0,0,0,0.0,,3.0
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_pc,thumbnail2,콜롬비아경량패딩,1,1,0,0.0,,0,0,0.0,0,0,0.0,,17.0
-2025-12-23,2. Paid Ad,Naver,naver,cpc,naversa_mo,그래놀라코어,granola,1,1,0,0.0,,0,0,0.0,0,0,0.0,,2.0
-2025-12-23,2. Paid Ad,Naver,m.search.naver.com,cpc,naversa_mo,fleece,컬럼비아후리스,1,1,0,0.0,,0,0,0.0,0,0,0.0,,18.0
-2025-12-23,2. Paid Ad,Naver,m.search.naver.com,cpc,naver_brandsearch_mobile,tab1-thumbnail3,콜롬비아경량패딩,1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,tab1-thumbnail2,컬럼비아다운,1,1,0,0.0,,0,0,0.0,0,0,0.0,,2.0
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_pc,homelink,컬럼비아후리스,1,1,0,0.0,,0,0,0.0,0,0,0.0,,0.0
-2025-12-23,2. Paid Ad,Naver,m.search.naver.com,cpc,naversa_mo,fleece,컬럼비아플리스,1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,tab1-thumbnail1,{keyword},1,1,0,0.0,,0,0,0.0,0,0,0.0,,12.0
-2025-12-23,2. Paid Ad,Naver,naver,cpc,naversa_mo,컬럼비아바람막이,outer,1,1,0,0.0,,0,0,0.0,0,0,0.0,,4.0
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,tab3-thumbnail2,콜럼비아등산화,1,1,0,0.0,,0,0,0.0,0,0,0.0,,31.0
-2025-12-23,2. Paid Ad,Naver,naver,cpc,naversa_pc,컬럼비아초경량바람막이,outer,1,1,0,0.0,,0,1,100.0,1,1,62000.0,62000.0,44.0
-2025-12-23,2. Paid Ad,Naver,bing,cpc,naversa_pc,컬럼비아트레킹화,hikingshoes,1,1,0,0.0,,0,0,0.0,0,0,0.0,,7.0
-2025-12-23,2. Paid Ad,Naver,m.search.naver.com,cpc,naversa_mo,lightweight_padded,콜롬비아여성경량패딩,1,1,0,0.0,,0,0,0.0,0,0,0.0,,8.0
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,image,컬럼비아가방,1,1,0,0.0,,0,0,0.0,0,0,0.0,,12.0
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,MOmaintext,(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,13.0
-2025-12-23,2. Paid Ad,Naver,m.search.naver.com,cpc,naversa_mo,콜롬비아가방,backpack,1,1,0,0.0,,0,0,0.0,0,0,0.0,,3.0
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,tab1-thumbnail1,컬럼비아후리스,1,1,0,0.0,,0,0,0.0,0,0,0.0,,2.0
-2025-12-23,2. Paid Ad,Naver,naver,cpc,naversa_mo,sub_link2,brand,1,1,0,0.0,,0,0,0.0,0,0,0.0,,2.0
-2025-12-23,2. Paid Ad,Naver,naver,cpc,naversa_mo,COLUMBIA,brand,1,1,0,0.0,,0,0,0.0,0,0,0.0,,4.0
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,tab1-thumbnail1,컬럼비아방한화,1,1,0,0.0,,0,0,0.0,0,0,0.0,,0.0
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_pc,title,컬럼비아부츠,1,1,0,0.0,,0,0,0.0,0,0,0.0,,4.0
-2025-12-23,2. Paid Ad,Naver,naver,cpc,naversa_mo,콜롬비아아울렛,brand,1,1,0,0.0,,0,0,0.0,0,0,0.0,,6.0
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,image,콜롬비아신발,1,1,0,0.0,,0,0,0.0,0,0,0.0,,11.0
-2025-12-23,2. Paid Ad,Naver,naver,cpc,naversa_pc,lightweight_padded,COLUMBIA패딩,1,1,0,0.0,,0,0,0.0,0,0,0.0,,2.0
-2025-12-23,2. Paid Ad,Naver,naver,cpc,naversa_mo,(not set),outer,1,1,0,0.0,,0,0,0.0,0,0,0.0,,3.0
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_pc,title,컬럼비아백팩,1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
-2025-12-23,2. Paid Ad,Naver,naver,cpc,naversa_mo,(not set),granola,1,1,0,0.0,,0,0,0.0,0,0,0.0,,10.0
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,tab3-thumbnail1,컬럼비아패딩,1,1,0,0.0,,0,0,0.0,0,0,0.0,,25.0
-2025-12-23,2. Paid Ad,Naver,naver.com,cpc,naver_brandsearch_mobile,tab1-thumbnail3,컬럼비아,1,1,0,0.0,,0,0,0.0,0,0,0.0,,2.0
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_pc,title,컬럼비아바람막이,1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
-2025-12-23,2. Paid Ad,Naver,naver,shopping_ad,KAKAO_alimtalk,(not set),(not set),1,1,1,100.0,11.0,0,0,0.0,0,0,0.0,,11.0
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,brandnews,콜롬비아경량패딩,1,1,0,0.0,,0,0,0.0,0,0,0.0,,6.0
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naversa_mo,(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,4.0
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,tab2-thumbnail2,콜롬비아경량패딩,1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_pc,image,컬럼비아다운,1,1,0,0.0,,0,0,0.0,0,0,0.0,,4.0
-2025-12-23,2. Paid Ad,Naver,naver,cpc,naversa_mo,brand,컬럼비아세일,1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
-2025-12-23,2. Paid Ad,Naver,m.search.naver.com,cpc,naversa_mo,fleece,컬럼비아헬베시아,1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
-2025-12-23,2. Paid Ad,Naver,m.search.naver.com,cpc,naversa_mo,lightweight_padded,콜럼비아경량패딩,1,1,0,0.0,,0,0,0.0,0,0,0.0,,8.0
-2025-12-23,2. Paid Ad,Naver,naver,cpc,naversa_pc,콜롬비아배낭,backpack,1,1,0,0.0,,0,0,0.0,0,0,0.0,,4.0
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_pc,image,컬럼비아경량패딩,1,1,0,0.0,,0,0,0.0,0,0,0.0,,2.0
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,sub2,컬럼비아,1,1,1,100.0,76.0,1,1,100.0,1,1,68600.0,68600.0,76.0
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,image,콜롬비아바지,1,1,0,0.0,,0,0,0.0,0,0,0.0,,2.0
-2025-12-23,2. Paid Ad,Naver,naver,cpc,sa,(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,10.0
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,sub1,컬럼비아등산화,1,1,0,0.0,,0,0,0.0,0,0,0.0,,5.0
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,tab3-thumbnail1,콜럼비아,1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,sub2,컬럼비아패딩,1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,brandnews,컬럼비아패딩,1,1,0,0.0,,0,0,0.0,0,0,0.0,,44.0
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,tab2-thumbnail2,컬럼비아방한화,1,1,1,100.0,105.0,1,1,100.0,1,1,219580.0,219580.0,105.0
-2025-12-23,2. Paid Ad,Naver,naver,cpc,naversa_pc,콜럼비아20L배낭,backpack,1,1,0,0.0,,0,0,0.0,0,0,0.0,,3.0
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,sub1,컬럼비아후리스,1,1,0,0.0,,0,0,0.0,0,0,0.0,,2.0
-2025-12-23,2. Paid Ad,Naver,m.search.daum.net,cpc,naversa_mo,lightweight_padded,컬럼비아패딩,1,1,0,0.0,,0,0,0.0,0,0,0.0,,14.0
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,brandnews,콜롬비아신발,1,1,0,0.0,,0,0,0.0,0,0,0.0,,8.0
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_pc,homelink,컬럼비아방한화,1,1,0,0.0,,0,0,0.0,0,0,0.0,,2.0
-2025-12-23,2. Paid Ad,Naver,naver,cpc,naversa_pc,fleece,컬럼비아후리스,1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,tab3-thumbnail3,컬럼비아,1,1,0,0.0,,0,0,0.0,0,0,0.0,,4.0
-2025-12-23,2. Paid Ad,Naver,naver,cpc,naversa_pc,lightweight_padded,콜럼비아경량패딩,1,1,0,0.0,,0,0,0.0,0,0,0.0,,5.0
-2025-12-23,2. Paid Ad,Naver,naver,cpc,naversa_pc,(not set),hikingshoes,1,1,0,0.0,,0,0,0.0,0,0,0.0,,2.0
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_pc,thumbnail2,컬럼비아롱패딩,1,1,0,0.0,,0,0,0.0,0,0,0.0,,3.0
-2025-12-23,2. Paid Ad,Naver,naver,cpc,naversa_mo,컬럼비아경량바람막이,outer,1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_pc,homelink,콜롬비아트레킹화,1,1,0,0.0,,0,0,0.0,0,0,0.0,,12.0
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,homelink,컬럼비아바지,1,1,0,0.0,,0,0,0.0,0,0,0.0,,11.0
-2025-12-23,2. Paid Ad,Naver,naver,shopping_ad,naver_brandsearch_mobile,(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,13.0
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_pc,image,컬럼비아롱패딩,1,1,0,0.0,,0,0,0.0,0,0,0.0,,4.0
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,sub1,컬럼비아부츠,1,1,0,0.0,,0,0,0.0,0,0,0.0,,4.0
-2025-12-23,2. Paid Ad,Naver,bing,cpc,naversa_pc,컬럼비아등산화,hikingshoes,1,1,0,0.0,,0,0,0.0,0,0,0.0,,2.0
-2025-12-23,2. Paid Ad,Naver,m.ad.search.naver.com,cpc,naversa_mo,콜롬비아방한화,backpack,1,1,0,0.0,,0,0,0.0,0,0,0.0,,2.0
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,image,컬럼비아방한화,1,1,0,0.0,,0,0,0.0,0,0,0.0,,0.0
-2025-12-23,2. Paid Ad,Naver,naverbs,kakao_ch,KAKAO_CH_1223_SEASONOFF,(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,2.0
-2025-12-23,2. Paid Ad,Naver,m.search.naver.com,cpc,naver_brandsearch_mobile,tab2-thumbnail1,컬럼비아여성패딩,1,1,0,0.0,,0,0,0.0,0,0,0.0,,2.0
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,tab2-thumbnail2,콜럼비아,1,1,0,0.0,,0,0,0.0,0,0,0.0,,3.0
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_pc,image,콜롬비아백팩,1,1,0,0.0,,0,0,0.0,0,0,0.0,,7.0
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,sub1,컬럼비아백팩,1,1,0,0.0,,0,0,0.0,0,0,0.0,,3.0
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,tab2-thumbnail2,컬럼비아롱패딩,1,1,0,0.0,,0,0,0.0,0,0,0.0,,3.0
-2025-12-23,2. Paid Ad,Naver,m.search.naver.com,cpc,naversa_mo,컬럼비아부츠,backpack,1,1,1,100.0,29.0,0,0,0.0,0,0,0.0,,29.0
-2025-12-23,2. Paid Ad,Naver,m.search.naver.com,cpc,naver_brandsearch_mobile,tab2-thumbnail1,콜롬비아경량패딩,1,1,0,0.0,,0,0,0.0,0,0,0.0,,9.0
-2025-12-23,2. Paid Ad,Naver,naver,cpc,naversa_pc,lightweight_padded,컬럼비아경량패딩,1,1,0,0.0,,0,0,0.0,0,0,0.0,,9.0
-2025-12-23,2. Paid Ad,Naver,naver,cpc,naversa_mo,컬럼비아스타워즈,brand,1,1,0,0.0,,0,0,0.0,0,0,0.0,,2.0
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,tab2-thumbnail3,컬럼비아후리스,1,1,0,0.0,,0,0,0.0,0,0,0.0,,4.0
-2025-12-23,2. Paid Ad,Naver,naver,cpc,naversa_pc,(not set),컬럼비아스포츠웨어코리아,1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
-2025-12-23,2. Paid Ad,Naver,m.search.naver.com,cpc,naversa_mo,컬럼비아겨울부츠,backpack,1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_pc,homelink,콜롬비아바지,1,1,0,0.0,,0,0,0.0,0,0,0.0,,27.0
-2025-12-23,2. Paid Ad,Naver,m.search.daum.net,cpc,naversa_mo,lightweight_padded,콜롬비아패딩,1,1,0,0.0,,0,0,0.0,0,0,0.0,,13.0
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_pc,image,콜럼비아,1,1,0,0.0,,0,0,0.0,0,0,0.0,,3.0
-2025-12-23,2. Paid Ad,Naver,m.search.naver.com,cpc,naversa_mo,lightweight_padded,컬럼비아옴니히트,1,1,0,0.0,,0,0,0.0,0,0,0.0,,3.0
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_mobile,sub1,컬럼비아경량패딩,1,1,0,0.0,,0,0,0.0,0,0,0.0,,3.0
-2025-12-23,2. Paid Ad,Naver,naver,cpc,naversa_mo,lightweight_padded,콜롬비아패딩,1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
-2025-12-23,2. Paid Ad,Naver,naverbs,cpc,naver_brandsearch_pc,thumbnail3,콜럼비아,1,1,0,0.0,,0,0,0.0,0,0,0.0,,7.0
-2025-12-23,2. Paid Ad,Naver,naver,cpc,naversa_mo,lightweight_padded,패딩자켓,1,1,0,0.0,,0,0,0.0,0,0,0.0,,5.0
-2025-12-23,2. Paid Ad,Other,(direct),banner,lf,(not set),lf_wso,16,12,0,0.0,,0,1,6.3,1,1,164880.0,164880.0,6.1
-2025-12-23,2. Paid Ad,Other,chatgpt.com,referral,(referral),(not set),(not set),7,3,0,0.0,,0,0,0.0,0,0,0.0,,4.3
-2025-12-23,2. Paid Ad,Other,ddanzi.com,banner,lf,(not set),lf_wso,6,6,0,0.0,,0,0,0.0,0,0,0.0,,3.8
-2025-12-23,2. Paid Ad,Other,media.adpnut.com,banner,lf,(not set),lf_wso,5,5,0,0.0,,0,0,0.0,0,0,0.0,,1.8
-2025-12-23,2. Paid Ad,Other,daum,banner,lf,(not set),lf_wso,4,3,0,0.0,,0,0,0.0,0,0,0.0,,4.7
-2025-12-23,2. Paid Ad,Other,chatgpt.com,(none),(not set),(not set),(not set),3,2,0,0.0,,0,0,0.0,0,0,0.0,,1.5
-2025-12-23,2. Paid Ad,Other,gall.dcinside.com,banner,lf,(not set),lf_wso,2,2,0,0.0,,0,0,0.0,0,0,0.0,,2.0
-2025-12-23,2. Paid Ad,Other,prod.danawa.com,referral,(referral),(not set),(not set),2,2,0,0.0,,0,0,0.0,0,0,0.0,,2.5
-2025-12-23,2. Paid Ad,Other,data not available,banner,lf,(not set),lf_wso,1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
-2025-12-23,2. Paid Ad,Other,sedaily.com,banner,lf,(not set),lf_wso,1,1,0,0.0,,0,0,0.0,0,0,0.0,,3.0
-2025-12-23,2. Paid Ad,Other,bbs.ruliweb.com,banner,lf,(not set),lf_wso,1,1,0,0.0,,0,0,0.0,0,0,0.0,,2.0
-2025-12-23,2. Paid Ad,Other,ad.ad4989.co.kr,banner,lf,(not set),lf_wso,1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
-2025-12-23,2. Paid Ad,Other,front.com,banner,lf,(not set),lf_wso,1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
-2025-12-23,2. Paid Ad,Toss,payment-gateway-sandbox.tosspayments.com,referral,(referral),(not set),(not set),10,4,0,0.0,,0,1,10.0,3,3,193500.0,193500.0,71.5
-2025-12-23,2. Paid Ad,Toss,toss,da,toss_traffic,holiday,holiday,1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
-2025-12-23,3. Organic Traffic,Google,google,organic,(organic),(not set),(not provided),282,237,2,0.7,31.0,2,4,1.4,4,4,471580.0,117895.0,5.4
-2025-12-23,3. Organic Traffic,Google,google,banner,lf,(not set),lf_wso,16,16,1,6.3,25.0,1,0,0.0,0,0,0.0,,6.3
-2025-12-23,3. Organic Traffic,Google,youtube.com,referral,(referral),(not set),(not set),2,2,0,0.0,,0,0,0.0,0,0,0.0,,2.0
-2025-12-23,3. Organic Traffic,Google,google,(none),(not set),(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,21.0
-2025-12-23,3. Organic Traffic,Google,google,(none),(direct),(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
-2025-12-23,3. Organic Traffic,Google,gemini.google.com,referral,(referral),(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,4.0
-2025-12-23,3. Organic Traffic,Meta,m.facebook.com,referral,(referral),(not set),(not set),8,8,0,0.0,,0,0,0.0,0,0,0.0,,1.0
-2025-12-23,3. Organic Traffic,Meta,facebook.com,referral,(referral),(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
-2025-12-23,3. Organic Traffic,Meta,l.facebook.com,referral,(referral),(not set),(not set),1,1,1,100.0,73.0,0,0,0.0,0,0,0.0,,73.0
-2025-12-23,3. Organic Traffic,Naver,m.search.naver.com,referral,(referral),(not set),(not set),295,259,5,1.7,22.0,3,7,2.4,7,7,587920.0,83989.0,7.2
-2025-12-23,3. Organic Traffic,Naver,naver,organic,(organic),(not set),(not provided),204,165,1,0.5,119.0,1,5,2.5,6,6,901200.0,180240.0,11.1
-2025-12-23,3. Organic Traffic,Naver,msearch.shopping.naver.com,referral,(referral),(not set),(not set),63,51,3,4.8,20.0,2,4,6.3,4,4,303600.0,75900.0,8.2
-2025-12-23,3. Organic Traffic,Naver,cr.shopping.naver.com,referral,(referral),(not set),(not set),23,22,0,0.0,,0,0,0.0,0,0,0.0,,5.5
-2025-12-23,3. Organic Traffic,Naver,link.naver.com,referral,(referral),(not set),(not set),22,16,0,0.0,,0,0,0.0,0,0,0.0,,4.1
-2025-12-23,3. Organic Traffic,Naver,cr2.shopping.naver.com,referral,(referral),(not set),(not set),6,6,0,0.0,,0,0,0.0,0,0,0.0,,4.2
-2025-12-23,3. Organic Traffic,Naver,m.blog.naver.com,referral,(referral),(not set),(not set),6,6,0,0.0,,0,0,0.0,0,0,0.0,,2.7
-2025-12-23,3. Organic Traffic,Naver,naver,banner,lf,(not set),lf_wso,6,4,0,0.0,,0,0,0.0,0,0,0.0,,4.0
-2025-12-23,3. Organic Traffic,Naver,m.place.naver.com,referral,(referral),(not set),(not set),5,4,0,0.0,,0,0,0.0,0,0,0.0,,12.3
-2025-12-23,3. Organic Traffic,Naver,shopping.naver.com,referral,(referral),(not set),(not set),2,2,0,0.0,,0,0,0.0,0,0,0.0,,1.0
-2025-12-23,3. Organic Traffic,Naver,m.naver.com,referral,(referral),(not set),(not set),2,2,0,0.0,,0,0,0.0,0,0,0.0,,11.5
-2025-12-23,3. Organic Traffic,Naver,pcmap.place.naver.com,referral,(referral),(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
-2025-12-23,3. Organic Traffic,Naver,naver,brand,bs,(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,3.0
-2025-12-23,3. Organic Traffic,Naver,cafe.naver.com,referral,(referral),(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,7.0
-2025-12-23,3. Organic Traffic,Naver,blog.naver.com,referral,(referral),(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
-2025-12-23,3. Organic Traffic,Naver,n.news.naver.com,referral,(referral),(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
-2025-12-23,3. Organic Traffic,Other,daum,organic,(organic),(not set),컬럼비아,39,33,0,0.0,,0,0,0.0,0,0,0.0,,10.4
-2025-12-23,3. Organic Traffic,Other,m.search.daum.net,referral,(referral),(not set),(not set),34,29,1,2.9,23.0,1,3,8.8,3,3,200680.0,66893.0,12.9
-2025-12-23,3. Organic Traffic,Other,daum,organic,(organic),(not set),컬럼비아 스포츠웨어 코리아,31,25,0,0.0,,0,1,3.2,2,2,229500.0,229500.0,14.1
-2025-12-23,3. Organic Traffic,Other,bing,organic,(organic),(not set),(not provided),27,21,0,0.0,,0,1,3.7,1,1,114500.0,114500.0,8.5
-2025-12-23,3. Organic Traffic,Other,daum,organic,(organic),(not set),콜롬비아 아웃도어,21,18,2,9.5,30.0,1,1,4.8,1,1,141980.0,141980.0,18.8
-2025-12-23,3. Organic Traffic,Other,acn5kqxnirsr.feishu.cn,referral,(referral),(not set),(not set),9,7,0,0.0,,0,0,0.0,0,0,0.0,,2.0
-2025-12-23,3. Organic Traffic,Other,daum,organic,(organic),(not set),콜롬비아,9,9,0,0.0,,0,1,11.1,1,1,55000.0,55000.0,9.6
-2025-12-23,3. Organic Traffic,Other,review8.cre.ma,referral,(referral),(not set),(not set),9,7,0,0.0,,0,0,0.0,0,0,0.0,,4.4
-2025-12-23,3. Organic Traffic,Other,ntp.msn.com,referral,(referral),(not set),(not set),7,3,0,0.0,,0,0,0.0,0,0,0.0,,12.3
-2025-12-23,3. Organic Traffic,Other,statics.teams.cdn.office.net,referral,(referral),(not set),(not set),7,2,0,0.0,,0,0,0.0,0,0,0.0,,19.5
-2025-12-23,3. Organic Traffic,Other,bit.ly,referral,(referral),(not set),(not set),5,2,0,0.0,,0,2,40.0,5,5,408360.0,204180.0,62.5
-2025-12-23,3. Organic Traffic,Other,columbiamall.co.kr,referral,(referral),(not set),(not set),4,3,0,0.0,,0,0,0.0,0,0,0.0,,2.3
-2025-12-23,3. Organic Traffic,Other,columbia.com,referral,(referral),(not set),(not set),4,3,0,0.0,,0,0,0.0,0,0,0.0,,10.7
-2025-12-23,3. Organic Traffic,Other,daum,organic,(organic),(not set),콜롬비아 패딩,4,4,0,0.0,,0,0,0.0,0,0,0.0,,6.3
-2025-12-23,3. Organic Traffic,Other,daum,organic,(organic),(not set),(not provided),3,1,1,33.3,28.0,1,1,33.3,1,1,109000.0,109000.0,32.0
-2025-12-23,3. Organic Traffic,Other,risk-bpo.shizhuang-inc.com,referral,(referral),(not set),(not set),3,3,0,0.0,,0,0,0.0,0,0,0.0,,1.0
-2025-12-23,3. Organic Traffic,Other,weberp.columbia.com,referral,(referral),(not set),(not set),2,1,0,0.0,,0,0,0.0,0,0,0.0,,19.0
-2025-12-23,3. Organic Traffic,Other,daum,organic,(organic),(not set),콜럼비아,2,2,0,0.0,,0,0,0.0,0,0,0.0,,5.0
-2025-12-23,3. Organic Traffic,Other,columbiasportswear.es,referral,(referral),(not set),(not set),2,1,0,0.0,,0,0,0.0,0,0,0.0,,8.0
-2025-12-23,3. Organic Traffic,Other,124.70.3.7,referral,(referral),(not set),(not set),2,1,0,0.0,,0,0,0.0,0,0,0.0,,15.0
-2025-12-23,3. Organic Traffic,Other,inhouse_purchase,(none),(direct),(not set),(not set),2,1,0,0.0,,0,0,0.0,0,0,0.0,,5.0
-2025-12-23,3. Organic Traffic,Other,yahoo,organic,(organic),(not set),(not provided),2,1,0,0.0,,0,0,0.0,0,0,0.0,,26.0
-2025-12-23,3. Organic Traffic,Other,ai.feishu.cn,referral,(referral),(not set),(not set),2,2,0,0.0,,0,0,0.0,0,0,0.0,,2.5
-2025-12-23,3. Organic Traffic,Other,daum,organic,(organic),(not set),콜롬비아 아웃도어 매장,2,1,0,0.0,,0,0,0.0,0,0,0.0,,53.0
-2025-12-23,3. Organic Traffic,Other,tmg4457.mycafe24.com,referral,(referral),(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,2.0
-2025-12-23,3. Organic Traffic,Other,dctribe.com,referral,(referral),(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
-2025-12-23,3. Organic Traffic,Other,inhouse_purchase,inhouse_purchase,inhouse_purchase,(not set),(not set),1,1,0,0.0,,0,1,100.0,1,1,9359280.0,9359280.0,17.0
-2025-12-23,3. Organic Traffic,Other,m.dctribe.com,referral,(referral),(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,4.0
-2025-12-23,3. Organic Traffic,Other,web1.columbiakorea.co.kr,referral,(referral),(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,7.0
-2025-12-23,3. Organic Traffic,Other,daum,organic,(organic),(not set),columbia,1,1,0,0.0,,0,0,0.0,0,0,0.0,,4.0
-2025-12-23,3. Organic Traffic,Other,valuu.net,referral,(referral),(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,6.0
-2025-12-23,3. Organic Traffic,Other,daum,organic,(organic),(not set),컬럼비아 아웃도어,1,1,0,0.0,,0,0,0.0,0,0,0.0,,8.0
-2025-12-23,5. Owned Channel,EDM,email_mkt,email_mkt,Email_mkt,(not set),Email_Birthday,14,14,0,0.0,,0,0,0.0,0,0,0.0,,6.0
-2025-12-23,5. Owned Channel,EDM,edm,edm,EDM_1215_Holidaygift_rockdown,(not set),(not set),9,1,0,0.0,,0,0,0.0,0,0,0.0,,16.0
-2025-12-23,5. Owned Channel,EDM,edm,edm,EDM_1215_Holidaygift_MAIN,(not set),(not set),6,4,0,0.0,,0,2,33.3,3,3,206890.0,103445.0,36.5
-2025-12-23,5. Owned Channel,EDM,edm,edm,EDM_1215_Holidaygift_longdown,(not set),(not set),6,2,0,0.0,,0,0,0.0,0,0,0.0,,26.0
-2025-12-23,5. Owned Channel,EDM,edm,edm,EDM_TOP,(not set),EDM_MEN,5,5,0,0.0,,0,0,0.0,0,0,0.0,,12.4
-2025-12-23,5. Owned Channel,EDM,edm,edm,EDM_ECOM_cart_sale,(not set),EDM_ECOM_cart_sale,2,2,0,0.0,,0,0,0.0,0,0,0.0,,12.5
-2025-12-23,5. Owned Channel,EDM,email_mkt,email_mkt,Email_mkt,(not set),Email_Join,2,1,0,0.0,,0,0,0.0,0,0,0.0,,3.0
-2025-12-23,5. Owned Channel,EDM,edm,edm,EDM_1212_STARWARS_STORE,(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
-2025-12-23,5. Owned Channel,EDM,edm,edm,EDM_ECOM_WINTERBOOTS,(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,6.0
-2025-12-23,5. Owned Channel,EDM,email_mkt,lms_ecom,LMS_ECOM_1110_Raffle,(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,0.0
-2025-12-23,5. Owned Channel,EDM,edm,edm,EDM_TOP,(not set),EDM_Bag,1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
-2025-12-23,5. Owned Channel,EDM,edm,edm,WINTER_SEASON_OFF,(not set),WINTER_SEASON_OFF,1,1,0,0.0,,0,0,0.0,0,0,0.0,,5.0
-2025-12-23,5. Owned Channel,EDM,edm,edm,EDM_1215_Holidaygift_marblehoodie,(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
-2025-12-23,5. Owned Channel,EDM,edm,edm,EDM_ECOM_WINTERBOOTS,(not set),EDM_ECOM_WINTERBOOTS,1,1,0,0.0,,0,0,0.0,0,0,0.0,,4.0
-2025-12-23,5. Owned Channel,EDM,edm,edm,EDM_Bottom,(not set),EDM_FindStore,1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
-2025-12-23,5. Owned Channel,EDM,edm,edm,EDM_1215_Holidaygift_hovertube,(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,3.0
-2025-12-23,5. Owned Channel,EDM,email_mkt,cpc,pmax,(not set),(not set),1,1,0,0.0,,0,1,100.0,1,1,19000.0,19000.0,38.0
-2025-12-23,5. Owned Channel,EDM,edm,edm,EDM_TOP,(not set),EDM_Logo,1,1,0,0.0,,0,0,0.0,0,0,0.0,,15.0
-2025-12-23,5. Owned Channel,EDM,email_mkt,cpc,[PF_Pmax] 컬럼비아 상시,(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,34.0
-2025-12-23,5. Owned Channel,EDM,edm,edm,EDM_1212_STARWARS_reverablejacket,(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
-2025-12-23,5. Owned Channel,Google,google,lms_ecom,LMS_ECOM_1215_holiday,(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,2.0
-2025-12-23,5. Owned Channel,Kakao,kakao_ch,kakao_ch,KAKAO_CH_1223_SEASONOFF,(not set),(not set),4087,3830,4,0.1,54.5,3,9,0.2,10,10,872230.0,96914.0,4.5
-2025-12-23,5. Owned Channel,Kakao,kakao_ch,kakao_ch,KAKAO_CH_1223_GRANOLA,(not set),(not set),579,563,1,0.2,18.0,0,1,0.2,1,1,203200.0,203200.0,4.3
-2025-12-23,5. Owned Channel,Kakao,kakao_ch,kakao_ch,KAKAO_CH_1223_HOLIDAY,(not set),(not set),185,178,0,0.0,,0,1,0.5,1,1,53100.0,53100.0,3.7
-2025-12-23,5. Owned Channel,Kakao,kakao_ch,kakao_ch,KAKAO_CH_MENU_1024_NEW_MEN,(not set),(not set),126,115,0,0.0,,0,2,1.6,2,2,136290.0,68145.0,5.1
-2025-12-23,5. Owned Channel,Kakao,kakao_ch,kakao_ch,KAKAO_CH_1223_FINDASTORE,(not set),(not set),110,106,0,0.0,,0,0,0.0,0,0,0.0,,4.3
-2025-12-23,5. Owned Channel,Kakao,kakao_ch,kakao_ch,KAKAO_CH_1223_STARWARS,(not set),(not set),103,101,0,0.0,,0,0,0.0,0,0,0.0,,5.3
-2025-12-23,5. Owned Channel,Kakao,kakao_ch,kakao_ch,KAKAO_CH_MENU_1201_WINTERDOWN,(not set),(not set),77,74,0,0.0,,0,0,0.0,0,0,0.0,,3.9
-2025-12-23,5. Owned Channel,Kakao,kakao_ch,kakao_ch,KAKAO_CH_MESSAGE_1212_STARWARS,(not set),(not set),70,64,1,1.4,15.0,0,1,1.4,1,1,109200.0,109200.0,5.1
-2025-12-23,5. Owned Channel,Kakao,kakao_ch,kakao_ch,KAKAO_CH_MENU_1204_SEASONOFF,(not set),(not set),58,54,0,0.0,,0,0,0.0,0,0,0.0,,4.7
-2025-12-23,5. Owned Channel,Kakao,kakao_ch,kakao_ch,KAKAO_CH_MENU_1117_WINTERBOOTS,(not set),(not set),52,50,0,0.0,,0,0,0.0,0,0,0.0,,6.0
-2025-12-23,5. Owned Channel,Kakao,kakao_ch,kakao_ch,KAKAO_CH_MENU_1024_NEW_WOMEN,(not set),(not set),46,41,0,0.0,,0,1,2.2,1,1,81070.0,81070.0,7.0
-2025-12-23,5. Owned Channel,Kakao,kakao_alimtalk,kakao_alimtalk,KAKAO_alimtalk,(not set),Birthday,32,27,0,0.0,,0,0,0.0,0,0,0.0,,4.5
-2025-12-23,5. Owned Channel,Kakao,kakao_alimtalk,kakao_alimtalk,KAKAO_alimtalk,(not set),KAKAO_alimtalk_0623NEWMEMBERS_1,31,23,0,0.0,,0,3,9.7,3,3,466520.0,155507.0,15.1
-2025-12-23,5. Owned Channel,Kakao,kakao_ch,kakao_ch,KAKAO_CH_MESSAGE_1204_SEASONOFF,(not set),(not set),25,22,0,0.0,,0,1,4.0,2,2,10500.0,10500.0,6.5
-2025-12-23,5. Owned Channel,Kakao,kakao_ch,kakao_ch,KAKAO_CH_MESSAGE_1128_WINTERFESTIVAL_CTA,(not set),(not set),19,17,0,0.0,,0,1,5.3,1,1,183200.0,183200.0,5.6
-2025-12-23,5. Owned Channel,Kakao,kakao_alimtalk,kakao_alimtalk,KAKAO_alimtalk,(not set),KAKAO_alimtalk_0623NEWMEMBERS_2,18,13,0,0.0,,0,0,0.0,0,0,0.0,,7.5
-2025-12-23,5. Owned Channel,Kakao,kakao_ch,kakao_ch,KAKAO_CH_MESSAGE_1121_WINTERFESTIVAL_1,(not set),(not set),14,13,0,0.0,,0,0,0.0,0,0,0.0,,4.1
-2025-12-23,5. Owned Channel,Kakao,kakao_alimtalk,kakao_alimtalk,KAKAO_alimtalk,(not set),(not set),13,11,0,0.0,,0,0,0.0,0,0,0.0,,6.1
-2025-12-23,5. Owned Channel,Kakao,kakao_ch,kakao_ch,KAKAO_CH_MENU_1119_WINTERFESTIVAL_TEASING,(not set),(not set),13,12,0,0.0,,0,0,0.0,0,0,0.0,,4.3
-2025-12-23,5. Owned Channel,Kakao,kakao_alimtalk,kakao_alimtalk,KAKAO_alimtalk,(not set),KAKAO_alimtalk_COUPONCLOSE_7day,12,12,0,0.0,,0,1,8.3,1,1,71100.0,71100.0,5.5
-2025-12-23,5. Owned Channel,Kakao,kakao_alimtalk,kakao_alimtalk,KAKAO_alimtalk,(not set),KAKAO_alimtalk_COUPONCLOSE,11,10,0,0.0,,0,0,0.0,0,0,0.0,,7.1
-2025-12-23,5. Owned Channel,Kakao,kakao_alimtalk,kakao_alimtalk,KAKAO_alimtalk,(not set),Restock,10,7,0,0.0,,0,3,30.0,3,3,571100.0,190367.0,13.9
-2025-12-23,5. Owned Channel,Kakao,kakao_ch,kakao_ch,KAKAO_CH_MESSAGE_1204_SEASONOFF_WINTERBOOTS,(not set),(not set),10,10,0,0.0,,0,1,10.0,1,1,183200.0,183200.0,3.3
-2025-12-23,5. Owned Channel,Kakao,kakao_fridnstalk,kakao_fridnstalk,KAKAO_FridnsTalk_CartSale,(not set),KAKAO_FridnsTalk_CartSale,9,5,0,0.0,,0,0,0.0,0,0,0.0,,7.4
-2025-12-23,5. Owned Channel,Kakao,kakao_ch,kakao_ch,KAKAO_CH_MESSAGE_1128_PRODUCT4,(not set),(not set),8,7,1,12.5,23.0,0,0,0.0,0,0,0.0,,5.7
-2025-12-23,5. Owned Channel,Kakao,kakao_alimtalk,kakao_alimtalk,KAKAO_alimtalk,(not set),PointDdayClosed,8,8,0,0.0,,0,1,12.5,1,1,105570.0,105570.0,5.5
-2025-12-23,5. Owned Channel,Kakao,kakao_alimtalk,kakao_alimtalk,KAKAO_alimtalk,(not set),KAKAO_alimtalk_point,8,7,0,0.0,,0,0,0.0,0,0,0.0,,7.1
-2025-12-23,5. Owned Channel,Kakao,kakao_ch,kakao_ch,KAKAO_CH_MESSAGE_1128_PRODUCT3,(not set),(not set),7,7,0,0.0,,0,0,0.0,0,0,0.0,,2.1
-2025-12-23,5. Owned Channel,Kakao,kakao_alimtalk,kakao_alimtalk,KAKAO_alimtalk,(not set),PointReminder,6,6,0,0.0,,0,0,0.0,0,0,0.0,,18.2
-2025-12-23,5. Owned Channel,Kakao,kakao_ch,kakao_ch,KAKAO_CH_MESSAGE_1204_SEASONOFF_DOWNJACKET,(not set),(not set),5,5,0,0.0,,0,0,0.0,0,0,0.0,,2.8
-2025-12-23,5. Owned Channel,Kakao,kakao_alimtalk,kakao_alimtalk,KAKAO_alimtalk,(not set),CoupounDdayClosed,5,5,0,0.0,,0,0,0.0,0,0,0.0,,2.6
-2025-12-23,5. Owned Channel,Kakao,kakao_coupon,kakao_coupon_welcom,KAKAO_CH_event,(not set),kakao_coupon_welcom,5,4,0,0.0,,0,0,0.0,0,0,0.0,,8.8
-2025-12-23,5. Owned Channel,Kakao,kakao,kakao_ch,KAKAO_CH_MENU_0614SEASONOFF,(not set),(not set),4,1,0,0.0,,0,0,0.0,0,0,0.0,,35.0
-2025-12-23,5. Owned Channel,Kakao,kakao_ch,kakao_ch,KAKAO_CH_MENU_1110_HEAVYDOWN,(not set),(not set),4,3,0,0.0,,0,0,0.0,0,0,0.0,,2.3
-2025-12-23,5. Owned Channel,Kakao,kakao_alimtalk,(none),(direct),(not set),(not set),4,4,0,0.0,,0,0,0.0,0,0,0.0,,4.0
-2025-12-23,5. Owned Channel,Kakao,kakao_ch,kakao_ch,KAKAO_CH_MESSAGE_1128_PRODUCT1,(not set),(not set),4,4,0,0.0,,0,0,0.0,0,0,0.0,,4.0
-2025-12-23,5. Owned Channel,Kakao,kakao_ch,kakao_ch,KAKAO_CH_MENU_1119_DOWN,(not set),(not set),4,3,0,0.0,,0,0,0.0,0,0,0.0,,4.0
-2025-12-23,5. Owned Channel,Kakao,kakao_ch,kakao_ch,KAKAO_CH_MESSAGE_1204_SEASONOFF_WINTERACC,(not set),(not set),4,4,0,0.0,,0,0,0.0,0,0,0.0,,4.8
-2025-12-23,5. Owned Channel,Kakao,kakao_ch,kakao_ch,KAKAO_CH_MENU_1017_GoldenAutumn,(not set),(not set),4,4,0,0.0,,0,0,0.0,0,0,0.0,,5.3
-2025-12-23,5. Owned Channel,Kakao,kakao_ch,kakao_ch,KAKAO_CH_MESSAGE_1017_GoldenAutumn,(not set),(not set),3,3,0,0.0,,0,0,0.0,0,0,0.0,,1.0
-2025-12-23,5. Owned Channel,Kakao,kakao_alimtalk,kakao_alimtalk,KAKAO_alimtalk,(not set),KAKAO_alimtalk_pointreview,3,2,0,0.0,,0,0,0.0,0,0,0.0,,3.0
-2025-12-23,5. Owned Channel,Kakao,kakao_ch,kakao_ch,KAKAO_CH_MESSAGE_0925_CHUSEOK,(not set),(not set),2,2,0,0.0,,0,0,0.0,0,0,0.0,,5.0
-2025-12-23,5. Owned Channel,Kakao,kakao_ch,kakao_ch,KAKAO_CH_MESSAGE_1128_WINTERFESTIVAL,(not set),(not set),2,2,0,0.0,,0,0,0.0,0,0,0.0,,6.0
-2025-12-23,5. Owned Channel,Kakao,kakao_alimtalk,kakao_alimtalk,KAKAO_alimtalk,(not set),2510Raffle,2,2,0,0.0,,0,0,0.0,0,0,0.0,,1.0
-2025-12-23,5. Owned Channel,Kakao,kakao_ch,(none),(direct),(not set),(not set),2,2,0,0.0,,0,0,0.0,0,0,0.0,,4.0
-2025-12-23,5. Owned Channel,Kakao,kakao_ch,kakao_ch,KAKAO_CH_MESSAGE_1103_EFW_HEAVYDOWN_2,(not set),(not set),2,1,0,0.0,,0,0,0.0,0,0,0.0,,16.0
-2025-12-23,5. Owned Channel,Kakao,kakao_alimtalk,kakao_ch,KAKAO_CH_1223_SEASONOFF,(not set),(not set),2,2,0,0.0,,0,0,0.0,0,0,0.0,,7.0
-2025-12-23,5. Owned Channel,Kakao,kakao_ch,kakao_ch,KAKAO_CH_MESSAGE_1023_EFW_ARCTIC,(not set),(not set),2,2,0,0.0,,0,0,0.0,0,0,0.0,,1.0
-2025-12-23,5. Owned Channel,Kakao,kakao_ch,kakao_ch,KAKAO_CH_MESSAGE_1204_SEASONOFF_WINTERPANTS,(not set),(not set),2,2,0,0.0,,0,0,0.0,0,0,0.0,,24.0
-2025-12-23,5. Owned Channel,Kakao,kakao_ch,kakao_ch,KAKAO_CH_MESSAGE_1128_PRODUCT2,(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,9.0
-2025-12-23,5. Owned Channel,Kakao,kakao_alimtalk,da,bizboard,(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
-2025-12-23,5. Owned Channel,Kakao,kakao_alimtalk,paid,6919038907332,(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,2.0
-2025-12-23,5. Owned Channel,Kakao,kakao_ch,kakao_ch,KAKAO_CH_MENU_0918_DISNEY,(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
-2025-12-23,5. Owned Channel,Kakao,kakao_ch,kakao_ch,KAKAO_CH_MESSAGE_1121_WINTERFESTIVAL_2,(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
-2025-12-23,5. Owned Channel,Kakao,kakao_ch,kakao_ch,KAKAO_CH_MESSAGE_1023_TITANIUM,(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
-2025-12-23,5. Owned Channel,Kakao,kakao_alimtalk,kakao_ch,KAKAO_CH_MENU_1204_SEASONOFF,(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,4.0
-2025-12-23,5. Owned Channel,Kakao,kakao_alimtalk,kakao,KAKAO_CH_MESSAGE_0515_PEAKFREAK,(not set),(not set),1,1,1,100.0,23.0,0,0,0.0,0,0,0.0,,23.0
-2025-12-23,5. Owned Channel,Kakao,kakao_ch,kakao_ch,KAKAO_CH_MESSAGE_1016_INTERCHANGE,(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,10.0
-2025-12-23,5. Owned Channel,Kakao,kakao_ch,kakao_ch,KAKAO_CH_MESSAGE_1103_EFW_HEAVYDOWN_1,(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
-2025-12-23,5. Owned Channel,Kakao,kakao_ch,kakao_ch,KAKAO_CH_MESSAGE_0918_DISNEY,(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,9.0
-2025-12-23,5. Owned Channel,Kakao,kakao_ch,kakao_ch,KAKAO_CH_MESSAGE_1023_EFW_TONTO,(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
-2025-12-23,5. Owned Channel,Kakao,kakao_ch,kakao_alimtalk,KAKAO_alimtalk,(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,0.0
-2025-12-23,5. Owned Channel,Kakao,kakao_ch,(none),(not set),(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,5.0
-2025-12-23,5. Owned Channel,Kakao,kakao_chatbot,kakao_chatbot,KAKAO_chatbot_AS,(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
-2025-12-23,5. Owned Channel,Kakao,kakao_ch,kakao_ch,KAKAO_CH_MESSAGE_1121_WINTERFESTIVAL_3,(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,5.0
-2025-12-23,5. Owned Channel,Kakao,kakao_coupon,(none),(direct),(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,3.0
-2025-12-23,5. Owned Channel,Kakao,kakao_alimtalk,kakao_ch,KAKAO_CH_MESSAGE_1212_STARWARS,(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,9.0
-2025-12-23,5. Owned Channel,Kakao,kakao_alimtalk,kakao_ch,KAKAO_CH_MESSAGE_0529_BAHAMA,(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,15.0
-2025-12-23,5. Owned Channel,Kakao,kakao_ch,kakao_ch,KAKAO_CH_MESSAGE_0905_CHUSEOK,(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
-2025-12-23,5. Owned Channel,Kakao,kakao_alimtalk,kakao_ch,KAKAO_CH_MESSAGE_0918_DISNEY,(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,26.0
-2025-12-23,5. Owned Channel,Kakao,kakao_ch,kakao_ch,KAKAO_CH_MESSAGE_0529_BAHAMA,(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,2.0
-2025-12-23,5. Owned Channel,Kakao,kakao_ch,kakao_ch,KAKAO_CH_MESSAGE_0925_EFW_HELVETIA,(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
-2025-12-23,5. Owned Channel,Kakao,kakao_chatbot,kakao_chatbot,KAKAO_chatbot_exchange,(not set),(not set),1,1,0,0.0,,0,1,100.0,1,1,423270.0,423270.0,31.0
-2025-12-23,5. Owned Channel,LMS,lms_ecom,lms_ecom,LMS_ECOM_1215_holiday,(not set),LMS_ECOM_1215_holiday,57,34,0,0.0,,0,0,0.0,0,0,0.0,,9.3
-2025-12-23,5. Owned Channel,LMS,lms,lms,LMS_1222_MEMBERSHIP_HOLIDAY,(not set),(not set),33,32,0,0.0,,0,0,0.0,0,0,0.0,,2.5
-2025-12-23,5. Owned Channel,LMS,lms_ecom,lms_ecom,LMS_ECOM_1211_winterseasonoff,(not set),LMS_ECOM_1211_winterseasonoff,12,9,0,0.0,,0,1,8.3,1,1,187120.0,187120.0,5.6
-2025-12-23,5. Owned Channel,LMS,lms,lms,LMS_1222_MEMBERSHIP_SEASONOFF,(not set),(not set),8,7,0,0.0,,0,0,0.0,0,0,0.0,,2.4
-2025-12-23,5. Owned Channel,LMS,lms_ecom,lms_ecom,LMS_ECOM_NEWMEMBER,(not set),(not set),4,1,0,0.0,,0,0,0.0,0,0,0.0,,16.0
-2025-12-23,5. Owned Channel,LMS,lms_ecom,(none),(direct),(not set),(not set),3,1,0,0.0,,0,0,0.0,0,0,0.0,,14.0
-2025-12-23,5. Owned Channel,LMS,lms_ecom,lms_ecom,LMS_ECOM_NEWMEMBER,(not set),LMS_ECOM_NEW5000,3,3,0,0.0,,0,0,0.0,0,0,0.0,,4.0
-2025-12-23,5. Owned Channel,LMS,lms_ecom,lms_ecom,LMS_ECOM_1121_WinterFestival,(not set),LMS_ECOM_1121_WinterFestival,3,3,0,0.0,,0,0,0.0,0,0,0.0,,13.7
-2025-12-23,5. Owned Channel,LMS,lms_ecom,lms_ecom,LMS_ECOM_1124_WinterFestival,(not set),LMS_ECOM_1124_WinterFestival,2,1,0,0.0,,0,0,0.0,0,0,0.0,,2.0
-2025-12-23,5. Owned Channel,LMS,lms_ecom,cpc,[PF_Pmax] 컬럼비아 상시,(not set),(not set),2,2,0,0.0,,0,0,0.0,0,0,0.0,,1.0
-2025-12-23,5. Owned Channel,LMS,lms_ecom,banner,lf,(not set),lf_wso,2,2,0,0.0,,0,0,0.0,0,0,0.0,,1.5
-2025-12-23,5. Owned Channel,LMS,lms_ecom,lms_ecom,LMS_ECOM_1110_Raffle,(not set),LMS_ECOM_1110_Raffle,2,2,0,0.0,,0,0,0.0,0,0,0.0,,23.5
-2025-12-23,5. Owned Channel,LMS,lms_ecom,lms_ecom,LMS_ECOM_1215_holiday,(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,8.0
-2025-12-23,5. Owned Channel,LMS,lms_ecom,lms_ecom,(not set),(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,10.0
-2025-12-23,5. Owned Channel,LMS,lms_ecom,lms_ecom,LMS_ECOM_1124_WinterFestival,(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
-2025-12-23,5. Owned Channel,LMS,lms_ecom,lms_ecom,LMS_ECOM_ReviewPoint,(not set),LMS_ECOM_ReviewPoint,1,1,0,0.0,,0,0,0.0,0,0,0.0,,5.0
-2025-12-23,5. Owned Channel,LMS,lms_ecom,lms_ecom,LMS_ECOM_1124_WinterFestival,(not set),LMS_ECOM_1124_WinterFestivaltoamore,1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
-2025-12-23,5. Owned Channel,LMS,lms_ecom,lms_ecom,LMS_ECOM_0212_backpack,(not set),LMS_ECOM_0212_backpack,1,1,0,0.0,,0,0,0.0,0,0,0.0,,3.0
-2025-12-23,5. Owned Channel,LMS,lms_ecom,lms_ecom,LMS_ECOM_1209_star_wars_teasing,(not set),LMS_ECOM_1209_star_wars_teasing,1,1,0,0.0,,0,0,0.0,0,0,0.0,,2.0
-2025-12-23,5. Owned Channel,LMS,lms_ecom,lms_ecom,LMS_ECOM_1117_WinterFestival_teasing,(not set),LMS_ECOM_1117_WinterFestival_teasingbolor88,1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
-2025-12-23,5. Owned Channel,LMS,lms_ecom,lms_ecom,LMS_ECOM_1117_WinterFestival_teasing,(not set),LMS_ECOM_1117_WinterFestival_teasingkk,1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
-2025-12-23,5. Owned Channel,LMS,lms,(none),(direct),(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
-2025-12-23,5. Owned Channel,Meta,kakao_ch,kakao_ch,KAKAO_CH_MENU_1023_EFW_LIGHTDOWN,(not set),(not set),2,2,0,0.0,,0,0,0.0,0,0,0.0,,16.5
-2025-12-23,5. Owned Channel,Naver,lms_ecom,shopping_ad,(referral),(not set),(not set),4,1,1,25.0,12.0,1,0,0.0,0,0,0.0,,23.0
-2025-12-23,5. Owned Channel,Naver,kakao_ch,cpc,naver_brandsearch_mobile,(not set),(not set),4,1,0,0.0,,0,0,0.0,0,0,0.0,,82.0
-2025-12-23,5. Owned Channel,Naver,kakao_ch,cpc,naversa_mo,(not set),(not set),4,1,0,0.0,,0,0,0.0,0,0,0.0,,9.0
-2025-12-23,5. Owned Channel,Naver,lms_ecom,cpc,naver_brandsearch_mobile,(not set),(not set),3,1,0,0.0,,0,0,0.0,0,0,0.0,,21.0
-2025-12-23,5. Owned Channel,Naver,naverbs,lms_ecom,LMS_ECOM_1020_FallSeasonOff,(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
-2025-12-23,6. etc,Other,(not set),(not set),(not set),(not set),(not set),1304,1141,9,0.7,36.8,6,17,1.3,21,21,1591770.0,93634.0,4.7
