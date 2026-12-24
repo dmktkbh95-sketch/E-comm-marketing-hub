@@ -130,6 +130,7 @@
       "meta": "reports/utm_channel/data/meta.json"
     }
   },
+<<<<<<< Updated upstream
   "member_funnel": {
     "title": "Member Funnel",
     "updated_at": "2026-12-25 06:25:28 KST",
@@ -139,5 +140,130 @@
     },
     "sessions": 139318,
     "buyers": 0
+=======
+  "external_signal": {
+    "updated_at": "2026-12-25 06:47 KST",
+    "target_days": 7,
+    "dcinside": {
+      "posts_collected": 4039,
+      "brands_active": 11,
+      "total_mentions": 49,
+      "week_posts": 3102,
+      "week_mentions": 45,
+      "top5": [
+        {
+          "brand": "블랙야크",
+          "posts_count": 23,
+          "title_hits": 9,
+          "comment_mentions": 0,
+          "total_mentions": 9
+        },
+        {
+          "brand": "파타고니아",
+          "posts_count": 23,
+          "title_hits": 9,
+          "comment_mentions": 0,
+          "total_mentions": 8
+        },
+        {
+          "brand": "아크테릭스",
+          "posts_count": 16,
+          "title_hits": 3,
+          "comment_mentions": 0,
+          "total_mentions": 7
+        },
+        {
+          "brand": "네파",
+          "posts_count": 15,
+          "title_hits": 8,
+          "comment_mentions": 0,
+          "total_mentions": 6
+        },
+        {
+          "brand": "K2",
+          "posts_count": 11,
+          "title_hits": 6,
+          "comment_mentions": 0,
+          "total_mentions": 6
+        }
+      ]
+    },
+    "naver_cafe": {
+      "posts_collected": 299,
+      "brands_active": 15,
+      "total_mentions": 396,
+      "week_posts": 299,
+      "week_mentions": 396,
+      "top5": [
+        {
+          "brand": "아크테릭스",
+          "posts_count": 79,
+          "title_hits": 0,
+          "comment_mentions": 0,
+          "total_mentions": 92
+        },
+        {
+          "brand": "블랙야크",
+          "posts_count": 48,
+          "title_hits": 0,
+          "comment_mentions": 0,
+          "total_mentions": 61
+        },
+        {
+          "brand": "파타고니아",
+          "posts_count": 48,
+          "title_hits": 0,
+          "comment_mentions": 0,
+          "total_mentions": 56
+        },
+        {
+          "brand": "호카",
+          "posts_count": 40,
+          "title_hits": 0,
+          "comment_mentions": 0,
+          "total_mentions": 49
+        },
+        {
+          "brand": "네파",
+          "posts_count": 26,
+          "title_hits": 0,
+          "comment_mentions": 0,
+          "total_mentions": 32
+        }
+      ],
+      "warning": ""
+    },
+    "eomisae": {
+      "posts_collected": 72,
+      "brands_active": 3,
+      "total_mentions": 4,
+      "week_posts": 62,
+      "week_mentions": 4,
+      "top5": [
+        {
+          "brand": "아크테릭스",
+          "posts_count": 1,
+          "title_hits": 1,
+          "comment_mentions": 0,
+          "total_mentions": 2
+        },
+        {
+          "brand": "디스커버리",
+          "posts_count": 1,
+          "title_hits": 0,
+          "comment_mentions": 0,
+          "total_mentions": 1
+        },
+        {
+          "brand": "블랙야크",
+          "posts_count": 1,
+          "title_hits": 0,
+          "comment_mentions": 0,
+          "total_mentions": 1
+        }
+      ],
+      "warning": "어미새 자유게시판 page 2: HTTP 403; 어미새 패션게시판 page 2: HTTP 403"
+    }
+>>>>>>> Stashed changes
   }
 }
