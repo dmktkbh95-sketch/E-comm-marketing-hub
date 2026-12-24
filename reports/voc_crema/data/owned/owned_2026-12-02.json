@@ -2,7 +2,7 @@
   "date": "2026-12-02",
   "selected_date": "2026-12-02",
   "loaded_date": "2026-12-02",
-  "latest_available_date": "2026-12-22",
+  "latest_available_date": "2026-12-23",
   "available_dates": [
     "2025-01-01",
     "2025-01-02",
@@ -724,7 +724,8 @@
     "2026-12-19",
     "2026-12-20",
     "2026-12-21",
-    "2026-12-22"
+    "2026-12-22",
+    "2026-12-23"
   ],
   "campaign_dates": [
     "2026-12-02"
@@ -3246,6 +3247,20 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
+      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
+      "campaign": "naversa_pc",
+      "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
+      "item_id": "C76CT9272342",
+      "item_name": "Provisions Ball Cap",
+      "items": 1,
+      "revenue": 35000.0
+    },
+    {
+      "date": "2026-12-02",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
       "send_id": "KAKAO_CH_MENU_0211_NEW_MEN",
       "campaign": "KAKAO_CH_MENU_0211_NEW_MEN",
       "term": "-",
@@ -3281,20 +3296,6 @@
       "item_name": "SNOWTROT SHORTY WIDE",
       "items": 1,
       "revenue": 139000.0
-    },
-    {
-      "date": "2026-12-02",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
-      "campaign": "naversa_pc",
-      "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
-      "item_id": "C76CT9272342",
-      "item_name": "Provisions Ball Cap",
-      "items": 1,
-      "revenue": 35000.0
     }
   ],
   "product_users": [
@@ -3304,14 +3305,14 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_2",
-      "campaign": "KAKAO_alimtalk",
-      "term": "KAKAO_alimtalk_0623NEWMEMBERS_2",
-      "item_id": "C66YU0368010",
-      "item_name": "DUGLAS PASS 30 BACKPACK",
-      "user_id": "masked_fbd7bc792043",
+      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
+      "campaign": "naversa_pc",
+      "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
+      "item_id": "C76CT9272342",
+      "item_name": "Provisions Ball Cap",
+      "user_id": "masked_d0818a96e4e7",
       "items": 1,
-      "revenue": 104300.0
+      "revenue": 35000.0
     },
     {
       "date": "2026-12-02",
@@ -3324,24 +3325,9 @@
       "term": "PointReminder",
       "item_id": "C76BK2938010",
       "item_name": "SNOWTROT SHORTY WIDE",
-      "user_id": "masked_1c6c44ea6f31",
+      "user_id": "masked_96b9be51ecc1",
       "items": 1,
       "revenue": 139000.0
-    },
-    {
-      "date": "2026-12-02",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
-      "campaign": "naversa_pc",
-      "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
-      "item_id": "C76CT9272342",
-      "item_name": "Provisions Ball Cap",
-      "user_id": "masked_3d7f5a83bedb",
-      "items": 1,
-      "revenue": 35000.0
     },
     {
       "date": "2026-12-02",
@@ -3354,9 +3340,24 @@
       "term": "-",
       "item_id": "C64YM7587439",
       "item_name": "M’s Dart Forest Corduroy Shirts",
-      "user_id": "masked_ef888822c83a",
+      "user_id": "masked_617d3efa8dff",
       "items": 1,
       "revenue": 107000.0
+    },
+    {
+      "date": "2026-12-02",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_2",
+      "campaign": "KAKAO_alimtalk",
+      "term": "KAKAO_alimtalk_0623NEWMEMBERS_2",
+      "item_id": "C66YU0368010",
+      "item_name": "DUGLAS PASS 30 BACKPACK",
+      "user_id": "masked_f6661b0c7c83",
+      "items": 1,
+      "revenue": 104300.0
     }
   ],
   "message_log": [

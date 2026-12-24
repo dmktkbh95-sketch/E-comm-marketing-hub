@@ -2,7 +2,7 @@
   "date": "2025-06-17",
   "selected_date": "2025-06-17",
   "loaded_date": "2025-06-17",
-  "latest_available_date": "2026-12-22",
+  "latest_available_date": "2026-12-23",
   "available_dates": [
     "2025-01-01",
     "2025-01-02",
@@ -724,7 +724,8 @@
     "2026-12-19",
     "2026-12-20",
     "2026-12-21",
-    "2026-12-22"
+    "2026-12-22",
+    "2026-12-23"
   ],
   "campaign_dates": [
     "2025-06-17"
@@ -1969,6 +1970,20 @@
   "products": [
     {
       "date": "2025-06-17",
+      "year": "2025",
+      "mmdd": "0529",
+      "has_group_mmdd": true,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MESSAGE_0529_SHANDAL",
+      "campaign": "KAKAO_CH_MESSAGE_0529_SHANDAL",
+      "term": "-",
+      "item_id": "C65BM6461212",
+      "item_name": "PEAKFREAK RUSH™ SANDAL LEA",
+      "items": 1,
+      "revenue": 95200.0
+    },
+    {
+      "date": "2025-06-17",
       "year": "",
       "mmdd": "",
       "has_group_mmdd": false,
@@ -1976,10 +1991,10 @@
       "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
       "campaign": "KAKAO_alimtalk",
       "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
-      "item_id": "C65BL0341278",
-      "item_name": "PEAKFREAK RUSH™ SHANDAL",
+      "item_id": "C65YU0368010",
+      "item_name": "DUGLAS PASS™ 30 BACKPACK",
       "items": 1,
-      "revenue": 129000.0
+      "revenue": 104300.0
     },
     {
       "date": "2025-06-17",
@@ -1988,12 +2003,12 @@
       "has_group_mmdd": true,
       "channel": "LMS",
       "send_id": "LMS_ECOM_0612_season_off",
-      "campaign": "LMS_ECOM_0612_season_off",
+      "campaign": "(direct)",
       "term": "LMS_ECOM_0612_season_off",
-      "item_id": "C61XE9657028",
-      "item_name": "Time to Trail™ Pant",
+      "item_id": "C65BM7679202",
+      "item_name": "NEWTON RIDGE™ BC NB",
       "items": 1,
-      "revenue": 87200.0
+      "revenue": 97300.0
     },
     {
       "date": "2025-06-17",
@@ -2011,17 +2026,17 @@
     },
     {
       "date": "2025-06-17",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
+      "year": "2025",
+      "mmdd": "0608",
+      "has_group_mmdd": true,
       "channel": "KAKAO",
-      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
-      "campaign": "KAKAO_alimtalk",
-      "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
-      "item_id": "C61XE2738490",
-      "item_name": "Glacial Vista™ Long Sleeve Shirt",
+      "send_id": "KAKAO_CH_MESSAGE_0608_SEASONOFF",
+      "campaign": "KAKAO_CH_MESSAGE_0608_SEASONOFF",
+      "term": "-",
+      "item_id": "C65YU0650160",
+      "item_name": "Cronin RangeⅡ™ Booney",
       "items": 1,
-      "revenue": 83300.0
+      "revenue": 41300.0
     },
     {
       "date": "2025-06-17",
@@ -2054,16 +2069,30 @@
     {
       "date": "2025-06-17",
       "year": "2025",
-      "mmdd": "0608",
+      "mmdd": "0612",
       "has_group_mmdd": true,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MESSAGE_0608_SEASONOFF",
-      "campaign": "KAKAO_CH_MESSAGE_0608_SEASONOFF",
-      "term": "-",
-      "item_id": "C65YU0650160",
-      "item_name": "Cronin RangeⅡ™ Booney",
+      "channel": "LMS",
+      "send_id": "LMS_ECOM_0612_season_off",
+      "campaign": "LMS_ECOM_0612_season_off",
+      "term": "LMS_ECOM_0612_season_off",
+      "item_id": "C61XE9657028",
+      "item_name": "Time to Trail™ Pant",
       "items": 1,
-      "revenue": 41300.0
+      "revenue": 87200.0
+    },
+    {
+      "date": "2025-06-17",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
+      "campaign": "KAKAO_alimtalk",
+      "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
+      "item_id": "C61XE2738490",
+      "item_name": "Glacial Vista™ Long Sleeve Shirt",
+      "items": 1,
+      "revenue": 83300.0
     },
     {
       "date": "2025-06-17",
@@ -2088,52 +2117,10 @@
       "send_id": "KAKAO_CH_MESSAGE_0608_SEASONOFF",
       "campaign": "KAKAO_CH_MESSAGE_0608_SEASONOFF",
       "term": "-",
-      "item_id": "C55YL0681010",
-      "item_name": "Sweep to BluffⅡ™ Visor",
+      "item_id": "C55YU0618271",
+      "item_name": "Bay Sweep Isle™ Bucket",
       "items": 1,
-      "revenue": 33000.0
-    },
-    {
-      "date": "2025-06-17",
-      "year": "2025",
-      "mmdd": "0612",
-      "has_group_mmdd": true,
-      "channel": "LMS",
-      "send_id": "LMS_ECOM_0612_season_off",
-      "campaign": "(direct)",
-      "term": "LMS_ECOM_0612_season_off",
-      "item_id": "C62AE5806010",
-      "item_name": "Sharpe Canyon™ Pant",
-      "items": 1,
-      "revenue": 87200.0
-    },
-    {
-      "date": "2025-06-17",
-      "year": "2025",
-      "mmdd": "0612",
-      "has_group_mmdd": true,
-      "channel": "LMS",
-      "send_id": "LMS_ECOM_0612_season_off",
-      "campaign": "(direct)",
-      "term": "LMS_ECOM_0612_season_off",
-      "item_id": "C65BM7679202",
-      "item_name": "NEWTON RIDGE™ BC NB",
-      "items": 1,
-      "revenue": 97300.0
-    },
-    {
-      "date": "2025-06-17",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
-      "campaign": "KAKAO_alimtalk",
-      "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
-      "item_id": "C65YU0368010",
-      "item_name": "DUGLAS PASS™ 30 BACKPACK",
-      "items": 1,
-      "revenue": 104300.0
+      "revenue": 29000.0
     },
     {
       "date": "2025-06-17",
@@ -2152,16 +2139,44 @@
     {
       "date": "2025-06-17",
       "year": "2025",
+      "mmdd": "0612",
+      "has_group_mmdd": true,
+      "channel": "LMS",
+      "send_id": "LMS_ECOM_0612_season_off",
+      "campaign": "(direct)",
+      "term": "LMS_ECOM_0612_season_off",
+      "item_id": "C62AE5806010",
+      "item_name": "Sharpe Canyon™ Pant",
+      "items": 1,
+      "revenue": 87200.0
+    },
+    {
+      "date": "2025-06-17",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
+      "campaign": "KAKAO_alimtalk",
+      "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
+      "item_id": "C65BL0341278",
+      "item_name": "PEAKFREAK RUSH™ SHANDAL",
+      "items": 1,
+      "revenue": 129000.0
+    },
+    {
+      "date": "2025-06-17",
+      "year": "2025",
       "mmdd": "0608",
       "has_group_mmdd": true,
       "channel": "KAKAO",
       "send_id": "KAKAO_CH_MESSAGE_0608_SEASONOFF",
       "campaign": "KAKAO_CH_MESSAGE_0608_SEASONOFF",
       "term": "-",
-      "item_id": "C55YU0618271",
-      "item_name": "Bay Sweep Isle™ Bucket",
+      "item_id": "C55YL0681010",
+      "item_name": "Sweep to BluffⅡ™ Visor",
       "items": 1,
-      "revenue": 29000.0
+      "revenue": 33000.0
     },
     {
       "date": "2025-06-17",
@@ -2176,67 +2191,23 @@
       "item_name": "Provisions™ Ball Cap",
       "items": 1,
       "revenue": 24500.0
-    },
-    {
-      "date": "2025-06-17",
-      "year": "2025",
-      "mmdd": "0529",
-      "has_group_mmdd": true,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MESSAGE_0529_SHANDAL",
-      "campaign": "KAKAO_CH_MESSAGE_0529_SHANDAL",
-      "term": "-",
-      "item_id": "C65BM6461212",
-      "item_name": "PEAKFREAK RUSH™ SANDAL LEA",
-      "items": 1,
-      "revenue": 95200.0
     }
   ],
   "product_users": [
     {
       "date": "2025-06-17",
-      "year": "2025",
-      "mmdd": "0612",
-      "has_group_mmdd": true,
-      "channel": "LMS",
-      "send_id": "LMS_ECOM_0612_season_off",
-      "campaign": "LMS_ECOM_0612_season_off",
-      "term": "LMS_ECOM_0612_season_off",
-      "item_id": "C61XE9657028",
-      "item_name": "Time to Trail™ Pant",
-      "user_id": "masked_ebd4335006db",
-      "items": 1,
-      "revenue": 87200.0
-    },
-    {
-      "date": "2025-06-17",
-      "year": "2025",
-      "mmdd": "0608",
-      "has_group_mmdd": true,
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MESSAGE_0608_SEASONOFF",
-      "campaign": "KAKAO_CH_MESSAGE_0608_SEASONOFF",
-      "term": "-",
-      "item_id": "(not set)",
-      "item_name": "(not set)",
-      "user_id": "masked_d239d9076941",
+      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
+      "campaign": "KAKAO_alimtalk",
+      "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
+      "item_id": "C61XE2738490",
+      "item_name": "Glacial Vista™ Long Sleeve Shirt",
+      "user_id": "masked_f90ffa500642",
       "items": 1,
-      "revenue": 0.0
-    },
-    {
-      "date": "2025-06-17",
-      "year": "2025",
-      "mmdd": "0608",
-      "has_group_mmdd": true,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MESSAGE_0608_SEASONOFF",
-      "campaign": "KAKAO_CH_MESSAGE_0608_SEASONOFF",
-      "term": "-",
-      "item_id": "C55YL0681010",
-      "item_name": "Sweep to BluffⅡ™ Visor",
-      "user_id": "masked_cd951b7cfa00",
-      "items": 1,
-      "revenue": 33000.0
+      "revenue": 83300.0
     },
     {
       "date": "2025-06-17",
@@ -2249,39 +2220,9 @@
       "term": "LMS_ECOM_0612_season_off",
       "item_id": "C62AE5806010",
       "item_name": "Sharpe Canyon™ Pant",
-      "user_id": "masked_585813410096",
+      "user_id": "masked_dbe0d29a2e60",
       "items": 1,
       "revenue": 87200.0
-    },
-    {
-      "date": "2025-06-17",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "Restock",
-      "campaign": "KAKAO_alimtalk",
-      "term": "Restock",
-      "item_id": "C65CT9272364",
-      "item_name": "Provisions™ Ball Cap",
-      "user_id": "masked_5565d5661b69",
-      "items": 1,
-      "revenue": 24500.0
-    },
-    {
-      "date": "2025-06-17",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
-      "campaign": "KAKAO_alimtalk",
-      "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
-      "item_id": "C61XE2738028",
-      "item_name": "Glacial Vista™ Long Sleeve Shirt",
-      "user_id": "masked_0686368aaf49",
-      "items": 1,
-      "revenue": 83300.0
     },
     {
       "date": "2025-06-17",
@@ -2294,7 +2235,7 @@
       "term": "-",
       "item_id": "C65BM6461212",
       "item_name": "PEAKFREAK RUSH™ SANDAL LEA",
-      "user_id": "masked_0d25f614e9bb",
+      "user_id": "masked_eb744f24b5c2",
       "items": 1,
       "revenue": 95200.0
     },
@@ -2304,14 +2245,14 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MENU_0605_SEASONOFF",
-      "campaign": "KAKAO_CH_MENU_0605_SEASONOFF",
-      "term": "-",
-      "item_id": "C62FM7047317",
-      "item_name": "Bahama™ II S/S Shirt",
-      "user_id": "masked_474d3863569b",
+      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
+      "campaign": "KAKAO_alimtalk",
+      "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
+      "item_id": "C61XE2738028",
+      "item_name": "Glacial Vista™ Long Sleeve Shirt",
+      "user_id": "masked_f90ffa500642",
       "items": 1,
-      "revenue": 89000.0
+      "revenue": 83300.0
     },
     {
       "date": "2025-06-17",
@@ -2324,9 +2265,24 @@
       "term": "-",
       "item_id": "C55YU0618271",
       "item_name": "Bay Sweep Isle™ Bucket",
-      "user_id": "masked_d239d9076941",
+      "user_id": "masked_b511f2c6f3d2",
       "items": 1,
       "revenue": 29000.0
+    },
+    {
+      "date": "2025-06-17",
+      "year": "2025",
+      "mmdd": "0608",
+      "has_group_mmdd": true,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MESSAGE_0608_SEASONOFF",
+      "campaign": "KAKAO_CH_MESSAGE_0608_SEASONOFF",
+      "term": "-",
+      "item_id": "C65YU0650160",
+      "item_name": "Cronin RangeⅡ™ Booney",
+      "user_id": "masked_44ccfe6c550c",
+      "items": 1,
+      "revenue": 41300.0
     },
     {
       "date": "2025-06-17",
@@ -2337,11 +2293,11 @@
       "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
       "campaign": "KAKAO_alimtalk",
       "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
-      "item_id": "C61XE2738490",
-      "item_name": "Glacial Vista™ Long Sleeve Shirt",
-      "user_id": "masked_0686368aaf49",
+      "item_id": "C65BL0341278",
+      "item_name": "PEAKFREAK RUSH™ SHANDAL",
+      "user_id": "masked_29926f3beeb4",
       "items": 1,
-      "revenue": 83300.0
+      "revenue": 129000.0
     },
     {
       "date": "2025-06-17",
@@ -2354,9 +2310,69 @@
       "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
       "item_id": "C65YU0368010",
       "item_name": "DUGLAS PASS™ 30 BACKPACK",
-      "user_id": "masked_9a6bea941908",
+      "user_id": "masked_871b2b46260f",
       "items": 1,
       "revenue": 104300.0
+    },
+    {
+      "date": "2025-06-17",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MENU_0605_SEASONOFF",
+      "campaign": "KAKAO_CH_MENU_0605_SEASONOFF",
+      "term": "-",
+      "item_id": "C62FM7047317",
+      "item_name": "Bahama™ II S/S Shirt",
+      "user_id": "masked_01a6c1a0191c",
+      "items": 1,
+      "revenue": 89000.0
+    },
+    {
+      "date": "2025-06-17",
+      "year": "2025",
+      "mmdd": "0608",
+      "has_group_mmdd": true,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MESSAGE_0608_SEASONOFF",
+      "campaign": "KAKAO_CH_MESSAGE_0608_SEASONOFF",
+      "term": "-",
+      "item_id": "(not set)",
+      "item_name": "(not set)",
+      "user_id": "masked_b511f2c6f3d2",
+      "items": 1,
+      "revenue": 0.0
+    },
+    {
+      "date": "2025-06-17",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "Restock",
+      "campaign": "KAKAO_alimtalk",
+      "term": "Restock",
+      "item_id": "C65CT9272364",
+      "item_name": "Provisions™ Ball Cap",
+      "user_id": "masked_bb01e7e83653",
+      "items": 1,
+      "revenue": 24500.0
+    },
+    {
+      "date": "2025-06-17",
+      "year": "2025",
+      "mmdd": "0612",
+      "has_group_mmdd": true,
+      "channel": "LMS",
+      "send_id": "LMS_ECOM_0612_season_off",
+      "campaign": "LMS_ECOM_0612_season_off",
+      "term": "LMS_ECOM_0612_season_off",
+      "item_id": "C61XE9657028",
+      "item_name": "Time to Trail™ Pant",
+      "user_id": "masked_cd35d84811a1",
+      "items": 1,
+      "revenue": 87200.0
     },
     {
       "date": "2025-06-17",
@@ -2369,7 +2385,7 @@
       "term": "LMS_ECOM_0612_season_off",
       "item_id": "C65BM7679202",
       "item_name": "NEWTON RIDGE™ BC NB",
-      "user_id": "masked_585813410096",
+      "user_id": "masked_dbe0d29a2e60",
       "items": 1,
       "revenue": 97300.0
     },
@@ -2384,24 +2400,9 @@
       "term": "LMS_ECOM_0612_season_off",
       "item_id": "C62YM6524043",
       "item_name": "M’s Loop Rock Point™ OFZ ICE+ Half Zip Up",
-      "user_id": "masked_585813410096",
+      "user_id": "masked_dbe0d29a2e60",
       "items": 1,
       "revenue": 79200.0
-    },
-    {
-      "date": "2025-06-17",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
-      "campaign": "KAKAO_alimtalk",
-      "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
-      "item_id": "C65BL0341278",
-      "item_name": "PEAKFREAK RUSH™ SHANDAL",
-      "user_id": "masked_484d38b98440",
-      "items": 1,
-      "revenue": 129000.0
     },
     {
       "date": "2025-06-17",
@@ -2414,7 +2415,7 @@
       "term": "-",
       "item_id": "C62YM6536010",
       "item_name": "M’s Stony Lake™ OFZ ICE+ Set Up Polo",
-      "user_id": "masked_474d3863569b",
+      "user_id": "masked_01a6c1a0191c",
       "items": 1,
       "revenue": 99000.0
     },
@@ -2427,11 +2428,11 @@
       "send_id": "KAKAO_CH_MESSAGE_0608_SEASONOFF",
       "campaign": "KAKAO_CH_MESSAGE_0608_SEASONOFF",
       "term": "-",
-      "item_id": "C65YU0650160",
-      "item_name": "Cronin RangeⅡ™ Booney",
-      "user_id": "masked_cd951b7cfa00",
+      "item_id": "C55YL0681010",
+      "item_name": "Sweep to BluffⅡ™ Visor",
+      "user_id": "masked_44ccfe6c550c",
       "items": 1,
-      "revenue": 41300.0
+      "revenue": 33000.0
     }
   ],
   "message_log": [

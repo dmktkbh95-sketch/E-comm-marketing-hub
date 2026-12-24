@@ -2,7 +2,7 @@
   "date": "2026-08-28",
   "selected_date": "2026-08-28",
   "loaded_date": "2026-08-28",
-  "latest_available_date": "2026-12-22",
+  "latest_available_date": "2026-12-23",
   "available_dates": [
     "2025-01-01",
     "2025-01-02",
@@ -724,7 +724,8 @@
     "2026-12-19",
     "2026-12-20",
     "2026-12-21",
-    "2026-12-22"
+    "2026-12-22",
+    "2026-12-23"
   ],
   "campaign_dates": [
     "2026-08-28"
@@ -3660,48 +3661,6 @@
   "products": [
     {
       "date": "2026-08-28",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
-      "campaign": "KAKAO_alimtalk",
-      "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
-      "item_id": "C66PU8729445",
-      "item_name": "Great Smoky Garden 2-Way Tote",
-      "items": 1,
-      "revenue": 53000.0
-    },
-    {
-      "date": "2026-08-28",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "EDM",
-      "send_id": "Email_Birthday",
-      "campaign": "Email_mkt",
-      "term": "Email_Birthday",
-      "item_id": "C72AE1387271",
-      "item_name": "CSC Outdoor Back Graphic Tee",
-      "items": 1,
-      "revenue": 39000.0
-    },
-    {
-      "date": "2026-08-28",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "Birthday",
-      "campaign": "KAKAO_alimtalk",
-      "term": "Birthday",
-      "item_id": "C73YM3593702",
-      "item_name": "M’s 365 TREK 2L Rain Jacket",
-      "items": 1,
-      "revenue": 359000.0
-    },
-    {
-      "date": "2026-08-28",
       "year": "2026",
       "mmdd": "0826",
       "has_group_mmdd": true,
@@ -3755,6 +3714,48 @@
       "item_name": "Cottonwood Creek Side Bag",
       "items": 1,
       "revenue": 29000.0
+    },
+    {
+      "date": "2026-08-28",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "Birthday",
+      "campaign": "KAKAO_alimtalk",
+      "term": "Birthday",
+      "item_id": "C73YM3593702",
+      "item_name": "M’s 365 TREK 2L Rain Jacket",
+      "items": 1,
+      "revenue": 359000.0
+    },
+    {
+      "date": "2026-08-28",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "EDM",
+      "send_id": "Email_Birthday",
+      "campaign": "Email_mkt",
+      "term": "Email_Birthday",
+      "item_id": "C72AE1387271",
+      "item_name": "CSC Outdoor Back Graphic Tee",
+      "items": 1,
+      "revenue": 39000.0
+    },
+    {
+      "date": "2026-08-28",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
+      "campaign": "KAKAO_alimtalk",
+      "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
+      "item_id": "C66PU8729445",
+      "item_name": "Great Smoky Garden 2-Way Tote",
+      "items": 1,
+      "revenue": 53000.0
     }
   ],
   "product_users": [
@@ -3769,7 +3770,7 @@
       "term": "Birthday",
       "item_id": "C73YM3593702",
       "item_name": "M’s 365 TREK 2L Rain Jacket",
-      "user_id": "masked_59df653c6fa8",
+      "user_id": "masked_e7a58e1a2c94",
       "items": 1,
       "revenue": 359000.0
     },
@@ -3778,30 +3779,15 @@
       "year": "",
       "mmdd": "",
       "has_group_mmdd": false,
-      "channel": "EDM",
-      "send_id": "Email_Birthday",
-      "campaign": "Email_mkt",
-      "term": "Email_Birthday",
-      "item_id": "C72AE1387271",
-      "item_name": "CSC Outdoor Back Graphic Tee",
-      "user_id": "masked_67eae5a085d9",
-      "items": 1,
-      "revenue": 39000.0
-    },
-    {
-      "date": "2026-08-28",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
+      "send_id": "KAKAO_alimtalk_COUPONCLOSE",
       "campaign": "KAKAO_alimtalk",
-      "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
-      "item_id": "C66PU8729445",
-      "item_name": "Great Smoky Garden 2-Way Tote",
-      "user_id": "masked_a50354d04565",
+      "term": "KAKAO_alimtalk_COUPONCLOSE",
+      "item_id": "C66UU1979624",
+      "item_name": "Cottonwood Creek Side Bag",
+      "user_id": "masked_cbf67de581da",
       "items": 1,
-      "revenue": 53000.0
+      "revenue": 29000.0
     },
     {
       "date": "2026-08-28",
@@ -3814,9 +3800,39 @@
       "term": "Birthday",
       "item_id": "C72YL6633010",
       "item_name": "W’s Garden to Park OFZ ICE Crew",
-      "user_id": "masked_223517af92bc",
+      "user_id": "masked_d94e3981d54e",
       "items": 1,
       "revenue": 63200.0
+    },
+    {
+      "date": "2026-08-28",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
+      "campaign": "KAKAO_alimtalk",
+      "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
+      "item_id": "C66PU8729445",
+      "item_name": "Great Smoky Garden 2-Way Tote",
+      "user_id": "masked_258a189022ec",
+      "items": 1,
+      "revenue": 53000.0
+    },
+    {
+      "date": "2026-08-28",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "EDM",
+      "send_id": "Email_Birthday",
+      "campaign": "Email_mkt",
+      "term": "Email_Birthday",
+      "item_id": "C72AE1387271",
+      "item_name": "CSC Outdoor Back Graphic Tee",
+      "user_id": "masked_95ac41bc780c",
+      "items": 1,
+      "revenue": 39000.0
     },
     {
       "date": "2026-08-28",
@@ -3829,7 +3845,7 @@
       "term": "-",
       "item_id": "C72AE5094375",
       "item_name": "Acker Rock Convertible Pant",
-      "user_id": "masked_db428661c6b5",
+      "user_id": "masked_ea9595c9a4d7",
       "items": 1,
       "revenue": 111200.0
     },
@@ -3844,24 +3860,9 @@
       "term": "1YEARPURCHASE",
       "item_id": "C76YU0369021",
       "item_name": "Bonre Forest 20L Packable Backpack",
-      "user_id": "masked_96e29961d68a",
+      "user_id": "masked_ff5c173c6595",
       "items": 1,
       "revenue": 69000.0
-    },
-    {
-      "date": "2026-08-28",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_alimtalk_COUPONCLOSE",
-      "campaign": "KAKAO_alimtalk",
-      "term": "KAKAO_alimtalk_COUPONCLOSE",
-      "item_id": "C66UU1979624",
-      "item_name": "Cottonwood Creek Side Bag",
-      "user_id": "masked_c44307e3ca46",
-      "items": 1,
-      "revenue": 29000.0
     }
   ],
   "message_log": [

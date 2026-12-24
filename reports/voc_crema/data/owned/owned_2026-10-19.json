@@ -2,7 +2,7 @@
   "date": "2026-10-19",
   "selected_date": "2026-10-19",
   "loaded_date": "2026-10-19",
-  "latest_available_date": "2026-12-22",
+  "latest_available_date": "2026-12-23",
   "available_dates": [
     "2025-01-01",
     "2025-01-02",
@@ -724,7 +724,8 @@
     "2026-12-19",
     "2026-12-20",
     "2026-12-21",
-    "2026-12-22"
+    "2026-12-22",
+    "2026-12-23"
   ],
   "campaign_dates": [
     "2026-10-19"
@@ -3265,34 +3266,6 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "PointReminder",
-      "campaign": "KAKAO_alimtalk",
-      "term": "PointReminder",
-      "item_id": "C66UU3561010",
-      "item_name": "Trail Traveler 28L Rucksack",
-      "items": 1,
-      "revenue": 76300.0
-    },
-    {
-      "date": "2026-10-19",
-      "year": "2026",
-      "mmdd": "1019",
-      "has_group_mmdd": true,
-      "channel": "EDM",
-      "send_id": "1019_HELVETICA_SOLID",
-      "campaign": "1019_HELVETICA_SOLID",
-      "term": "MEN",
-      "item_id": "C75PU8700010",
-      "item_name": "Price Stream Sacoche",
-      "items": 1,
-      "revenue": 31200.0
-    },
-    {
-      "date": "2026-10-19",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
       "send_id": "KAKAO_CH_MENU_0921_FLEECE",
       "campaign": "KAKAO_CH_MENU_0921_FLEECE",
       "term": "-",
@@ -3328,26 +3301,39 @@
       "item_name": "Helvetia II Printed Half Snap Fleece",
       "items": 1,
       "revenue": 119000.0
+    },
+    {
+      "date": "2026-10-19",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "PointReminder",
+      "campaign": "KAKAO_alimtalk",
+      "term": "PointReminder",
+      "item_id": "C66UU3561010",
+      "item_name": "Trail Traveler 28L Rucksack",
+      "items": 1,
+      "revenue": 76300.0
+    },
+    {
+      "date": "2026-10-19",
+      "year": "2026",
+      "mmdd": "1019",
+      "has_group_mmdd": true,
+      "channel": "EDM",
+      "send_id": "1019_HELVETICA_SOLID",
+      "campaign": "1019_HELVETICA_SOLID",
+      "term": "MEN",
+      "item_id": "C75PU8700010",
+      "item_name": "Price Stream Sacoche",
+      "items": 1,
+      "revenue": 31200.0
     }
   ],
   "product_users": [
     {
       "date": "2026-10-19",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "PointReminder",
-      "campaign": "KAKAO_alimtalk",
-      "term": "PointReminder",
-      "item_id": "C66UU3561010",
-      "item_name": "Trail Traveler 28L Rucksack",
-      "user_id": "masked_db2caa71d606",
-      "items": 1,
-      "revenue": 76300.0
-    },
-    {
-      "date": "2026-10-19",
       "year": "2026",
       "mmdd": "1019",
       "has_group_mmdd": true,
@@ -3357,24 +3343,9 @@
       "term": "MEN",
       "item_id": "C75PU8700010",
       "item_name": "Price Stream Sacoche",
-      "user_id": "masked_c60b4cf5157a",
+      "user_id": "masked_29446350f4b9",
       "items": 1,
       "revenue": 31200.0
-    },
-    {
-      "date": "2026-10-19",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MENU_0921_FLEECE",
-      "campaign": "KAKAO_CH_MENU_0921_FLEECE",
-      "term": "-",
-      "item_id": "C73YM3653010",
-      "item_name": "M’s Cone Rock 2L Jacket",
-      "user_id": "masked_242cbad3fade",
-      "items": 1,
-      "revenue": 209300.0
     },
     {
       "date": "2026-10-19",
@@ -3387,7 +3358,7 @@
       "term": "-",
       "item_id": "C74AE4498397",
       "item_name": "Helvetia II Printed Half Snap Fleece",
-      "user_id": "masked_164ec5d7cede",
+      "user_id": "masked_b5b351642a2f",
       "items": 1,
       "revenue": 119000.0
     },
@@ -3402,9 +3373,39 @@
       "term": "KAKAO_alimtalk_pointreview",
       "item_id": "C75YE4769271",
       "item_name": "TRANS TREKKER OUTDRY WIDE",
-      "user_id": "masked_123f206ddcbf",
+      "user_id": "masked_db4a5c44c8ac",
       "items": 1,
       "revenue": 132300.0
+    },
+    {
+      "date": "2026-10-19",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MENU_0921_FLEECE",
+      "campaign": "KAKAO_CH_MENU_0921_FLEECE",
+      "term": "-",
+      "item_id": "C73YM3653010",
+      "item_name": "M’s Cone Rock 2L Jacket",
+      "user_id": "masked_f52ffc0841d8",
+      "items": 1,
+      "revenue": 209300.0
+    },
+    {
+      "date": "2026-10-19",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "PointReminder",
+      "campaign": "KAKAO_alimtalk",
+      "term": "PointReminder",
+      "item_id": "C66UU3561010",
+      "item_name": "Trail Traveler 28L Rucksack",
+      "user_id": "masked_4198b4786075",
+      "items": 1,
+      "revenue": 76300.0
     }
   ],
   "message_log": [
