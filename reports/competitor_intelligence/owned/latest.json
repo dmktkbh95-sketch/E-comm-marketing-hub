@@ -1,27 +1,27 @@
 {
-  "date": "2026-12-24",
-  "checked_at_kst": "2026-12-24T10:34:35.733635+09:00",
+  "date": "2026-12-25",
+  "checked_at_kst": "2026-12-25T10:27:52.234535+09:00",
   "brand": "COLUMBIA",
   "status": "partial",
-  "pages_checked": 33,
+  "pages_checked": 34,
   "assets": [
     {
       "local_image": "7b059f16fb257edc2328.png",
       "image": "https://assetscdn49.styleship.com/assets/columbia/data/event/261218_riverpoint_list.jpg",
       "url": "https://www.columbiakorea.co.kr/event/261218/riverpoint.asp",
-      "title": "FEEL LIGHT,<br>STAY WARM 배너 이미지"
+      "title": "FEEL LIGHT,<br>STAY WARM image"
     },
     {
       "local_image": "ea35b69920cdb6a644ab.png",
       "image": "https://assetscdn49.styleship.com/assets/columbia/data/event/261214_holiday_list.jpg",
       "url": "https://www.columbiakorea.co.kr/event/261214/holiday_gift.asp",
-      "title": "GIFTS FOR<br>EVERY ADVENTURE 배너 이미지"
+      "title": "GIFTS FOR<br>EVERY ADVENTURE image"
     },
     {
       "local_image": "1bb89c0dc29860169781.png",
       "image": "https://assetscdn49.styleship.com/assets/columbia/data/event/261218_Starwars_open_list.jpg",
       "url": "https://www.columbiakorea.co.kr/event/261218/starwars.asp",
-      "title": "THE CASSIAN™<BR>ANDOR<BR>COLLECTION 배너 이미지"
+      "title": "THE CASSIAN™<BR>ANDOR<BR>COLLECTION image"
     },
     {
       "local_image": "3db0bb5118cd464d4cdb.png",
@@ -57,7 +57,7 @@
       "local_image": "521d334a52bdf390fb47.png",
       "image": "https://assetscdn49.styleship.com/assets/columbia/data/event/261207_winterboots_list.jpg",
       "url": "https://www.columbiakorea.co.kr/event/261207/winterboots.asp",
-      "title": "FIND YOUR\nWINTER BOOTS"
+      "title": "FIND YOUR<br>WINTER BOOTS image"
     },
     {
       "local_image": "3f118ba5d238f0f60991.png",
@@ -84,6 +84,12 @@
       "title": "극강 추위 반사<BR>최강 한파 반사 배너 이미지"
     },
     {
+      "local_image": "ca9f3e4e4b081831defa.png",
+      "image": "https://assetscdn49.styleship.com/assets/columbia/data/event/261022_BUGABOO_list.jpg",
+      "url": "https://www.columbiakorea.co.kr/event/261116/bugaboo.asp",
+      "title": "BUGABOO™\nIS BACK"
+    },
+    {
       "local_image": "89a650090e7370fbe8f1.png",
       "image": "https://assetscdn49.styleship.com/assets/columbia/data/event/261201_list.jpg",
       "url": "https://www.columbiakorea.co.kr/event/261201/new_members.asp",
@@ -94,12 +100,6 @@
       "image": "https://assetscdn49.styleship.com/assets/columbia/data/event/261130_ski_list.jpg",
       "url": "https://www.columbiakorea.co.kr/event/261130/ski_collection.asp",
       "title": "WHEN NATURE\nCOMES OUT\nSWINGING."
-    },
-    {
-      "local_image": "ca9f3e4e4b081831defa.png",
-      "image": "https://assetscdn49.styleship.com/assets/columbia/data/event/261022_BUGABOO_list.jpg",
-      "url": "https://www.columbiakorea.co.kr/event/261116/bugaboo.asp",
-      "title": "BUGABOO™\nIS BACK"
     },
     {
       "local_image": "062a8e04df53ee71b569.png",
@@ -398,11 +398,7 @@
     {
       "url": "https://www.columbiakorea.co.kr/product/view.asp?pno=19322",
       "error": "navigation failed HTTP 200"
-    },
-    {
-      "url": "https://www.columbiakorea.co.kr/product/view.asp?pno=18774",
-      "error": "navigation failed HTTP 200"
     }
   ],
-  "latest_attempt_pages": 33
+  "latest_attempt_pages": 34
 }

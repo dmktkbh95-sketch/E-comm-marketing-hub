@@ -13,7 +13,7 @@
   "owned_discount_pair_available": true,
   "accessible_brands": 10,
   "accessible_pct": 90.91,
-  "collected_pages": 215,
+  "collected_pages": 214,
   "strict_candidate_brands": 3,
   "strict_candidate_pct": 27.27,
   "target_met_strict_candidate": false,
@@ -25,7 +25,7 @@
   "verified_success_pct": null,
   "verified_sample_count": null,
   "target_met_verified": null,
-  "checked_at_kst": "2026-12-24T10:34:35.733635+09:00",
+  "checked_at_kst": "2026-12-25T10:27:52.234535+09:00",
   "target": 11,
   "denominator": 11,
   "candidate_usable": 6,
@@ -41,7 +41,7 @@
       "strict_candidate": true,
       "dated_promotion_pages": 12,
       "structured_price_pair_count": 0,
-      "discount_candidate_count": 19,
+      "discount_candidate_count": 20,
       "verified_sample_count": null,
       "verified_correct_count": null,
       "verified_accuracy_pct": null,
@@ -59,19 +59,19 @@
           "error": "robots HTTP 403"
         }
       ],
-      "paired_discount_cards_count": 19,
+      "paired_discount_cards_count": 20,
       "structured_product_prices_count": 0
     },
     {
       "brand": "K2",
-      "pages": 5,
+      "pages": 4,
       "promotion_pages": 0,
-      "price_pages": 1,
+      "price_pages": 0,
       "candidate_usable": false,
       "strict_candidate": false,
       "dated_promotion_pages": 0,
       "structured_price_pair_count": 0,
-      "discount_candidate_count": 74,
+      "discount_candidate_count": 76,
       "verified_sample_count": null,
       "verified_correct_count": null,
       "verified_accuracy_pct": null,
@@ -81,11 +81,15 @@
           "error": "empty document"
         },
         {
+          "url": "https://www.k-village.co.kr/goods/KWU26546YS",
+          "error": "Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.k-village.co.kr/goods/KWU26546YS\", waiting until \"domcontentloaded\"\n"
+        },
+        {
           "url": "https://www.k-village.co.kr/eventDetail?eventNo=1096",
           "error": "navigation failed HTTP 200"
         }
       ],
-      "paired_discount_cards_count": 74,
+      "paired_discount_cards_count": 76,
       "structured_product_prices_count": 0
     },
     {
@@ -130,11 +134,11 @@
     {
       "brand": "NEPA",
       "pages": 36,
-      "promotion_pages": 27,
+      "promotion_pages": 28,
       "price_pages": 26,
       "candidate_usable": true,
       "strict_candidate": false,
-      "dated_promotion_pages": 19,
+      "dated_promotion_pages": 20,
       "structured_price_pair_count": 0,
       "discount_candidate_count": 0,
       "verified_sample_count": null,
@@ -153,12 +157,12 @@
       "strict_candidate": true,
       "dated_promotion_pages": 10,
       "structured_price_pair_count": 0,
-      "discount_candidate_count": 618,
+      "discount_candidate_count": 617,
       "verified_sample_count": null,
       "verified_correct_count": null,
       "verified_accuracy_pct": null,
       "errors": [],
-      "paired_discount_cards_count": 618,
+      "paired_discount_cards_count": 617,
       "structured_product_prices_count": 7
     },
     {
@@ -326,9 +330,9 @@
   ],
   "owned": {
     "brand": "COLUMBIA",
-    "pages": 33,
+    "pages": 34,
     "promotion_pages": 32,
-    "price_pages": 27,
+    "price_pages": 28,
     "candidate_usable": true,
     "strict_candidate": true,
     "paired_discount_cards": [
@@ -359,16 +363,12 @@
       {
         "url": "https://www.columbiakorea.co.kr/product/view.asp?pno=19322",
         "error": "navigation failed HTTP 200"
-      },
-      {
-        "url": "https://www.columbiakorea.co.kr/product/view.asp?pno=18774",
-        "error": "navigation failed HTTP 200"
       }
     ]
   },
   "note": "Candidate coverage only; human verification of dates and paired prices still required.",
-  "run_id": "51483430174",
-  "source_sha": "17f0b6824136fde3ba56813773fd881949169252",
+  "run_id": "51701676970",
+  "source_sha": "66337c49f10892d59a939bef0f8d6436c882905a",
   "job_status": "failure",
-  "published_at": "2026-12-24T01:49:08.899584+00:00"
+  "published_at": "2026-12-25T01:43:29.455721+00:00"
 }
