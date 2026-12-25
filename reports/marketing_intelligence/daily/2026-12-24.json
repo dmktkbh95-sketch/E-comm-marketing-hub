@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-24",
+  "status": "READY",
+  "quality": {
+    "overall": true,
+    "channel": true,
+    "pdp": true,
+    "paid": true,
+    "issues": [
+      {
+        "code": "ADMIN_UNAVAILABLE",
+        "level": "info",
+        "message": "어드민 실적이 0으로 내려왔습니다. 실제 매출 0으로 단정하지 않습니다."
+      }
+    ],
+    "etc_share": 0.002590883329285078,
+    "channel_gap": 0.0,
+    "status": "READY"
+  },
+  "metrics": [
+    {
+      "name": "세션",
+      "key": "sessions",
+      "current": 12351.0,
+      "wow_pct": -24.310577276627033,
+      "yoy_pct": 11.723202170963365
+    },
+    {
+      "name": "주문",
+      "key": "orders",
+      "current": 100.0,
+      "wow_pct": -44.134078212290504,
+      "yoy_pct": -30.555555555555557
+    },
+    {
+      "name": "매출",
+      "key": "revenue",
+      "current": 13460780.0,
+      "wow_pct": -76.66868998298958,
+      "yoy_pct": -38.209312317760165
+    },
+    {
+      "name": "구매 CVR",
+      "key": "cvr",
+      "current": 0.008096510404015869,
+      "wow_pct": -26.190582808530195,
+      "yoy_pct": -37.84241491916984
+    }
+  ],
+  "actions": [
+    {
+      "code": "AOV",
+      "title": "주문당 매출 감소",
+      "observation": "객단가 전주 동요일 대비 -58.2% (주문 -44.1%, 매출 -76.7%)",
+      "hypothesis": "저가 상품 판매 비중 또는 할인 구성 변화 가능성",
+      "validation": "주문단위 상품수·가격대·신상품/이월 비중 및 할인 적용률 확인",
+      "owner": "이커머스/MD",
+      "priority": "P2"
+    }
+  ],
+  "note": "데이터 미검증 영역의 원인 설명은 가설이며 광고 예산 조정은 자동 수행하지 않습니다. 매체 ROAS는 신뢰 가능한 비용 데이터 부재 시 계산하지 않습니다."
+}
