@@ -2091,7 +2091,7 @@
     ],
     "landing_category": "풋웨어",
     "landing_text_status": "ok",
-    "checked_at": "2026-12-15T13:50:26.631930Z"
+    "checked_at": "2026-12-24T23:00:58.024669Z"
   },
   "https://www.millet.co.kr/front/promo/event/348": {
     "plan_start": "2026-11-16",
@@ -2300,7 +2300,7 @@
     ],
     "landing_category": "하이킹",
     "landing_text_status": "ok",
-    "checked_at": "2026-12-17T20:32:49.194524Z"
+    "checked_at": "2026-12-25T00:53:09.401986Z"
   },
   "https://salomon.co.kr/content/content.php?cont=salomon_renewal": {
     "plan_start": "2026-12-16",
@@ -2333,5 +2333,22 @@
     "landing_category": "풋웨어",
     "landing_text_status": "ok",
     "checked_at": "2026-12-21T18:32:22.316740Z"
+  },
+  "https://www.byn.kr/blackyak/_exh/?no=2395&banner=pc_main_thank+you": {
+    "plan_start": "",
+    "plan_end": "",
+    "landing_title": "BYN 블랙야크 공식몰",
+    "landing_subtitle": "",
+    "landing_summary": "BYN 블랙야크 공식몰입니다.",
+    "landing_keywords": [
+      "다운",
+      "신발",
+      "자켓",
+      "팬츠",
+      "티셔츠"
+    ],
+    "landing_category": "풋웨어",
+    "landing_text_status": "ok",
+    "checked_at": "2026-12-24T22:57:11.656355Z"
   }
 }
