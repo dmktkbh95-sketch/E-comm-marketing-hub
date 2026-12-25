@@ -2,7 +2,7 @@
   "date": "2026-01-23",
   "selected_date": "2026-01-23",
   "loaded_date": "2026-01-23",
-  "latest_available_date": "2026-12-23",
+  "latest_available_date": "2026-12-24",
   "available_dates": [
     "2025-01-01",
     "2025-01-02",
@@ -725,7 +725,8 @@
     "2026-12-20",
     "2026-12-21",
     "2026-12-22",
-    "2026-12-23"
+    "2026-12-23",
+    "2026-12-24"
   ],
   "campaign_dates": [
     "2026-01-23"
@@ -2444,13 +2445,13 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MENU_1024_NEW_MEN",
-      "campaign": "KAKAO_CH_MENU_1024_NEW_MEN",
+      "send_id": "KAKAO_CH_MENU_0122_BACKPACK",
+      "campaign": "KAKAO_CH_MENU_0122_BACKPACK",
       "term": "-",
-      "item_id": "C46RMS252010",
-      "item_name": "MEN S NORDIC FAIR ISLE MEDIUM WEIGHT THERMAL",
+      "item_id": "C66YR0136012",
+      "item_name": "TRANS TREKKER OUTDRY WIDE",
       "items": 1,
-      "revenue": 9000.0
+      "revenue": 132300.0
     },
     {
       "date": "2026-01-23",
@@ -2472,41 +2473,13 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
-      "campaign": "KAKAO_alimtalk",
-      "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
-      "item_id": "C64AR5760256",
-      "item_name": "Helvetia II Printed Cropped Half Snap",
-      "items": 1,
-      "revenue": 89000.0
-    },
-    {
-      "date": "2026-01-23",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MENU_0122_BACKPACK",
-      "campaign": "KAKAO_CH_MENU_0122_BACKPACK",
+      "send_id": "KAKAO_CH_MENU_1024_NEW_MEN",
+      "campaign": "KAKAO_CH_MENU_1024_NEW_MEN",
       "term": "-",
-      "item_id": "C66YE4769010",
-      "item_name": "TRANS TREKKER OUTDRY WIDE",
+      "item_id": "C46RMS252010",
+      "item_name": "MEN S NORDIC FAIR ISLE MEDIUM WEIGHT THERMAL",
       "items": 1,
-      "revenue": 132300.0
-    },
-    {
-      "date": "2026-01-23",
-      "year": "2026",
-      "mmdd": "0122",
-      "has_group_mmdd": true,
-      "channel": "EDM",
-      "send_id": "EDM_0122_1938",
-      "campaign": "EDM",
-      "term": "EDM_0122_1938",
-      "item_id": "C63YL3566241",
-      "item_name": "W’s Bark Beach 2L Omni-Tech Jacket",
-      "items": 1,
-      "revenue": 209300.0
+      "revenue": 9000.0
     },
     {
       "date": "2026-01-23",
@@ -2556,16 +2529,28 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MENU_0122_BACKPACK",
-      "campaign": "KAKAO_CH_MENU_0122_BACKPACK",
-      "term": "-",
-      "item_id": "C66YR0136012",
-      "item_name": "TRANS TREKKER OUTDRY WIDE",
+      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
+      "campaign": "KAKAO_alimtalk",
+      "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
+      "item_id": "C64AR5760256",
+      "item_name": "Helvetia II Printed Cropped Half Snap",
       "items": 1,
-      "revenue": 132300.0
-    }
-  ],
-  "product_users": [
+      "revenue": 89000.0
+    },
+    {
+      "date": "2026-01-23",
+      "year": "2026",
+      "mmdd": "0122",
+      "has_group_mmdd": true,
+      "channel": "EDM",
+      "send_id": "EDM_0122_1938",
+      "campaign": "EDM",
+      "term": "EDM_0122_1938",
+      "item_id": "C63YL3566241",
+      "item_name": "W’s Bark Beach 2L Omni-Tech Jacket",
+      "items": 1,
+      "revenue": 209300.0
+    },
     {
       "date": "2026-01-23",
       "year": "",
@@ -2575,11 +2560,27 @@
       "send_id": "KAKAO_CH_MENU_0122_BACKPACK",
       "campaign": "KAKAO_CH_MENU_0122_BACKPACK",
       "term": "-",
-      "item_id": "C66YR0136012",
+      "item_id": "C66YE4769010",
       "item_name": "TRANS TREKKER OUTDRY WIDE",
-      "user_id": "masked_df20309da362",
       "items": 1,
       "revenue": 132300.0
+    }
+  ],
+  "product_users": [
+    {
+      "date": "2026-01-23",
+      "year": "2026",
+      "mmdd": "0122",
+      "has_group_mmdd": true,
+      "channel": "EDM",
+      "send_id": "EDM_0122_1938",
+      "campaign": "EDM",
+      "term": "EDM_0122_1938",
+      "item_id": "C63YL3566241",
+      "item_name": "W’s Bark Beach 2L Omni-Tech Jacket",
+      "user_id": "masked_ea67f43006be",
+      "items": 1,
+      "revenue": 209300.0
     },
     {
       "date": "2026-01-23",
@@ -2592,9 +2593,39 @@
       "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
       "item_id": "C64AE4498225",
       "item_name": "Helvetia II Printed Half Snap Fleece",
-      "user_id": "masked_31d7d6b9acbe",
+      "user_id": "masked_71207b01573f",
       "items": 1,
       "revenue": 89000.0
+    },
+    {
+      "date": "2026-01-23",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MENU_0122_BACKPACK",
+      "campaign": "KAKAO_CH_MENU_0122_BACKPACK",
+      "term": "-",
+      "item_id": "C66YR0136012",
+      "item_name": "TRANS TREKKER OUTDRY WIDE",
+      "user_id": "masked_d7a30ef2992a",
+      "items": 1,
+      "revenue": 132300.0
+    },
+    {
+      "date": "2026-01-23",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MENU_0122_BACKPACK",
+      "campaign": "KAKAO_CH_MENU_0122_BACKPACK",
+      "term": "-",
+      "item_id": "C66YE4769010",
+      "item_name": "TRANS TREKKER OUTDRY WIDE",
+      "user_id": "masked_d7a30ef2992a",
+      "items": 1,
+      "revenue": 132300.0
     },
     {
       "date": "2026-01-23",
@@ -2607,7 +2638,7 @@
       "term": "-",
       "item_id": "C64YL3587010",
       "item_name": "Union River Down Jacket",
-      "user_id": "masked_8a879cc726cf",
+      "user_id": "masked_2e82fbba86b4",
       "items": 1,
       "revenue": 265300.0
     },
@@ -2622,9 +2653,24 @@
       "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
       "item_id": "C64AR5760256",
       "item_name": "Helvetia II Printed Cropped Half Snap",
-      "user_id": "masked_31d7d6b9acbe",
+      "user_id": "masked_71207b01573f",
       "items": 1,
       "revenue": 89000.0
+    },
+    {
+      "date": "2026-01-23",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MENU_1024_NEW_WOMEN",
+      "campaign": "KAKAO_CH_MENU_1024_NEW_WOMEN",
+      "term": "-",
+      "item_id": "C66BI5718089",
+      "item_name": "NEWTON WANDER WIDE",
+      "user_id": "masked_994d57e1215c",
+      "items": 1,
+      "revenue": 111300.0
     },
     {
       "date": "2026-01-23",
@@ -2637,7 +2683,7 @@
       "term": "-",
       "item_id": "C46RMS252AS1",
       "item_name": "MEN S NORDIC FAIR ISLE MEDIUM WEIGHT THERMAL",
-      "user_id": "masked_5152e1291fc8",
+      "user_id": "masked_416c606c264c",
       "items": 2,
       "revenue": 18000.0
     },
@@ -2652,24 +2698,9 @@
       "term": "Restock",
       "item_id": "C64AR5760554",
       "item_name": "Helvetia II Printed Cropped Half Snap",
-      "user_id": "masked_b2d4bf7b3c6d",
+      "user_id": "masked_694f71bffe01",
       "items": 1,
       "revenue": 89000.0
-    },
-    {
-      "date": "2026-01-23",
-      "year": "2026",
-      "mmdd": "0122",
-      "has_group_mmdd": true,
-      "channel": "EDM",
-      "send_id": "EDM_0122_1938",
-      "campaign": "EDM",
-      "term": "EDM_0122_1938",
-      "item_id": "C63YL3566241",
-      "item_name": "W’s Bark Beach 2L Omni-Tech Jacket",
-      "user_id": "masked_cb1d32352299",
-      "items": 1,
-      "revenue": 209300.0
     },
     {
       "date": "2026-01-23",
@@ -2682,39 +2713,9 @@
       "term": "-",
       "item_id": "C46RMS252010",
       "item_name": "MEN S NORDIC FAIR ISLE MEDIUM WEIGHT THERMAL",
-      "user_id": "masked_5152e1291fc8",
+      "user_id": "masked_416c606c264c",
       "items": 1,
       "revenue": 9000.0
-    },
-    {
-      "date": "2026-01-23",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MENU_0122_BACKPACK",
-      "campaign": "KAKAO_CH_MENU_0122_BACKPACK",
-      "term": "-",
-      "item_id": "C66YE4769010",
-      "item_name": "TRANS TREKKER OUTDRY WIDE",
-      "user_id": "masked_df20309da362",
-      "items": 1,
-      "revenue": 132300.0
-    },
-    {
-      "date": "2026-01-23",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MENU_1024_NEW_WOMEN",
-      "campaign": "KAKAO_CH_MENU_1024_NEW_WOMEN",
-      "term": "-",
-      "item_id": "C66BI5718089",
-      "item_name": "NEWTON WANDER WIDE",
-      "user_id": "masked_70a9a6716ffb",
-      "items": 1,
-      "revenue": 111300.0
     }
   ],
   "message_log": [

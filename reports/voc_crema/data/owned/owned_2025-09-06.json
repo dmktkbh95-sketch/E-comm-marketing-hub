@@ -2,7 +2,7 @@
   "date": "2025-09-06",
   "selected_date": "2025-09-06",
   "loaded_date": "2025-09-06",
-  "latest_available_date": "2026-12-23",
+  "latest_available_date": "2026-12-24",
   "available_dates": [
     "2025-01-01",
     "2025-01-02",
@@ -725,7 +725,8 @@
     "2026-12-20",
     "2026-12-21",
     "2026-12-22",
-    "2026-12-23"
+    "2026-12-23",
+    "2026-12-24"
   ],
   "campaign_dates": [
     "2025-09-06"
@@ -1817,6 +1818,20 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
+      "send_id": "kakao_coupon_welcom",
+      "campaign": "KAKAO_CH_event",
+      "term": "kakao_coupon_welcom",
+      "item_id": "C62YM3533010",
+      "item_name": "M’s Sun Lake™ Jacket",
+      "items": 1,
+      "revenue": 118300.0
+    },
+    {
+      "date": "2025-09-06",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
       "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
       "campaign": "KAKAO_alimtalk",
       "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
@@ -1834,21 +1849,7 @@
       "send_id": "kakao_coupon_welcom",
       "campaign": "KAKAO_CH_event",
       "term": "kakao_coupon_welcom",
-      "item_id": "C62YM3533010",
-      "item_name": "M’s Sun Lake™ Jacket",
-      "items": 1,
-      "revenue": 118300.0
-    },
-    {
-      "date": "2025-09-06",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "kakao_coupon_welcom",
-      "campaign": "KAKAO_CH_event",
-      "term": "kakao_coupon_welcom",
-      "item_id": "C66YU0369060",
+      "item_id": "C66YU0369397",
       "item_name": "Bonre Forest™ 20L Packable Backpack",
       "items": 1,
       "revenue": 69000.0
@@ -1862,7 +1863,7 @@
       "send_id": "kakao_coupon_welcom",
       "campaign": "KAKAO_CH_event",
       "term": "kakao_coupon_welcom",
-      "item_id": "C66YU0369397",
+      "item_id": "C66YU0369060",
       "item_name": "Bonre Forest™ 20L Packable Backpack",
       "items": 1,
       "revenue": 69000.0
@@ -1875,27 +1876,12 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
-      "campaign": "KAKAO_alimtalk",
-      "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
-      "item_id": "C65PU8722010",
-      "item_name": "Tyger Brook™20+L Travel Backpack",
-      "user_id": "masked_4f9047bba003",
-      "items": 1,
-      "revenue": 165000.0
-    },
-    {
-      "date": "2025-09-06",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
       "send_id": "KAKAO_alimtalk_COUPONCLOSE",
       "campaign": "KAKAO_alimtalk",
       "term": "KAKAO_alimtalk_COUPONCLOSE",
       "item_id": "C63PM0537126",
       "item_name": "Lake To Avenue Graphic Ss Tee",
-      "user_id": "masked_ab4ac16c566c",
+      "user_id": "masked_4af7df48a952",
       "items": 1,
       "revenue": 69000.0
     },
@@ -1910,7 +1896,7 @@
       "term": "kakao_coupon_welcom",
       "item_id": "C62YM3533010",
       "item_name": "M’s Sun Lake™ Jacket",
-      "user_id": "masked_bfbb088a0b3b",
+      "user_id": "masked_9ef4481ff5e2",
       "items": 1,
       "revenue": 118300.0
     },
@@ -1923,11 +1909,26 @@
       "send_id": "kakao_coupon_welcom",
       "campaign": "KAKAO_CH_event",
       "term": "kakao_coupon_welcom",
-      "item_id": "C66YU0369397",
+      "item_id": "C66YU0369060",
       "item_name": "Bonre Forest™ 20L Packable Backpack",
-      "user_id": "masked_bfbb088a0b3b",
+      "user_id": "masked_9ef4481ff5e2",
       "items": 1,
       "revenue": 69000.0
+    },
+    {
+      "date": "2025-09-06",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_1",
+      "campaign": "KAKAO_alimtalk",
+      "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
+      "item_id": "C65PU8722010",
+      "item_name": "Tyger Brook™20+L Travel Backpack",
+      "user_id": "masked_73837dfe7261",
+      "items": 1,
+      "revenue": 165000.0
     },
     {
       "date": "2025-09-06",
@@ -1938,9 +1939,9 @@
       "send_id": "kakao_coupon_welcom",
       "campaign": "KAKAO_CH_event",
       "term": "kakao_coupon_welcom",
-      "item_id": "C66YU0369060",
+      "item_id": "C66YU0369397",
       "item_name": "Bonre Forest™ 20L Packable Backpack",
-      "user_id": "masked_bfbb088a0b3b",
+      "user_id": "masked_9ef4481ff5e2",
       "items": 1,
       "revenue": 69000.0
     }

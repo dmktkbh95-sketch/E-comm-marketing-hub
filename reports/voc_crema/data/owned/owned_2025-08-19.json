@@ -2,7 +2,7 @@
   "date": "2025-08-19",
   "selected_date": "2025-08-19",
   "loaded_date": "2025-08-19",
-  "latest_available_date": "2026-12-23",
+  "latest_available_date": "2026-12-24",
   "available_dates": [
     "2025-01-01",
     "2025-01-02",
@@ -725,7 +725,8 @@
     "2026-12-20",
     "2026-12-21",
     "2026-12-22",
-    "2026-12-23"
+    "2026-12-23",
+    "2026-12-24"
   ],
   "campaign_dates": [
     "2025-08-19"
@@ -1496,7 +1497,7 @@
       "term": "-",
       "item_id": "C66PU8664010",
       "item_name": "Castle Rock™ 15L Backpack II",
-      "user_id": "masked_68fdae7b4e84",
+      "user_id": "masked_5942fbeb2f4c",
       "items": 1,
       "revenue": 79000.0
     },
@@ -1511,7 +1512,7 @@
       "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
       "item_id": "C66PU8729010",
       "item_name": "Great Smoky Garden™ 2-Way Tote",
-      "user_id": "masked_db69d68701ad",
+      "user_id": "masked_945ae5780c27",
       "items": 1,
       "revenue": 89000.0
     }

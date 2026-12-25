@@ -2,7 +2,7 @@
   "date": "2025-08-17",
   "selected_date": "2025-08-17",
   "loaded_date": "2025-08-17",
-  "latest_available_date": "2026-12-23",
+  "latest_available_date": "2026-12-24",
   "available_dates": [
     "2025-01-01",
     "2025-01-02",
@@ -725,7 +725,8 @@
     "2026-12-20",
     "2026-12-21",
     "2026-12-22",
-    "2026-12-23"
+    "2026-12-23",
+    "2026-12-24"
   ],
   "campaign_dates": [
     "2025-08-17"
@@ -1575,6 +1576,20 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MENU_1024_NEW_WOMEN",
+      "campaign": "KAKAO_CH_MENU_1024_NEW_WOMEN",
+      "term": "-",
+      "item_id": "C66PU2409265",
+      "item_name": "Price Stream™ Earphone Case",
+      "items": 1,
+      "revenue": 10000.0
+    },
+    {
+      "date": "2025-08-17",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
       "send_id": "KAKAO_CH_MENU_0808_SEASONOFF",
       "campaign": "KAKAO_CH_MENU_0808_SEASONOFF",
       "term": "-",
@@ -1592,24 +1607,10 @@
       "send_id": "LMS_ECOM_0801_bundle",
       "campaign": "LMS_ECOM_0801_bundle",
       "term": "LMS_ECOM_0801_bundle",
-      "item_id": "C52AM9099754",
-      "item_name": "Painted Peak™ Knit SS Top",
+      "item_id": "C65YM8908102",
+      "item_name": "THRIVE™ REVIVE SHANDAL",
       "items": 1,
-      "revenue": 29000.0
-    },
-    {
-      "date": "2025-08-17",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "PointDdayClosed",
-      "campaign": "KAKAO_alimtalk",
-      "term": "PointDdayClosed",
-      "item_id": "C56YU8549010",
-      "item_name": "SAPLAND III CHUKKA WP OH INFINITY",
-      "items": 1,
-      "revenue": 113000.0
+      "revenue": 119200.0
     },
     {
       "date": "2025-08-17",
@@ -1624,34 +1625,6 @@
       "item_name": "M’s Cove to Avenue™ OFZ ICE+ Crew",
       "items": 1,
       "revenue": 55300.0
-    },
-    {
-      "date": "2025-08-17",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_alimtalk_COUPONCLOSE",
-      "campaign": "KAKAO_alimtalk",
-      "term": "KAKAO_alimtalk_COUPONCLOSE",
-      "item_id": "C62YL6523551",
-      "item_name": "W’s Little Wood Hike™ Polo",
-      "items": 1,
-      "revenue": 62300.0
-    },
-    {
-      "date": "2025-08-17",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MENU_1024_NEW_WOMEN",
-      "campaign": "KAKAO_CH_MENU_1024_NEW_WOMEN",
-      "term": "-",
-      "item_id": "C66PU2409265",
-      "item_name": "Price Stream™ Earphone Case",
-      "items": 1,
-      "revenue": 10000.0
     },
     {
       "date": "2025-08-17",
@@ -1673,13 +1646,13 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "KAKAO_alimtalk_pointreview",
+      "send_id": "PointDdayClosed",
       "campaign": "KAKAO_alimtalk",
-      "term": "KAKAO_alimtalk_pointreview",
-      "item_id": "C65PU8722010",
-      "item_name": "Tyger Brook™20+L Travel Backpack",
+      "term": "PointDdayClosed",
+      "item_id": "C56YU8549010",
+      "item_name": "SAPLAND III CHUKKA WP OH INFINITY",
       "items": 1,
-      "revenue": 165000.0
+      "revenue": 113000.0
     },
     {
       "date": "2025-08-17",
@@ -1697,6 +1670,20 @@
     },
     {
       "date": "2025-08-17",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_alimtalk_COUPONCLOSE",
+      "campaign": "KAKAO_alimtalk",
+      "term": "KAKAO_alimtalk_COUPONCLOSE",
+      "item_id": "C62YL6523551",
+      "item_name": "W’s Little Wood Hike™ Polo",
+      "items": 1,
+      "revenue": 62300.0
+    },
+    {
+      "date": "2025-08-17",
       "year": "2025",
       "mmdd": "0801",
       "has_group_mmdd": true,
@@ -1704,15 +1691,44 @@
       "send_id": "LMS_ECOM_0801_bundle",
       "campaign": "LMS_ECOM_0801_bundle",
       "term": "LMS_ECOM_0801_bundle",
-      "item_id": "C65YM8908102",
-      "item_name": "THRIVE™ REVIVE SHANDAL",
+      "item_id": "C52AM9099754",
+      "item_name": "Painted Peak™ Knit SS Top",
       "items": 1,
-      "revenue": 119200.0
+      "revenue": 29000.0
+    },
+    {
+      "date": "2025-08-17",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_alimtalk_pointreview",
+      "campaign": "KAKAO_alimtalk",
+      "term": "KAKAO_alimtalk_pointreview",
+      "item_id": "C65PU8722010",
+      "item_name": "Tyger Brook™20+L Travel Backpack",
+      "items": 1,
+      "revenue": 165000.0
     }
   ],
   "product_users": [
     {
       "date": "2025-08-17",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MENU_1024_NEW_WOMEN",
+      "campaign": "KAKAO_CH_MENU_1024_NEW_WOMEN",
+      "term": "-",
+      "item_id": "C66PU2409265",
+      "item_name": "Price Stream™ Earphone Case",
+      "user_id": "masked_7063722faf38",
+      "items": 1,
+      "revenue": 10000.0
+    },
+    {
+      "date": "2025-08-17",
       "year": "2025",
       "mmdd": "0801",
       "has_group_mmdd": true,
@@ -1722,7 +1738,7 @@
       "term": "LMS_ECOM_0801_bundle",
       "item_id": "C65YM8908102",
       "item_name": "THRIVE™ REVIVE SHANDAL",
-      "user_id": "masked_c69ea6698044",
+      "user_id": "masked_b3c2a952e087",
       "items": 1,
       "revenue": 119200.0
     },
@@ -1737,7 +1753,7 @@
       "term": "LMS_ECOM_0801_bundle",
       "item_id": "C52AM9099754",
       "item_name": "Painted Peak™ Knit SS Top",
-      "user_id": "masked_c69ea6698044",
+      "user_id": "masked_b3c2a952e087",
       "items": 1,
       "revenue": 29000.0
     },
@@ -1752,7 +1768,7 @@
       "term": "PointReminder",
       "item_id": "C62YM6537191",
       "item_name": "M’s Cove to Avenue™ OFZ ICE+ Crew",
-      "user_id": "masked_be83d6bf527b",
+      "user_id": "masked_de58b5cecfce",
       "items": 1,
       "revenue": 55300.0
     },
@@ -1767,39 +1783,9 @@
       "term": "KAKAO_alimtalk_pointreview",
       "item_id": "C65PU8722010",
       "item_name": "Tyger Brook™20+L Travel Backpack",
-      "user_id": "masked_63ec4f9a1b90",
+      "user_id": "masked_0f4c3edd2910",
       "items": 1,
       "revenue": 165000.0
-    },
-    {
-      "date": "2025-08-17",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "PointDdayClosed",
-      "campaign": "KAKAO_alimtalk",
-      "term": "PointDdayClosed",
-      "item_id": "C56YU8549010",
-      "item_name": "SAPLAND III CHUKKA WP OH INFINITY",
-      "user_id": "masked_727463262d6d",
-      "items": 1,
-      "revenue": 113000.0
-    },
-    {
-      "date": "2025-08-17",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MENU_0808_SEASONOFF",
-      "campaign": "KAKAO_CH_MENU_0808_SEASONOFF",
-      "term": "-",
-      "item_id": "C61PM0566397",
-      "item_name": "Logriver™BLK Vest",
-      "user_id": "masked_4b271ed9aaa8",
-      "items": 1,
-      "revenue": 138600.0
     },
     {
       "date": "2025-08-17",
@@ -1812,7 +1798,7 @@
       "term": "KAKAO_alimtalk_COUPONCLOSE",
       "item_id": "C62YL6523551",
       "item_name": "W’s Little Wood Hike™ Polo",
-      "user_id": "masked_99365da98197",
+      "user_id": "masked_2d2ae74c5086",
       "items": 1,
       "revenue": 62300.0
     },
@@ -1827,7 +1813,7 @@
       "term": "LMS_ECOM_0801_bundle",
       "item_id": "C51AE5164278",
       "item_name": "Summit Valley™ Woven LS Shirt",
-      "user_id": "masked_c69ea6698044",
+      "user_id": "masked_b3c2a952e087",
       "items": 1,
       "revenue": 59000.0
     },
@@ -1842,7 +1828,7 @@
       "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
       "item_id": "C65BM0341257",
       "item_name": "PEAKFREAK RUSH™ SHANDAL",
-      "user_id": "masked_d882d041b925",
+      "user_id": "masked_a0f7638b2746",
       "items": 1,
       "revenue": 103200.0
     },
@@ -1852,14 +1838,29 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MENU_1024_NEW_WOMEN",
-      "campaign": "KAKAO_CH_MENU_1024_NEW_WOMEN",
+      "send_id": "KAKAO_CH_MENU_0808_SEASONOFF",
+      "campaign": "KAKAO_CH_MENU_0808_SEASONOFF",
       "term": "-",
-      "item_id": "C66PU2409265",
-      "item_name": "Price Stream™ Earphone Case",
-      "user_id": "masked_1ad267fa88b6",
+      "item_id": "C61PM0566397",
+      "item_name": "Logriver™BLK Vest",
+      "user_id": "masked_1038d6a8760f",
       "items": 1,
-      "revenue": 10000.0
+      "revenue": 138600.0
+    },
+    {
+      "date": "2025-08-17",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "PointDdayClosed",
+      "campaign": "KAKAO_alimtalk",
+      "term": "PointDdayClosed",
+      "item_id": "C56YU8549010",
+      "item_name": "SAPLAND III CHUKKA WP OH INFINITY",
+      "user_id": "masked_e62ae80126eb",
+      "items": 1,
+      "revenue": 113000.0
     }
   ],
   "message_log": [

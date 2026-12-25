@@ -2,7 +2,7 @@
   "date": "2025-08-23",
   "selected_date": "2025-08-23",
   "loaded_date": "2025-08-23",
-  "latest_available_date": "2026-12-23",
+  "latest_available_date": "2026-12-24",
   "available_dates": [
     "2025-01-01",
     "2025-01-02",
@@ -725,7 +725,8 @@
     "2026-12-20",
     "2026-12-21",
     "2026-12-22",
-    "2026-12-23"
+    "2026-12-23",
+    "2026-12-24"
   ],
   "campaign_dates": [
     "2025-08-23"
@@ -1622,9 +1623,24 @@
       "send_id": "KAKAO_CH_MENU_1024_NEW_MEN",
       "campaign": "KAKAO_CH_MENU_1024_NEW_MEN",
       "term": "-",
+      "item_id": "C55YU0618491",
+      "item_name": "Bay Sweep Isle™ Bucket",
+      "user_id": "masked_38f7e79f8662",
+      "items": 1,
+      "revenue": 29000.0
+    },
+    {
+      "date": "2025-08-23",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MENU_1024_NEW_MEN",
+      "campaign": "KAKAO_CH_MENU_1024_NEW_MEN",
+      "term": "-",
       "item_id": "C55YU0618316",
       "item_name": "Bay Sweep Isle™ Bucket",
-      "user_id": "masked_46b554f0d461",
+      "user_id": "masked_38f7e79f8662",
       "items": 1,
       "revenue": 29000.0
     },
@@ -1639,24 +1655,9 @@
       "term": "-",
       "item_id": "C44AE8545011",
       "item_name": "Helvetia™ Vest",
-      "user_id": "masked_ae5c9f6ab53c",
+      "user_id": "masked_93a65c0bacb0",
       "items": 1,
       "revenue": 35000.0
-    },
-    {
-      "date": "2025-08-23",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MENU_1024_NEW_MEN",
-      "campaign": "KAKAO_CH_MENU_1024_NEW_MEN",
-      "term": "-",
-      "item_id": "C55YU0618491",
-      "item_name": "Bay Sweep Isle™ Bucket",
-      "user_id": "masked_46b554f0d461",
-      "items": 1,
-      "revenue": 29000.0
     }
   ],
   "message_log": [
