@@ -1,4 +1,5 @@
 {
+<<<<<<< Updated upstream
   "utm_channel": {
     "report_key": "utm_channel",
     "title": "UTM / Source-Medium Numeric Alerts",
@@ -129,5 +130,16 @@
       "alerts_csv": "reports/utm_channel/data/utm_channel_alerts.csv",
       "meta": "reports/utm_channel/data/meta.json"
     }
+=======
+  "member_funnel": {
+    "title": "Member Funnel",
+    "updated_at": "2026-12-27 05:13:45 KST",
+    "range": {
+      "start": "2026-11-27",
+      "end": "2026-12-26"
+    },
+    "sessions": 139318,
+    "buyers": 0
+>>>>>>> Stashed changes
   }
 }
