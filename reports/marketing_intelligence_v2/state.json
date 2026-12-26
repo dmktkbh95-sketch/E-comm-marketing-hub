@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "as_of": "2026-12-24",
+  "as_of": "2026-12-25",
   "actions": [
     {
       "id": "MSSQL_STOCK_ACCESS",
@@ -13,9 +13,9 @@
       "owner": "인프라/DBA 담당",
       "status": "OPEN",
       "first_seen": "2026-11-14",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "observed_today": true,
-      "observations": 33,
+      "observations": 34,
       "note": ""
     },
     {
@@ -29,9 +29,9 @@
       "owner": "퍼포먼스 대행사/매체 담당",
       "status": "OPEN",
       "first_seen": "2026-11-14",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "observed_today": true,
-      "observations": 33,
+      "observations": 34,
       "note": ""
     },
     {
@@ -39,15 +39,15 @@
       "priority": "P0",
       "domain": "DATA",
       "title": "Bugaboo Light Interchange Jacket 상품별 이벤트 정합성 검증",
-      "observation": "지난 30일 PDP 세션 718, 상품 구매 세션 0 (기준 2026-11-26 ~ 2026-12-25)",
+      "observation": "지난 30일 PDP 세션 723, 상품 구매 세션 0 (기준 2026-11-27 ~ 2026-12-26)",
       "hypothesis": "미판매 가능성과 GA4 item_id 조인·구매 태깅 누락 가능성을 구분해야 함",
       "validation": "동기간 GA4 purchase.item_id·view_item.item_id·어드민 상품별 주문을 먼저 대조",
       "owner": "데이터/이커머스",
       "status": "OPEN",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "observed_today": true,
-      "observations": 3,
+      "observations": 4,
       "note": ""
     },
     {
@@ -55,15 +55,15 @@
       "priority": "P0",
       "domain": "DATA",
       "title": "Cassian Long Sleeve Shirt 상품별 이벤트 정합성 검증",
-      "observation": "지난 30일 PDP 세션 1,099, 상품 구매 세션 0 (기준 2026-11-26 ~ 2026-12-25)",
+      "observation": "지난 30일 PDP 세션 1,154, 상품 구매 세션 0 (기준 2026-11-27 ~ 2026-12-26)",
       "hypothesis": "미판매 가능성과 GA4 item_id 조인·구매 태깅 누락 가능성을 구분해야 함",
       "validation": "동기간 GA4 purchase.item_id·view_item.item_id·어드민 상품별 주문을 먼저 대조",
       "owner": "데이터/이커머스",
       "status": "OPEN",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "observed_today": true,
-      "observations": 8,
+      "observations": 9,
       "note": ""
     },
     {
@@ -71,15 +71,15 @@
       "priority": "P0",
       "domain": "DATA",
       "title": "Cassian Yavin 4 Jacket 상품별 이벤트 정합성 검증",
-      "observation": "지난 30일 PDP 세션 2,825, 상품 구매 세션 0 (기준 2026-11-26 ~ 2026-12-25)",
+      "observation": "지난 30일 PDP 세션 2,964, 상품 구매 세션 0 (기준 2026-11-27 ~ 2026-12-26)",
       "hypothesis": "미판매 가능성과 GA4 item_id 조인·구매 태깅 누락 가능성을 구분해야 함",
       "validation": "동기간 GA4 purchase.item_id·view_item.item_id·어드민 상품별 주문을 먼저 대조",
       "owner": "데이터/이커머스",
       "status": "OPEN",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "observed_today": true,
-      "observations": 10,
+      "observations": 11,
       "note": ""
     },
     {
@@ -87,15 +87,15 @@
       "priority": "P0",
       "domain": "DATA",
       "title": "Cassian Pullover 상품별 이벤트 정합성 검증",
-      "observation": "지난 30일 PDP 세션 1,759, 상품 구매 세션 0 (기준 2026-11-26 ~ 2026-12-25)",
+      "observation": "지난 30일 PDP 세션 1,838, 상품 구매 세션 0 (기준 2026-11-27 ~ 2026-12-26)",
       "hypothesis": "미판매 가능성과 GA4 item_id 조인·구매 태깅 누락 가능성을 구분해야 함",
       "validation": "동기간 GA4 purchase.item_id·view_item.item_id·어드민 상품별 주문을 먼저 대조",
       "owner": "데이터/이커머스",
       "status": "OPEN",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "observed_today": true,
-      "observations": 9,
+      "observations": 10,
       "note": ""
     },
     {
@@ -109,26 +109,10 @@
       "owner": "데이터 엔지니어/BigQuery 담당",
       "status": "OPEN",
       "first_seen": "2026-11-14",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "observed_today": true,
-      "observations": 33,
+      "observations": 34,
       "note": ""
-    },
-    {
-      "id": "AOV",
-      "priority": "P2",
-      "domain": "COMMERCE",
-      "title": "주문당 매출 감소",
-      "observation": "객단가 전주 동요일 대비 -58.2% (주문 -44.1%, 매출 -76.7%)",
-      "hypothesis": "저가 상품 판매 비중 또는 할인 구성 변화 가능성",
-      "validation": "주문단위 상품수·가격대·신상품/이월 비중 및 할인 적용률 확인",
-      "owner": "이커머스/MD",
-      "status": "OPEN",
-      "first_seen": "2026-11-16",
-      "last_seen": "2026-12-24",
-      "observed_today": true,
-      "observations": 4,
-      "note": "최근 집계에서 재관측되지 않음. 미발견은 문제 해결의 증거가 아닙니다."
     },
     {
       "id": "CRM_SEGMENT_SOURCE",
@@ -141,9 +125,9 @@
       "owner": "CRM/데이터 담당",
       "status": "OPEN",
       "first_seen": "2026-11-14",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "observed_today": true,
-      "observations": 33,
+      "observations": 34,
       "note": ""
     },
     {
@@ -432,6 +416,22 @@
       "last_seen": "2026-11-24",
       "observed_today": false,
       "observations": 3,
+      "note": "최근 집계에서 재관측되지 않음. 미발견은 문제 해결의 증거가 아닙니다."
+    },
+    {
+      "id": "AOV",
+      "priority": "P2",
+      "domain": "COMMERCE",
+      "title": "주문당 매출 감소",
+      "observation": "객단가 전주 동요일 대비 -58.2% (주문 -44.1%, 매출 -76.7%)",
+      "hypothesis": "저가 상품 판매 비중 또는 할인 구성 변화 가능성",
+      "validation": "주문단위 상품수·가격대·신상품/이월 비중 및 할인 적용률 확인",
+      "owner": "이커머스/MD",
+      "status": "OPEN",
+      "first_seen": "2026-11-16",
+      "last_seen": "2026-12-24",
+      "observed_today": false,
+      "observations": 4,
       "note": "최근 집계에서 재관측되지 않음. 미발견은 문제 해결의 증거가 아닙니다."
     }
   ]
