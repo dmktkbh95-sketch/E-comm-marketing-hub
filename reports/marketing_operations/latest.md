@@ -1,4 +1,4 @@
-# CSK Marketing Operations 3.0 — 2026-12-24
+# CSK Marketing Operations 3.0 — 2026-12-25
 
 **보고 상태: READY** · 원천 복구 우선
 
@@ -13,14 +13,14 @@
 
 ## 7일 KPI (전주 완결 기간 비교)
 상태: **incomplete**
-기간: 2026-12-18 ~ 2026-12-24 / 비교: 2026-12-11 ~ 2026-12-17
+기간: 2026-12-19 ~ 2026-12-25 / 비교: 2026-12-12 ~ 2026-12-18
 - 7일 중 일별 KPI 누락/이상 존재. 기간 합계를 만들지 않음
 - 현재 기간 누락일: 
-- 비교 기간 누락일: 2026-12-11, 2026-12-12, 2026-12-13
+- 비교 기간 누락일: 2026-12-12, 2026-12-13
 
 ## 마케팅 캘린더 (기간과 출처 확인)
-올해 2026-12-18 ~ 2026-12-24: not_connected
-전년 동요일 대응 기간 2025-12-19 ~ 2025-12-25: available
+올해 2026-12-19 ~ 2026-12-25: not_connected
+전년 동요일 대응 기간 2025-12-20 ~ 2025-12-26: available
 ### 전년 확인 활동
 - 2025-12-15 [event] Holiday Gift 추천 기획전 · W50 · 8p
 - 2025-12-18 [event] 방한용품 연합전 · W51 · 8p
@@ -30,25 +30,25 @@
 - 2025-12-23 [message] 카카오 · Season Off 2nd + Holiday Gift · W52 · 3p
 
 ## 상품/PDP 개선 검토
-- [MEASUREMENT_QA] Cassian Yavin 4 Jacket (C74XM8790206) · PDP 2,825 · Cart 0.00% · 구매 이벤트와 어드민 상품코드 일치 여부 검증 필요
-- [MEASUREMENT_QA] Cassian Pullover (C74XM9937093) · PDP 1,759 · Cart 0.00% · 구매 이벤트와 어드민 상품코드 일치 여부 검증 필요
-- [MEASUREMENT_QA] Cassian Long Sleeve Shirt (C74XM8060117) · PDP 1,099 · Cart 0.00% · 구매 이벤트와 어드민 상품코드 일치 여부 검증 필요
-- [MEASUREMENT_QA] Bugaboo Light Interchange Jacket (C73PG2065465) · PDP 718 · Cart 0.14% · 구매 이벤트와 어드민 상품코드 일치 여부 검증 필요
-- [CRO_HYPOTHESIS] W’s Adventure 365 Omni-tech Down Jacket (C74YL3790224) · PDP 324 · Cart 0.00% · PDP→Cart 이탈 후보. 유입 매체·재고·상세페이지 요인 검증 전
-- [CRO_HYPOTHESIS] Castle Rock 25L Backpack II (C76PU8662191) · PDP 275 · Cart 0.00% · PDP→Cart 이탈 후보. 유입 매체·재고·상세페이지 요인 검증 전
-- [CRO_HYPOTHESIS] M’s Adventure 365 Softshell Jacket (C73YM5599735) · PDP 265 · Cart 0.00% · PDP→Cart 이탈 후보. 유입 매체·재고·상세페이지 요인 검증 전
-- [CRO_HYPOTHESIS] Superior Summit Grid Full Zip M (C73AE2740278) · PDP 243 · Cart 0.00% · PDP→Cart 이탈 후보. 유입 매체·재고·상세페이지 요인 검증 전
+- [MEASUREMENT_QA] Cassian Yavin 4 Jacket (C74XM8790206) · PDP 2,964 · Cart 0.03% · 구매 이벤트와 어드민 상품코드 일치 여부 검증 필요
+- [MEASUREMENT_QA] Cassian Pullover (C74XM9937093) · PDP 1,838 · Cart 0.00% · 구매 이벤트와 어드민 상품코드 일치 여부 검증 필요
+- [MEASUREMENT_QA] Cassian Long Sleeve Shirt (C74XM8060117) · PDP 1,154 · Cart 0.09% · 구매 이벤트와 어드민 상품코드 일치 여부 검증 필요
+- [MEASUREMENT_QA] Bugaboo Light Interchange Jacket (C73PG2065465) · PDP 723 · Cart 0.14% · 구매 이벤트와 어드민 상품코드 일치 여부 검증 필요
+- [CRO_HYPOTHESIS] W’s Adventure 365 Omni-tech Down Jacket (C74YL3790224) · PDP 315 · Cart 0.00% · PDP→Cart 이탈 후보. 유입 매체·재고·상세페이지 요인 검증 전
+- [CRO_HYPOTHESIS] Castle Rock 25L Backpack II (C76PU8662191) · PDP 285 · Cart 0.00% · PDP→Cart 이탈 후보. 유입 매체·재고·상세페이지 요인 검증 전
+- [CRO_HYPOTHESIS] M’s Adventure 365 Softshell Jacket (C73YM5599735) · PDP 266 · Cart 0.00% · PDP→Cart 이탈 후보. 유입 매체·재고·상세페이지 요인 검증 전
+- [CRO_HYPOTHESIS] Superior Summit Grid Full Zip M (C73AE2740278) · PDP 237 · Cart 0.00% · PDP→Cart 이탈 후보. 유입 매체·재고·상세페이지 요인 검증 전
 
 ## 경쟁사 가격 참고 (동일 SKU 비교 불가)
 수집 상태: reference_fresh
 브랜드 평균 가격은 상품 구성·시즌·판매처가 달라 동일 SKU의 가격 차이를 증명하지 않음
-- DISCOVERY: 수집상품 5,751, 표기 평균가 ₩61,018, 할인 상품 비율 46.3% (수집일 2026-12-24, recent)
-- NEW_BALANCE: 수집상품 5,308, 표기 평균가 ₩113,699, 할인 상품 비율 1.8% (수집일 2026-12-24, recent)
-- THE_NORTH_FACE: 수집상품 3,631, 표기 평균가 ₩144,729, 할인 상품 비율 0.0% (수집일 2026-12-24, recent)
-- NEPA: 수집상품 3,392, 표기 평균가 ₩91,848, 할인 상품 비율 0.0% (수집일 2026-12-24, recent)
-- MILLET: 수집상품 2,372, 표기 평균가 ₩117,703, 할인 상품 비율 92.5% (수집일 2026-12-24, recent)
-- COLUMBIA: 수집상품 1,648, 표기 평균가 ₩132,361, 할인 상품 비율 0.0% (수집일 2026-12-24, recent)
-- ARCTERYX: 수집상품 677, 표기 평균가 ₩220,000, 할인 상품 비율 0.0% (수집일 2026-12-24, recent)
+- DISCOVERY: 수집상품 5,751, 표기 평균가 ₩61,018, 할인 상품 비율 46.3% (수집일 2026-12-25, recent)
+- NEW_BALANCE: 수집상품 5,308, 표기 평균가 ₩113,699, 할인 상품 비율 1.8% (수집일 2026-12-25, recent)
+- THE_NORTH_FACE: 수집상품 3,631, 표기 평균가 ₩144,729, 할인 상품 비율 0.0% (수집일 2026-12-25, recent)
+- NEPA: 수집상품 3,402, 표기 평균가 ₩91,754, 할인 상품 비율 0.0% (수집일 2026-12-25, recent)
+- MILLET: 수집상품 2,372, 표기 평균가 ₩117,703, 할인 상품 비율 92.5% (수집일 2026-12-25, recent)
+- COLUMBIA: 수집상품 1,648, 표기 평균가 ₩132,361, 할인 상품 비율 0.0% (수집일 2026-12-25, recent)
+- ARCTERYX: 수집상품 677, 표기 평균가 ₩220,000, 할인 상품 비율 0.0% (수집일 2026-12-25, recent)
 
 ## 신상품 7·14·30일
 상태: launch_registry_missing
