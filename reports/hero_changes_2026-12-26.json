@@ -1,0 +1,206 @@
+{
+  "prev_csv": "hero_main_banners_2026-12-25.csv",
+  "curr_csv": "hero_main_banners_2026-12-26.csv",
+  "summary": {
+    "added": 0,
+    "removed": 0,
+    "changed": 2,
+    "brands_touched": 1,
+    "subtypes": {
+      "link_changed": 1,
+      "rank_shift": 1
+    }
+  },
+  "by_brand": {
+    "salomon": {
+      "added": 0,
+      "removed": 0,
+      "changed": 2,
+      "subtypes": {
+        "rank_shift": 2,
+        "link_changed": 1,
+        "title_changed": 1,
+        "extractor_changed": 1
+      }
+    }
+  },
+  "added": [],
+  "removed": [],
+  "changed": [
+    {
+      "identity": "href:https://salomon.co.kr/content/content.php?cont=winter_down",
+      "brand_key": "salomon",
+      "rank": "3",
+      "prev_rank": "2",
+      "subtype": "link_changed",
+      "subtypes": [
+        "rank_shift",
+        "link_changed",
+        "title_changed",
+        "extractor_changed"
+      ],
+      "diffs": {
+        "rank": {
+          "prev": "2",
+          "curr": "3"
+        },
+        "title": {
+          "prev": "신제품",
+          "curr": "WE ARE SHAPERS"
+        },
+        "href_clean": {
+          "prev": "https://salomon.co.kr/member/login.php",
+          "curr": "https://salomon.co.kr/content/content.php?cont=winter_down"
+        },
+        "img_status": {
+          "prev": "cached",
+          "curr": "ok"
+        },
+        "extract_source": {
+          "prev": "generic_fallback",
+          "curr": "hero_slider_container"
+        },
+        "confidence_score": {
+          "prev": "0.55",
+          "curr": "0.88"
+        },
+        "is_fallback": {
+          "prev": "1",
+          "curr": "0"
+        }
+      },
+      "prev": {
+        "date": "2026-12-25",
+        "brand_key": "salomon",
+        "brand_name": "Salomon",
+        "rank": "2",
+        "title": "신제품",
+        "href": "https://salomon.co.kr/member/login.php",
+        "href_clean": "https://salomon.co.kr/member/login.php",
+        "plan_start": "",
+        "plan_end": "",
+        "img_url": "https://cdn.salomon.co.kr/_data/banner/user_group_banner/salomon/23/1f2b48f9a10156ea56bf902b7cb71477.jpg",
+        "img_local": "salomon_3_a73f4ebe24.jpg",
+        "img_status": "cached",
+        "img_w": "750",
+        "img_h": "1120",
+        "img_bytes": "137353",
+        "img_signature": "86fbbb797b1ac086",
+        "brand_resolved_url": "https://salomon.co.kr/",
+        "extract_source": "generic_fallback",
+        "confidence_score": "0.55",
+        "is_fallback": "1",
+        "is_primary_hero": "0",
+        "landing_title": "",
+        "landing_subtitle": "",
+        "landing_summary": "",
+        "landing_keywords": "",
+        "landing_category": "",
+        "landing_text_status": "skipped"
+      },
+      "curr": {
+        "date": "2026-12-26",
+        "brand_key": "salomon",
+        "brand_name": "Salomon",
+        "rank": "3",
+        "title": "WE ARE SHAPERS",
+        "href": "https://salomon.co.kr/content/content.php?cont=winter_down",
+        "href_clean": "https://salomon.co.kr/content/content.php?cont=winter_down",
+        "plan_start": "",
+        "plan_end": "",
+        "img_url": "https://cdn.salomon.co.kr/_data/banner/user_group_banner/salomon/23/1f2b48f9a10156ea56bf902b7cb71477.jpg",
+        "img_local": "salomon_3_a73f4ebe24.jpg",
+        "img_status": "ok",
+        "img_w": "750",
+        "img_h": "1120",
+        "img_bytes": "137353",
+        "img_signature": "86fbbb797b1ac086",
+        "brand_resolved_url": "https://salomon.co.kr/",
+        "extract_source": "hero_slider_container",
+        "confidence_score": "0.88",
+        "is_fallback": "0",
+        "is_primary_hero": "0",
+        "landing_title": "",
+        "landing_subtitle": "",
+        "landing_summary": "",
+        "landing_keywords": "",
+        "landing_category": "",
+        "landing_text_status": "skipped"
+      }
+    },
+    {
+      "identity": "href:https://salomon.co.kr/shop/promotion.php?pno=24",
+      "brand_key": "salomon",
+      "rank": "2",
+      "prev_rank": "3",
+      "subtype": "rank_shift",
+      "subtypes": [
+        "rank_shift"
+      ],
+      "diffs": {
+        "rank": {
+          "prev": "3",
+          "curr": "2"
+        }
+      },
+      "prev": {
+        "date": "2026-12-25",
+        "brand_key": "salomon",
+        "brand_name": "Salomon",
+        "rank": "3",
+        "title": "READY FOR EVERY CONDITION",
+        "href": "https://salomon.co.kr/shop/promotion.php?pno=24",
+        "href_clean": "https://salomon.co.kr/shop/promotion.php?pno=24",
+        "plan_start": "",
+        "plan_end": "",
+        "img_url": "https://cdn.salomon.co.kr/_data/banner/user_group_banner/salomon/23/83f8811c3adddd80f31767ba7a8a9a1c.webp",
+        "img_local": "salomon_2_cb47105c3d.jpg",
+        "img_status": "ok",
+        "img_w": "750",
+        "img_h": "1100",
+        "img_bytes": "191012",
+        "img_signature": "705692700dd86dd3",
+        "brand_resolved_url": "https://salomon.co.kr/",
+        "extract_source": "hero_slider_container",
+        "confidence_score": "0.88",
+        "is_fallback": "0",
+        "is_primary_hero": "0",
+        "landing_title": "",
+        "landing_subtitle": "",
+        "landing_summary": "",
+        "landing_keywords": "",
+        "landing_category": "",
+        "landing_text_status": "skipped"
+      },
+      "curr": {
+        "date": "2026-12-26",
+        "brand_key": "salomon",
+        "brand_name": "Salomon",
+        "rank": "2",
+        "title": "READY FOR EVERY CONDITION",
+        "href": "https://salomon.co.kr/shop/promotion.php?pno=24",
+        "href_clean": "https://salomon.co.kr/shop/promotion.php?pno=24",
+        "plan_start": "",
+        "plan_end": "",
+        "img_url": "https://cdn.salomon.co.kr/_data/banner/user_group_banner/salomon/23/83f8811c3adddd80f31767ba7a8a9a1c.webp",
+        "img_local": "salomon_2_cb47105c3d.jpg",
+        "img_status": "ok",
+        "img_w": "750",
+        "img_h": "1100",
+        "img_bytes": "191012",
+        "img_signature": "705692700dd86dd3",
+        "brand_resolved_url": "https://salomon.co.kr/",
+        "extract_source": "hero_slider_container",
+        "confidence_score": "0.88",
+        "is_fallback": "0",
+        "is_primary_hero": "0",
+        "landing_title": "",
+        "landing_subtitle": "",
+        "landing_summary": "",
+        "landing_keywords": "",
+        "landing_category": "",
+        "landing_text_status": "skipped"
+      }
+    }
+  ]
+}
