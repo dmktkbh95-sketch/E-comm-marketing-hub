@@ -13,7 +13,7 @@
   "owned_discount_pair_available": true,
   "accessible_brands": 10,
   "accessible_pct": 90.91,
-  "collected_pages": 214,
+  "collected_pages": 213,
   "strict_candidate_brands": 3,
   "strict_candidate_pct": 27.27,
   "target_met_strict_candidate": false,
@@ -25,7 +25,7 @@
   "verified_success_pct": null,
   "verified_sample_count": null,
   "target_met_verified": null,
-  "checked_at_kst": "2026-12-25T10:27:52.234535+09:00",
+  "checked_at_kst": "2026-12-26T10:20:48.821215+09:00",
   "target": 11,
   "denominator": 11,
   "candidate_usable": 6,
@@ -133,18 +133,23 @@
     },
     {
       "brand": "NEPA",
-      "pages": 36,
-      "promotion_pages": 28,
+      "pages": 35,
+      "promotion_pages": 26,
       "price_pages": 26,
       "candidate_usable": true,
       "strict_candidate": false,
-      "dated_promotion_pages": 20,
+      "dated_promotion_pages": 19,
       "structured_price_pair_count": 0,
       "discount_candidate_count": 0,
       "verified_sample_count": null,
       "verified_correct_count": null,
       "verified_accuracy_pct": null,
-      "errors": [],
+      "errors": [
+        {
+          "url": "https://www.nplus.co.kr/promotion/view.asp?EventNo=856",
+          "error": "Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.nplus.co.kr/promotion/view.asp?EventNo=856\", waiting until \"domcontentloaded\"\n"
+        }
+      ],
       "paired_discount_cards_count": 0,
       "structured_product_prices_count": 1
     },
@@ -174,7 +179,7 @@
       "strict_candidate": true,
       "dated_promotion_pages": 13,
       "structured_price_pair_count": 0,
-      "discount_candidate_count": 45,
+      "discount_candidate_count": 46,
       "verified_sample_count": null,
       "verified_correct_count": null,
       "verified_accuracy_pct": null,
@@ -184,7 +189,7 @@
           "error": "navigation failed HTTP 200"
         }
       ],
-      "paired_discount_cards_count": 45,
+      "paired_discount_cards_count": 46,
       "structured_product_prices_count": 0
     },
     {
@@ -367,8 +372,8 @@
     ]
   },
   "note": "Candidate coverage only; human verification of dates and paired prices still required.",
-  "run_id": "51701676970",
-  "source_sha": "66337c49f10892d59a939bef0f8d6436c882905a",
+  "run_id": "51876635281",
+  "source_sha": "828a6db07a20fe1064ee69a1c720e2a039648a0b",
   "job_status": "failure",
-  "published_at": "2026-12-25T01:43:29.455721+00:00"
+  "published_at": "2026-12-26T01:35:43.848751+00:00"
 }
