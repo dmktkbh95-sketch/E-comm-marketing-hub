@@ -1,27 +1,27 @@
-# CSK Marketing Intelligence 2.0 — 2026-12-25
+# CSK Marketing Intelligence 2.0 — 2026-12-26
 
 데이터 상태: **READY**
 
 ## 주요 지표
-- 세션: 13,210 | 전주 +6.9% | 전년 +2.7%
-- 주문: 121 | 전주 +7.1% | 전년 -29.7%
-- 매출: 19,115,080 | 전주 -1.1% | 전년 -33.4%
-- 구매 CVR: 0 | 전주 +0.2% | 전년 -31.5%
+- 세션: 14,978 | 전주 +41.1% | 전년 +38.5%
+- 주문: 158 | 전주 +79.5% | 전년 +31.7%
+- 매출: 23,700,380 | 전주 +77.5% | 전년 +55.5%
+- 구매 CVR: 0 | 전주 +27.3% | 전년 -5.0%
 
 ## QA
 - ADMIN_UNAVAILABLE (info): 어드민 실적이 0으로 내려왔습니다. 실제 매출 0으로 단정하지 않습니다.
 
 ## PDP 상품 분석 (ready)
-- PDP 상품 분석 종료일 2026-12-26은 Daily Digest 기준일 2026-12-25과 다름. 별도 30일 관측으로만 사용하며 당일 매출 감소의 원인으로 단정하지 않음
+- PDP 상품 분석 종료일 2026-12-27은 Daily Digest 기준일 2026-12-26과 다름. 별도 30일 관측으로만 사용하며 당일 매출 감소의 원인으로 단정하지 않음
 - 상품 퍼널 지표는 30일 GA4 상품별 세션 기준. 재고/광고 원인 및 매출 하락 기여도를 직접 증명하지 않음
-- C74XM8790206 Cassian Yavin 4 Jacket: 2,964 세션 · ATC 0.0% · 구매 0.0%
-- C74XM9937093 Cassian Pullover: 1,838 세션 · ATC 0.0% · 구매 0.0%
-- C74XM8060117 Cassian Long Sleeve Shirt: 1,154 세션 · ATC 0.1% · 구매 0.0%
-- C73PG2065465 Bugaboo Light Interchange Jacket: 723 세션 · ATC 0.1% · 구매 0.0%
-- C74YL3790224 W’s Adventure 365 Omni-tech Down Jacket: 315 세션 · ATC 0.0% · 구매 0.0%
-- C76PU8662191 Castle Rock 25L Backpack II: 285 세션 · ATC 0.0% · 구매 0.0%
-- C73YM5599735 M’s Adventure 365 Softshell Jacket: 266 세션 · ATC 0.0% · 구매 0.0%
-- C73AE2740278 Superior Summit Grid Full Zip M: 237 세션 · ATC 0.0% · 구매 0.0%
+- C74XM8790206 Cassian Yavin 4 Jacket: 3,111 세션 · ATC 0.0% · 구매 0.0%
+- C74XM9937093 Cassian Pullover: 1,953 세션 · ATC 0.0% · 구매 0.0%
+- C73PG2065465 Bugaboo Light Interchange Jacket: 749 세션 · ATC 0.1% · 구매 0.0%
+- C74YL3790224 W’s Adventure 365 Omni-tech Down Jacket: 314 세션 · ATC 0.0% · 구매 0.0%
+- C76PU8662191 Castle Rock 25L Backpack II: 287 세션 · ATC 0.0% · 구매 0.0%
+- C73YM5599735 M’s Adventure 365 Softshell Jacket: 261 세션 · ATC 0.0% · 구매 0.0%
+- C73AE2740278 Superior Summit Grid Full Zip M: 243 세션 · ATC 0.0% · 구매 0.0%
+- C76PU8663031 Castle Rock 20L Backpack II: 177 세션 · ATC 0.0% · 구매 0.0%
 
 ## 광고 대행사 점검 (traffic_only)
 - PMax: 최근 7일 캠페인별 비용·전환가치·주문·상품군·검색어/브랜드 유입 비중을 확인하고, Demand Gen/GDN과 별도 집계되는지 점검해 주세요.
@@ -43,14 +43,14 @@
 - 등록된 개선 실험 없음
 
 ## 미해결 액션
-- [OPEN] P0 · DATA · MSSQL 실재고 조회 접근 문제 해결 (최근 관측 2026-12-25; 담당 인프라/DBA 담당)
-- [OPEN] P0 · PAID · 광고비 원본 자동 수집 재개 (최근 관측 2026-12-25; 담당 퍼포먼스 대행사/매체 담당)
-- [OPEN] P0 · DATA · Bugaboo Light Interchange Jacket 상품별 이벤트 정합성 검증 (최근 관측 2026-12-25; 담당 데이터/이커머스)
-- [OPEN] P0 · DATA · Cassian Long Sleeve Shirt 상품별 이벤트 정합성 검증 (최근 관측 2026-12-25; 담당 데이터/이커머스)
-- [OPEN] P0 · DATA · Cassian Yavin 4 Jacket 상품별 이벤트 정합성 검증 (최근 관측 2026-12-25; 담당 데이터/이커머스)
-- [OPEN] P0 · DATA · Cassian Pullover 상품별 이벤트 정합성 검증 (최근 관측 2026-12-25; 담당 데이터/이커머스)
-- [OPEN] P0 · DATA · MSSQL → BigQuery 주문·CRM 적재 갱신 (최근 관측 2026-12-25; 담당 데이터 엔지니어/BigQuery 담당)
-- [OPEN] P2 · CRM · CRM 세그먼트 집계 연동 (최근 관측 2026-12-25; 담당 CRM/데이터 담당)
+- [OPEN] P0 · DATA · MSSQL 실재고 조회 접근 문제 해결 (최근 관측 2026-12-26; 담당 인프라/DBA 담당)
+- [OPEN] P0 · PAID · 광고비 원본 자동 수집 재개 (최근 관측 2026-12-26; 담당 퍼포먼스 대행사/매체 담당)
+- [OPEN] P0 · DATA · Bugaboo Light Interchange Jacket 상품별 이벤트 정합성 검증 (최근 관측 2026-12-26; 담당 데이터/이커머스)
+- [OPEN] P0 · DATA · Cassian Yavin 4 Jacket 상품별 이벤트 정합성 검증 (최근 관측 2026-12-26; 담당 데이터/이커머스)
+- [OPEN] P0 · DATA · Cassian Pullover 상품별 이벤트 정합성 검증 (최근 관측 2026-12-26; 담당 데이터/이커머스)
+- [OPEN] P0 · DATA · MSSQL → BigQuery 주문·CRM 적재 갱신 (최근 관측 2026-12-26; 담당 데이터 엔지니어/BigQuery 담당)
+- [OPEN] P1 · PRODUCT · W’s Adventure 365 Omni-tech Down Jacket 상세페이지 개선 검토 (최근 관측 2026-12-26; 담당 이커머스/MD)
+- [OPEN] P2 · CRM · CRM 세그먼트 집계 연동 (최근 관측 2026-12-26; 담당 CRM/데이터 담당)
 - [OPEN] P0 · PAID · 대행사 채널 귀속 데이터 우선 점검 (최근 관측 2026-12-23; 담당 데이터/퍼포먼스 대행사)
 - [OPEN] P0 · DATA · 채널별 성과 분석 보류 (최근 관측 2026-12-23; 담당 데이터/GA4 담당)
 - [OPEN] P0 · DATA · PDP 일별 조회 데이터 복구 (최근 관측 2026-11-14; 담당 데이터/BigQuery 담당)
@@ -59,6 +59,7 @@
 - [OPEN] P0 · DATA · Amaze Puff Hooded Jacket 상품별 이벤트 정합성 검증 (최근 관측 2026-12-06; 담당 데이터/이커머스)
 - [OPEN] P0 · DATA · Captain Cassian Jedha Parka 10Y 상품별 이벤트 정합성 검증 (최근 관측 2026-12-15; 담당 데이터/이커머스)
 - [OPEN] P0 · DATA · Cassian Ring of Kafrene Jacket 상품별 이벤트 정합성 검증 (최근 관측 2026-12-15; 담당 데이터/이커머스)
+- [OPEN] P0 · DATA · Cassian Long Sleeve Shirt 상품별 이벤트 정합성 검증 (최근 관측 2026-12-25; 담당 데이터/이커머스)
 - [OPEN] P0 · DATA · M`s MT.Hood Down Jacket 상품별 이벤트 정합성 검증 (최근 관측 2026-11-21; 담당 데이터/이커머스)
 - [OPEN] P0 · DATA · HAZY JOURNEY II WATERPROOF 상품별 이벤트 정합성 검증 (최근 관측 2026-12-19; 담당 데이터/이커머스)
 - [OPEN] P1 · COMMERCE · 유입 대비 구매 전환 급락 (최근 관측 2026-11-14; 담당 이커머스/분석 담당)
