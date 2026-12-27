@@ -13,7 +13,7 @@
   "owned_discount_pair_available": true,
   "accessible_brands": 10,
   "accessible_pct": 90.91,
-  "collected_pages": 213,
+  "collected_pages": 214,
   "strict_candidate_brands": 3,
   "strict_candidate_pct": 27.27,
   "target_met_strict_candidate": false,
@@ -25,7 +25,7 @@
   "verified_success_pct": null,
   "verified_sample_count": null,
   "target_met_verified": null,
-  "checked_at_kst": "2026-12-26T10:20:48.821215+09:00",
+  "checked_at_kst": "2026-12-27T09:57:13.859429+09:00",
   "target": 11,
   "denominator": 11,
   "candidate_usable": 6,
@@ -133,8 +133,8 @@
     },
     {
       "brand": "NEPA",
-      "pages": 35,
-      "promotion_pages": 26,
+      "pages": 36,
+      "promotion_pages": 27,
       "price_pages": 26,
       "candidate_usable": true,
       "strict_candidate": false,
@@ -144,12 +144,7 @@
       "verified_sample_count": null,
       "verified_correct_count": null,
       "verified_accuracy_pct": null,
-      "errors": [
-        {
-          "url": "https://www.nplus.co.kr/promotion/view.asp?EventNo=856",
-          "error": "Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.nplus.co.kr/promotion/view.asp?EventNo=856\", waiting until \"domcontentloaded\"\n"
-        }
-      ],
+      "errors": [],
       "paired_discount_cards_count": 0,
       "structured_product_prices_count": 1
     },
@@ -162,12 +157,12 @@
       "strict_candidate": true,
       "dated_promotion_pages": 10,
       "structured_price_pair_count": 0,
-      "discount_candidate_count": 617,
+      "discount_candidate_count": 619,
       "verified_sample_count": null,
       "verified_correct_count": null,
       "verified_accuracy_pct": null,
       "errors": [],
-      "paired_discount_cards_count": 617,
+      "paired_discount_cards_count": 619,
       "structured_product_prices_count": 7
     },
     {
@@ -372,8 +367,8 @@
     ]
   },
   "note": "Candidate coverage only; human verification of dates and paired prices still required.",
-  "run_id": "51876635281",
-  "source_sha": "828a6db07a20fe1064ee69a1c720e2a039648a0b",
+  "run_id": "52034622535",
+  "source_sha": "c1fed8914741866544c4dd25043389b9f8084d29",
   "job_status": "failure",
-  "published_at": "2026-12-26T01:35:43.848751+00:00"
+  "published_at": "2026-12-27T01:11:23.078448+00:00"
 }
