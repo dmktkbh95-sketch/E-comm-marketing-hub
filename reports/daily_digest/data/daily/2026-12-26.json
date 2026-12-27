@@ -19,7 +19,7 @@
     "orders": 158.0,
     "revenue": 23700380.0,
     "cvr": 0.010548804913873682,
-    "signups": 107.0
+    "signups": 144.0
   },
   "channels": {
     "Awareness": {
@@ -73,11 +73,11 @@
     "2026-12-26": "daily"
   },
   "ga_api_reference": {
-    "sessions": 15007.0,
+    "sessions": 15135.0,
     "transactions": 158.0,
     "purchaseRevenue": 23700380.001027
   },
-  "built_at_kst": "2026-12-27 10:05:48",
+  "built_at_kst": "2026-12-27 21:01:08",
   "meta": {
     "mode": "daily",
     "end_date": "2026-12-26",
@@ -102,7 +102,7 @@
         "2026-12-26": "daily"
       },
       "ga_api_reference": {
-        "sessions": 15007.0,
+        "sessions": 15135.0,
         "transactions": 158.0,
         "purchaseRevenue": 23700380.001027
       }
@@ -191,7 +191,7 @@
     }
   },
   "signup_users": {
-    "current": 107.0,
+    "current": 144.0,
     "prev": 109.0,
     "yoy": 123.0
   },
@@ -788,11 +788,11 @@
     },
     {
       "metric": "Sign-up Users",
-      "value_fmt": "107",
-      "delta_prev": -0.01834862385321101,
-      "delta_prev_fmt": "-1.8%",
-      "delta_yoy": -0.13008130081300814,
-      "delta_yoy_fmt": "-13.0%"
+      "value_fmt": "144",
+      "delta_prev": 0.3211009174311927,
+      "delta_prev_fmt": "+32.1%",
+      "delta_yoy": 0.17073170731707318,
+      "delta_yoy_fmt": "+17.1%"
     }
   ],
   "trend_series": {
@@ -890,7 +890,7 @@
       11861.0,
       12464.0,
       13242.0,
-      15007.0
+      15135.0
     ],
     "revenue": [
       28761608.001769,
@@ -954,7 +954,7 @@
       0.011213219795969986,
       0.008023106546854942,
       0.009137592508684489,
-      0.010528420070633704
+      0.0104393789230261
     ]
   },
   "best_sellers": [
@@ -1279,7 +1279,7 @@
       "itemName": "Sunrise Cabin Down Jacket",
       "qty": 5,
       "views": 1729,
-      "revenue": 1431500.000832,
+      "revenue": 1431500.0008320003,
       "delta": 361.0,
       "delta_label": "Views Δ",
       "image_url": "https://assetscdn49.styleship.com/assets/columbia/data/ProductImages/a/4/C74XE5842342.jpg"
@@ -1289,7 +1289,7 @@
       "itemName": "SAPLAND IV WP OMNI-HEAT INFINITY",
       "qty": 13,
       "views": 1608,
-      "revenue": 2381599.9993910003,
+      "revenue": 2381599.999391,
       "delta": 252.0,
       "delta_label": "Views Δ",
       "image_url": "https://assetscdn49.styleship.com/assets/columbia/data/ProductImages/a/4/C76YU9626010.jpg"
@@ -1329,7 +1329,7 @@
       "itemName": "Bugaboo II 1986 Interchange Jacket",
       "qty": 13,
       "views": 1545,
-      "revenue": 3887000.00121,
+      "revenue": 3887000.0012100004,
       "delta": -99.0,
       "delta_label": "Views Δ",
       "image_url": ""
@@ -1934,15 +1934,7 @@
       "count": 4
     },
     {
-      "searchTerm": "여성 텔루릭스 타이타늄 아웃드라이 와이드",
-      "count": 3
-    },
-    {
-      "searchTerm": "어드밴치365",
-      "count": 3
-    },
-    {
-      "searchTerm": "버드리 라이트",
+      "searchTerm": "킹스톤",
       "count": 3
     },
     {
@@ -1950,19 +1942,27 @@
       "count": 3
     },
     {
+      "searchTerm": "버드리 라이트",
+      "count": 3
+    },
+    {
       "searchTerm": "YL3574",
       "count": 3
     },
     {
-      "searchTerm": "킹스톤",
+      "searchTerm": "Rock Down jacket",
+      "count": 3
+    },
+    {
+      "searchTerm": "여성 미스티",
       "count": 3
     }
   ],
   "search_rising": [
     {
       "searchTerm": "오카나",
-      "pct": 566.6666666666667,
-      "count": 10
+      "pct": 633.3333333333333,
+      "count": 11
     },
     {
       "searchTerm": "운동화",
@@ -1975,12 +1975,17 @@
       "count": 17
     },
     {
-      "searchTerm": "C76YU9682",
+      "searchTerm": "고어",
       "pct": 300.0,
       "count": 4
     },
     {
-      "searchTerm": "고어",
+      "searchTerm": "마운틴 후드",
+      "pct": 300.0,
+      "count": 4
+    },
+    {
+      "searchTerm": "C76YU9682",
       "pct": 300.0,
       "count": 4
     },
@@ -1990,9 +1995,9 @@
       "count": 6
     },
     {
-      "searchTerm": "어드벤처",
+      "searchTerm": "텔루릭스",
       "pct": 233.33333333333334,
-      "count": 5
+      "count": 6
     },
     {
       "searchTerm": "디즈니",
@@ -2000,14 +2005,9 @@
       "count": 6
     },
     {
-      "searchTerm": "텔루릭스",
+      "searchTerm": "어드벤처",
       "pct": 233.33333333333334,
-      "count": 6
-    },
-    {
-      "searchTerm": "스타레인지",
-      "pct": 220.00000000000003,
-      "count": 4
+      "count": 5
     }
   ],
   "channel_detail_map": {
@@ -2590,75 +2590,75 @@
   "glink_paid_snapshot": {},
   "weather_forecast": {
     "location": "Seoul",
-    "status": "error",
+    "status": "ok",
     "source": "KMA API Hub",
     "days": [
       {
         "date": "2026-12-27",
         "label": "Sun",
-        "min_temp": null,
-        "max_temp": null,
-        "pop": null,
-        "weather": "-",
-        "weather_emoji": "🌤️"
+        "min_temp": -2.0,
+        "max_temp": -1.0,
+        "pop": 60,
+        "weather": "Snow",
+        "weather_emoji": "❄️"
       },
       {
         "date": "2026-12-28",
         "label": "Mon",
-        "min_temp": null,
-        "max_temp": null,
-        "pop": null,
-        "weather": "-",
-        "weather_emoji": "🌤️"
+        "min_temp": -4.0,
+        "max_temp": 2.0,
+        "pop": 60,
+        "weather": "Sunny",
+        "weather_emoji": "☀️"
       },
       {
         "date": "2026-12-29",
         "label": "Tue",
-        "min_temp": null,
-        "max_temp": null,
-        "pop": null,
-        "weather": "-",
-        "weather_emoji": "🌤️"
+        "min_temp": -6.0,
+        "max_temp": 2.0,
+        "pop": 0,
+        "weather": "Sunny",
+        "weather_emoji": "☀️"
       },
       {
         "date": "2026-12-30",
         "label": "Wed",
-        "min_temp": null,
-        "max_temp": null,
-        "pop": null,
-        "weather": "-",
-        "weather_emoji": "🌤️"
+        "min_temp": -5.0,
+        "max_temp": 3.0,
+        "pop": 30,
+        "weather": "Cloudy",
+        "weather_emoji": "⛅"
       },
       {
         "date": "2026-12-31",
         "label": "Thu",
-        "min_temp": null,
-        "max_temp": null,
-        "pop": null,
-        "weather": "-",
+        "min_temp": -8.0,
+        "max_temp": -6.0,
+        "pop": 10,
+        "weather": "맑음",
         "weather_emoji": "🌤️"
       },
       {
         "date": "2027-01-01",
         "label": "Fri",
-        "min_temp": null,
-        "max_temp": null,
-        "pop": null,
-        "weather": "-",
+        "min_temp": -12.0,
+        "max_temp": -6.0,
+        "pop": 10,
+        "weather": "맑음",
         "weather_emoji": "🌤️"
       },
       {
         "date": "2027-01-02",
         "label": "Sat",
-        "min_temp": null,
-        "max_temp": null,
-        "pop": null,
-        "weather": "-",
+        "min_temp": -12.0,
+        "max_temp": -3.0,
+        "pop": 10,
+        "weather": "맑음",
         "weather_emoji": "🌤️"
       }
     ],
-    "generated_at": "2026-12-27 09:57:38",
-    "error": "short_forecast_failed: URL error: timed out | mid_forecast_failed: URL error: timed out"
+    "generated_at": "2026-12-27 20:53:41",
+    "error": ""
   },
   "brand_powerlink_status": [
     {
@@ -2687,7 +2687,7 @@
         "윈터 부츠",
         "스타워즈 컬렉션"
       ],
-      "collected_at": "2026-12-27 09:57:38",
+      "collected_at": "2026-12-27 20:53:41",
       "source": "https://search.naver.com/search.naver?query=%EC%BB%AC%EB%9F%BC%EB%B9%84%EC%95%84",
       "capture_path": "reports/daily_digest/data/powerlink_captures/컬럼비아.png",
       "capture_method": "playwright_element:desktop",
@@ -2778,9 +2778,9 @@
       "query": "노스페이스",
       "status": "ok",
       "status_label": "수집 성공",
-      "headline": "SOLIS ON JACKET",
-      "main_copy": "가벼움은 입고, 추위는 벗고",
-      "sub_copy": "솔리스 온볼로 완성한 겨울",
+      "headline": "윈터 클리어런스 세일",
+      "main_copy": "풍성한 연말을 위한 쇼핑 혜택",
+      "sub_copy": "시즌 상품 할인 & 금액대별 추가 혜택까지",
       "tags": [
         "신상품",
         "베스트랭킹",
@@ -2788,49 +2788,44 @@
         "액티비티"
       ],
       "cards": [
-        "윈터세일",
         "눕시 컬렉션",
-        "스튜디오 에디션"
+        "솔리스온볼패딩",
+        "프로젝트 다운"
       ],
       "keyword_highlights": [
         "신상품",
         "베스트랭킹",
         "온라인전용",
         "액티비티",
-        "윈터세일",
-        "눕시 컬렉션"
+        "눕시 컬렉션",
+        "솔리스온볼패딩"
       ],
-      "collected_at": "2026-12-27 09:57:38",
+      "collected_at": "2026-12-27 20:53:41",
       "source": "https://search.naver.com/search.naver?query=%EB%85%B8%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4",
       "capture_path": "reports/daily_digest/data/powerlink_captures/노스페이스.png",
       "capture_method": "playwright_element:desktop",
-      "hero_image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261218_160%2F1797581694327VffQh_JPEG%2F6b24eb7ef095e14bcd749f9d.jpg&type=o&size=472x472&ttype=input&autoRotate=true",
-      "thumb_area_image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261218_160%2F1797581694327VffQh_JPEG%2F6b24eb7ef095e14bcd749f9d.jpg&type=o&size=472x472&ttype=input&autoRotate=true",
+      "hero_image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261211_178%2F1796966204245J56LE_JPEG%2F6b1b873c862a4304f6d0d647.jpg&type=o&size=472x472&ttype=input&autoRotate=true",
+      "thumb_area_image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261211_178%2F1796966204245J56LE_JPEG%2F6b1b873c862a4304f6d0d647.jpg&type=o&size=472x472&ttype=input&autoRotate=true",
       "cards_detail": [
         {
-          "name": "윈터세일",
-          "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261204_280%2F1796360678427Maphq_JPEG%2F6b1249e60ab3656e50c3877f.jpg&type=o&size=232x152&ttype=input&autoRotate=true",
-          "alt": ""
-        },
-        {
           "name": "눕시 컬렉션",
-          "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261119_156%2F17950698846845s8MI_JPEG%2F6afe97bcddceb5784f374540.jpg&type=o&size=232x152&ttype=input&autoRotate=true",
+          "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261210_267%2F1796866402764bShMF_JPEG%2F6b1a01626840553c39f278dc.jpg&type=o&size=232x152&ttype=input&autoRotate=true",
           "alt": ""
         },
         {
-          "name": "스튜디오 에디션",
-          "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261218_235%2F1797581694326s44RS_JPEG%2F6b24eb7ef095e14bcd749f9f.jpg&type=o&size=232x152&ttype=input&autoRotate=true",
+          "name": "솔리스온볼패딩",
+          "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261218_183%2F1797582163256wYVfS_JPEG%2F6b24ed53462c38e831c98881.jpg&type=o&size=232x152&ttype=input&autoRotate=true",
+          "alt": ""
+        },
+        {
+          "name": "프로젝트 다운",
+          "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261210_136%2F1796866402763C3Kti_JPEG%2F6b1a01626840553c39f278db.jpg&type=o&size=232x152&ttype=input&autoRotate=true",
           "alt": ""
         }
       ],
-      "change_flag": true,
-      "change_label": "변동",
-      "changed_parts": [
-        "대표문구",
-        "서브카피",
-        "하단 카드",
-        "대표 이미지"
-      ],
+      "change_flag": false,
+      "change_label": "",
+      "changed_parts": [],
       "ab_flag": false,
       "ab_label": "",
       "ab_variant_count": 1,
@@ -2889,7 +2884,7 @@
         }
       ],
       "winner_flag": true,
-      "winner_label": "B안 유지",
+      "winner_label": "A안 유지",
       "winner_parts": []
     },
     {
@@ -2903,7 +2898,7 @@
       "tags": [],
       "cards": [],
       "keyword_highlights": [],
-      "collected_at": "2026-12-27 09:57:38",
+      "collected_at": "2026-12-27 20:53:41",
       "source": "https://search.naver.com/search.naver?query=%EB%89%B4%EB%B0%9C%EB%9E%80%EC%8A%A4",
       "capture_path": "",
       "capture_method": "playwright_element:not_found",
@@ -2941,60 +2936,54 @@
       "query": "아크테릭스",
       "status": "ok",
       "status_label": "수집 성공",
-      "headline": "새로운 시즌, 새로운 기어",
-      "main_copy": "새로운 키트로 모든 턴에서",
-      "sub_copy": "흔들림 없는 몰입을 경험하세요",
+      "headline": "겨울을 위한 인슐레이티드 재킷",
+      "main_copy": "가볍고 따뜻한 인슐레이티드 재킷으로",
+      "sub_copy": "한겨울 추위에 대응하세요",
       "tags": [
-        "신상품",
-        "베스트셀러",
+        "아톰패밀리",
+        "쉘자켓",
         "매장찾기",
         "뉴스레터"
       ],
       "cards": [
         "여성",
         "남성",
-        "액세서리"
+        "베일런스"
       ],
       "keyword_highlights": [
-        "신상품",
-        "베스트셀러",
+        "아톰패밀리",
+        "쉘자켓",
         "매장찾기",
         "뉴스레터",
         "여성",
         "남성"
       ],
-      "collected_at": "2026-12-27 09:57:38",
+      "collected_at": "2026-12-27 20:53:41",
       "source": "https://search.naver.com/search.naver?query=%EC%95%84%ED%81%AC%ED%85%8C%EB%A6%AD%EC%8A%A4",
       "capture_path": "reports/daily_digest/data/powerlink_captures/아크테릭스.png",
       "capture_method": "playwright_element:desktop",
-      "hero_image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261127_104%2F1795761077633p6eDX_JPEG%2F6b0923b56770eaa1a470a556.jpeg&type=o&size=472x472&ttype=input&autoRotate=true",
-      "thumb_area_image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261127_104%2F1795761077633p6eDX_JPEG%2F6b0923b56770eaa1a470a556.jpeg&type=o&size=472x472&ttype=input&autoRotate=true",
+      "hero_image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261204_82%2F1796369159984NGaB1_JPEG%2F6b126b074a260e14957dafca.jpeg&type=o&size=472x472&ttype=input&autoRotate=true",
+      "thumb_area_image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261204_82%2F1796369159984NGaB1_JPEG%2F6b126b074a260e14957dafca.jpeg&type=o&size=472x472&ttype=input&autoRotate=true",
       "cards_detail": [
         {
           "name": "여성",
-          "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261127_278%2F1795761077628Vjo0H_JPEG%2F6b0923b56770eaa1a470a554.jpeg&type=o&size=232x152&ttype=input&autoRotate=true",
+          "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261204_90%2F179636915998735GQg_JPEG%2F6b126b074a260e14957dafc9.jpeg&type=o&size=232x152&ttype=input&autoRotate=true",
           "alt": ""
         },
         {
           "name": "남성",
-          "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261127_298%2F1795761077632urmMW_JPEG%2F6b0923b56770eaa1a470a555.jpeg&type=o&size=232x152&ttype=input&autoRotate=true",
+          "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261204_231%2F1796369159987HhdqS_JPEG%2F6b126b074a260e14957dafcb.jpeg&type=o&size=232x152&ttype=input&autoRotate=true",
           "alt": ""
         },
         {
-          "name": "액세서리",
-          "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261030_37%2F1793336013221529VF_JPEG%2F6ae422cd79770ef2afa8dd3a.jpeg&type=o&size=232x152&ttype=input&autoRotate=true",
+          "name": "베일런스",
+          "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261204_34%2F1796369159982AL7M5_JPEG%2F6b126b074a260e14957dafc8.jpeg&type=o&size=232x152&ttype=input&autoRotate=true",
           "alt": ""
         }
       ],
-      "change_flag": true,
-      "change_label": "변동",
-      "changed_parts": [
-        "대표문구",
-        "서브카피",
-        "태그",
-        "하단 카드",
-        "대표 이미지"
-      ],
+      "change_flag": false,
+      "change_label": "",
+      "changed_parts": [],
       "ab_flag": false,
       "ab_label": "",
       "ab_variant_count": 1,
@@ -3083,7 +3072,7 @@
         "다이아퓨즈",
         "히마 WSP"
       ],
-      "collected_at": "2026-12-27 09:57:38",
+      "collected_at": "2026-12-27 20:53:41",
       "source": "https://search.naver.com/search.naver?query=%EB%B8%94%EB%9E%99%EC%95%BC%ED%81%AC",
       "capture_path": "reports/daily_digest/data/powerlink_captures/블랙야크.png",
       "capture_method": "playwright_element:desktop",
@@ -3180,16 +3169,16 @@
       "query": "아이더",
       "status": "ok",
       "status_label": "수집 성공",
-      "headline": "그래티넘 푸퍼 다운",
-      "main_copy": "어떤 추위에도 움직임은 자유롭게",
-      "sub_copy": "가벼움에 볼륨을 더한 프리미엄 테크 다운",
+      "headline": "몽글릿 폭스다운",
+      "main_copy": "한눈에 시선을 사로잡는 풍성한 폭스 퍼",
+      "sub_copy": "몽글몽글한 부드러움, 우아한 실루엣",
       "tags": [
         "롱패딩",
         "트레킹화",
         "방한화"
       ],
       "cards": [
-        "몽글릿 폭스",
+        "그래티넘 푸퍼",
         "경량패딩",
         "헤비다운"
       ],
@@ -3197,25 +3186,25 @@
         "롱패딩",
         "트레킹화",
         "방한화",
-        "몽글릿 폭스",
+        "그래티넘 푸퍼",
         "경량패딩",
         "헤비다운"
       ],
-      "collected_at": "2026-12-27 09:57:38",
+      "collected_at": "2026-12-27 20:53:41",
       "source": "https://search.naver.com/search.naver?query=%EC%95%84%EC%9D%B4%EB%8D%94",
       "capture_path": "reports/daily_digest/data/powerlink_captures/아이더.png",
       "capture_method": "playwright_element:desktop",
-      "hero_image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261029_91%2F1793245040519IKfj1_PNG%2F6ae2bf70cbe5c4c271a6c4e8.png&type=o&size=472x472&ttype=input&autoRotate=true",
-      "thumb_area_image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261029_91%2F1793245040519IKfj1_PNG%2F6ae2bf70cbe5c4c271a6c4e8.png&type=o&size=472x472&ttype=input&autoRotate=true",
+      "hero_image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261109_9%2F1794200179094xHcXu_PNG%2F6af1527354d1fb71e4701150.png&type=o&size=472x472&ttype=input&autoRotate=true",
+      "thumb_area_image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261109_9%2F1794200179094xHcXu_PNG%2F6af1527354d1fb71e4701150.png&type=o&size=472x472&ttype=input&autoRotate=true",
       "cards_detail": [
         {
-          "name": "몽글릿 폭스",
-          "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261109_162%2F1794200662745fWnV8_PNG%2F6af154566a3aa01db1d04af0.png&type=o&size=232x152&ttype=input&autoRotate=true",
+          "name": "그래티넘 푸퍼",
+          "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261109_277%2F1794189366158nSVQR_PNG%2F6af12836ddd8a12b7d4cf732.png&type=o&size=232x152&ttype=input&autoRotate=true",
           "alt": ""
         },
         {
           "name": "경량패딩",
-          "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261029_40%2F1793244680565Vo5LV_PNG%2F6ae2be08541f7859d35c84b3.png&type=o&size=232x152&ttype=input&autoRotate=true",
+          "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261029_203%2F1793245040497Bet8C_PNG%2F6ae2bf70cbe5c4c271a6c4e4.png&type=o&size=232x152&ttype=input&autoRotate=true",
           "alt": ""
         },
         {
@@ -3224,9 +3213,14 @@
           "alt": ""
         }
       ],
-      "change_flag": false,
-      "change_label": "",
-      "changed_parts": [],
+      "change_flag": true,
+      "change_label": "변동",
+      "changed_parts": [
+        "대표문구",
+        "서브카피",
+        "하단 카드",
+        "대표 이미지"
+      ],
       "ab_flag": false,
       "ab_label": "",
       "ab_variant_count": 1,
@@ -3284,7 +3278,7 @@
         }
       ],
       "winner_flag": true,
-      "winner_label": "B안 유지",
+      "winner_label": "A안 유지",
       "winner_parts": []
     },
     {
@@ -3314,12 +3308,12 @@
         "트리니티퀸",
         "씬에어 아토"
       ],
-      "collected_at": "2026-12-27 09:57:38",
+      "collected_at": "2026-12-27 20:53:41",
       "source": "https://search.naver.com/search.naver?query=K2",
       "capture_path": "reports/daily_digest/data/powerlink_captures/K2.png",
       "capture_method": "playwright_element:desktop",
-      "hero_image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261028_26%2F1793174719859tagC0_PNG%2F6ae1acbfcf495943e0cda82e.png&type=o&size=472x472&ttype=input&autoRotate=true",
-      "thumb_area_image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261028_26%2F1793174719859tagC0_PNG%2F6ae1acbfcf495943e0cda82e.png&type=o&size=472x472&ttype=input&autoRotate=true",
+      "hero_image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261027_103%2F1793067638524GVqBT_PNG%2F6ae00a765162c1d39239eb2b.png&type=o&size=472x472&ttype=input&autoRotate=true",
+      "thumb_area_image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261027_103%2F1793067638524GVqBT_PNG%2F6ae00a765162c1d39239eb2b.png&type=o&size=472x472&ttype=input&autoRotate=true",
       "cards_detail": [
         {
           "name": "트리니티퀸",
@@ -3339,9 +3333,7 @@
       ],
       "change_flag": false,
       "change_label": "",
-      "changed_parts": [
-        "대표 이미지"
-      ],
+      "changed_parts": [],
       "ab_flag": true,
       "ab_label": "A/B",
       "ab_variant_count": 2,
@@ -3480,7 +3472,7 @@
         "남성 다운",
         "슈즈"
       ],
-      "collected_at": "2026-12-27 09:57:38",
+      "collected_at": "2026-12-27 20:53:41",
       "source": "https://search.naver.com/search.naver?query=%EB%94%94%EC%8A%A4%EC%BB%A4%EB%B2%84%EB%A6%AC",
       "capture_path": "reports/daily_digest/data/powerlink_captures/디스커버리.png",
       "capture_method": "playwright_element:desktop",
@@ -3569,54 +3561,60 @@
       "query": "밀레",
       "status": "ok",
       "status_label": "수집 성공",
-      "headline": "SELENE G GOOSEDOWN",
-      "main_copy": "차가운 바람에도 흔들림없는 따뜻함",
-      "sub_copy": "윈드스타퍼의 기술력으로 더욱 견고하게",
+      "headline": "ALPINE EXPEDITION",
+      "main_copy": "XTREM -25℃ 극한 탐험을 위한",
+      "sub_copy": "xpeDRY x DYNEEMA 테크놀로지",
       "tags": [
-        "드라이나믹",
         "여성",
         "남성",
+        "방한용품",
         "SALE"
       ],
       "cards": [
-        "퍼텍스 시테",
-        "폴라텍알파",
-        "방수자켓"
+        "드라이나믹",
+        "방수자켓",
+        "에어볼 다운"
       ],
       "keyword_highlights": [
-        "드라이나믹",
         "여성",
         "남성",
+        "방한용품",
         "SALE",
-        "퍼텍스 시테",
-        "폴라텍알파"
+        "드라이나믹",
+        "방수자켓"
       ],
-      "collected_at": "2026-12-27 09:57:38",
+      "collected_at": "2026-12-27 20:53:41",
       "source": "https://search.naver.com/search.naver?query=%EB%B0%80%EB%A0%88",
       "capture_path": "reports/daily_digest/data/powerlink_captures/밀레.png",
       "capture_method": "playwright_element:desktop",
-      "hero_image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261216_81%2F1797388920157XpoAT_JPEG%2F6b21fa78cb27f2f37ce859ea.jpg&type=o&size=472x472&ttype=input&autoRotate=true",
-      "thumb_area_image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261216_81%2F1797388920157XpoAT_JPEG%2F6b21fa78cb27f2f37ce859ea.jpg&type=o&size=472x472&ttype=input&autoRotate=true",
+      "hero_image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261216_296%2F1797389332106FK5yc_JPEG%2F6b21fc14b0db9960d0d182b5.jpg&type=o&size=472x472&ttype=input&autoRotate=true",
+      "thumb_area_image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261216_296%2F1797389332106FK5yc_JPEG%2F6b21fc14b0db9960d0d182b5.jpg&type=o&size=472x472&ttype=input&autoRotate=true",
       "cards_detail": [
         {
-          "name": "퍼텍스 시테",
-          "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261216_255%2F1797388920162Mv8Is_JPEG%2F6b21fa78cb27f2f37ce859e7.jpg&type=o&size=232x152&ttype=input&autoRotate=true",
-          "alt": ""
-        },
-        {
-          "name": "폴라텍알파",
-          "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261216_291%2F1797388920159YK9F5_JPEG%2F6b21fa78cb27f2f37ce859e8.jpg&type=o&size=232x152&ttype=input&autoRotate=true",
+          "name": "드라이나믹",
+          "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261216_256%2F1797389332095m5Trb_JPEG%2F6b21fc14b0db9960d0d182b7.jpg&type=o&size=232x152&ttype=input&autoRotate=true",
           "alt": ""
         },
         {
           "name": "방수자켓",
-          "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261216_73%2F1797388920157zm13g_JPEG%2F6b21fa78cb27f2f37ce859e9.jpg&type=o&size=232x152&ttype=input&autoRotate=true",
+          "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261216_80%2F1797389332095drbie_JPEG%2F6b21fc14b0db9960d0d182b6.jpg&type=o&size=232x152&ttype=input&autoRotate=true",
+          "alt": ""
+        },
+        {
+          "name": "에어볼 다운",
+          "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261216_27%2F1797389332098lzhcI_JPEG%2F6b21fc14b0db9960d0d182b4.jpg&type=o&size=232x152&ttype=input&autoRotate=true",
           "alt": ""
         }
       ],
       "change_flag": false,
       "change_label": "",
-      "changed_parts": [],
+      "changed_parts": [
+        "대표문구",
+        "서브카피",
+        "태그",
+        "하단 카드",
+        "대표 이미지"
+      ],
       "ab_flag": true,
       "ab_label": "A/B",
       "ab_variant_count": 2,
@@ -3750,8 +3748,8 @@
         "신규혜택"
       ],
       "cards": [
-        "아르테 필드파카",
-        "아르테 럭스테크",
+        "아르테 럭스다운",
+        "벤투스 다운",
         "프리미아 럭스"
       ],
       "keyword_highlights": [
@@ -3759,24 +3757,24 @@
         "신상 모아보기",
         "등산화",
         "신규혜택",
-        "아르테 필드파카",
-        "아르테 럭스테크"
+        "아르테 럭스다운",
+        "벤투스 다운"
       ],
-      "collected_at": "2026-12-27 09:57:38",
+      "collected_at": "2026-12-27 20:53:41",
       "source": "https://search.naver.com/search.naver?query=%EB%84%A4%ED%8C%8C",
       "capture_path": "reports/daily_digest/data/powerlink_captures/네파.png",
       "capture_method": "playwright_element:desktop",
-      "hero_image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261103_29%2F17936759666561hVJj_JPEG%2F6ae952be379d9324cd4ee583.jpg&type=o&size=472x472&ttype=input&autoRotate=true",
-      "thumb_area_image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261103_29%2F17936759666561hVJj_JPEG%2F6ae952be379d9324cd4ee583.jpg&type=o&size=472x472&ttype=input&autoRotate=true",
+      "hero_image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261103_152%2F1793675765597FVOt0_JPEG%2F6ae951f5e3a3c6476c8048b8.jpg&type=o&size=472x472&ttype=input&autoRotate=true",
+      "thumb_area_image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261103_152%2F1793675765597FVOt0_JPEG%2F6ae951f5e3a3c6476c8048b8.jpg&type=o&size=472x472&ttype=input&autoRotate=true",
       "cards_detail": [
         {
-          "name": "아르테 필드파카",
-          "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261103_287%2F1793675966658NoSI4_JPEG%2F6ae952be379d9324cd4ee585.jpg&type=o&size=232x152&ttype=input&autoRotate=true",
+          "name": "아르테 럭스다운",
+          "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261103_13%2F1793675765592OVNYI_JPEG%2F6ae951f5e3a3c6476c8048b5.jpg&type=o&size=232x152&ttype=input&autoRotate=true",
           "alt": ""
         },
         {
-          "name": "아르테 럭스테크",
-          "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261127_94%2F1795763981457RHn0t_JPEG%2F6b092f0d6d4aaea50930cf66.jpg&type=o&size=232x152&ttype=input&autoRotate=true",
+          "name": "벤투스 다운",
+          "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261127_159%2F1795763903722mbHCU_JPEG%2F6b092ebf9591f5946124dc92.jpg&type=o&size=232x152&ttype=input&autoRotate=true",
           "alt": ""
         },
         {
@@ -3787,10 +3785,7 @@
       ],
       "change_flag": false,
       "change_label": "",
-      "changed_parts": [
-        "하단 카드",
-        "대표 이미지"
-      ],
+      "changed_parts": [],
       "ab_flag": true,
       "ab_label": "A/B",
       "ab_variant_count": 2,
@@ -4214,7 +4209,7 @@
         "itemName": "Sunrise Cabin Down Jacket",
         "qty": 5,
         "views": 1729,
-        "revenue": 1431500.000832,
+        "revenue": 1431500.0008320003,
         "delta": 361.0,
         "delta_label": "Views Δ",
         "image_url": "https://assetscdn49.styleship.com/assets/columbia/data/ProductImages/a/4/C74XE5842342.jpg",
@@ -4225,7 +4220,7 @@
         "itemName": "SAPLAND IV WP OMNI-HEAT INFINITY",
         "qty": 13,
         "views": 1608,
-        "revenue": 2381599.9993910003,
+        "revenue": 2381599.999391,
         "delta": 252.0,
         "delta_label": "Views Δ",
         "image_url": "https://assetscdn49.styleship.com/assets/columbia/data/ProductImages/a/4/C76YU9626010.jpg",
@@ -4269,7 +4264,7 @@
         "itemName": "Bugaboo II 1986 Interchange Jacket",
         "qty": 13,
         "views": 1545,
-        "revenue": 3887000.00121,
+        "revenue": 3887000.0012100004,
         "delta": -99.0,
         "delta_label": "Views Δ",
         "image_url": "",
