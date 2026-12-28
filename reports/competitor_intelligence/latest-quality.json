@@ -13,7 +13,7 @@
   "owned_discount_pair_available": true,
   "accessible_brands": 10,
   "accessible_pct": 90.91,
-  "collected_pages": 214,
+  "collected_pages": 215,
   "strict_candidate_brands": 3,
   "strict_candidate_pct": 27.27,
   "target_met_strict_candidate": false,
@@ -25,7 +25,7 @@
   "verified_success_pct": null,
   "verified_sample_count": null,
   "target_met_verified": null,
-  "checked_at_kst": "2026-12-27T09:57:13.859429+09:00",
+  "checked_at_kst": "2026-12-28T10:22:15.841397+09:00",
   "target": 11,
   "denominator": 11,
   "candidate_usable": 6,
@@ -64,22 +64,18 @@
     },
     {
       "brand": "K2",
-      "pages": 4,
+      "pages": 5,
       "promotion_pages": 0,
       "price_pages": 0,
       "candidate_usable": false,
       "strict_candidate": false,
       "dated_promotion_pages": 0,
       "structured_price_pair_count": 0,
-      "discount_candidate_count": 76,
+      "discount_candidate_count": 79,
       "verified_sample_count": null,
       "verified_correct_count": null,
       "verified_accuracy_pct": null,
       "errors": [
-        {
-          "url": "https://www.k2.co.kr/",
-          "error": "empty document"
-        },
         {
           "url": "https://www.k-village.co.kr/goods/KWU26546YS",
           "error": "Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.k-village.co.kr/goods/KWU26546YS\", waiting until \"domcontentloaded\"\n"
@@ -89,7 +85,7 @@
           "error": "navigation failed HTTP 200"
         }
       ],
-      "paired_discount_cards_count": 76,
+      "paired_discount_cards_count": 79,
       "structured_product_prices_count": 0
     },
     {
@@ -134,11 +130,11 @@
     {
       "brand": "NEPA",
       "pages": 36,
-      "promotion_pages": 27,
+      "promotion_pages": 26,
       "price_pages": 26,
       "candidate_usable": true,
       "strict_candidate": false,
-      "dated_promotion_pages": 19,
+      "dated_promotion_pages": 18,
       "structured_price_pair_count": 0,
       "discount_candidate_count": 0,
       "verified_sample_count": null,
@@ -174,7 +170,7 @@
       "strict_candidate": true,
       "dated_promotion_pages": 13,
       "structured_price_pair_count": 0,
-      "discount_candidate_count": 46,
+      "discount_candidate_count": 45,
       "verified_sample_count": null,
       "verified_correct_count": null,
       "verified_accuracy_pct": null,
@@ -184,7 +180,7 @@
           "error": "navigation failed HTTP 200"
         }
       ],
-      "paired_discount_cards_count": 46,
+      "paired_discount_cards_count": 45,
       "structured_product_prices_count": 0
     },
     {
@@ -218,7 +214,7 @@
       "strict_candidate": false,
       "dated_promotion_pages": 0,
       "structured_price_pair_count": 0,
-      "discount_candidate_count": 25,
+      "discount_candidate_count": 24,
       "verified_sample_count": null,
       "verified_correct_count": null,
       "verified_accuracy_pct": null,
@@ -236,7 +232,7 @@
           "error": "robots disallowed path"
         }
       ],
-      "paired_discount_cards_count": 25,
+      "paired_discount_cards_count": 24,
       "structured_product_prices_count": 0
     },
     {
@@ -367,8 +363,8 @@
     ]
   },
   "note": "Candidate coverage only; human verification of dates and paired prices still required.",
-  "run_id": "52034622535",
-  "source_sha": "c1fed8914741866544c4dd25043389b9f8084d29",
+  "run_id": "52201566311",
+  "source_sha": "905c364eaa68744e17799e4522a5a6666af75ff3",
   "job_status": "failure",
-  "published_at": "2026-12-27T01:11:23.078448+00:00"
+  "published_at": "2026-12-28T01:36:41.729273+00:00"
 }

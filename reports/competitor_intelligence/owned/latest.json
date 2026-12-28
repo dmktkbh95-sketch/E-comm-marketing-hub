@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-27",
-  "checked_at_kst": "2026-12-27T09:57:13.859429+09:00",
+  "date": "2026-12-28",
+  "checked_at_kst": "2026-12-28T10:22:15.841397+09:00",
   "brand": "COLUMBIA",
   "status": "partial",
   "pages_checked": 34,
@@ -10,12 +10,6 @@
       "image": "https://assetscdn49.styleship.com/assets/columbia/data/event/261218_riverpoint_list.jpg",
       "url": "https://www.columbiakorea.co.kr/event/261218/riverpoint.asp",
       "title": "FEEL LIGHT,<br>STAY WARM 배너 이미지"
-    },
-    {
-      "local_image": "ea35b69920cdb6a644ab.png",
-      "image": "https://assetscdn49.styleship.com/assets/columbia/data/event/261214_holiday_list.jpg",
-      "url": "https://www.columbiakorea.co.kr/event/261214/holiday_gift.asp",
-      "title": "GIFTS FOR<br>EVERY ADVENTURE 배너 이미지"
     },
     {
       "local_image": "1bb89c0dc29860169781.png",
@@ -30,10 +24,16 @@
       "title": "WINTER SEASON OFF 배너 이미지"
     },
     {
-      "local_image": "848be2fb503c11718cb0.png",
-      "image": "https://assetscdn49.styleship.com/assets/columbia/data/banner/261214_holiday_mainbanner_dt_bg.jpg",
-      "url": "https://www.columbiakorea.co.kr/event/261214/holiday_gift.asp",
-      "title": "GIFTS FOR EVERY ADVENTURE"
+      "local_image": "0b681b23a6531ab97014.png",
+      "image": "https://assetscdn49.styleship.com/assets/columbia/data/event/261130_ski_list.jpg",
+      "url": "https://www.columbiakorea.co.kr/event/261130/ski_collection.asp",
+      "title": "WHEN NATURE<BR>COMES OUT<BR>SWINGING. 배너 이미지"
+    },
+    {
+      "local_image": "8027d93b3a4bcbcf20ec.png",
+      "image": "https://assetscdn49.styleship.com/assets/columbia/data/banner/261228_hikenewyear_mainbanner_dt-image.jpg",
+      "url": "https://www.columbiakorea.co.kr/event/261228/hikenewyear.asp",
+      "title": "HIKE INTO THE NEW YEAR"
     },
     {
       "local_image": "2897085b1fbf87bad583.png",
@@ -52,6 +52,12 @@
       "image": "https://assetscdn49.styleship.com/assets/columbia/data/banner/261130_ski_mainbanner_dt_bg.jpg",
       "url": "https://www.columbiakorea.co.kr/event/261130/ski_collection.asp",
       "title": "WHEN NATURE COMES OUT SWINGING."
+    },
+    {
+      "local_image": "ade977dc437df7ee03a0.png",
+      "image": "https://assetscdn49.styleship.com/assets/columbia/data/event/261228_hikenewyear_list.jpg",
+      "url": "https://www.columbiakorea.co.kr/event/261228/hikenewyear.asp",
+      "title": "HIKE INTO THE\nNEW YEAR"
     },
     {
       "local_image": "521d334a52bdf390fb47.png",
@@ -84,22 +90,16 @@
       "title": "극강 추위 반사<BR>최강 한파 반사 배너 이미지"
     },
     {
-      "local_image": "ca9f3e4e4b081831defa.png",
-      "image": "https://assetscdn49.styleship.com/assets/columbia/data/event/261022_BUGABOO_list.jpg",
-      "url": "https://www.columbiakorea.co.kr/event/261116/bugaboo.asp",
-      "title": "BUGABOO™\nIS BACK"
-    },
-    {
       "local_image": "89a650090e7370fbe8f1.png",
       "image": "https://assetscdn49.styleship.com/assets/columbia/data/event/261201_list.jpg",
       "url": "https://www.columbiakorea.co.kr/event/261201/new_members.asp",
       "title": "12월 신규회원 혜택"
     },
     {
-      "local_image": "0b681b23a6531ab97014.png",
-      "image": "https://assetscdn49.styleship.com/assets/columbia/data/event/261130_ski_list.jpg",
-      "url": "https://www.columbiakorea.co.kr/event/261130/ski_collection.asp",
-      "title": "WHEN NATURE\nCOMES OUT\nSWINGING."
+      "local_image": "ca9f3e4e4b081831defa.png",
+      "image": "https://assetscdn49.styleship.com/assets/columbia/data/event/261022_BUGABOO_list.jpg",
+      "url": "https://www.columbiakorea.co.kr/event/261116/bugaboo.asp",
+      "title": "BUGABOO™\nIS BACK"
     },
     {
       "local_image": "062a8e04df53ee71b569.png",
@@ -236,17 +236,16 @@
       "date_mentions": []
     },
     {
-      "title": "GIFTS FOR EVERY ADVENTURE | 컬럼비아 COLUMBIA",
-      "url": "https://www.columbiakorea.co.kr/event/261214/holiday_gift.asp",
+      "title": "WINTER SEASON OFF UP TO 30% | 컬럼비아 COLUMBIA",
+      "url": "https://www.columbiakorea.co.kr/event/261203/seasonoff.asp",
       "evidence": [
-        "Sale",
-        "특가 더 보기"
+        "Sale"
       ],
       "date_mentions": []
     },
     {
-      "title": "WINTER SEASON OFF UP TO 30% | 컬럼비아 COLUMBIA",
-      "url": "https://www.columbiakorea.co.kr/event/261203/seasonoff.asp",
+      "title": "HIKE INTO THE NEW YEAR | 컬럼비아 COLUMBIA",
+      "url": "https://www.columbiakorea.co.kr/event/261228/hikenewyear.asp",
       "evidence": [
         "Sale"
       ],
