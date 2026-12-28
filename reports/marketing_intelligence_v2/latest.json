@@ -1,61 +1,32 @@
 {
   "version": "2.0",
-  "report_date": "2026-12-26",
-  "generated_at_kst": "2026-12-27T15:58:12+09:00",
-  "status": "READY",
+  "report_date": "2026-12-27",
+  "generated_at_kst": "2026-12-28T16:55:05+09:00",
+  "status": "BLOCKED",
   "quality": {
-    "overall": true,
-    "channel": true,
-    "pdp": true,
-    "paid": true,
+    "overall": false,
+    "channel": false,
+    "pdp": false,
+    "paid": false,
     "issues": [
       {
-        "code": "ADMIN_UNAVAILABLE",
-        "level": "info",
-        "message": "어드민 실적이 0으로 내려왔습니다. 실제 매출 0으로 단정하지 않습니다."
+        "code": "MISSING_SOURCE",
+        "level": "block",
+        "message": "기준일 Daily Digest JSON이 없거나 읽을 수 없습니다."
       }
     ],
-    "etc_share": 0.0037388169314995327,
-    "channel_gap": 0.0,
-    "status": "READY"
+    "etc_share": null,
+    "channel_gap": null,
+    "status": "BLOCKED"
   },
-  "metrics": [
-    {
-      "name": "세션",
-      "key": "sessions",
-      "current": 14978.0,
-      "wow_pct": 41.062346957995864,
-      "yoy_pct": 38.531261561228256
-    },
-    {
-      "name": "주문",
-      "key": "orders",
-      "current": 158.0,
-      "wow_pct": 79.54545454545455,
-      "yoy_pct": 31.666666666666664
-    },
-    {
-      "name": "매출",
-      "key": "revenue",
-      "current": 23700380.0,
-      "wow_pct": 77.53665473869195,
-      "yoy_pct": 55.4637073498389
-    },
-    {
-      "name": "구매 CVR",
-      "key": "cvr",
-      "current": 0.010548804913873682,
-      "wow_pct": 27.28092110853495,
-      "yoy_pct": -4.955267725998125
-    }
-  ],
+  "metrics": [],
   "product": {
     "status": "ready",
     "source": "reports/pdp_opportunity/data.json",
-    "data_start": "2026-11-28",
-    "data_end": "2026-12-27",
+    "data_start": "2026-11-29",
+    "data_end": "2026-12-28",
     "notes": [
-      "PDP 상품 분석 종료일 2026-12-27은 Daily Digest 기준일 2026-12-26과 다름. 별도 30일 관측으로만 사용하며 당일 매출 감소의 원인으로 단정하지 않음",
+      "PDP 상품 분석 종료일 2026-12-28은 Daily Digest 기준일 2026-12-27과 다름. 별도 30일 관측으로만 사용하며 당일 매출 감소의 원인으로 단정하지 않음",
       "상품 퍼널 지표는 30일 GA4 상품별 세션 기준. 재고/광고 원인 및 매출 하락 기여도를 직접 증명하지 않음"
     ],
     "candidates": [
@@ -63,14 +34,14 @@
         "code": "C74XM8790206",
         "name": "Cassian Yavin 4 Jacket",
         "category": "미분류",
-        "sessions": 3111,
+        "sessions": 3246,
         "cart_sessions": 1,
         "purchase_sessions": 0,
         "atc_rate": 0.03,
         "purchase_rate": 0.0,
         "priority_score": 100.0,
         "measurement_watch": true,
-        "source_period": "2026-11-28 ~ 2026-12-27",
+        "source_period": "2026-11-29 ~ 2026-12-28",
         "reason": "상품별 구매 이벤트/상품코드 매칭 검증 필요",
         "validation": "동기간 GA4 purchase.item_id·view_item.item_id·어드민 상품별 주문을 먼저 대조"
       },
@@ -78,14 +49,14 @@
         "code": "C74XM9937093",
         "name": "Cassian Pullover",
         "category": "미분류",
-        "sessions": 1953,
-        "cart_sessions": 0,
+        "sessions": 2055,
+        "cart_sessions": 1,
         "purchase_sessions": 0,
-        "atc_rate": 0.0,
+        "atc_rate": 0.05,
         "purchase_rate": 0.0,
         "priority_score": 100.0,
         "measurement_watch": true,
-        "source_period": "2026-11-28 ~ 2026-12-27",
+        "source_period": "2026-11-29 ~ 2026-12-28",
         "reason": "상품별 구매 이벤트/상품코드 매칭 검증 필요",
         "validation": "동기간 GA4 purchase.item_id·view_item.item_id·어드민 상품별 주문을 먼저 대조"
       },
@@ -93,14 +64,14 @@
         "code": "C73PG2065465",
         "name": "Bugaboo Light Interchange Jacket",
         "category": "미분류",
-        "sessions": 749,
+        "sessions": 758,
         "cart_sessions": 1,
         "purchase_sessions": 0,
         "atc_rate": 0.13,
         "purchase_rate": 0.0,
         "priority_score": 100.0,
         "measurement_watch": true,
-        "source_period": "2026-11-28 ~ 2026-12-27",
+        "source_period": "2026-11-29 ~ 2026-12-28",
         "reason": "상품별 구매 이벤트/상품코드 매칭 검증 필요",
         "validation": "동기간 GA4 purchase.item_id·view_item.item_id·어드민 상품별 주문을 먼저 대조"
       },
@@ -108,14 +79,14 @@
         "code": "C74YL3790224",
         "name": "W’s Adventure 365 Omni-tech Down Jacket",
         "category": "미분류",
-        "sessions": 314,
+        "sessions": 313,
         "cart_sessions": 0,
         "purchase_sessions": 0,
         "atc_rate": 0.0,
         "purchase_rate": 0.0,
         "priority_score": 100.0,
         "measurement_watch": false,
-        "source_period": "2026-11-28 ~ 2026-12-27",
+        "source_period": "2026-11-29 ~ 2026-12-28",
         "reason": "PDP→Cart 전환 낮음",
         "validation": "동기간 재고·사이즈 품절·가격·프로모션과 유입 매체를 확인해야 원인 판단 가능"
       },
@@ -123,14 +94,14 @@
         "code": "C76PU8662191",
         "name": "Castle Rock 25L Backpack II",
         "category": "미분류",
-        "sessions": 287,
+        "sessions": 294,
         "cart_sessions": 0,
         "purchase_sessions": 0,
         "atc_rate": 0.0,
         "purchase_rate": 0.0,
         "priority_score": 100.0,
         "measurement_watch": false,
-        "source_period": "2026-11-28 ~ 2026-12-27",
+        "source_period": "2026-11-29 ~ 2026-12-28",
         "reason": "PDP→Cart 전환 낮음",
         "validation": "동기간 재고·사이즈 품절·가격·프로모션과 유입 매체를 확인해야 원인 판단 가능"
       },
@@ -138,14 +109,14 @@
         "code": "C73YM5599735",
         "name": "M’s Adventure 365 Softshell Jacket",
         "category": "미분류",
-        "sessions": 261,
+        "sessions": 260,
         "cart_sessions": 0,
         "purchase_sessions": 0,
         "atc_rate": 0.0,
         "purchase_rate": 0.0,
         "priority_score": 100.0,
         "measurement_watch": false,
-        "source_period": "2026-11-28 ~ 2026-12-27",
+        "source_period": "2026-11-29 ~ 2026-12-28",
         "reason": "PDP→Cart 전환 낮음",
         "validation": "동기간 재고·사이즈 품절·가격·프로모션과 유입 매체를 확인해야 원인 판단 가능"
       },
@@ -153,14 +124,14 @@
         "code": "C73AE2740278",
         "name": "Superior Summit Grid Full Zip M",
         "category": "미분류",
-        "sessions": 243,
+        "sessions": 246,
         "cart_sessions": 0,
         "purchase_sessions": 0,
         "atc_rate": 0.0,
         "purchase_rate": 0.0,
         "priority_score": 100.0,
         "measurement_watch": false,
-        "source_period": "2026-11-28 ~ 2026-12-27",
+        "source_period": "2026-11-29 ~ 2026-12-28",
         "reason": "PDP→Cart 전환 낮음",
         "validation": "동기간 재고·사이즈 품절·가격·프로모션과 유입 매체를 확인해야 원인 판단 가능"
       },
@@ -175,16 +146,22 @@
         "purchase_rate": 0.0,
         "priority_score": 100.0,
         "measurement_watch": false,
-        "source_period": "2026-11-28 ~ 2026-12-27",
+        "source_period": "2026-11-29 ~ 2026-12-28",
         "reason": "PDP→Cart 전환 낮음",
         "validation": "동기간 재고·사이즈 품절·가격·프로모션과 유입 매체를 확인해야 원인 판단 가능"
       }
     ],
-    "row_count": 842
+    "row_count": 840
   },
   "agency": {
-    "status": "traffic_only",
+    "status": "blocked",
     "requests": [
+      {
+        "platform": "GA4 공통",
+        "question": "ETC/(not set)/(other) 비중과 Paid Ad/전체 세션 합계부터 복구해 주세요. 검증 전에는 매체별 ROAS로 예산 조정하지 않겠습니다.",
+        "scope": "데이터 검증 실패",
+        "is_finding": true
+      },
       {
         "platform": "PMax",
         "question": "최근 7일 캠페인별 비용·전환가치·주문·상품군·검색어/브랜드 유입 비중을 확인하고, Demand Gen/GDN과 별도 집계되는지 점검해 주세요.",
@@ -235,7 +212,7 @@
     "paid_cost": {
       "status": "stale",
       "latest_date": "2026-04-06",
-      "lag_days": 264,
+      "lag_days": 265,
       "source": "reports/daily_digest/data/paid_media_spend_history.csv",
       "rows": 1302,
       "providers": [
@@ -246,7 +223,7 @@
       "current_spend": null,
       "roas_eligible": false,
       "issues": [
-        "마지막 광고비 2026-04-06 (보고일 대비 264일 지연) — 광고 효율 자동 판단 중지"
+        "마지막 광고비 2026-04-06 (보고일 대비 265일 지연) — 광고 효율 자동 판단 중지"
       ]
     },
     "warehouse": {
@@ -256,7 +233,7 @@
       "inventory": "connection_error",
       "product_source_valid": false,
       "crm_source_valid": false,
-      "report_date": "2026-12-26",
+      "report_date": "2026-12-27",
       "notes": [
         "상품 어드민 주문 데이터로 매출 하락 원인을 분해할 수 없음",
         "완전한 실재고 원본 미확인 — 품절을 실제 원인으로 단정하지 않음",
@@ -274,6 +251,22 @@
   },
   "actions": [
     {
+      "id": "AGENCY_ATTRIBUTION",
+      "priority": "P0",
+      "domain": "PAID",
+      "title": "대행사 채널 귀속 데이터 우선 점검",
+      "observation": "Paid 분석에 필요한 GA4 채널 귀속 합계·ETC 품질 게이트 미통과",
+      "hypothesis": "집계 차원 및 GA4 귀속 지연 가능성",
+      "validation": "GA4 세션 정의·Paid/Organic 중복·PMax vs GDN 구분을 재검증",
+      "owner": "데이터/퍼포먼스 대행사",
+      "status": "OPEN",
+      "first_seen": "2026-11-14",
+      "last_seen": "2026-12-27",
+      "observed_today": true,
+      "observations": 21,
+      "note": "최근 집계에서 재관측되지 않음. 미발견은 문제 해결의 증거가 아닙니다."
+    },
+    {
       "id": "MSSQL_STOCK_ACCESS",
       "priority": "P0",
       "domain": "DATA",
@@ -284,9 +277,9 @@
       "owner": "인프라/DBA 담당",
       "status": "OPEN",
       "first_seen": "2026-11-14",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-27",
       "observed_today": true,
-      "observations": 35,
+      "observations": 36,
       "note": ""
     },
     {
@@ -300,9 +293,9 @@
       "owner": "퍼포먼스 대행사/매체 담당",
       "status": "OPEN",
       "first_seen": "2026-11-14",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-27",
       "observed_today": true,
-      "observations": 35,
+      "observations": 36,
       "note": ""
     },
     {
@@ -310,15 +303,15 @@
       "priority": "P0",
       "domain": "DATA",
       "title": "Bugaboo Light Interchange Jacket 상품별 이벤트 정합성 검증",
-      "observation": "지난 30일 PDP 세션 749, 상품 구매 세션 0 (기준 2026-11-28 ~ 2026-12-27)",
+      "observation": "지난 30일 PDP 세션 758, 상품 구매 세션 0 (기준 2026-11-29 ~ 2026-12-28)",
       "hypothesis": "미판매 가능성과 GA4 item_id 조인·구매 태깅 누락 가능성을 구분해야 함",
       "validation": "동기간 GA4 purchase.item_id·view_item.item_id·어드민 상품별 주문을 먼저 대조",
       "owner": "데이터/이커머스",
       "status": "OPEN",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-27",
       "observed_today": true,
-      "observations": 5,
+      "observations": 6,
       "note": ""
     },
     {
@@ -326,15 +319,15 @@
       "priority": "P0",
       "domain": "DATA",
       "title": "Cassian Yavin 4 Jacket 상품별 이벤트 정합성 검증",
-      "observation": "지난 30일 PDP 세션 3,111, 상품 구매 세션 0 (기준 2026-11-28 ~ 2026-12-27)",
+      "observation": "지난 30일 PDP 세션 3,246, 상품 구매 세션 0 (기준 2026-11-29 ~ 2026-12-28)",
       "hypothesis": "미판매 가능성과 GA4 item_id 조인·구매 태깅 누락 가능성을 구분해야 함",
       "validation": "동기간 GA4 purchase.item_id·view_item.item_id·어드민 상품별 주문을 먼저 대조",
       "owner": "데이터/이커머스",
       "status": "OPEN",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-27",
       "observed_today": true,
-      "observations": 12,
+      "observations": 13,
       "note": ""
     },
     {
@@ -342,15 +335,15 @@
       "priority": "P0",
       "domain": "DATA",
       "title": "Cassian Pullover 상품별 이벤트 정합성 검증",
-      "observation": "지난 30일 PDP 세션 1,953, 상품 구매 세션 0 (기준 2026-11-28 ~ 2026-12-27)",
+      "observation": "지난 30일 PDP 세션 2,055, 상품 구매 세션 0 (기준 2026-11-29 ~ 2026-12-28)",
       "hypothesis": "미판매 가능성과 GA4 item_id 조인·구매 태깅 누락 가능성을 구분해야 함",
       "validation": "동기간 GA4 purchase.item_id·view_item.item_id·어드민 상품별 주문을 먼저 대조",
       "owner": "데이터/이커머스",
       "status": "OPEN",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-27",
       "observed_today": true,
-      "observations": 11,
+      "observations": 12,
       "note": ""
     },
     {
@@ -364,9 +357,9 @@
       "owner": "데이터 엔지니어/BigQuery 담당",
       "status": "OPEN",
       "first_seen": "2026-11-14",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-27",
       "observed_today": true,
-      "observations": 35,
+      "observations": 36,
       "note": ""
     },
     {
@@ -374,15 +367,15 @@
       "priority": "P1",
       "domain": "PRODUCT",
       "title": "W’s Adventure 365 Omni-tech Down Jacket 상세페이지 개선 검토",
-      "observation": "지난 30일 PDP 세션 314, 장바구니 전환 0.0%, 구매 전환 0.0% (기준 2026-11-28 ~ 2026-12-27)",
+      "observation": "지난 30일 PDP 세션 313, 장바구니 전환 0.0%, 구매 전환 0.0% (기준 2026-11-29 ~ 2026-12-28)",
       "hypothesis": "상세페이지 구성·재고·판매가·유입 캠페인 영향 가능성 — 인과관계 미검증",
       "validation": "동기간 재고·사이즈 품절·가격·프로모션과 유입 매체를 확인해야 원인 판단 가능",
       "owner": "이커머스/MD",
       "status": "OPEN",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-27",
       "observed_today": true,
-      "observations": 1,
+      "observations": 2,
       "note": ""
     },
     {
@@ -396,26 +389,10 @@
       "owner": "CRM/데이터 담당",
       "status": "OPEN",
       "first_seen": "2026-11-14",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-27",
       "observed_today": true,
-      "observations": 35,
+      "observations": 36,
       "note": ""
-    },
-    {
-      "id": "AGENCY_ATTRIBUTION",
-      "priority": "P0",
-      "domain": "PAID",
-      "title": "대행사 채널 귀속 데이터 우선 점검",
-      "observation": "Paid 분석에 필요한 GA4 채널 귀속 합계·ETC 품질 게이트 미통과",
-      "hypothesis": "집계 차원 및 GA4 귀속 지연 가능성",
-      "validation": "GA4 세션 정의·Paid/Organic 중복·PMax vs GDN 구분을 재검증",
-      "owner": "데이터/퍼포먼스 대행사",
-      "status": "OPEN",
-      "first_seen": "2026-11-14",
-      "last_seen": "2026-12-23",
-      "observed_today": false,
-      "observations": 20,
-      "note": "최근 집계에서 재관측되지 않음. 미발견은 문제 해결의 증거가 아닙니다."
     },
     {
       "id": "CHANNEL_QA",
@@ -730,7 +707,7 @@
   },
   "governance": {
     "source_systems": [
-      "reports/daily_digest/data/daily/2026-12-26.json",
+      "reports/daily_digest/data/daily/2026-12-27.json",
       "reports/pdp_opportunity/data.json",
       "reports/pdp_opportunity/meta.json"
     ],
