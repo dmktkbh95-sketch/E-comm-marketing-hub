@@ -25,7 +25,7 @@
   "verified_success_pct": null,
   "verified_sample_count": null,
   "target_met_verified": null,
-  "checked_at_kst": "2026-12-28T10:22:15.841397+09:00",
+  "checked_at_kst": "2026-12-29T12:47:26.497602+09:00",
   "target": 11,
   "denominator": 11,
   "candidate_usable": 6,
@@ -41,7 +41,7 @@
       "strict_candidate": true,
       "dated_promotion_pages": 12,
       "structured_price_pair_count": 0,
-      "discount_candidate_count": 20,
+      "discount_candidate_count": 19,
       "verified_sample_count": null,
       "verified_correct_count": null,
       "verified_accuracy_pct": null,
@@ -59,14 +59,14 @@
           "error": "robots HTTP 403"
         }
       ],
-      "paired_discount_cards_count": 20,
+      "paired_discount_cards_count": 19,
       "structured_product_prices_count": 0
     },
     {
       "brand": "K2",
-      "pages": 5,
+      "pages": 6,
       "promotion_pages": 0,
-      "price_pages": 0,
+      "price_pages": 1,
       "candidate_usable": false,
       "strict_candidate": false,
       "dated_promotion_pages": 0,
@@ -76,10 +76,6 @@
       "verified_correct_count": null,
       "verified_accuracy_pct": null,
       "errors": [
-        {
-          "url": "https://www.k-village.co.kr/goods/KWU26546YS",
-          "error": "Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.k-village.co.kr/goods/KWU26546YS\", waiting until \"domcontentloaded\"\n"
-        },
         {
           "url": "https://www.k-village.co.kr/eventDetail?eventNo=1096",
           "error": "navigation failed HTTP 200"
@@ -130,8 +126,8 @@
     {
       "brand": "NEPA",
       "pages": 36,
-      "promotion_pages": 26,
-      "price_pages": 26,
+      "promotion_pages": 24,
+      "price_pages": 28,
       "candidate_usable": true,
       "strict_candidate": false,
       "dated_promotion_pages": 18,
@@ -147,19 +143,19 @@
     {
       "brand": "KOLON SPORT",
       "pages": 36,
-      "promotion_pages": 10,
+      "promotion_pages": 11,
       "price_pages": 32,
       "candidate_usable": true,
       "strict_candidate": true,
-      "dated_promotion_pages": 10,
+      "dated_promotion_pages": 11,
       "structured_price_pair_count": 0,
-      "discount_candidate_count": 619,
+      "discount_candidate_count": 610,
       "verified_sample_count": null,
       "verified_correct_count": null,
       "verified_accuracy_pct": null,
       "errors": [],
-      "paired_discount_cards_count": 619,
-      "structured_product_prices_count": 7
+      "paired_discount_cards_count": 610,
+      "structured_product_prices_count": 6
     },
     {
       "brand": "EIDER",
@@ -185,9 +181,9 @@
     },
     {
       "brand": "NATIONAL GEOGRAPHIC",
-      "pages": 8,
+      "pages": 7,
       "promotion_pages": 4,
-      "price_pages": 2,
+      "price_pages": 1,
       "candidate_usable": true,
       "strict_candidate": false,
       "dated_promotion_pages": 4,
@@ -200,6 +196,10 @@
         {
           "url": "https://www.naturestore.co.kr/",
           "error": "robots ClientConnectorCertificateError"
+        },
+        {
+          "url": "https://nstationmall.com/goods/detail/24055",
+          "error": "navigation failed HTTP 404"
         }
       ],
       "paired_discount_cards_count": 0,
@@ -363,8 +363,8 @@
     ]
   },
   "note": "Candidate coverage only; human verification of dates and paired prices still required.",
-  "run_id": "52201566311",
-  "source_sha": "905c364eaa68744e17799e4522a5a6666af75ff3",
+  "run_id": "52443542444",
+  "source_sha": "748f119e878235e937a1fd38fd021059998d410b",
   "job_status": "failure",
-  "published_at": "2026-12-28T01:36:41.729273+00:00"
+  "published_at": "2026-12-29T04:01:28.885784+00:00"
 }

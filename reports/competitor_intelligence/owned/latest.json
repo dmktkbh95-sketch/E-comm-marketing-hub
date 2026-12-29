@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-28",
-  "checked_at_kst": "2026-12-28T10:22:15.841397+09:00",
+  "date": "2026-12-29",
+  "checked_at_kst": "2026-12-29T12:47:26.497602+09:00",
   "brand": "COLUMBIA",
   "status": "partial",
   "pages_checked": 34,
@@ -90,16 +90,16 @@
       "title": "극강 추위 반사<BR>최강 한파 반사 배너 이미지"
     },
     {
-      "local_image": "89a650090e7370fbe8f1.png",
-      "image": "https://assetscdn49.styleship.com/assets/columbia/data/event/261201_list.jpg",
-      "url": "https://www.columbiakorea.co.kr/event/261201/new_members.asp",
-      "title": "12월 신규회원 혜택"
-    },
-    {
       "local_image": "ca9f3e4e4b081831defa.png",
       "image": "https://assetscdn49.styleship.com/assets/columbia/data/event/261022_BUGABOO_list.jpg",
       "url": "https://www.columbiakorea.co.kr/event/261116/bugaboo.asp",
       "title": "BUGABOO™\nIS BACK"
+    },
+    {
+      "local_image": "89a650090e7370fbe8f1.png",
+      "image": "https://assetscdn49.styleship.com/assets/columbia/data/event/261201_list.jpg",
+      "url": "https://www.columbiakorea.co.kr/event/261201/new_members.asp",
+      "title": "12월 신규회원 혜택"
     },
     {
       "local_image": "062a8e04df53ee71b569.png",
