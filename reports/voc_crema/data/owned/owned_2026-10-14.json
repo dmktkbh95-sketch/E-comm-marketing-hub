@@ -2,7 +2,7 @@
   "date": "2026-10-14",
   "selected_date": "2026-10-14",
   "loaded_date": "2026-10-14",
-  "latest_available_date": "2026-12-25",
+  "latest_available_date": "2026-12-27",
   "available_dates": [
     "2025-01-01",
     "2025-01-02",
@@ -727,7 +727,9 @@
     "2026-12-22",
     "2026-12-23",
     "2026-12-24",
-    "2026-12-25"
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27"
   ],
   "campaign_dates": [
     "2026-10-14"
@@ -2888,6 +2890,20 @@
     },
     {
       "date": "2026-10-14",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MENU_0211_NEW_MEN",
+      "campaign": "KAKAO_CH_MENU_0211_NEW_MEN",
+      "term": "-",
+      "item_id": "C66BM7922397",
+      "item_name": "VOYAGER FLX PCT",
+      "items": 1,
+      "revenue": 95000.0
+    },
+    {
+      "date": "2026-10-14",
       "year": "2026",
       "mmdd": "1001",
       "has_group_mmdd": true,
@@ -2899,20 +2915,6 @@
       "item_name": "KONOS TRS OUTDRY MID",
       "items": 1,
       "revenue": 199000.0
-    },
-    {
-      "date": "2026-10-14",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MENU_0211_NEW_MEN",
-      "campaign": "KAKAO_CH_MENU_0211_NEW_MEN",
-      "term": "-",
-      "item_id": "C66BM7922397",
-      "item_name": "VOYAGER FLX PCT",
-      "items": 1,
-      "revenue": 95000.0
     }
   ],
   "product_users": [
@@ -2922,14 +2924,14 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MENU_0211_NEW_MEN",
-      "campaign": "KAKAO_CH_MENU_0211_NEW_MEN",
+      "send_id": "KAKAO_CH_MENU_260603_SEASONOFF",
+      "campaign": "KAKAO_CH_MENU_260603_SEASONOFF",
       "term": "-",
-      "item_id": "C66BM7922397",
-      "item_name": "VOYAGER FLX PCT",
-      "user_id": "masked_933667e9f463",
+      "item_id": "C73AR9202010",
+      "item_name": "DriVenture Half Zip",
+      "user_id": "312162",
       "items": 1,
-      "revenue": 95000.0
+      "revenue": 89000.0
     },
     {
       "date": "2026-10-14",
@@ -2942,39 +2944,9 @@
       "term": "-",
       "item_id": "C76CU1595735",
       "item_name": "Alder Springs II Beanie",
-      "user_id": "masked_49640f345b1f",
+      "user_id": "279827",
       "items": 1,
       "revenue": 39000.0
-    },
-    {
-      "date": "2026-10-14",
-      "year": "2026",
-      "mmdd": "1001",
-      "has_group_mmdd": true,
-      "channel": "KAKAO",
-      "send_id": "HIKING_SHOSE",
-      "campaign": "KAKAO_CH_MESSAGE_1001",
-      "term": "HIKING_SHOSE",
-      "item_id": "C76BM7354010",
-      "item_name": "KONOS TRS OUTDRY MID",
-      "user_id": "masked_0037d77d6838",
-      "items": 1,
-      "revenue": 199000.0
-    },
-    {
-      "date": "2026-10-14",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MENU_260603_SEASONOFF",
-      "campaign": "KAKAO_CH_MENU_260603_SEASONOFF",
-      "term": "-",
-      "item_id": "C73AR9202010",
-      "item_name": "DriVenture Half Zip",
-      "user_id": "masked_5ed289a3655b",
-      "items": 1,
-      "revenue": 89000.0
     },
     {
       "date": "2026-10-14",
@@ -2987,9 +2959,39 @@
       "term": "-",
       "item_id": "C75YE4769271",
       "item_name": "TRANS TREKKER OUTDRY WIDE",
-      "user_id": "masked_db0655bf10dc",
+      "user_id": "316216",
       "items": 1,
       "revenue": 132300.0
+    },
+    {
+      "date": "2026-10-14",
+      "year": "2026",
+      "mmdd": "1001",
+      "has_group_mmdd": true,
+      "channel": "KAKAO",
+      "send_id": "HIKING_SHOSE",
+      "campaign": "KAKAO_CH_MESSAGE_1001",
+      "term": "HIKING_SHOSE",
+      "item_id": "C76BM7354010",
+      "item_name": "KONOS TRS OUTDRY MID",
+      "user_id": "316477",
+      "items": 1,
+      "revenue": 199000.0
+    },
+    {
+      "date": "2026-10-14",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MENU_0211_NEW_MEN",
+      "campaign": "KAKAO_CH_MENU_0211_NEW_MEN",
+      "term": "-",
+      "item_id": "C66BM7922397",
+      "item_name": "VOYAGER FLX PCT",
+      "user_id": "176465",
+      "items": 1,
+      "revenue": 95000.0
     }
   ],
   "message_log": [
