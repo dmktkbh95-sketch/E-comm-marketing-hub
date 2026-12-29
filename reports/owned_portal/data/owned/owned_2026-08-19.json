@@ -2805,6 +2805,20 @@
     },
     {
       "date": "2026-08-19",
+      "year": "2026",
+      "mmdd": "0730",
+      "has_group_mmdd": true,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MESSAGE_0730_SEASONOFF",
+      "campaign": "KAKAO_CH_MESSAGE_0730_SEASONOFF",
+      "term": "-",
+      "item_id": "C72XE8500379",
+      "item_name": "Alder Creek Short Sleeve Tee",
+      "items": 1,
+      "revenue": 55200.0
+    },
+    {
+      "date": "2026-08-19",
       "year": "",
       "mmdd": "",
       "has_group_mmdd": false,
@@ -2816,20 +2830,6 @@
       "item_name": "Coolhead Zero II Cachalot",
       "items": 1,
       "revenue": 59000.0
-    },
-    {
-      "date": "2026-08-19",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "Birthday",
-      "campaign": "KAKAO_alimtalk",
-      "term": "Birthday",
-      "item_id": "C72XE5716012",
-      "item_name": "Lake Arrowhead Graphic SS",
-      "items": 1,
-      "revenue": 41300.0
     },
     {
       "date": "2026-08-19",
@@ -2861,17 +2861,17 @@
     },
     {
       "date": "2026-08-19",
-      "year": "2026",
-      "mmdd": "0730",
-      "has_group_mmdd": true,
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MESSAGE_0730_SEASONOFF",
-      "campaign": "KAKAO_CH_MESSAGE_0730_SEASONOFF",
-      "term": "-",
-      "item_id": "C72XE8500379",
-      "item_name": "Alder Creek Short Sleeve Tee",
+      "send_id": "Birthday",
+      "campaign": "KAKAO_alimtalk",
+      "term": "Birthday",
+      "item_id": "C72XE5716012",
+      "item_name": "Lake Arrowhead Graphic SS",
       "items": 1,
-      "revenue": 55200.0
+      "revenue": 41300.0
     }
   ],
   "product_users": [
@@ -2889,6 +2889,21 @@
       "user_id": "257048",
       "items": 1,
       "revenue": 41300.0
+    },
+    {
+      "date": "2026-08-19",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "Birthday",
+      "campaign": "KAKAO_alimtalk",
+      "term": "Birthday",
+      "item_id": "C75CU0294278",
+      "item_name": "Coolhead Zero II Cachalot",
+      "user_id": "311080",
+      "items": 1,
+      "revenue": 59000.0
     },
     {
       "date": "2026-08-19",
@@ -2949,21 +2964,6 @@
       "user_id": "229600",
       "items": 1,
       "revenue": 55200.0
-    },
-    {
-      "date": "2026-08-19",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "Birthday",
-      "campaign": "KAKAO_alimtalk",
-      "term": "Birthday",
-      "item_id": "C75CU0294278",
-      "item_name": "Coolhead Zero II Cachalot",
-      "user_id": "311080",
-      "items": 1,
-      "revenue": 59000.0
     }
   ],
   "message_log": [
