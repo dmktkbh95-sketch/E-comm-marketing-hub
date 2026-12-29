@@ -1,28 +1,28 @@
 {
   "schema": 1,
-  "report_date": "2026-12-26",
-  "period": "2026-12-20 ~ 2026-12-26",
+  "report_date": "2026-12-28",
+  "period": "2026-12-22 ~ 2026-12-28",
   "status": "partial",
   "method": "관측 사실, 산술 분해, 검증 전 가설 구분. 단순 동시 발생을 원인으로 선언하지 않음.",
   "finance": {
-    "status": "source_required",
-    "period": "2026-12-20 ~ 2026-12-26",
-    "compare_period": "2026-12-13 ~ 2026-12-19",
-    "revenue": 147552340.0,
-    "revenue_prior": null,
-    "revenue_pct": null,
-    "orders": 1001.0,
-    "orders_prior": null,
-    "orders_pct": null,
-    "sessions": 94188.0,
-    "sessions_prior": null,
-    "sessions_pct": null,
-    "aov": 147404.94,
-    "aov_prior": null,
-    "aov_pct": null,
-    "order_effect_krw": null,
-    "aov_effect_krw": null,
-    "revenue_delta_krw": null,
+    "status": "observed",
+    "period": "2026-12-22 ~ 2026-12-28",
+    "compare_period": "2026-12-15 ~ 2026-12-21",
+    "revenue": 157026440.0,
+    "revenue_prior": 175389190.0,
+    "revenue_pct": -10.47,
+    "orders": 1097.0,
+    "orders_prior": 930.0,
+    "orders_pct": 17.96,
+    "sessions": 99265.0,
+    "sessions_prior": 87393.0,
+    "sessions_pct": 13.58,
+    "aov": 143141.7,
+    "aov_prior": 188590.53,
+    "aov_pct": -24.1,
+    "order_effect_krw": 31494617.99,
+    "aov_effect_krw": -49857367.99,
+    "revenue_delta_krw": -18362750.0,
     "source": "reports/marketing_operations/latest.json",
     "note": "R = 주문수 × 객단가의 정확한 산술 분해. 인과관계나 가격·할인 원인 증명이 아님."
   },
@@ -70,10 +70,32 @@
     "order_mart_accessible": true,
     "coupon_column_present": true,
     "order_mart_last_modified": "2026-06-05T06:07:21.605000+00:00",
-    "order_mart_lag_days": 204,
-    "admin_mart_lag_days": 123
+    "order_mart_lag_days": 206,
+    "admin_mart_lag_days": 125
   },
   "problems": [
+    {
+      "id": "AOV_COMPOSITION",
+      "priority": "P0",
+      "status": "observed_decomposition",
+      "title": "주문이 증가했는데 매출이 감소함",
+      "finding": "주문 +18.0%, 매출 -10.5%, 객단가 -24.1%",
+      "cause_component": "객단가 하락이 매출 감소를 구성한 사실은 산술적으로 확인됨",
+      "cause_hypotheses": [
+        "저가 상품 구매 비중 증가",
+        "할인율 또는 쿠폰 적용 확대",
+        "주문당 구매수량·제품 믹스 변화"
+      ],
+      "hypothesis_status": "unverified",
+      "causal_confirmed": false,
+      "how_to_verify": "동일 기간 SKU×주문 단위 순매출·판매수량·정가·실결제가·쿠폰 적용률을 비교하고 가격 효과와 믹스 효과를 분리",
+      "blocked_by": [
+        "주문/CRM 원천"
+      ],
+      "sources": [
+        "reports/marketing_operations/latest.json"
+      ]
+    },
     {
       "id": "OWNED_CONTENT_BASELINE",
       "priority": "P0",
@@ -115,9 +137,9 @@
         "상품별 완전한 판매 집계"
       ],
       "sample_products": [
-        "Sunrise Cabin Down Jacket",
         "M`s Columbia Rock Down Jacket",
-        "YELLOWTAIL SHORTY WP OH"
+        "Hope Pines Forest III Jacket",
+        "Sunrise Cabin Down Jacket"
       ],
       "sources": [
         "reports/daily_intelligence/latest.json"
@@ -128,8 +150,8 @@
       "priority": "P0",
       "status": "source_error_confirmed",
       "title": "광고비·주문·CRM·재고 원천의 최신성이 부족함",
-      "finding": "paid_cost: stale / order_mart: stale / crm: stale / inventory: connection_error · 주문마트 204일, 관리자마트 123일 갱신 지연",
-      "cause_component": "주문상품마트 마지막 수정 2026-06-05T06:07:21.605000+00:00 (204일 지연); 관리자 일별마트 마지막 수정 2026-08-25T01:23:53.290000+00:00 (123일 지연). BigQuery 테이블 메타데이터로 직접 확인함.",
+      "finding": "paid_cost: stale / order_mart: stale / crm: stale / inventory: connection_error · 주문마트 206일, 관리자마트 125일 갱신 지연",
+      "cause_component": "주문상품마트 마지막 수정 2026-06-05T06:07:21.605000+00:00 (206일 지연); 관리자 일별마트 마지막 수정 2026-08-25T01:23:53.290000+00:00 (125일 지연). BigQuery 테이블 메타데이터로 직접 확인함.",
       "cause_hypotheses": [],
       "hypothesis_status": "confirmed_metadata_staleness",
       "causal_confirmed": false,
@@ -307,7 +329,6 @@
         "pages_checked_this_run": 0,
         "run_status": "not_scheduled",
         "error_types": {
-          "timeout": 1,
           "navigation_race": 1
         },
         "policy_or_access_blockers": [],
@@ -325,7 +346,8 @@
         "pages_checked_this_run": 0,
         "run_status": "not_scheduled",
         "error_types": {
-          "robots_policy": 1
+          "robots_policy": 1,
+          "navigation_race": 1
         },
         "policy_or_access_blockers": [
           "robots_policy"
