@@ -2383,17 +2383,17 @@
     },
     {
       "date": "2026-06-20",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MENU_260603_SEASONOFF",
-      "campaign": "KAKAO_CH_MENU_260603_SEASONOFF",
+      "year": "2026",
+      "mmdd": "0617",
+      "has_group_mmdd": true,
+      "channel": "LMS",
+      "send_id": "0617",
+      "campaign": "0617",
       "term": "-",
-      "item_id": "C75YM8908010",
-      "item_name": "THRIVE REVIVE SHANDAL",
+      "item_id": "C72AE5094011",
+      "item_name": "Acker Rock Convertible Pant",
       "items": 1,
-      "revenue": 149000.0
+      "revenue": 111200.0
     },
     {
       "date": "2026-06-20",
@@ -2425,17 +2425,17 @@
     },
     {
       "date": "2026-06-20",
-      "year": "2026",
-      "mmdd": "0617",
-      "has_group_mmdd": true,
-      "channel": "LMS",
-      "send_id": "0617",
-      "campaign": "0617",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MENU_260603_SEASONOFF",
+      "campaign": "KAKAO_CH_MENU_260603_SEASONOFF",
       "term": "-",
-      "item_id": "C72AE5094011",
-      "item_name": "Acker Rock Convertible Pant",
+      "item_id": "C75YM8908010",
+      "item_name": "THRIVE REVIVE SHANDAL",
       "items": 1,
-      "revenue": 111200.0
+      "revenue": 149000.0
     }
   ],
   "product_users": [
@@ -2472,6 +2472,36 @@
     {
       "date": "2026-06-20",
       "year": "2026",
+      "mmdd": "0617",
+      "has_group_mmdd": true,
+      "channel": "LMS",
+      "send_id": "0617",
+      "campaign": "0617",
+      "term": "-",
+      "item_id": "C72AE5094011",
+      "item_name": "Acker Rock Convertible Pant",
+      "user_id": "279909",
+      "items": 1,
+      "revenue": 111200.0
+    },
+    {
+      "date": "2026-06-20",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MENU_260603_SEASONOFF",
+      "campaign": "KAKAO_CH_MENU_260603_SEASONOFF",
+      "term": "-",
+      "item_id": "C75YM8908010",
+      "item_name": "THRIVE REVIVE SHANDAL",
+      "user_id": "220284",
+      "items": 1,
+      "revenue": 149000.0
+    },
+    {
+      "date": "2026-06-20",
+      "year": "2026",
       "mmdd": "0622",
       "has_group_mmdd": true,
       "channel": "EDM",
@@ -2498,36 +2528,6 @@
       "user_id": "239804",
       "items": 1,
       "revenue": 71200.0
-    },
-    {
-      "date": "2026-06-20",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MENU_260603_SEASONOFF",
-      "campaign": "KAKAO_CH_MENU_260603_SEASONOFF",
-      "term": "-",
-      "item_id": "C75YM8908010",
-      "item_name": "THRIVE REVIVE SHANDAL",
-      "user_id": "220284",
-      "items": 1,
-      "revenue": 149000.0
-    },
-    {
-      "date": "2026-06-20",
-      "year": "2026",
-      "mmdd": "0617",
-      "has_group_mmdd": true,
-      "channel": "LMS",
-      "send_id": "0617",
-      "campaign": "0617",
-      "term": "-",
-      "item_id": "C72AE5094011",
-      "item_name": "Acker Rock Convertible Pant",
-      "user_id": "279909",
-      "items": 1,
-      "revenue": 111200.0
     }
   ],
   "message_log": [
