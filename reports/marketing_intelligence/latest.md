@@ -1,13 +1,17 @@
-# CSK Marketing Intelligence — 2026-12-27
-검증 상태: BLOCKED
+# CSK Marketing Intelligence — 2026-12-28
+검증 상태: READY
 
 ## KPI (전주 동요일 / 전년 동요일)
+- 세션: 15,842 | WoW +1.0% | YoY +48.9%
+- 주문: 142 | WoW -17.9% | YoY +14.5%
+- 매출: 26,044,520원 | WoW -6.4% | YoY +38.3%
+- 구매 CVR: 0.90% | WoW -18.7% | YoY -23.1%
 
 ## 데이터 품질
-- [BLOCK] 기준일 Daily Digest JSON이 없거나 읽을 수 없습니다.
+- [INFO] 어드민 실적이 0으로 내려왔습니다. 실제 매출 0으로 단정하지 않습니다.
 
 ## 원인 가설 및 업무 액션
 
-원본 도착 후 재집계해야 합니다.
+데이터 미검증 영역의 원인 설명은 가설이며 광고 예산 조정은 자동 수행하지 않습니다. 매체 ROAS는 신뢰 가능한 비용 데이터 부재 시 계산하지 않습니다.
 
-원본: reports/daily_digest/data/daily/2026-12-27.json
+원본: reports/daily_digest/data/daily/2026-12-28.json

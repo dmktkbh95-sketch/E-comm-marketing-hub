@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-28",
+  "status": "READY",
+  "quality": {
+    "overall": true,
+    "channel": true,
+    "pdp": true,
+    "paid": true,
+    "issues": [
+      {
+        "code": "ADMIN_UNAVAILABLE",
+        "level": "info",
+        "message": "어드민 실적이 0으로 내려왔습니다. 실제 매출 0으로 단정하지 않습니다."
+      }
+    ],
+    "etc_share": 0.0038505239237470014,
+    "channel_gap": 0.0,
+    "status": "READY"
+  },
+  "metrics": [
+    {
+      "name": "세션",
+      "key": "sessions",
+      "current": 15842.0,
+      "wow_pct": 0.9816420193778708,
+      "yoy_pct": 48.93296982231832
+    },
+    {
+      "name": "주문",
+      "key": "orders",
+      "current": 142.0,
+      "wow_pct": -17.919075144508668,
+      "yoy_pct": 14.516129032258075
+    },
+    {
+      "name": "매출",
+      "key": "revenue",
+      "current": 26044520.0,
+      "wow_pct": -6.4071244734517645,
+      "yoy_pct": 38.34107692904239
+    },
+    {
+      "name": "구매 CVR",
+      "key": "cvr",
+      "current": 0.008963514707738922,
+      "wow_pct": -18.71698339016867,
+      "yoy_pct": -23.10894681756539
+    }
+  ],
+  "actions": [],
+  "note": "데이터 미검증 영역의 원인 설명은 가설이며 광고 예산 조정은 자동 수행하지 않습니다. 매체 ROAS는 신뢰 가능한 비용 데이터 부재 시 계산하지 않습니다."
+}
