@@ -1,16 +1,16 @@
 {
   "schema": 1,
-  "report_date": "2026-11-28",
+  "report_date": "2026-12-28",
   "status": "unavailable",
   "source": "reports/decision_health/source_medium_weekly.json",
   "period": {
     "previous": {
-      "start": "2026-11-15",
-      "end": "2026-11-21"
+      "start": "2026-12-15",
+      "end": "2026-12-21"
     },
     "current": {
-      "start": "2026-11-22",
-      "end": "2026-11-28"
+      "start": "2026-12-22",
+      "end": "2026-12-28"
     }
   },
   "rows": [],
@@ -23,7 +23,7 @@
   "top_gains": [],
   "top_losses": [],
   "quality": {
-    "blocker": "source_period_or_status_mismatch"
+    "blocker": "operations_reconciliation_failed"
   },
   "causal": false,
   "method": "세션×CVR×객단가 Shapley 6순서 산술 분해. 신규/소멸 판매 경로는 매출차만 표시.",
