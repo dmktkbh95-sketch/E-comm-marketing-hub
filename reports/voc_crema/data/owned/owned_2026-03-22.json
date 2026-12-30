@@ -2,7 +2,7 @@
   "date": "2026-03-22",
   "selected_date": "2026-03-22",
   "loaded_date": "2026-03-22",
-  "latest_available_date": "2026-12-28",
+  "latest_available_date": "2026-12-29",
   "available_dates": [
     "2025-01-01",
     "2025-01-02",
@@ -730,7 +730,8 @@
     "2026-12-25",
     "2026-12-26",
     "2026-12-27",
-    "2026-12-28"
+    "2026-12-28",
+    "2026-12-29"
   ],
   "campaign_dates": [
     "2026-03-22"
@@ -2568,34 +2569,6 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "PointDdayClosed",
-      "campaign": "KAKAO_alimtalk",
-      "term": "PointDdayClosed",
-      "item_id": "C75BM7473010",
-      "item_name": "KONOS TRILLIUM ATR",
-      "items": 1,
-      "revenue": 179000.0
-    },
-    {
-      "date": "2026-03-22",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_2",
-      "campaign": "KAKAO_alimtalk",
-      "term": "KAKAO_alimtalk_0623NEWMEMBERS_2",
-      "item_id": "C65BL8261252",
-      "item_name": "NEWTON RIDGE BC",
-      "items": 2,
-      "revenue": 194600.0
-    },
-    {
-      "date": "2026-03-22",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
       "send_id": "KAKAO_CH_MENU_0211_NEW_MEN",
       "campaign": "KAKAO_CH_MENU_0211_NEW_MEN",
       "term": "-",
@@ -2617,6 +2590,34 @@
       "item_name": "VOYAGER FLX PCT",
       "items": 1,
       "revenue": 111300.0
+    },
+    {
+      "date": "2026-03-22",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "PointDdayClosed",
+      "campaign": "KAKAO_alimtalk",
+      "term": "PointDdayClosed",
+      "item_id": "C75BM7473010",
+      "item_name": "KONOS TRILLIUM ATR",
+      "items": 1,
+      "revenue": 179000.0
+    },
+    {
+      "date": "2026-03-22",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_2",
+      "campaign": "KAKAO_alimtalk",
+      "term": "KAKAO_alimtalk_0623NEWMEMBERS_2",
+      "item_id": "C65BL8261252",
+      "item_name": "NEWTON RIDGE BC",
+      "items": 2,
+      "revenue": 194600.0
     },
     {
       "date": "2026-03-22",
@@ -2640,14 +2641,14 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MENU_0211_NEW_MEN",
-      "campaign": "KAKAO_CH_MENU_0211_NEW_MEN",
-      "term": "-",
-      "item_id": "C75CU7808125",
-      "item_name": "Wingmark Cap",
-      "user_id": "masked_c435f376a0ce",
-      "items": 1,
-      "revenue": 39000.0
+      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_2",
+      "campaign": "KAKAO_alimtalk",
+      "term": "KAKAO_alimtalk_0623NEWMEMBERS_2",
+      "item_id": "C65BL8261252",
+      "item_name": "NEWTON RIDGE BC",
+      "user_id": "masked_ed50f6d0f76e",
+      "items": 2,
+      "revenue": 194600.0
     },
     {
       "date": "2026-03-22",
@@ -2660,7 +2661,7 @@
       "term": "KAKAO_alimtalk_point",
       "item_id": "C66BM7922010",
       "item_name": "VOYAGER FLX PCT",
-      "user_id": "masked_b7a93e04d820",
+      "user_id": "masked_549686f05a44",
       "items": 1,
       "revenue": 111300.0
     },
@@ -2670,14 +2671,14 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "PointDdayClosed",
-      "campaign": "KAKAO_alimtalk",
-      "term": "PointDdayClosed",
-      "item_id": "C75BM7473010",
-      "item_name": "KONOS TRILLIUM ATR",
-      "user_id": "masked_5405003cd5ae",
+      "send_id": "KAKAO_CH_MENU_0211_NEW_MEN",
+      "campaign": "KAKAO_CH_MENU_0211_NEW_MEN",
+      "term": "-",
+      "item_id": "C75CU7808125",
+      "item_name": "Wingmark Cap",
+      "user_id": "masked_f512e33a380a",
       "items": 1,
-      "revenue": 179000.0
+      "revenue": 39000.0
     },
     {
       "date": "2026-03-22",
@@ -2690,7 +2691,7 @@
       "term": "kakao_coupon_welcom",
       "item_id": "C75CU8623278",
       "item_name": "Speed Trail Ball Cap",
-      "user_id": "masked_848d22064f2a",
+      "user_id": "masked_8c5dc0faeeee",
       "items": 1,
       "revenue": 49000.0
     },
@@ -2700,14 +2701,14 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "KAKAO_alimtalk_0623NEWMEMBERS_2",
+      "send_id": "PointDdayClosed",
       "campaign": "KAKAO_alimtalk",
-      "term": "KAKAO_alimtalk_0623NEWMEMBERS_2",
-      "item_id": "C65BL8261252",
-      "item_name": "NEWTON RIDGE BC",
-      "user_id": "masked_abe15c67ce43",
-      "items": 2,
-      "revenue": 194600.0
+      "term": "PointDdayClosed",
+      "item_id": "C75BM7473010",
+      "item_name": "KONOS TRILLIUM ATR",
+      "user_id": "masked_1436e91844e4",
+      "items": 1,
+      "revenue": 179000.0
     }
   ],
   "message_log": [

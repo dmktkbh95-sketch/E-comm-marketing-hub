@@ -2,7 +2,7 @@
   "date": "2026-09-20",
   "selected_date": "2026-09-20",
   "loaded_date": "2026-09-20",
-  "latest_available_date": "2026-12-28",
+  "latest_available_date": "2026-12-29",
   "available_dates": [
     "2025-01-01",
     "2025-01-02",
@@ -730,7 +730,8 @@
     "2026-12-25",
     "2026-12-26",
     "2026-12-27",
-    "2026-12-28"
+    "2026-12-28",
+    "2026-12-29"
   ],
   "campaign_dates": [
     "2026-09-20"
@@ -3176,13 +3177,13 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MENU_0211_NEW_MEN",
-      "campaign": "KAKAO_CH_MENU_0211_NEW_MEN",
-      "term": "-",
-      "item_id": "C64AE4742278",
-      "item_name": "Sequoia Grove Printed Full Zip",
+      "send_id": "Birthday",
+      "campaign": "KAKAO_alimtalk",
+      "term": "Birthday",
+      "item_id": "C76PU7277357",
+      "item_name": "Byside Sacoche",
       "items": 1,
-      "revenue": 59000.0
+      "revenue": 45000.0
     },
     {
       "date": "2026-09-20",
@@ -3204,34 +3205,6 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "kakao_coupon_welcom",
-      "campaign": "(direct)",
-      "term": "kakao_coupon_welcom",
-      "item_id": "C74YM3679043",
-      "item_name": "River Point Down Jacket",
-      "items": 1,
-      "revenue": 271200.0
-    },
-    {
-      "date": "2026-09-20",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "Birthday",
-      "campaign": "KAKAO_alimtalk",
-      "term": "Birthday",
-      "item_id": "C76PU7277357",
-      "item_name": "Byside Sacoche",
-      "items": 1,
-      "revenue": 45000.0
-    },
-    {
-      "date": "2026-09-20",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
       "send_id": "PointDdayClosed",
       "campaign": "KAKAO_alimtalk",
       "term": "PointDdayClosed",
@@ -3239,6 +3212,20 @@
       "item_name": "River Point Down Jacket",
       "items": 1,
       "revenue": 271200.0
+    },
+    {
+      "date": "2026-09-20",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MENU_0211_NEW_MEN",
+      "campaign": "KAKAO_CH_MENU_0211_NEW_MEN",
+      "term": "-",
+      "item_id": "C64AE4742278",
+      "item_name": "Sequoia Grove Printed Full Zip",
+      "items": 1,
+      "revenue": 59000.0
     },
     {
       "date": "2026-09-20",
@@ -3253,6 +3240,20 @@
       "item_name": "Price Stream Shoulder Wallet",
       "items": 1,
       "revenue": 31200.0
+    },
+    {
+      "date": "2026-09-20",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "kakao_coupon_welcom",
+      "campaign": "(direct)",
+      "term": "kakao_coupon_welcom",
+      "item_id": "C74YM3679043",
+      "item_name": "River Point Down Jacket",
+      "items": 1,
+      "revenue": 271200.0
     }
   ],
   "product_users": [
@@ -3267,7 +3268,7 @@
       "term": "-",
       "item_id": "C75PU8697010",
       "item_name": "Price Stream Shoulder Wallet",
-      "user_id": "masked_2443f35590ec",
+      "user_id": "masked_ad23dd37ff18",
       "items": 1,
       "revenue": 31200.0
     },
@@ -3282,24 +3283,9 @@
       "term": "kakao_coupon_welcom",
       "item_id": "C74YM3679043",
       "item_name": "River Point Down Jacket",
-      "user_id": "masked_fa44b6d60c91",
+      "user_id": "masked_5b487f0adc8d",
       "items": 1,
       "revenue": 271200.0
-    },
-    {
-      "date": "2026-09-20",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "Birthday",
-      "campaign": "KAKAO_alimtalk",
-      "term": "Birthday",
-      "item_id": "C76PU7277357",
-      "item_name": "Byside Sacoche",
-      "user_id": "masked_36129a34b623",
-      "items": 1,
-      "revenue": 45000.0
     },
     {
       "date": "2026-09-20",
@@ -3312,7 +3298,7 @@
       "term": "-",
       "item_id": "C64AE4742278",
       "item_name": "Sequoia Grove Printed Full Zip",
-      "user_id": "masked_44bd402ef7e9",
+      "user_id": "masked_0f0e618f19cc",
       "items": 1,
       "revenue": 59000.0
     },
@@ -3327,9 +3313,24 @@
       "term": "PointDdayClosed",
       "item_id": "C74YM3679043",
       "item_name": "River Point Down Jacket",
-      "user_id": "masked_43448c72b826",
+      "user_id": "masked_280734ab2a23",
       "items": 1,
       "revenue": 271200.0
+    },
+    {
+      "date": "2026-09-20",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "Birthday",
+      "campaign": "KAKAO_alimtalk",
+      "term": "Birthday",
+      "item_id": "C76PU7277357",
+      "item_name": "Byside Sacoche",
+      "user_id": "masked_9e9a45512113",
+      "items": 1,
+      "revenue": 45000.0
     },
     {
       "date": "2026-09-20",
@@ -3342,7 +3343,7 @@
       "term": "KAKAO_alimtalk_0623NEWMEMBERS_2",
       "item_id": "C74AR5760555",
       "item_name": "Helvetia II Printed Cropped Half Snap",
-      "user_id": "masked_13a98c8f3757",
+      "user_id": "masked_2e54f5b2db78",
       "items": 1,
       "revenue": 119000.0
     }
