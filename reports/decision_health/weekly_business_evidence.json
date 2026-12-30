@@ -1,36 +1,45 @@
 {
   "schema": 1,
   "status": "reconciled",
-  "report_date": "2026-12-28",
-  "current_period": "2026-12-22 ~ 2026-12-28",
-  "previous_period": "2026-12-15 ~ 2026-12-21",
+  "report_date": "2026-12-29",
+  "current_period": "2026-12-23 ~ 2026-12-29",
+  "previous_period": "2026-12-16 ~ 2026-12-22",
   "channels": [
     {
       "channel": "etc",
       "previous_revenue": 13768620.0,
-      "current_revenue": 128420.0,
-      "delta_revenue": -13640200.0,
-      "change_pct": -99.07,
+      "current_revenue": 3027300.0,
+      "delta_revenue": -10741320.0,
+      "change_pct": -78.01,
       "previous_orders": 77,
-      "current_orders": 2
+      "current_orders": 18
     },
     {
       "channel": "Organic Traffic",
-      "previous_revenue": 45593170.0,
-      "current_revenue": 40996340.0,
-      "delta_revenue": -4596830.0,
-      "change_pct": -10.08,
-      "previous_orders": 207,
-      "current_orders": 279
+      "previous_revenue": 45976880.0,
+      "current_revenue": 35555940.0,
+      "delta_revenue": -10420940.0,
+      "change_pct": -22.67,
+      "previous_orders": 222,
+      "current_orders": 232
     },
     {
       "channel": "Paid Ad",
-      "previous_revenue": 98292930.0,
-      "current_revenue": 97678860.0,
-      "delta_revenue": -614070.0,
-      "change_pct": -0.62,
-      "previous_orders": 502,
-      "current_orders": 629
+      "previous_revenue": 100127630.0,
+      "current_revenue": 93175530.0,
+      "delta_revenue": -6952100.0,
+      "change_pct": -6.94,
+      "previous_orders": 509,
+      "current_orders": 600
+    },
+    {
+      "channel": "Owned Channel",
+      "previous_revenue": 20542540.0,
+      "current_revenue": 14167950.0,
+      "delta_revenue": -6374590.0,
+      "change_pct": -31.03,
+      "previous_orders": 168,
+      "current_orders": 151
     },
     {
       "channel": "Awareness",
@@ -49,15 +58,6 @@
       "change_pct": -100.0,
       "previous_orders": 1,
       "current_orders": 0
-    },
-    {
-      "channel": "Owned Channel",
-      "previous_revenue": 17549500.0,
-      "current_revenue": 18222820.0,
-      "delta_revenue": 673320.0,
-      "change_pct": 3.84,
-      "previous_orders": 142,
-      "current_orders": 187
     }
   ],
   "quality": {
@@ -72,6 +72,6 @@
     "session_reconciled_at_channel_grain": true
   },
   "note": "Channel attributed revenue shifts on the same 14 calendar dates as operations weekly; unclassified-channel changes may reflect tagging/taxonomy changes. Channel-level session CVR is suppressed if a daily session total fails reconciliation. This is not proof of incremental media performance.",
-  "net_revenue_delta": -18362750.0,
-  "sum_channel_delta": -18362750.0
+  "net_revenue_delta": -34673920.0,
+  "sum_channel_delta": -34673920.0
 }
