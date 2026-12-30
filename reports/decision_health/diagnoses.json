@@ -27,138 +27,19 @@
     "note": "R = 주문수 × 객단가의 정확한 산술 분해. 인과관계나 가격·할인 원인 증명이 아님."
   },
   "ga4_evidence": {
-    "report_date": "2026-12-28",
-    "period": {
-      "previous_start": "2026-12-15",
-      "previous_end": "2026-12-21",
-      "current_start": "2026-12-22",
-      "current_end": "2026-12-28"
-    },
+    "report_date": "2026-12-29",
+    "period": null,
     "status": "ga4_measured",
     "cost": {
-      "dry_run_bytes": 519560761,
-      "billed_bytes": 0,
+      "dry_run_bytes": 525852035,
+      "billed_bytes": 527433728,
       "maximum_bytes_billed_total": 1073741824,
-      "dry_run_required": true,
-      "source_query_billed_bytes": 520093696,
-      "reused_aggregate": true,
-      "read_from": "weekly_ga4_aligned.json"
+      "dry_run_required": true
     },
-    "item_aov_bridge": {
-      "items_per_order_previous": 1.281,
-      "items_per_order_current": 1.314,
-      "realized_item_price_previous": 160754.53,
-      "realized_item_price_current": 122254.02,
-      "item_aov_previous": 205993.72,
-      "item_aov_current": 160590.75,
-      "item_aov_delta": -45402.97,
-      "items_per_order_effect": 4551.44,
-      "realized_item_revenue_effect": -49954.41,
-      "interpretation": "Arithmetic only: realized item revenue includes discount and SKU mix."
-    },
-    "sales_revenue_bridge": {
-      "qty_effect_krw": 35093060.37,
-      "realized_unit_revenue_effect_krw": -50705160.37,
-      "item_to_purchase_gap_effect_krw": -3017650.0,
-      "prior_item_to_purchase_gap_krw": 16123960.0,
-      "current_item_to_purchase_gap_krw": 19141610.0,
-      "purchase_revenue_delta_krw": -18629750.0,
-      "prior_total_units": 1193,
-      "current_total_units": 1441,
-      "note": "Accounting identity, not proof of coupon/discount/refund causality."
-    },
-    "category_bridge": {
-      "category_mix_effect_per_item": -30710.24,
-      "within_category_effect_per_item": -7790.26,
-      "realized_item_price_delta": -38500.5,
-      "rows": [
-        {
-          "category": "OUTER",
-          "share_previous_pct": 10.23,
-          "share_current_pct": 1.8,
-          "mix_effect_per_item": -36450.98,
-          "within_category_effect_per_item": -7444.88
-        },
-        {
-          "category": "SALE",
-          "share_previous_pct": 58.76,
-          "share_current_pct": 60.1,
-          "mix_effect_per_item": 2043.71,
-          "within_category_effect_per_item": 1376.74
-        },
-        {
-          "category": "BAG",
-          "share_previous_pct": 1.01,
-          "share_current_pct": 2.29,
-          "mix_effect_per_item": 1406.79,
-          "within_category_effect_per_item": 149.82
-        },
-        {
-          "category": "PANTS",
-          "share_previous_pct": 1.76,
-          "share_current_pct": 2.64,
-          "mix_effect_per_item": 1088.32,
-          "within_category_effect_per_item": -549.39
-        },
-        {
-          "category": "Acc",
-          "share_previous_pct": 5.62,
-          "share_current_pct": 9.44,
-          "mix_effect_per_item": 1036.54,
-          "within_category_effect_per_item": -188.81
-        },
-        {
-          "category": "FLEECE",
-          "share_previous_pct": 14.08,
-          "share_current_pct": 12.84,
-          "mix_effect_per_item": -899.11,
-          "within_category_effect_per_item": -1094.05
-        },
-        {
-          "category": "CAP",
-          "share_previous_pct": 5.28,
-          "share_current_pct": 6.87,
-          "mix_effect_per_item": 816.01,
-          "within_category_effect_per_item": 11.6
-        },
-        {
-          "category": "TOPS",
-          "share_previous_pct": 2.68,
-          "share_current_pct": 3.47,
-          "mix_effect_per_item": 428.39,
-          "within_category_effect_per_item": -74.26
-        },
-        {
-          "category": "FOOTWEAR",
-          "share_previous_pct": 0.59,
-          "share_current_pct": 0.49,
-          "mix_effect_per_item": -186.85,
-          "within_category_effect_per_item": 22.98
-        },
-        {
-          "category": "(not set)",
-          "share_previous_pct": 0.0,
-          "share_current_pct": 0.07,
-          "mix_effect_per_item": 6.94,
-          "within_category_effect_per_item": 0.0
-        }
-      ],
-      "caveat": "New/retired categories attributed to mix; within-category price contains discount and mix."
-    },
-    "admin_reconciliation": {
-      "comparable": true,
-      "periods": {
-        "current": {
-          "order_gap_pct": 0.0,
-          "revenue_gap_pct": 0.0
-        },
-        "previous": {
-          "order_gap_pct": 0.11,
-          "revenue_gap_pct": 0.15
-        }
-      },
-      "caveat": "GA4 event and administrative net revenue/order definitions can differ."
-    },
+    "item_aov_bridge": null,
+    "sales_revenue_bridge": null,
+    "category_bridge": null,
+    "admin_reconciliation": null,
     "independent_admin_verified": false,
     "order_mart_metadata_accessible": true,
     "order_mart_coupon_column_exists": true,
@@ -173,7 +54,7 @@
   },
   "ga4_coupon_evidence": {
     "status": "partial_quality",
-    "report_date": "2026-12-28",
+    "report_date": "2026-12-29",
     "periods": null,
     "delta_pp": null,
     "quality_checks": {
@@ -187,8 +68,8 @@
     },
     "source": "GA4 items.coupon presence; not discount amount",
     "cost": {
-      "estimated_bytes": 201061368,
-      "billed_bytes": 201326592,
+      "estimated_bytes": 203430078,
+      "billed_bytes": 204472320,
       "maximum_bytes_billed": 536870912,
       "dry_run_required": true
     }
@@ -222,83 +103,6 @@
         "주문/CRM 원천"
       ],
       "sources": [
-        "reports/marketing_operations/latest.json"
-      ]
-    },
-    {
-      "id": "GA4_PURCHASE_COMPONENTS",
-      "priority": "P0",
-      "status": "observed_ga4_components",
-      "title": "구매 객단가의 수량·실현단가 기여도 측정",
-      "finding": "GA4 상품기준 주문당 수량 효과 +4,551원, 상품 실현단가 효과 -49,954원 · 기존 Daily KPI 합계와 일치, 독립 관리자 주문마트는 미검증",
-      "cause_component": "GA4 구매 상품의 주문당 수량 변화와 상품 평균 실현매출 변화는 산술적으로 분해 완료. 실현단가에는 할인, 상품구성, 정가 변화가 함께 포함됨.",
-      "cause_hypotheses": [
-        "쿠폰/할인 변화",
-        "SKU별 가격 변화",
-        "상품 구성 및 저가 상품 비중 변화"
-      ],
-      "hypothesis_status": "verified_component_unverified_causal",
-      "causal_confirmed": false,
-      "how_to_verify": "GA4 items 구조에 discount 필드가 없는 것을 확인. 관리자 주문상품마트의 쿠폰·프로모션·실결제가 원천을 조회하고 동일 SKU/주문 기준으로 비교하여 할인·상품 믹스를 분리",
-      "blocked_by": [
-        "독립 관리자 주문마트 연결/정합성 검증"
-      ],
-      "revenue_factors": {
-        "qty_effect_krw": 35093060.37,
-        "realized_price_effect_krw": -50705160.37,
-        "unclassified_item_to_checkout_gap_effect_krw": -3017650.0,
-        "source": "GA4 item revenue and purchase revenue"
-      },
-      "category_mix": {
-        "mix_effect_per_item": -30710.24,
-        "within_category_effect_per_item": -7790.26,
-        "rows": [
-          {
-            "category": "OUTER",
-            "share_previous_pct": 10.23,
-            "share_current_pct": 1.8,
-            "mix_effect_per_item": -36450.98,
-            "within_category_effect_per_item": -7444.88
-          },
-          {
-            "category": "SALE",
-            "share_previous_pct": 58.76,
-            "share_current_pct": 60.1,
-            "mix_effect_per_item": 2043.71,
-            "within_category_effect_per_item": 1376.74
-          },
-          {
-            "category": "BAG",
-            "share_previous_pct": 1.01,
-            "share_current_pct": 2.29,
-            "mix_effect_per_item": 1406.79,
-            "within_category_effect_per_item": 149.82
-          },
-          {
-            "category": "PANTS",
-            "share_previous_pct": 1.76,
-            "share_current_pct": 2.64,
-            "mix_effect_per_item": 1088.32,
-            "within_category_effect_per_item": -549.39
-          },
-          {
-            "category": "Acc",
-            "share_previous_pct": 5.62,
-            "share_current_pct": 9.44,
-            "mix_effect_per_item": 1036.54,
-            "within_category_effect_per_item": -188.81
-          },
-          {
-            "category": "FLEECE",
-            "share_previous_pct": 14.08,
-            "share_current_pct": 12.84,
-            "mix_effect_per_item": -899.11,
-            "within_category_effect_per_item": -1094.05
-          }
-        ]
-      },
-      "sources": [
-        "reports/decision_health/ga4_purchase_diagnostics.json",
         "reports/marketing_operations/latest.json"
       ]
     },
@@ -388,7 +192,6 @@
       "causal_confirmed": false,
       "how_to_verify": "브랜드별 관측 고유 수·알려진 URL 커버리지·정책 오류를 분리해 안전하게 수집한 다음 동일 표본 정의로 비교",
       "blocked_by": [
-        "TNF",
         "DISCOVERY",
         "MILLET",
         "NATIONAL GEOGRAPHIC"
@@ -396,26 +199,6 @@
       "sources": [
         "reports/competitor_content/strategy-summary.json",
         "reports/competitor_intelligence/latest-quality.json"
-      ]
-    },
-    {
-      "id": "GA4_COUPON_QUALITY",
-      "priority": "P1",
-      "status": "source_error_confirmed",
-      "title": "GA4 쿠폰코드 지표의 모집단/적용 여부 검증 실패",
-      "finding": "상품행 없는 purchase 이벤트 2건 · 모든 상품행에 coupon 필드 값 존재",
-      "cause_component": "구매 이벤트 중 일부에 상품행이 없고 쿠폰 필드가 일률적으로 채워져 실제 쿠폰 사용률/할인금액을 확정할 수 없음. 결측·스키마 범위 문제는 실측으로 확인.",
-      "cause_hypotheses": [],
-      "hypothesis_status": "confirmed_data_quality_limitation",
-      "causal_confirmed": false,
-      "how_to_verify": "누락된 item 배열의 원인과 coupon 필드 매핑을 GTM/GA4 이벤트 스키마에서 확인. 쿠폰 금액은 최신 관리자 주문마트 적재 이후 별도 재계산",
-      "blocked_by": [
-        "GA4 상품행 완전성",
-        "관리자 주문상품마트 장기 지연"
-      ],
-      "sources": [
-        "reports/decision_health/ga4_coupon_usage.json",
-        "reports/decision_health/source_metadata.json"
       ]
     }
   ],
@@ -435,13 +218,9 @@
         "known_url_coverage_pct": 5.7,
         "pages_checked_this_run": 0,
         "run_status": "not_scheduled",
-        "error_types": {
-          "robots_policy": 3
-        },
-        "policy_or_access_blockers": [
-          "robots_policy"
-        ],
-        "next_step": "정책/접근 제한: 추가 요청을 강행하지 않고 공식 대체 공개 경로와 수동 증거를 검토"
+        "error_types": {},
+        "policy_or_access_blockers": [],
+        "next_step": "미관측 공식 URL부터 순차 점검하고 기존 관측 자료 중복 제거"
       },
       {
         "brand": "DISCOVERY",

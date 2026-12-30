@@ -1,29 +1,29 @@
 {
   "schema": 1,
-  "report_date": "2026-12-28",
+  "report_date": "2026-12-29",
   "status": "partial_quality",
   "periods": {
     "previous": {
-      "orders_with_items": 930,
-      "orders_with_item_coupon": 930,
-      "observed_item_rows": 1178,
-      "item_coupon_rows": 1178,
-      "coupon_units": 1193.0,
-      "units": 1193.0,
-      "coupon_item_revenue": 191780150.0,
-      "item_revenue": 191780150.0,
+      "orders_with_items": 978,
+      "orders_with_item_coupon": 978,
+      "observed_item_rows": 1264,
+      "item_coupon_rows": 1264,
+      "coupon_units": 1289.0,
+      "units": 1289.0,
+      "coupon_item_revenue": 197653250.0,
+      "item_revenue": 197653250.0,
       "missing_values": 0,
       "order_coupon_presence_pct": 100.0
     },
     "current": {
-      "orders_with_items": 1096,
-      "orders_with_item_coupon": 1096,
-      "observed_item_rows": 1411,
-      "item_coupon_rows": 1411,
-      "coupon_units": 1441.0,
-      "units": 1441.0,
-      "coupon_item_revenue": 176168050.0,
-      "item_revenue": 176168050.0,
+      "orders_with_items": 1000,
+      "orders_with_item_coupon": 1000,
+      "observed_item_rows": 1272,
+      "item_coupon_rows": 1272,
+      "coupon_units": 1291.0,
+      "units": 1291.0,
+      "coupon_item_revenue": 163586750.0,
+      "item_revenue": 163586750.0,
       "missing_values": 0,
       "order_coupon_presence_pct": 100.0
     }
@@ -42,8 +42,8 @@
     "reason": "GA4 item.coupon alone does not establish monetary discount; unmatched purchase events and uniformly populated marker prevent a fully reconciled coupon usage rate."
   },
   "cost": {
-    "estimated_bytes": 201061368,
-    "billed_bytes": 201326592,
+    "estimated_bytes": 203430078,
+    "billed_bytes": 204472320,
     "maximum_bytes_billed": 536870912,
     "dry_run_required": true
   }
