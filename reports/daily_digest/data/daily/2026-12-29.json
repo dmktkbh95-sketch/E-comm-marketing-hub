@@ -15,11 +15,11 @@
     "end": "2025-12-30"
   },
   "kpis": {
-    "sessions": 13978.0,
+    "sessions": 13993.0,
     "orders": 94.0,
     "revenue": 15171570.0,
-    "cvr": 0.0067248533409643724,
-    "signups": 85.0
+    "cvr": 0.006717644536553991,
+    "signups": 101.0
   },
   "channels": {
     "Awareness": {
@@ -28,14 +28,14 @@
       "revenue": 0.0
     },
     "Paid Ad": {
-      "sessions": 8714.0,
-      "orders": 59.0,
-      "revenue": 9479560.0
+      "sessions": 9889.0,
+      "orders": 62.0,
+      "revenue": 10034490.0
     },
     "Organic Traffic": {
-      "sessions": 1058.0,
-      "orders": 11.0,
-      "revenue": 1937540.0
+      "sessions": 3520.0,
+      "orders": 22.0,
+      "revenue": 3844860.0
     },
     "Official SNS": {
       "sessions": 2.0,
@@ -43,17 +43,17 @@
       "revenue": 0.0
     },
     "Owned Channel": {
-      "sessions": 390.0,
-      "orders": 8.0,
-      "revenue": 855590.0
+      "sessions": 537.0,
+      "orders": 10.0,
+      "revenue": 1292220.0
     },
     "etc": {
-      "sessions": 3813.0,
-      "orders": 16.0,
-      "revenue": 2898880.0
+      "sessions": 44.0,
+      "orders": 0.0,
+      "revenue": 0.0
     },
     "Total": {
-      "sessions": 13978.0,
+      "sessions": 13993.0,
       "orders": 94.0,
       "revenue": 15171570.0
     }
@@ -70,14 +70,14 @@
   "traffic_metric_source": "ga4_bigquery_session_key_v1",
   "traffic_partition_status": {
     "2026-12-28": "daily",
-    "2026-12-29": "intraday"
+    "2026-12-29": "daily"
   },
   "ga_api_reference": {
-    "sessions": 13980.0,
+    "sessions": 14453.0,
     "transactions": 94.0,
     "purchaseRevenue": 15171570.010857
   },
-  "built_at_kst": "2026-12-30 11:13:24",
+  "built_at_kst": "2026-12-30 21:58:17",
   "meta": {
     "mode": "daily",
     "end_date": "2026-12-29",
@@ -92,17 +92,17 @@
   },
   "overall": {
     "current": {
-      "sessions": 13978.0,
+      "sessions": 13993.0,
       "transactions": 94.0,
       "purchaseRevenue": 15171570.0,
-      "cvr": 0.0067248533409643724,
+      "cvr": 0.006717644536553991,
       "source": "ga4_bigquery_session_key_v1",
       "partitions": {
         "2026-12-28": "daily",
-        "2026-12-29": "intraday"
+        "2026-12-29": "daily"
       },
       "ga_api_reference": {
-        "sessions": 13980.0,
+        "sessions": 14453.0,
         "transactions": 94.0,
         "purchaseRevenue": 15171570.010857
       }
@@ -191,7 +191,7 @@
     }
   },
   "signup_users": {
-    "current": 85.0,
+    "current": 101.0,
     "prev": 172.0,
     "yoy": 150.0
   },
@@ -209,40 +209,40 @@
       "revenue_yoy": 0.0,
       "rev_dod": 0.0,
       "rev_yoy": -0.6666666666666666,
-      "new_buyers": null,
-      "existing_buyers": null
+      "new_buyers": 0,
+      "existing_buyers": 0
     },
     {
       "bucket": "Paid Ad",
-      "sessions": 8714.0,
-      "transactions": 59.0,
-      "purchaseRevenue": 9479560.0,
-      "session_dod": -0.06260757314974183,
-      "session_yoy": -0.008646188850967008,
-      "orders_dod": -0.32954545454545453,
-      "orders_yoy": -0.3058823529411765,
-      "revenue_dod": -0.32206003193903404,
-      "revenue_yoy": -0.0886230262196482,
-      "rev_dod": -0.06260757314974183,
-      "rev_yoy": -0.008646188850967008,
-      "new_buyers": null,
-      "existing_buyers": null
+      "sessions": 9889.0,
+      "transactions": 62.0,
+      "purchaseRevenue": 10034490.0,
+      "session_dod": 0.06379087779690189,
+      "session_yoy": 0.12502844141069397,
+      "orders_dod": -0.29545454545454547,
+      "orders_yoy": -0.27058823529411763,
+      "revenue_dod": -0.28237367239533456,
+      "revenue_yoy": -0.03527134913126745,
+      "rev_dod": 0.06379087779690189,
+      "rev_yoy": 0.12502844141069397,
+      "new_buyers": 46,
+      "existing_buyers": 15
     },
     {
       "bucket": "Organic Traffic",
-      "sessions": 1058.0,
-      "transactions": 11.0,
-      "purchaseRevenue": 1937540.0,
-      "session_dod": -0.6758578431372549,
-      "session_yoy": -0.5053763440860215,
-      "orders_dod": -0.8103448275862069,
-      "orders_yoy": -0.7317073170731707,
-      "revenue_dod": -0.7373874008191988,
-      "revenue_yoy": -0.6051083152790884,
-      "rev_dod": -0.6758578431372549,
-      "rev_yoy": -0.5053763440860215,
-      "new_buyers": null,
-      "existing_buyers": null
+      "sessions": 3520.0,
+      "transactions": 22.0,
+      "purchaseRevenue": 3844860.0,
+      "session_dod": 0.0784313725490196,
+      "session_yoy": 0.6456287985039738,
+      "orders_dod": -0.6206896551724138,
+      "orders_yoy": -0.4634146341463415,
+      "revenue_dod": -0.4788707959132224,
+      "revenue_yoy": -0.2163757946075724,
+      "rev_dod": 0.0784313725490196,
+      "rev_yoy": 0.6456287985039738,
+      "new_buyers": 17,
+      "existing_buyers": 5
     },
     {
       "bucket": "Official SNS",
@@ -257,117 +257,117 @@
       "revenue_yoy": 0.0,
       "rev_dod": 1.0,
       "rev_yoy": -0.3333333333333333,
-      "new_buyers": null,
-      "existing_buyers": null
+      "new_buyers": 0,
+      "existing_buyers": 0
     },
     {
       "bucket": "Owned Channel",
-      "sessions": 390.0,
-      "transactions": 8.0,
-      "purchaseRevenue": 855590.0,
-      "session_dod": -0.700920245398773,
-      "session_yoy": -0.4187779433681073,
-      "orders_dod": -0.8181818181818182,
-      "orders_yoy": -0.6363636363636364,
-      "revenue_dod": -0.8257617412625293,
-      "revenue_yoy": -0.68491198350151,
-      "rev_dod": -0.700920245398773,
-      "rev_yoy": -0.4187779433681073,
-      "new_buyers": null,
-      "existing_buyers": null
+      "sessions": 537.0,
+      "transactions": 10.0,
+      "purchaseRevenue": 1292220.0,
+      "session_dod": -0.5881901840490797,
+      "session_yoy": -0.19970193740685543,
+      "orders_dod": -0.7727272727272727,
+      "orders_yoy": -0.5454545454545454,
+      "revenue_dod": -0.7368433914541611,
+      "revenue_yoy": -0.5241143109670767,
+      "rev_dod": -0.5881901840490797,
+      "rev_yoy": -0.19970193740685543,
+      "new_buyers": 6,
+      "existing_buyers": 3
     },
     {
       "bucket": "etc",
-      "sessions": 3813.0,
-      "transactions": 16.0,
-      "purchaseRevenue": 2898880.0,
-      "session_dod": 126.1,
-      "session_yoy": 87.67441860465117,
-      "orders_dod": 1.0,
-      "orders_yoy": 1.0,
-      "revenue_dod": 1.0,
-      "revenue_yoy": 1.0,
-      "rev_dod": 126.1,
-      "rev_yoy": 87.67441860465117,
-      "new_buyers": null,
-      "existing_buyers": null
+      "sessions": 44.0,
+      "transactions": 0.0,
+      "purchaseRevenue": 0.0,
+      "session_dod": 0.4666666666666667,
+      "session_yoy": 0.023255813953488372,
+      "orders_dod": 0.0,
+      "orders_yoy": 0.0,
+      "revenue_dod": 0.0,
+      "revenue_yoy": 0.0,
+      "rev_dod": 0.4666666666666667,
+      "rev_yoy": 0.023255813953488372,
+      "new_buyers": 0,
+      "existing_buyers": 0
     },
     {
       "bucket": "Total",
-      "sessions": 13978.0,
+      "sessions": 13993.0,
       "transactions": 94.0,
       "purchaseRevenue": 15171570.0,
-      "session_dod": 0.0059733717164447645,
-      "session_yoy": 0.19993132457721693,
+      "session_dod": 0.007052896725440806,
+      "session_yoy": 0.20121898875439953,
       "orders_dod": -0.5052631578947369,
       "orders_yoy": -0.36486486486486486,
       "revenue_dod": -0.42250380548499905,
       "revenue_yoy": -0.1582232303017155,
-      "rev_dod": 0.0059733717164447645,
-      "rev_yoy": 0.19993132457721693,
-      "new_buyers": null,
-      "existing_buyers": null
+      "rev_dod": 0.007052896725440806,
+      "rev_yoy": 0.20121898875439953,
+      "new_buyers": 68,
+      "existing_buyers": 23
     }
   ],
   "paid_detail": [
     {
       "sub_channel": "naver brand search",
-      "sessions": 1668.0,
-      "orders": 26.0,
-      "purchaseRevenue": 4920770.0,
-      "session_dod": -0.18753044325377496,
-      "session_yoy": -0.19653179190751446,
-      "orders_dod": -0.36585365853658536,
-      "orders_yoy": -0.44680851063829785,
-      "revenue_dod": -0.267937558299203,
-      "revenue_yoy": -0.3044690763324683,
-      "dod": -0.18753044325377496,
-      "yoy": -0.19653179190751446,
+      "sessions": 1978.0,
+      "orders": 27.0,
+      "purchaseRevenue": 5025270.0,
+      "session_dod": -0.03653190452995616,
+      "session_yoy": -0.04720616570327553,
+      "orders_dod": -0.34146341463414637,
+      "orders_yoy": -0.425531914893617,
+      "revenue_dod": -0.252391104155292,
+      "revenue_yoy": -0.2896984242753193,
+      "dod": -0.03653190452995616,
+      "yoy": -0.04720616570327553,
       "has_yoy": true
     },
     {
       "sub_channel": "naver search",
-      "sessions": 506.0,
-      "orders": 8.0,
-      "purchaseRevenue": 1429540.0,
-      "session_dod": -0.08499095840867993,
-      "session_yoy": 0.03054989816700611,
-      "orders_dod": -0.42857142857142855,
-      "orders_yoy": 0.6,
-      "revenue_dod": -0.4711264192616325,
-      "revenue_yoy": 2.153907249702158,
-      "dod": -0.08499095840867993,
-      "yoy": 0.03054989816700611,
+      "sessions": 562.0,
+      "orders": 9.0,
+      "purchaseRevenue": 1478590.0,
+      "session_dod": 0.0162748643761302,
+      "session_yoy": 0.1446028513238289,
+      "orders_dod": -0.35714285714285715,
+      "orders_yoy": 0.8,
+      "revenue_dod": -0.4529798482421319,
+      "revenue_yoy": 2.2621232846489874,
+      "dod": 0.0162748643761302,
+      "yoy": 0.1446028513238289,
       "has_yoy": true
     },
     {
       "sub_channel": "criteo",
-      "sessions": 1051.0,
-      "orders": 4.0,
-      "purchaseRevenue": 236820.0,
-      "session_dod": -0.10324232081911262,
-      "session_yoy": 0.5828313253012049,
-      "orders_dod": -0.2,
-      "orders_yoy": -0.2,
-      "revenue_dod": -0.5057188178326932,
-      "revenue_yoy": -0.44035353057944987,
-      "dod": -0.10324232081911262,
-      "yoy": 0.5828313253012049,
+      "sessions": 1178.0,
+      "orders": 5.0,
+      "purchaseRevenue": 372250.0,
+      "session_dod": 0.005119453924914676,
+      "session_yoy": 0.7740963855421686,
+      "orders_dod": 0.0,
+      "orders_yoy": 0.0,
+      "revenue_dod": -0.22305476707296712,
+      "revenue_yoy": -0.12030910293978637,
+      "dod": 0.005119453924914676,
+      "yoy": 0.7740963855421686,
       "has_yoy": true
     },
     {
       "sub_channel": "meta",
-      "sessions": 3033.0,
-      "orders": 7.0,
-      "purchaseRevenue": 1029710.0,
-      "session_dod": 0.2274382840955079,
-      "session_yoy": 0.3256118881118881,
-      "orders_dod": 0.4,
-      "orders_yoy": -0.36363636363636365,
-      "revenue_dod": 0.4277335625745265,
-      "revenue_yoy": 0.11547919532883405,
-      "dod": 0.2274382840955079,
-      "yoy": 0.3256118881118881,
+      "sessions": 3252.0,
+      "orders": 8.0,
+      "purchaseRevenue": 1342710.0,
+      "session_dod": 0.3160663698907325,
+      "session_yoy": 0.42132867132867136,
+      "orders_dod": 0.6,
+      "orders_yoy": -0.2727272727272727,
+      "revenue_dod": 0.8617204181803056,
+      "revenue_yoy": 0.4545503786114331,
+      "dod": 0.3160663698907325,
+      "yoy": 0.42132867132867136,
       "has_yoy": true
     },
     {
@@ -387,67 +387,97 @@
     },
     {
       "sub_channel": "google search",
-      "sessions": 316.0,
+      "sessions": 416.0,
       "orders": 5.0,
       "purchaseRevenue": 901260.0,
-      "session_dod": -0.21975308641975308,
-      "session_yoy": -0.1918158567774936,
+      "session_dod": 0.027160493827160494,
+      "session_yoy": 0.0639386189258312,
       "orders_dod": -0.16666666666666666,
       "orders_yoy": -0.16666666666666666,
       "revenue_dod": 0.6876579967417561,
       "revenue_yoy": 1.4808962783527857,
-      "dod": -0.21975308641975308,
-      "yoy": -0.1918158567774936,
+      "dod": 0.027160493827160494,
+      "yoy": 0.0639386189258312,
       "has_yoy": true
     },
     {
       "sub_channel": "google",
-      "sessions": 5.0,
+      "sessions": 4.0,
       "orders": 0.0,
       "purchaseRevenue": 0.0,
-      "session_dod": 1.5,
-      "session_yoy": 0.6666666666666666,
+      "session_dod": 1.0,
+      "session_yoy": 0.3333333333333333,
       "orders_dod": 0.0,
       "orders_yoy": 0.0,
       "revenue_dod": 0.0,
       "revenue_yoy": 0.0,
-      "dod": 1.5,
-      "yoy": 0.6666666666666666,
+      "dod": 1.0,
+      "yoy": 0.3333333333333333,
       "has_yoy": true
     },
     {
       "sub_channel": "instagram",
-      "sessions": 45.0,
+      "sessions": 47.0,
       "orders": 0.0,
       "purchaseRevenue": 0.0,
-      "session_dod": -0.5945945945945946,
-      "session_yoy": -0.8703170028818443,
+      "session_dod": -0.5765765765765766,
+      "session_yoy": -0.8645533141210374,
       "orders_dod": -1.0,
       "orders_yoy": 0.0,
       "revenue_dod": -1.0,
       "revenue_yoy": 0.0,
-      "dod": -0.5945945945945946,
-      "yoy": -0.8703170028818443,
+      "dod": -0.5765765765765766,
+      "yoy": -0.8645533141210374,
       "has_yoy": true
     },
     {
       "sub_channel": "google pmax",
-      "sessions": 2082.0,
-      "orders": 9.0,
-      "purchaseRevenue": 961460.0,
-      "session_dod": -0.1648616125150421,
-      "session_yoy": 1.2315112540192925,
-      "orders_dod": -0.3076923076923077,
-      "orders_yoy": 0.2857142857142857,
-      "revenue_dod": -0.5836519765986654,
-      "revenue_yoy": 1.0174157539132989,
-      "dod": -0.1648616125150421,
-      "yoy": 1.2315112540192925,
+      "sessions": 2411.0,
+      "orders": 8.0,
+      "purchaseRevenue": 914410.0,
+      "session_dod": -0.03289209787404733,
+      "session_yoy": 1.5841371918542337,
+      "orders_dod": -0.38461538461538464,
+      "orders_yoy": 0.14285714285714285,
+      "revenue_dod": -0.6040263806311086,
+      "revenue_yoy": 0.9186915103445382,
+      "dod": -0.03289209787404733,
+      "yoy": 1.5841371918542337,
       "has_yoy": true
     },
     {
+      "sub_channel": "data not available",
+      "sessions": 13.0,
+      "orders": 0.0,
+      "purchaseRevenue": 0.0,
+      "session_dod": -0.1875,
+      "session_yoy": 0.0,
+      "orders_dod": 0.0,
+      "orders_yoy": 0.0,
+      "revenue_dod": 0.0,
+      "revenue_yoy": 0.0,
+      "dod": -0.1875,
+      "yoy": 0.0,
+      "has_yoy": true
+    },
+    {
+      "sub_channel": "mpointadmin.hyundaicard.com",
+      "sessions": 9.0,
+      "orders": 0.0,
+      "purchaseRevenue": 0.0,
+      "session_dod": -0.1,
+      "session_yoy": 1.0,
+      "orders_dod": 0.0,
+      "orders_yoy": 0.0,
+      "revenue_dod": 0.0,
+      "revenue_yoy": 0.0,
+      "dod": -0.1,
+      "yoy": 1.0,
+      "has_yoy": false
+    },
+    {
       "sub_channel": "daum",
-      "sessions": 3.0,
+      "sessions": 5.0,
       "orders": 0.0,
       "purchaseRevenue": 0.0,
       "session_dod": 1.0,
@@ -459,6 +489,51 @@
       "dod": 1.0,
       "yoy": 1.0,
       "has_yoy": false
+    },
+    {
+      "sub_channel": "naver",
+      "sessions": 5.0,
+      "orders": 0.0,
+      "purchaseRevenue": 0.0,
+      "session_dod": 1.5,
+      "session_yoy": -0.9943946188340808,
+      "orders_dod": 0.0,
+      "orders_yoy": -1.0,
+      "revenue_dod": 0.0,
+      "revenue_yoy": -1.0,
+      "dod": 1.5,
+      "yoy": -0.9943946188340808,
+      "has_yoy": true
+    },
+    {
+      "sub_channel": "bing",
+      "sessions": 3.0,
+      "orders": 0.0,
+      "purchaseRevenue": 0.0,
+      "session_dod": 0.5,
+      "session_yoy": 1.0,
+      "orders_dod": 0.0,
+      "orders_yoy": 0.0,
+      "revenue_dod": 0.0,
+      "revenue_yoy": 0.0,
+      "dod": 0.5,
+      "yoy": 1.0,
+      "has_yoy": false
+    },
+    {
+      "sub_channel": "kakao",
+      "sessions": 3.0,
+      "orders": 0.0,
+      "purchaseRevenue": 0.0,
+      "session_dod": 1.0,
+      "session_yoy": -0.9950738916256158,
+      "orders_dod": 0.0,
+      "orders_yoy": 0.0,
+      "revenue_dod": 0.0,
+      "revenue_yoy": 0.0,
+      "dod": 1.0,
+      "yoy": -0.9950738916256158,
+      "has_yoy": true
     },
     {
       "sub_channel": "m.search.daum.net",
@@ -474,21 +549,6 @@
       "dod": 2.0,
       "yoy": 0.0,
       "has_yoy": true
-    },
-    {
-      "sub_channel": "bing",
-      "sessions": 2.0,
-      "orders": 0.0,
-      "purchaseRevenue": 0.0,
-      "session_dod": 0.0,
-      "session_yoy": 1.0,
-      "orders_dod": 0.0,
-      "orders_yoy": 0.0,
-      "revenue_dod": 0.0,
-      "revenue_yoy": 0.0,
-      "dod": 0.0,
-      "yoy": 1.0,
-      "has_yoy": false
     },
     {
       "sub_channel": "(not set)",
@@ -566,21 +626,6 @@
       "has_yoy": true
     },
     {
-      "sub_channel": "data not available",
-      "sessions": 0.0,
-      "orders": 0.0,
-      "purchaseRevenue": 0.0,
-      "session_dod": -1.0,
-      "session_yoy": -1.0,
-      "orders_dod": 0.0,
-      "orders_yoy": 0.0,
-      "revenue_dod": 0.0,
-      "revenue_yoy": 0.0,
-      "dod": -1.0,
-      "yoy": -1.0,
-      "has_yoy": true
-    },
-    {
       "sub_channel": "ddanzi.com",
       "sessions": 0.0,
       "orders": 0.0,
@@ -612,21 +657,6 @@
     },
     {
       "sub_channel": "hygall.com",
-      "sessions": 0.0,
-      "orders": 0.0,
-      "purchaseRevenue": 0.0,
-      "session_dod": 0.0,
-      "session_yoy": -1.0,
-      "orders_dod": 0.0,
-      "orders_yoy": 0.0,
-      "revenue_dod": 0.0,
-      "revenue_yoy": 0.0,
-      "dod": 0.0,
-      "yoy": -1.0,
-      "has_yoy": true
-    },
-    {
-      "sub_channel": "kakao",
       "sessions": 0.0,
       "orders": 0.0,
       "purchaseRevenue": 0.0,
@@ -716,36 +746,6 @@
       "has_yoy": true
     },
     {
-      "sub_channel": "mpointadmin.hyundaicard.com",
-      "sessions": 0.0,
-      "orders": 0.0,
-      "purchaseRevenue": 0.0,
-      "session_dod": -1.0,
-      "session_yoy": 0.0,
-      "orders_dod": 0.0,
-      "orders_yoy": 0.0,
-      "revenue_dod": 0.0,
-      "revenue_yoy": 0.0,
-      "dod": -1.0,
-      "yoy": 0.0,
-      "has_yoy": false
-    },
-    {
-      "sub_channel": "naver",
-      "sessions": 0.0,
-      "orders": 0.0,
-      "purchaseRevenue": 0.0,
-      "session_dod": -1.0,
-      "session_yoy": -1.0,
-      "orders_dod": 0.0,
-      "orders_yoy": -1.0,
-      "revenue_dod": 0.0,
-      "revenue_yoy": -1.0,
-      "dod": -1.0,
-      "yoy": -1.0,
-      "has_yoy": true
-    },
-    {
       "sub_channel": "news.nate.com",
       "sessions": 0.0,
       "orders": 0.0,
@@ -822,57 +822,57 @@
     },
     {
       "sub_channel": "Total",
-      "sessions": 8714.0,
-      "orders": 59.0,
-      "purchaseRevenue": 9479560.0,
-      "session_dod": -0.06260757314974183,
-      "session_yoy": -0.008646188850967008,
-      "orders_dod": -0.32954545454545453,
-      "orders_yoy": -46.68694858316631,
-      "revenue_dod": -0.32206003193903404,
-      "revenue_yoy": -0.0886230262196482,
-      "dod": -0.06260757314974183,
-      "yoy": -0.008646188850967008,
+      "sessions": 9889.0,
+      "orders": 62.0,
+      "purchaseRevenue": 10034490.0,
+      "session_dod": 0.06379087779690189,
+      "session_yoy": 0.12502844141069397,
+      "orders_dod": -0.29545454545454547,
+      "orders_yoy": -68.24010828197265,
+      "revenue_dod": -0.28237367239533456,
+      "revenue_yoy": -0.03527134913126745,
+      "dod": 0.06379087779690189,
+      "yoy": 0.12502844141069397,
       "has_yoy": true
     }
   ],
   "paid_top3": [
     {
       "sessionSourceMedium": "naverbs / cpc",
-      "sessions": 1665.0,
-      "purchaseRevenue": 4920770.0
+      "sessions": 1945.0,
+      "purchaseRevenue": 5025270.0
     },
     {
       "sessionSourceMedium": "adwords / ppc",
-      "sessions": 2392.0,
-      "purchaseRevenue": 1862720.0
+      "sessions": 2794.0,
+      "purchaseRevenue": 1815670.0
     },
     {
       "sessionSourceMedium": "naver / cpc",
-      "sessions": 472.0,
-      "purchaseRevenue": 1429540.0
+      "sessions": 530.0,
+      "purchaseRevenue": 1478590.0
     },
     {
       "sessionSourceMedium": "Total",
-      "sessions": 4529.0,
-      "purchaseRevenue": 8213030.0
+      "sessions": 5269.0,
+      "purchaseRevenue": 8319530.0
     }
   ],
   "kpi_snapshot": [
     {
       "metric": "Sessions",
-      "value_fmt": "13,978",
-      "delta_prev": 0.0059733717164447645,
-      "delta_prev_fmt": "+0.6%",
-      "delta_yoy": 0.19993132457721693,
-      "delta_yoy_fmt": "+20.0%"
+      "value_fmt": "13,993",
+      "delta_prev": 0.007052896725440806,
+      "delta_prev_fmt": "+0.7%",
+      "delta_yoy": 0.20121898875439953,
+      "delta_yoy_fmt": "+20.1%"
     },
     {
       "metric": "CVR",
       "value_fmt": "0.67%",
-      "delta_prev": -0.006949130106318823,
-      "delta_prev_fmt": "-0.69%p",
-      "delta_yoy": -0.005980099873903856,
+      "delta_prev": -0.006956338910729204,
+      "delta_prev_fmt": "-0.70%p",
+      "delta_yoy": -0.0059873086783142375,
       "delta_yoy_fmt": "-0.60%p"
     },
     {
@@ -893,11 +893,11 @@
     },
     {
       "metric": "Sign-up Users",
-      "value_fmt": "85",
-      "delta_prev": -0.5058139534883721,
-      "delta_prev_fmt": "-50.6%",
-      "delta_yoy": -0.43333333333333335,
-      "delta_yoy_fmt": "-43.3%"
+      "value_fmt": "101",
+      "delta_prev": -0.4127906976744186,
+      "delta_prev_fmt": "-41.3%",
+      "delta_yoy": -0.32666666666666666,
+      "delta_yoy_fmt": "-32.7%"
     }
   ],
   "trend_series": {
@@ -995,7 +995,7 @@
       15135.0,
       17028.0,
       16072.0,
-      13980.0
+      14453.0
     ],
     "revenue": [
       11702679.997817,
@@ -1059,7 +1059,7 @@
       0.0104393789230261,
       0.014857881136950904,
       0.008835241413638626,
-      0.006723891273247497
+      0.006503840033211098
     ]
   },
   "best_sellers": [
@@ -1428,7 +1428,7 @@
       "itemName": "Bugaboo II 1986 Interchange Jacket",
       "qty": 5,
       "views": 1546,
-      "revenue": 1495000.0011769999,
+      "revenue": 1495000.001177,
       "delta": 31.0,
       "delta_label": "Views Δ",
       "image_url": ""
@@ -2055,15 +2055,15 @@
       "count": 6
     },
     {
-      "searchTerm": "다운 재킷",
-      "count": 4
-    },
-    {
       "searchTerm": "더글라스 30",
       "count": 4
     },
     {
-      "searchTerm": "패딩 c64 ymd307",
+      "searchTerm": "다운 재킷",
+      "count": 4
+    },
+    {
+      "searchTerm": "681718",
       "count": 3
     },
     {
@@ -2071,19 +2071,19 @@
       "count": 3
     },
     {
-      "searchTerm": "프릭스스토어",
-      "count": 3
-    },
-    {
       "searchTerm": "덕다운 헤비",
       "count": 3
     },
     {
-      "searchTerm": "더글라스30",
+      "searchTerm": "패딩 c64 ymd307",
       "count": 3
     },
     {
-      "searchTerm": "가디건",
+      "searchTerm": "C64 ymd307",
+      "count": 3
+    },
+    {
+      "searchTerm": "프릭스스토어",
       "count": 3
     }
   ],
@@ -2114,11 +2114,6 @@
       "count": 4
     },
     {
-      "searchTerm": "C74YL3683",
-      "pct": 200.0,
-      "count": 3
-    },
-    {
       "searchTerm": "코브",
       "pct": 200.0,
       "count": 3
@@ -2129,14 +2124,19 @@
       "count": 3
     },
     {
+      "searchTerm": "C74YL3683",
+      "pct": 200.0,
+      "count": 3
+    },
+    {
       "searchTerm": "여성",
       "pct": 166.66666666666669,
       "count": 4
     },
     {
       "searchTerm": "부가부",
-      "pct": 161.4942528735632,
-      "count": 65
+      "pct": 165.51724137931032,
+      "count": 66
     }
   ],
   "channel_detail_map": {
@@ -2159,160 +2159,160 @@
     "Paid Ad": [
       {
         "sub_channel": "Paid Social · 메타광고",
-        "sessions": 3078,
-        "orders": 7,
-        "purchaseRevenue": 1029710.0,
-        "session_dod": 0.1916376306620209,
-        "session_yoy": 0.1681214421252372,
-        "orders_dod": -0.2222222222222222,
-        "orders_yoy": -0.36363636363636365,
-        "revenue_dod": -0.16669229337455188,
-        "revenue_yoy": 0.11547919532883405,
-        "dod": 0.1916376306620209,
-        "yoy": 0.1681214421252372
+        "sessions": 3299,
+        "orders": 8,
+        "purchaseRevenue": 1342710.0,
+        "session_dod": 0.2771970576848626,
+        "session_yoy": 0.2519924098671727,
+        "orders_dod": -0.1111111111111111,
+        "orders_yoy": -0.2727272727272727,
+        "revenue_dod": 0.08660748245919284,
+        "revenue_yoy": 0.4545503786114331,
+        "dod": 0.2771970576848626,
+        "yoy": 0.2519924098671727
       },
       {
         "sub_channel": "Paid Omni Channel · 구글피맥스광고",
-        "sessions": 2082,
-        "orders": 9,
-        "purchaseRevenue": 961460.0,
-        "session_dod": -0.1648616125150421,
-        "session_yoy": 1.2315112540192925,
-        "orders_dod": -0.3076923076923077,
-        "orders_yoy": 0.2857142857142857,
-        "revenue_dod": -0.5836519765986654,
-        "revenue_yoy": 1.0174157539132989,
-        "dod": -0.1648616125150421,
-        "yoy": 1.2315112540192925
+        "sessions": 2411,
+        "orders": 8,
+        "purchaseRevenue": 914410.0,
+        "session_dod": -0.03289209787404733,
+        "session_yoy": 1.5841371918542337,
+        "orders_dod": -0.38461538461538464,
+        "orders_yoy": 0.14285714285714285,
+        "revenue_dod": -0.6040263806311086,
+        "revenue_yoy": 0.9186915103445382,
+        "dod": -0.03289209787404733,
+        "yoy": 1.5841371918542337
       },
       {
         "sub_channel": "Paid Search · 네이버브랜드검색광고",
-        "sessions": 1667,
-        "orders": 26,
-        "purchaseRevenue": 4920770.0,
-        "session_dod": -0.18603515625,
-        "session_yoy": -0.19273607748184018,
-        "orders_dod": -0.35,
-        "orders_yoy": -0.44680851063829785,
-        "revenue_dod": -0.21113567465400407,
-        "revenue_yoy": -0.3044690763324683,
-        "dod": -0.18603515625,
-        "yoy": -0.19273607748184018
+        "sessions": 1976,
+        "orders": 27,
+        "purchaseRevenue": 5025270.0,
+        "session_dod": -0.03515625,
+        "session_yoy": -0.043099273607748186,
+        "orders_dod": -0.325,
+        "orders_yoy": -0.425531914893617,
+        "revenue_dod": -0.19438294652432994,
+        "revenue_yoy": -0.2896984242753193,
+        "dod": -0.03515625,
+        "yoy": -0.043099273607748186
       },
       {
         "sub_channel": "Paid Display · 크리테오광고",
-        "sessions": 1051,
-        "orders": 4,
-        "purchaseRevenue": 236820.0,
-        "session_dod": -0.10324232081911262,
-        "session_yoy": 0.5828313253012049,
-        "orders_dod": -0.2,
-        "orders_yoy": -0.2,
-        "revenue_dod": -0.5057188178326932,
-        "revenue_yoy": -0.44035353057944987,
-        "dod": -0.10324232081911262,
-        "yoy": 0.5828313253012049
+        "sessions": 1178,
+        "orders": 5,
+        "purchaseRevenue": 372250.0,
+        "session_dod": 0.005119453924914676,
+        "session_yoy": 0.7740963855421686,
+        "orders_dod": 0.0,
+        "orders_yoy": 0.0,
+        "revenue_dod": -0.22305476707296712,
+        "revenue_yoy": -0.12030910293978637,
+        "dod": 0.005119453924914676,
+        "yoy": 0.7740963855421686
       },
       {
         "sub_channel": "Paid Search · 네이버파워링크광고",
-        "sessions": 507,
-        "orders": 8,
-        "purchaseRevenue": 1429540.0,
-        "session_dod": -0.0913978494623656,
-        "session_yoy": 0.0099601593625498,
-        "orders_dod": -0.4666666666666667,
-        "orders_yoy": 0.6,
-        "revenue_dod": -0.5514450939601316,
-        "revenue_yoy": 2.153907249702158,
-        "dod": -0.0913978494623656,
-        "yoy": 0.0099601593625498
+        "sessions": 564,
+        "orders": 9,
+        "purchaseRevenue": 1478590.0,
+        "session_dod": 0.010752688172043012,
+        "session_yoy": 0.12350597609561753,
+        "orders_dod": -0.4,
+        "orders_yoy": 0.8,
+        "revenue_dod": -0.5360543961543651,
+        "revenue_yoy": 2.2621232846489874,
+        "dod": 0.010752688172043012,
+        "yoy": 0.12350597609561753
       },
       {
         "sub_channel": "Paid Search · 구글검색광고",
-        "sessions": 316,
+        "sessions": 416,
         "orders": 5,
         "purchaseRevenue": 901260.0,
-        "session_dod": -0.21975308641975308,
-        "session_yoy": -0.1918158567774936,
+        "session_dod": 0.027160493827160494,
+        "session_yoy": 0.0639386189258312,
         "orders_dod": -0.16666666666666666,
         "orders_yoy": -0.16666666666666666,
         "revenue_dod": 0.6876579967417561,
         "revenue_yoy": 1.4808962783527857,
-        "dod": -0.21975308641975308,
-        "yoy": -0.1918158567774936
+        "dod": 0.027160493827160494,
+        "yoy": 0.0639386189258312
       },
       {
-        "sub_channel": "Paid Search · 기타검색광고",
-        "sessions": 8,
+        "sub_channel": "Paid Display · 기타배너광고",
+        "sessions": 22,
         "orders": 0,
         "purchaseRevenue": 0.0,
-        "session_dod": 1.6666666666666667,
-        "session_yoy": 1.6666666666666667,
+        "session_dod": -0.18518518518518517,
+        "session_yoy": -0.725,
         "orders_dod": 0.0,
         "orders_yoy": 0.0,
         "revenue_dod": 0.0,
         "revenue_yoy": 0.0,
-        "dod": 1.6666666666666667,
-        "yoy": 1.6666666666666667
+        "dod": -0.18518518518518517,
+        "yoy": -0.725
       },
       {
-        "sub_channel": "Paid Ad · 구글기타광고",
+        "sub_channel": "Paid Search · 기타검색광고",
+        "sessions": 11,
+        "orders": 0,
+        "purchaseRevenue": 0.0,
+        "session_dod": 2.6666666666666665,
+        "session_yoy": 2.6666666666666665,
+        "orders_dod": 0.0,
+        "orders_yoy": 0.0,
+        "revenue_dod": 0.0,
+        "revenue_yoy": 0.0,
+        "dod": 2.6666666666666665,
+        "yoy": 2.6666666666666665
+      },
+      {
+        "sub_channel": "Paid Search · 네이버쇼핑검색광고",
         "sessions": 5,
         "orders": 0,
         "purchaseRevenue": 0.0,
         "session_dod": 1.5,
-        "session_yoy": 0.6666666666666666,
+        "session_yoy": -0.9943883277216611,
+        "orders_dod": 0.0,
+        "orders_yoy": -1.0,
+        "revenue_dod": 0.0,
+        "revenue_yoy": -1.0,
+        "dod": 1.5,
+        "yoy": -0.9943883277216611
+      },
+      {
+        "sub_channel": "Paid Ad · 구글기타광고",
+        "sessions": 4,
+        "orders": 0,
+        "purchaseRevenue": 0.0,
+        "session_dod": 1.0,
+        "session_yoy": 0.3333333333333333,
         "orders_dod": 0.0,
         "orders_yoy": 0.0,
         "revenue_dod": 0.0,
         "revenue_yoy": 0.0,
-        "dod": 1.5,
-        "yoy": 0.6666666666666666
+        "dod": 1.0,
+        "yoy": 0.3333333333333333
+      },
+      {
+        "sub_channel": "Paid Display · 카카오광고",
+        "sessions": 3,
+        "orders": 0,
+        "purchaseRevenue": 0.0,
+        "session_dod": 0.0,
+        "session_yoy": -0.9950738916256158,
+        "orders_dod": 0.0,
+        "orders_yoy": 0.0,
+        "revenue_dod": 0.0,
+        "revenue_yoy": 0.0,
+        "dod": 0.0,
+        "yoy": -0.9950738916256158
       },
       {
         "sub_channel": "Paid Display · 구글디멘드젠광고",
-        "sessions": 0,
-        "orders": 0,
-        "purchaseRevenue": 0.0,
-        "session_dod": 0.0,
-        "session_yoy": -1.0,
-        "orders_dod": 0.0,
-        "orders_yoy": 0.0,
-        "revenue_dod": 0.0,
-        "revenue_yoy": 0.0,
-        "dod": 0.0,
-        "yoy": -1.0
-      },
-      {
-        "sub_channel": "Paid Display · 기타배너광고",
-        "sessions": 0,
-        "orders": 0,
-        "purchaseRevenue": 0.0,
-        "session_dod": -1.0,
-        "session_yoy": -1.0,
-        "orders_dod": 0.0,
-        "orders_yoy": 0.0,
-        "revenue_dod": 0.0,
-        "revenue_yoy": 0.0,
-        "dod": -1.0,
-        "yoy": -1.0
-      },
-      {
-        "sub_channel": "Paid Display · 네이버배너광고",
-        "sessions": 0,
-        "orders": 0,
-        "purchaseRevenue": 0.0,
-        "session_dod": 0.0,
-        "session_yoy": -1.0,
-        "orders_dod": 0.0,
-        "orders_yoy": 0.0,
-        "revenue_dod": 0.0,
-        "revenue_yoy": 0.0,
-        "dod": 0.0,
-        "yoy": -1.0
-      },
-      {
-        "sub_channel": "Paid Display · 블라인드 배너 광고",
         "sessions": 0,
         "orders": 0,
         "purchaseRevenue": 0.0,
@@ -2342,158 +2342,158 @@
         "yoy": 2.5
       },
       {
+        "sub_channel": "Direct · 직접유입",
+        "sessions": 2257,
+        "orders": 5,
+        "purchaseRevenue": 743380.0,
+        "session_dod": 0.047331786542923436,
+        "session_yoy": 1.2547452547452547,
+        "orders_dod": -0.8148148148148148,
+        "orders_yoy": -0.7222222222222222,
+        "revenue_dod": -0.8239904155775277,
+        "revenue_yoy": -0.5904964413987617,
+        "dod": 0.047331786542923436,
+        "yoy": 1.2547452547452547
+      },
+      {
         "sub_channel": "Organic Search · 구글자연검색",
-        "sessions": 318,
-        "orders": 4,
-        "purchaseRevenue": 868530.0,
-        "session_dod": 0.02912621359223301,
-        "session_yoy": 0.09278350515463918,
-        "orders_dod": 1.0,
-        "orders_yoy": 3.0,
-        "revenue_dod": 2.9089517980107114,
-        "revenue_yoy": 32.277011494252875,
-        "dod": 0.02912621359223301,
-        "yoy": 0.09278350515463918
+        "sessions": 388,
+        "orders": 6,
+        "purchaseRevenue": 1061560.0,
+        "session_dod": 0.255663430420712,
+        "session_yoy": 0.3333333333333333,
+        "orders_dod": 2.0,
+        "orders_yoy": 5.0,
+        "revenue_dod": 3.777712768351411,
+        "revenue_yoy": 39.6727969348659,
+        "dod": 0.255663430420712,
+        "yoy": 0.3333333333333333
       },
       {
         "sub_channel": "Referral · 네이버기타유입",
-        "sessions": 224,
-        "orders": 4,
-        "purchaseRevenue": 673950.0,
-        "session_dod": 0.04672897196261682,
-        "session_yoy": -0.3743016759776536,
-        "orders_dod": 0.3333333333333333,
-        "orders_yoy": -0.6,
-        "revenue_dod": 0.859428886742999,
-        "revenue_yoy": -0.5706203530858377,
-        "dod": 0.04672897196261682,
-        "yoy": -0.3743016759776536
+        "sessions": 269,
+        "orders": 5,
+        "purchaseRevenue": 770050.0,
+        "session_dod": 0.2570093457943925,
+        "session_yoy": -0.24860335195530725,
+        "orders_dod": 0.6666666666666666,
+        "orders_yoy": -0.5,
+        "revenue_dod": 1.1245689060560078,
+        "revenue_yoy": -0.5093941730005925,
+        "dod": 0.2570093457943925,
+        "yoy": -0.24860335195530725
       },
       {
         "sub_channel": "Organic Search · 네이버쇼핑자연검색",
-        "sessions": 125,
+        "sessions": 153,
         "orders": 0,
         "purchaseRevenue": 0.0,
-        "session_dod": -0.17763157894736842,
-        "session_yoy": 0.5432098765432098,
+        "session_dod": 0.006578947368421052,
+        "session_yoy": 0.8888888888888888,
         "orders_dod": -1.0,
         "orders_yoy": -1.0,
         "revenue_dod": -1.0,
         "revenue_yoy": -1.0,
-        "dod": -0.17763157894736842,
-        "yoy": 0.5432098765432098
+        "dod": 0.006578947368421052,
+        "yoy": 0.8888888888888888
       },
       {
         "sub_channel": "Referral · LLM",
-        "sessions": 88,
-        "orders": 0,
-        "purchaseRevenue": 0.0,
-        "session_dod": 0.17333333333333334,
-        "session_yoy": 5.769230769230769,
-        "orders_dod": -1.0,
-        "orders_yoy": 0.0,
-        "revenue_dod": -1.0,
-        "revenue_yoy": 0.0,
-        "dod": 0.17333333333333334,
-        "yoy": 5.769230769230769
-      },
-      {
-        "sub_channel": "Organic Search · 다음자연검색",
-        "sessions": 85,
-        "orders": 0,
-        "purchaseRevenue": 0.0,
-        "session_dod": -0.1326530612244898,
-        "session_yoy": -0.19047619047619047,
-        "orders_dod": -1.0,
-        "orders_yoy": -1.0,
-        "revenue_dod": -1.0,
-        "revenue_yoy": -1.0,
-        "dod": -0.1326530612244898,
-        "yoy": -0.19047619047619047
+        "sessions": 100,
+        "orders": 1,
+        "purchaseRevenue": 212200.0,
+        "session_dod": 0.3333333333333333,
+        "session_yoy": 6.6923076923076925,
+        "orders_dod": -0.6666666666666666,
+        "orders_yoy": 1.0,
+        "revenue_dod": -0.5447621908051402,
+        "revenue_yoy": 1.0,
+        "dod": 0.3333333333333333,
+        "yoy": 6.6923076923076925
       },
       {
         "sub_channel": "Organic Search · 네이버사이트자연검색",
-        "sessions": 76,
+        "sessions": 97,
         "orders": 1,
         "purchaseRevenue": 158670.0,
-        "session_dod": -0.21649484536082475,
-        "session_yoy": -0.5308641975308642,
+        "session_dod": 0.0,
+        "session_yoy": -0.4012345679012346,
         "orders_dod": -0.6666666666666666,
         "orders_yoy": -0.75,
         "revenue_dod": -0.3657766408186106,
         "revenue_yoy": -0.8161264528988447,
-        "dod": -0.21649484536082475,
-        "yoy": -0.5308641975308642
+        "dod": 0.0,
+        "yoy": -0.4012345679012346
+      },
+      {
+        "sub_channel": "Organic Search · 다음자연검색",
+        "sessions": 93,
+        "orders": 0,
+        "purchaseRevenue": 0.0,
+        "session_dod": -0.05102040816326531,
+        "session_yoy": -0.11428571428571428,
+        "orders_dod": -1.0,
+        "orders_yoy": -1.0,
+        "revenue_dod": -1.0,
+        "revenue_yoy": -1.0,
+        "dod": -0.05102040816326531,
+        "yoy": -0.11428571428571428
+      },
+      {
+        "sub_channel": "Referral · 기타추천유입",
+        "sessions": 49,
+        "orders": 2,
+        "purchaseRevenue": 180080.0,
+        "session_dod": -0.234375,
+        "session_yoy": -0.18333333333333332,
+        "orders_dod": 1.0,
+        "orders_yoy": 1.0,
+        "revenue_dod": 11.862857142857143,
+        "revenue_yoy": 1.0,
+        "dod": -0.234375,
+        "yoy": -0.18333333333333332
+      },
+      {
+        "sub_channel": "Social · 페이스북자연유입",
+        "sessions": 32,
+        "orders": 0,
+        "purchaseRevenue": 0.0,
+        "session_dod": 3.5714285714285716,
+        "session_yoy": 2.2,
+        "orders_dod": 0.0,
+        "orders_yoy": 0.0,
+        "revenue_dod": 0.0,
+        "revenue_yoy": 0.0,
+        "dod": 3.5714285714285716,
+        "yoy": 2.2
+      },
+      {
+        "sub_channel": "Organic Search · 기타자연검색",
+        "sessions": 25,
+        "orders": 1,
+        "purchaseRevenue": 573610.0,
+        "session_dod": -0.1935483870967742,
+        "session_yoy": -0.038461538461538464,
+        "orders_dod": 1.0,
+        "orders_yoy": 1.0,
+        "revenue_dod": 1.0,
+        "revenue_yoy": 1.0,
+        "dod": -0.1935483870967742,
+        "yoy": -0.038461538461538464
       },
       {
         "sub_channel": "Referral · 구글기타유입",
-        "sessions": 48,
+        "sessions": 25,
         "orders": 1,
         "purchaseRevenue": 145310.0,
-        "session_dod": 0.7777777777777778,
-        "session_yoy": 2.4285714285714284,
+        "session_dod": -0.07407407407407407,
+        "session_yoy": 0.7857142857142857,
         "orders_dod": -0.5,
         "orders_yoy": 1.0,
         "revenue_dod": -0.7216496820167037,
         "revenue_yoy": 1.0,
-        "dod": 0.7777777777777778,
-        "yoy": 2.4285714285714284
-      },
-      {
-        "sub_channel": "Social · 페이스북자연유입",
-        "sessions": 33,
-        "orders": 0,
-        "purchaseRevenue": 0.0,
-        "session_dod": 3.7142857142857144,
-        "session_yoy": 2.3,
-        "orders_dod": 0.0,
-        "orders_yoy": 0.0,
-        "revenue_dod": 0.0,
-        "revenue_yoy": 0.0,
-        "dod": 3.7142857142857144,
-        "yoy": 2.3
-      },
-      {
-        "sub_channel": "Referral · 기타추천유입",
-        "sessions": 22,
-        "orders": 1,
-        "purchaseRevenue": 91080.0,
-        "session_dod": -0.65625,
-        "session_yoy": -0.6333333333333333,
-        "orders_dod": 0.0,
-        "orders_yoy": 1.0,
-        "revenue_dod": 5.505714285714285,
-        "revenue_yoy": 1.0,
-        "dod": -0.65625,
-        "yoy": -0.6333333333333333
-      },
-      {
-        "sub_channel": "Referral · 다음기타유입",
-        "sessions": 18,
-        "orders": 0,
-        "purchaseRevenue": 0.0,
-        "session_dod": -0.21739130434782608,
-        "session_yoy": 0.125,
-        "orders_dod": -1.0,
-        "orders_yoy": 0.0,
-        "revenue_dod": -1.0,
-        "revenue_yoy": 0.0,
-        "dod": -0.21739130434782608,
-        "yoy": 0.125
-      },
-      {
-        "sub_channel": "Organic Search · 기타자연검색",
-        "sessions": 11,
-        "orders": 0,
-        "purchaseRevenue": 0.0,
-        "session_dod": -0.6451612903225806,
-        "session_yoy": -0.5769230769230769,
-        "orders_dod": 0.0,
-        "orders_yoy": 0.0,
-        "revenue_dod": 0.0,
-        "revenue_yoy": 0.0,
-        "dod": -0.6451612903225806,
-        "yoy": -0.5769230769230769
+        "dod": -0.07407407407407407,
+        "yoy": 0.7857142857142857
       }
     ],
     "Official SNS": [
@@ -2543,103 +2543,103 @@
     "Owned Channel": [
       {
         "sub_channel": "Email · 이메일유입",
-        "sessions": 162,
-        "orders": 1,
-        "purchaseRevenue": 59000.0,
-        "session_dod": 1.7457627118644068,
-        "session_yoy": -0.46179401993355484,
-        "orders_dod": 0.0,
-        "orders_yoy": -0.5,
-        "revenue_dod": -0.03594771241830065,
-        "revenue_yoy": -0.4778761061946903,
-        "dod": 1.7457627118644068,
-        "yoy": -0.46179401993355484
+        "sessions": 194,
+        "orders": 2,
+        "purchaseRevenue": 121750.0,
+        "session_dod": 2.288135593220339,
+        "session_yoy": -0.3554817275747508,
+        "orders_dod": 1.0,
+        "orders_yoy": 0.0,
+        "revenue_dod": 0.9893790849673203,
+        "revenue_yoy": 0.07743362831858407,
+        "dod": 2.288135593220339,
+        "yoy": -0.3554817275747508
       },
       {
         "sub_channel": "Kakao Alimtalk · 카카오톡알림톡",
-        "sessions": 106,
+        "sessions": 149,
         "orders": 4,
         "purchaseRevenue": 332260.0,
-        "session_dod": -0.5069767441860465,
-        "session_yoy": -0.3727810650887574,
+        "session_dod": -0.30697674418604654,
+        "session_yoy": -0.11834319526627218,
         "orders_dod": -0.6666666666666666,
         "orders_yoy": -0.6923076923076923,
         "revenue_dod": -0.720796954698621,
         "revenue_yoy": -0.7814754648233769,
-        "dod": -0.5069767441860465,
-        "yoy": -0.3727810650887574
+        "dod": -0.30697674418604654,
+        "yoy": -0.11834319526627218
       },
       {
         "sub_channel": "Kakao Channel · 카카오톡채널메시지",
-        "sessions": 87,
-        "orders": 3,
-        "purchaseRevenue": 464330.0,
-        "session_dod": -0.7272727272727273,
-        "session_yoy": -0.2627118644067797,
-        "orders_dod": -0.85,
-        "orders_yoy": -0.4,
-        "revenue_dod": -0.8233217026684576,
-        "revenue_yoy": -0.09513787391600896,
-        "dod": -0.7272727272727273,
-        "yoy": -0.2627118644067797
+        "sessions": 131,
+        "orders": 4,
+        "purchaseRevenue": 838210.0,
+        "session_dod": -0.5893416927899686,
+        "session_yoy": 0.11016949152542373,
+        "orders_dod": -0.8,
+        "orders_yoy": -0.2,
+        "revenue_dod": -0.6810597729927591,
+        "revenue_yoy": 0.633460001948748,
+        "dod": -0.5893416927899686,
+        "yoy": 0.11016949152542373
       },
       {
         "sub_channel": "LMS · 문자메시지유입",
-        "sessions": 35,
+        "sessions": 61,
         "orders": 0,
         "purchaseRevenue": 0.0,
-        "session_dod": -0.9504249291784702,
-        "session_yoy": -0.5454545454545454,
+        "session_dod": -0.9135977337110481,
+        "session_yoy": -0.2077922077922078,
         "orders_dod": -1.0,
         "orders_yoy": -1.0,
         "revenue_dod": -1.0,
         "revenue_yoy": -1.0,
-        "dod": -0.9504249291784702,
-        "yoy": -0.5454545454545454
+        "dod": -0.9135977337110481,
+        "yoy": -0.2077922077922078
       },
       {
         "sub_channel": "Kakao Coupon · 카카오톡쿠폰",
-        "sessions": 0,
+        "sessions": 1,
         "orders": 0,
         "purchaseRevenue": 0.0,
-        "session_dod": -1.0,
-        "session_yoy": -1.0,
+        "session_dod": -0.8,
+        "session_yoy": -0.8,
         "orders_dod": 0.0,
         "orders_yoy": -1.0,
         "revenue_dod": 0.0,
         "revenue_yoy": -1.0,
-        "dod": -1.0,
-        "yoy": -1.0
+        "dod": -0.8,
+        "yoy": -0.8
       },
       {
         "sub_channel": "Kakao Friendstalk · 카카오톡친구톡",
-        "sessions": 0,
+        "sessions": 1,
         "orders": 0,
         "purchaseRevenue": 0.0,
-        "session_dod": 0.0,
-        "session_yoy": -1.0,
+        "session_dod": 1.0,
+        "session_yoy": 0.0,
         "orders_dod": 0.0,
         "orders_yoy": 0.0,
         "revenue_dod": 0.0,
         "revenue_yoy": 0.0,
-        "dod": 0.0,
-        "yoy": -1.0
+        "dod": 1.0,
+        "yoy": 0.0
       }
     ],
     "etc": [
       {
         "sub_channel": "미분류 · (not set) / (not set)",
-        "sessions": 3813,
-        "orders": 16,
-        "purchaseRevenue": 2898880.0,
-        "session_dod": 126.1,
-        "session_yoy": 89.78571428571429,
-        "orders_dod": 1.0,
-        "orders_yoy": 1.0,
-        "revenue_dod": 1.0,
-        "revenue_yoy": 1.0,
-        "dod": 126.1,
-        "yoy": 89.78571428571429
+        "sessions": 44,
+        "orders": 0,
+        "purchaseRevenue": 0.0,
+        "session_dod": 0.4666666666666667,
+        "session_yoy": 0.047619047619047616,
+        "orders_dod": 0.0,
+        "orders_yoy": 0.0,
+        "revenue_dod": 0.0,
+        "revenue_yoy": 0.0,
+        "dod": 0.4666666666666667,
+        "yoy": 0.047619047619047616
       },
       {
         "sub_channel": "미분류 · copilot.com / (not set)",
@@ -2664,42 +2664,42 @@
       "target_roas": 0.0,
       "budget": 0.0,
       "roas": 0.0,
-      "cvr": 0.015587529976019185
+      "cvr": 0.013650151668351871
     },
     {
       "channel": "naver search",
       "target_roas": 0.0,
       "budget": 0.0,
       "roas": 0.0,
-      "cvr": 0.015810276679841896
+      "cvr": 0.01601423487544484
     },
     {
       "channel": "criteo",
       "target_roas": 0.0,
       "budget": 0.0,
       "roas": 0.0,
-      "cvr": 0.003805899143672693
+      "cvr": 0.004244482173174873
     },
     {
       "channel": "meta",
       "target_roas": 0.0,
       "budget": 0.0,
       "roas": 0.0,
-      "cvr": 0.0023079459281239697
+      "cvr": 0.0024600246002460025
     },
     {
       "channel": "google search",
       "target_roas": 0.0,
       "budget": 0.0,
       "roas": 0.0,
-      "cvr": 0.015822784810126583
+      "cvr": 0.01201923076923077
     },
     {
       "channel": "google pmax",
       "target_roas": 0.0,
       "budget": 0.0,
       "roas": 0.0,
-      "cvr": 0.004322766570605188
+      "cvr": 0.0033181252592285357
     }
   ],
   "glink_paid_snapshot": {},
@@ -2711,17 +2711,17 @@
       {
         "date": "2026-12-30",
         "label": "Wed",
-        "min_temp": 1.0,
-        "max_temp": 4.0,
+        "min_temp": 0.0,
+        "max_temp": 1.0,
         "pop": 30,
-        "weather": "Overcast",
-        "weather_emoji": "☁️"
+        "weather": "Sunny",
+        "weather_emoji": "☀️"
       },
       {
         "date": "2026-12-31",
         "label": "Thu",
         "min_temp": -3.0,
-        "max_temp": 3.0,
+        "max_temp": 2.0,
         "pop": 60,
         "weather": "Overcast",
         "weather_emoji": "☁️"
@@ -2729,7 +2729,7 @@
       {
         "date": "2027-01-01",
         "label": "Fri",
-        "min_temp": -13.0,
+        "min_temp": -14.0,
         "max_temp": -7.0,
         "pop": 0,
         "weather": "Sunny",
@@ -2738,41 +2738,41 @@
       {
         "date": "2027-01-02",
         "label": "Sat",
-        "min_temp": -11.0,
-        "max_temp": -3.0,
-        "pop": 10,
+        "min_temp": -10.0,
+        "max_temp": -4.0,
+        "pop": 20,
         "weather": "Sunny",
         "weather_emoji": "☀️"
       },
       {
         "date": "2027-01-03",
         "label": "Sun",
-        "min_temp": -9.0,
-        "max_temp": -9.0,
-        "pop": 0,
-        "weather": "Sunny",
-        "weather_emoji": "☀️"
+        "min_temp": -7.0,
+        "max_temp": -1.0,
+        "pop": 10,
+        "weather": "맑음",
+        "weather_emoji": "🌤️"
       },
       {
         "date": "2027-01-04",
         "label": "Mon",
-        "min_temp": null,
-        "max_temp": null,
-        "pop": null,
-        "weather": "-",
+        "min_temp": -9.0,
+        "max_temp": -2.0,
+        "pop": 10,
+        "weather": "맑음",
         "weather_emoji": "🌤️"
       },
       {
         "date": "2027-01-05",
         "label": "Tue",
-        "min_temp": null,
-        "max_temp": null,
-        "pop": null,
-        "weather": "-",
+        "min_temp": -9.0,
+        "max_temp": -3.0,
+        "pop": 10,
+        "weather": "맑음",
         "weather_emoji": "🌤️"
       }
     ],
-    "generated_at": "2026-12-30 11:05:16",
+    "generated_at": "2026-12-30 21:50:44",
     "error": ""
   },
   "brand_powerlink_status": [
@@ -2802,7 +2802,7 @@
         "헬베시아",
         "윈터 시즌오프"
       ],
-      "collected_at": "2026-12-30 11:05:16",
+      "collected_at": "2026-12-30 21:50:44",
       "source": "https://search.naver.com/search.naver?query=%EC%BB%AC%EB%9F%BC%EB%B9%84%EC%95%84",
       "capture_path": "reports/daily_digest/data/powerlink_captures/컬럼비아.png",
       "capture_method": "playwright_element:desktop",
@@ -2895,9 +2895,9 @@
       "query": "노스페이스",
       "status": "ok",
       "status_label": "수집 성공",
-      "headline": "SOLIS ON JACKET",
-      "main_copy": "가벼움은 입고, 추위는 벗고",
-      "sub_copy": "솔리스 온볼로 완성한 겨울",
+      "headline": "윈터 클리어런스 세일",
+      "main_copy": "풍성한 연말을 위한 쇼핑 혜택",
+      "sub_copy": "시즌 상품 할인 & 금액대별 추가 혜택까지",
       "tags": [
         "신상품",
         "베스트랭킹",
@@ -2905,44 +2905,49 @@
         "액티비티"
       ],
       "cards": [
-        "윈터세일",
         "눕시 컬렉션",
-        "스튜디오 에디션"
+        "솔리스온볼패딩",
+        "프로젝트 다운"
       ],
       "keyword_highlights": [
         "신상품",
         "베스트랭킹",
         "온라인전용",
         "액티비티",
-        "윈터세일",
-        "눕시 컬렉션"
+        "눕시 컬렉션",
+        "솔리스온볼패딩"
       ],
-      "collected_at": "2026-12-30 11:05:16",
+      "collected_at": "2026-12-30 21:50:44",
       "source": "https://search.naver.com/search.naver?query=%EB%85%B8%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4",
       "capture_path": "reports/daily_digest/data/powerlink_captures/노스페이스.png",
       "capture_method": "playwright_element:desktop",
-      "hero_image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261218_160%2F1797581694327VffQh_JPEG%2F6b24eb7ef095e14bcd749f9d.jpg&type=o&size=472x472&ttype=input&autoRotate=true",
-      "thumb_area_image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261218_160%2F1797581694327VffQh_JPEG%2F6b24eb7ef095e14bcd749f9d.jpg&type=o&size=472x472&ttype=input&autoRotate=true",
+      "hero_image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261211_178%2F1796966204245J56LE_JPEG%2F6b1b873c862a4304f6d0d647.jpg&type=o&size=472x472&ttype=input&autoRotate=true",
+      "thumb_area_image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261211_178%2F1796966204245J56LE_JPEG%2F6b1b873c862a4304f6d0d647.jpg&type=o&size=472x472&ttype=input&autoRotate=true",
       "cards_detail": [
         {
-          "name": "윈터세일",
-          "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261204_280%2F1796360678427Maphq_JPEG%2F6b1249e60ab3656e50c3877f.jpg&type=o&size=232x152&ttype=input&autoRotate=true",
-          "alt": ""
-        },
-        {
           "name": "눕시 컬렉션",
-          "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261119_156%2F17950698846845s8MI_JPEG%2F6afe97bcddceb5784f374540.jpg&type=o&size=232x152&ttype=input&autoRotate=true",
+          "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261210_267%2F1796866402764bShMF_JPEG%2F6b1a01626840553c39f278dc.jpg&type=o&size=232x152&ttype=input&autoRotate=true",
           "alt": ""
         },
         {
-          "name": "스튜디오 에디션",
-          "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261218_235%2F1797581694326s44RS_JPEG%2F6b24eb7ef095e14bcd749f9f.jpg&type=o&size=232x152&ttype=input&autoRotate=true",
+          "name": "솔리스온볼패딩",
+          "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261218_183%2F1797582163256wYVfS_JPEG%2F6b24ed53462c38e831c98881.jpg&type=o&size=232x152&ttype=input&autoRotate=true",
+          "alt": ""
+        },
+        {
+          "name": "프로젝트 다운",
+          "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261210_136%2F1796866402763C3Kti_JPEG%2F6b1a01626840553c39f278db.jpg&type=o&size=232x152&ttype=input&autoRotate=true",
           "alt": ""
         }
       ],
       "change_flag": false,
       "change_label": "",
-      "changed_parts": [],
+      "changed_parts": [
+        "대표문구",
+        "서브카피",
+        "하단 카드",
+        "대표 이미지"
+      ],
       "ab_flag": true,
       "ab_label": "A/B",
       "ab_variant_count": 2,
@@ -3071,7 +3076,7 @@
       "tags": [],
       "cards": [],
       "keyword_highlights": [],
-      "collected_at": "2026-12-30 11:05:16",
+      "collected_at": "2026-12-30 21:50:44",
       "source": "https://search.naver.com/search.naver?query=%EB%89%B4%EB%B0%9C%EB%9E%80%EC%8A%A4",
       "capture_path": "",
       "capture_method": "playwright_element:not_found",
@@ -3109,54 +3114,60 @@
       "query": "아크테릭스",
       "status": "ok",
       "status_label": "수집 성공",
-      "headline": "새로운 시즌, 새로운 기어",
-      "main_copy": "새로운 키트로 모든 턴에서",
-      "sub_copy": "흔들림 없는 몰입을 경험하세요",
+      "headline": "겨울을 위한 인슐레이티드 재킷",
+      "main_copy": "가볍고 따뜻한 인슐레이티드 재킷으로",
+      "sub_copy": "한겨울 추위에 대응하세요",
       "tags": [
-        "신상품",
-        "베스트셀러",
+        "아톰패밀리",
+        "쉘자켓",
         "매장찾기",
         "뉴스레터"
       ],
       "cards": [
         "여성",
         "남성",
-        "액세서리"
+        "베일런스"
       ],
       "keyword_highlights": [
-        "신상품",
-        "베스트셀러",
+        "아톰패밀리",
+        "쉘자켓",
         "매장찾기",
         "뉴스레터",
         "여성",
         "남성"
       ],
-      "collected_at": "2026-12-30 11:05:16",
+      "collected_at": "2026-12-30 21:50:44",
       "source": "https://search.naver.com/search.naver?query=%EC%95%84%ED%81%AC%ED%85%8C%EB%A6%AD%EC%8A%A4",
       "capture_path": "reports/daily_digest/data/powerlink_captures/아크테릭스.png",
       "capture_method": "playwright_element:desktop",
-      "hero_image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261127_104%2F1795761077633p6eDX_JPEG%2F6b0923b56770eaa1a470a556.jpeg&type=o&size=472x472&ttype=input&autoRotate=true",
-      "thumb_area_image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261127_104%2F1795761077633p6eDX_JPEG%2F6b0923b56770eaa1a470a556.jpeg&type=o&size=472x472&ttype=input&autoRotate=true",
+      "hero_image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261204_82%2F1796369159984NGaB1_JPEG%2F6b126b074a260e14957dafca.jpeg&type=o&size=472x472&ttype=input&autoRotate=true",
+      "thumb_area_image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261204_82%2F1796369159984NGaB1_JPEG%2F6b126b074a260e14957dafca.jpeg&type=o&size=472x472&ttype=input&autoRotate=true",
       "cards_detail": [
         {
           "name": "여성",
-          "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261127_278%2F1795761077628Vjo0H_JPEG%2F6b0923b56770eaa1a470a554.jpeg&type=o&size=232x152&ttype=input&autoRotate=true",
+          "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261204_90%2F179636915998735GQg_JPEG%2F6b126b074a260e14957dafc9.jpeg&type=o&size=232x152&ttype=input&autoRotate=true",
           "alt": ""
         },
         {
           "name": "남성",
-          "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261127_298%2F1795761077632urmMW_JPEG%2F6b0923b56770eaa1a470a555.jpeg&type=o&size=232x152&ttype=input&autoRotate=true",
+          "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261204_231%2F1796369159987HhdqS_JPEG%2F6b126b074a260e14957dafcb.jpeg&type=o&size=232x152&ttype=input&autoRotate=true",
           "alt": ""
         },
         {
-          "name": "액세서리",
-          "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261030_37%2F1793336013221529VF_JPEG%2F6ae422cd79770ef2afa8dd3a.jpeg&type=o&size=232x152&ttype=input&autoRotate=true",
+          "name": "베일런스",
+          "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261204_34%2F1796369159982AL7M5_JPEG%2F6b126b074a260e14957dafc8.jpeg&type=o&size=232x152&ttype=input&autoRotate=true",
           "alt": ""
         }
       ],
       "change_flag": false,
       "change_label": "",
-      "changed_parts": [],
+      "changed_parts": [
+        "대표문구",
+        "서브카피",
+        "태그",
+        "하단 카드",
+        "대표 이미지"
+      ],
       "ab_flag": true,
       "ab_label": "A/B",
       "ab_variant_count": 2,
@@ -3280,9 +3291,9 @@
       "query": "블랙야크",
       "status": "ok",
       "status_label": "수집 성공",
-      "headline": "다이아퓨즈 다운자켓",
-      "main_copy": "강한 내구성과 뛰어난 경량성",
-      "sub_copy": "경험해보지 못한 고기능성 원단",
+      "headline": "STONE MASTER",
+      "main_copy": "실제 클라이머의 스타일",
+      "sub_copy": "스톤마스터, 가볍고 따뜻하게",
       "tags": [
         "남성 의류",
         "여성 의류",
@@ -3290,7 +3301,7 @@
         "등산배낭"
       ],
       "cards": [
-        "스톤마스터",
+        "다이아퓨즈",
         "히마 WSP",
         "방한화"
       ],
@@ -3299,19 +3310,19 @@
         "여성 의류",
         "신발",
         "등산배낭",
-        "스톤마스터",
+        "다이아퓨즈",
         "히마 WSP"
       ],
-      "collected_at": "2026-12-30 11:05:16",
+      "collected_at": "2026-12-30 21:50:44",
       "source": "https://search.naver.com/search.naver?query=%EB%B8%94%EB%9E%99%EC%95%BC%ED%81%AC",
       "capture_path": "reports/daily_digest/data/powerlink_captures/블랙야크.png",
       "capture_method": "playwright_element:desktop",
-      "hero_image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261217_71%2F1797501269147QEQ3E_PNG%2F6b23b1553c36b74812f2e0d7.png&type=o&size=472x472&ttype=input&autoRotate=true",
-      "thumb_area_image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261217_71%2F1797501269147QEQ3E_PNG%2F6b23b1553c36b74812f2e0d7.png&type=o&size=472x472&ttype=input&autoRotate=true",
+      "hero_image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261217_217%2F1797501417181j7m37_PNG%2F6b23b1e9462c38e831c96574.png&type=o&size=472x472&ttype=input&autoRotate=true",
+      "thumb_area_image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261217_217%2F1797501417181j7m37_PNG%2F6b23b1e9462c38e831c96574.png&type=o&size=472x472&ttype=input&autoRotate=true",
       "cards_detail": [
         {
-          "name": "스톤마스터",
-          "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261130_188%2F1796020314325CDgHa_JPEG%2F6b0d185ab77f5ae316ea534e.jpg&type=o&size=232x152&ttype=input&autoRotate=true",
+          "name": "다이아퓨즈",
+          "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261130_291%2F1796020354326lsOia_JPEG%2F6b0d1882ba219d225f316121.jpg&type=o&size=232x152&ttype=input&autoRotate=true",
           "alt": ""
         },
         {
@@ -3325,9 +3336,14 @@
           "alt": ""
         }
       ],
-      "change_flag": false,
-      "change_label": "",
-      "changed_parts": [],
+      "change_flag": true,
+      "change_label": "변동",
+      "changed_parts": [
+        "대표문구",
+        "서브카피",
+        "하단 카드",
+        "대표 이미지"
+      ],
       "ab_flag": false,
       "ab_label": "",
       "ab_variant_count": 1,
@@ -3394,16 +3410,16 @@
       "query": "아이더",
       "status": "ok",
       "status_label": "수집 성공",
-      "headline": "몽글릿 폭스다운",
-      "main_copy": "한눈에 시선을 사로잡는 풍성한 폭스 퍼",
-      "sub_copy": "몽글몽글한 부드러움, 우아한 실루엣",
+      "headline": "그래티넘 푸퍼 다운",
+      "main_copy": "어떤 추위에도 움직임은 자유롭게",
+      "sub_copy": "가벼움에 볼륨을 더한 프리미엄 테크 다운",
       "tags": [
         "롱패딩",
         "트레킹화",
         "방한화"
       ],
       "cards": [
-        "그래티넘 푸퍼",
+        "몽글릿 폭스",
         "경량패딩",
         "헤비다운"
       ],
@@ -3411,25 +3427,25 @@
         "롱패딩",
         "트레킹화",
         "방한화",
-        "그래티넘 푸퍼",
+        "몽글릿 폭스",
         "경량패딩",
         "헤비다운"
       ],
-      "collected_at": "2026-12-30 11:05:16",
+      "collected_at": "2026-12-30 21:50:44",
       "source": "https://search.naver.com/search.naver?query=%EC%95%84%EC%9D%B4%EB%8D%94",
       "capture_path": "reports/daily_digest/data/powerlink_captures/아이더.png",
       "capture_method": "playwright_element:desktop",
-      "hero_image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261109_9%2F1794200179094xHcXu_PNG%2F6af1527354d1fb71e4701150.png&type=o&size=472x472&ttype=input&autoRotate=true",
-      "thumb_area_image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261109_9%2F1794200179094xHcXu_PNG%2F6af1527354d1fb71e4701150.png&type=o&size=472x472&ttype=input&autoRotate=true",
+      "hero_image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261029_91%2F1793245040519IKfj1_PNG%2F6ae2bf70cbe5c4c271a6c4e8.png&type=o&size=472x472&ttype=input&autoRotate=true",
+      "thumb_area_image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261029_91%2F1793245040519IKfj1_PNG%2F6ae2bf70cbe5c4c271a6c4e8.png&type=o&size=472x472&ttype=input&autoRotate=true",
       "cards_detail": [
         {
-          "name": "그래티넘 푸퍼",
-          "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261109_277%2F1794189366158nSVQR_PNG%2F6af12836ddd8a12b7d4cf732.png&type=o&size=232x152&ttype=input&autoRotate=true",
+          "name": "몽글릿 폭스",
+          "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261109_162%2F1794200662745fWnV8_PNG%2F6af154566a3aa01db1d04af0.png&type=o&size=232x152&ttype=input&autoRotate=true",
           "alt": ""
         },
         {
           "name": "경량패딩",
-          "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261029_203%2F1793245040497Bet8C_PNG%2F6ae2bf70cbe5c4c271a6c4e4.png&type=o&size=232x152&ttype=input&autoRotate=true",
+          "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261029_40%2F1793244680565Vo5LV_PNG%2F6ae2be08541f7859d35c84b3.png&type=o&size=232x152&ttype=input&autoRotate=true",
           "alt": ""
         },
         {
@@ -3440,12 +3456,7 @@
       ],
       "change_flag": false,
       "change_label": "",
-      "changed_parts": [
-        "대표문구",
-        "서브카피",
-        "하단 카드",
-        "대표 이미지"
-      ],
+      "changed_parts": [],
       "ab_flag": true,
       "ab_label": "A/B",
       "ab_variant_count": 2,
@@ -3566,9 +3577,9 @@
       "query": "K2",
       "status": "ok",
       "status_label": "수집 성공",
-      "headline": "K2 트리니티 퀸",
-      "main_copy": "퀸이 움직이면 추운 겨울이 사라진다.",
-      "sub_copy": "프리미엄 다운 G900 트리니티 퀸",
+      "headline": "K2 씬에어 아토",
+      "main_copy": "씬다운에 더블챔버시스템으로",
+      "sub_copy": "더욱 완벽해진 씬에어",
       "tags": [
         "K2패딩",
         "씬에어",
@@ -3577,8 +3588,8 @@
       ],
       "cards": [
         "트리니티퀸",
-        "씬에어 아토",
-        "도로시"
+        "솔라스피어",
+        "에어로스피어"
       ],
       "keyword_highlights": [
         "K2패딩",
@@ -3586,14 +3597,14 @@
         "플라이하이크",
         "등산화",
         "트리니티퀸",
-        "씬에어 아토"
+        "솔라스피어"
       ],
-      "collected_at": "2026-12-30 11:05:16",
+      "collected_at": "2026-12-30 21:50:44",
       "source": "https://search.naver.com/search.naver?query=K2",
       "capture_path": "reports/daily_digest/data/powerlink_captures/K2.png",
       "capture_method": "playwright_element:desktop",
-      "hero_image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261117_50%2F1794896019152Io5Yn_PNG%2F6afbf09367a9c14020c452cb.png&type=o&size=472x472&ttype=input&autoRotate=true",
-      "thumb_area_image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261117_50%2F1794896019152Io5Yn_PNG%2F6afbf09367a9c14020c452cb.png&type=o&size=472x472&ttype=input&autoRotate=true",
+      "hero_image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261103_69%2F1793693339459FimRc_PNG%2F6ae9969b665bc71c453e793e.png&type=o&size=472x472&ttype=input&autoRotate=true",
+      "thumb_area_image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261103_69%2F1793693339459FimRc_PNG%2F6ae9969b665bc71c453e793e.png&type=o&size=472x472&ttype=input&autoRotate=true",
       "cards_detail": [
         {
           "name": "트리니티퀸",
@@ -3601,13 +3612,13 @@
           "alt": ""
         },
         {
-          "name": "씬에어 아토",
-          "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261028_156%2F1793174464930kdW5z_PNG%2F6ae1abc07964b9593cff3f45.png&type=o&size=232x152&ttype=input&autoRotate=true",
+          "name": "솔라스피어",
+          "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261110_141%2F1794278780093q6xsM_PNG%2F6af2857cd29e289f129178ae.png&type=o&size=232x152&ttype=input&autoRotate=true",
           "alt": ""
         },
         {
-          "name": "도로시",
-          "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261028_26%2F179317446492709CVE_PNG%2F6ae1abc07964b9593cff3f47.png&type=o&size=232x152&ttype=input&autoRotate=true",
+          "name": "에어로스피어",
+          "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261110_104%2F1794278780095E8Kw2_PNG%2F6af2857cd29e289f129178b1.png&type=o&size=232x152&ttype=input&autoRotate=true",
           "alt": ""
         }
       ],
@@ -3616,6 +3627,7 @@
       "changed_parts": [
         "대표문구",
         "서브카피",
+        "하단 카드",
         "대표 이미지"
       ],
       "ab_flag": true,
@@ -3758,7 +3770,7 @@
         "남성 다운",
         "슈즈"
       ],
-      "collected_at": "2026-12-30 11:05:16",
+      "collected_at": "2026-12-30 21:50:44",
       "source": "https://search.naver.com/search.naver?query=%EB%94%94%EC%8A%A4%EC%BB%A4%EB%B2%84%EB%A6%AC",
       "capture_path": "reports/daily_digest/data/powerlink_captures/디스커버리.png",
       "capture_method": "playwright_element:desktop",
@@ -3869,7 +3881,7 @@
         "퍼텍스 시테",
         "폴라텍알파"
       ],
-      "collected_at": "2026-12-30 11:05:16",
+      "collected_at": "2026-12-30 21:50:44",
       "source": "https://search.naver.com/search.naver?query=%EB%B0%80%EB%A0%88",
       "capture_path": "reports/daily_digest/data/powerlink_captures/밀레.png",
       "capture_method": "playwright_element:desktop",
@@ -4042,7 +4054,7 @@
         "아르테 필드파카",
         "아르테 럭스테크"
       ],
-      "collected_at": "2026-12-30 11:05:16",
+      "collected_at": "2026-12-30 21:50:44",
       "source": "https://search.naver.com/search.naver?query=%EB%84%A4%ED%8C%8C",
       "capture_path": "reports/daily_digest/data/powerlink_captures/네파.png",
       "capture_method": "playwright_element:desktop",
@@ -4459,7 +4471,7 @@
         "itemName": "Bugaboo II 1986 Interchange Jacket",
         "qty": 5,
         "views": 1546,
-        "revenue": 1495000.0011769999,
+        "revenue": 1495000.001177,
         "delta": 31.0,
         "delta_label": "Views Δ",
         "image_url": "",
