@@ -1,432 +1,432 @@
 {
   "schema": 1,
   "status": "ga4_measured",
-  "report_date": "2026-12-28",
+  "report_date": "2026-12-29",
   "period": {
     "previous": {
-      "start": "2026-12-15",
-      "end": "2026-12-21"
+      "start": "2026-12-16",
+      "end": "2026-12-22"
     },
     "current": {
-      "start": "2026-12-22",
-      "end": "2026-12-28"
+      "start": "2026-12-23",
+      "end": "2026-12-29"
     }
   },
   "definition": "GA4 export session-key source/medium (same attribution logic as Daily Digest); transactions / sessions for CVR, purchase event revenue (not admin net sales).",
   "source": "daily_digest_session_source.py: build_sql/select_partitions",
   "totals": {
     "previous": {
-      "sessions": 87418.0,
-      "transactions": 929.0,
-      "revenue": 175182120.0,
-      "cvr_pct": 1.063
+      "sessions": 91381.0,
+      "transactions": 977.0,
+      "revenue": 180393570.0,
+      "cvr_pct": 1.069
     },
     "current": {
-      "sessions": 99274.0,
-      "transactions": 1094.0,
-      "revenue": 156846910.0,
-      "cvr_pct": 1.102
+      "sessions": 99371.0,
+      "transactions": 998.0,
+      "revenue": 145747190.0,
+      "cvr_pct": 1.004
     }
   },
   "rows": [
     {
       "source_medium": "meta / banner",
       "previous": {
-        "sessions": 21289.0,
-        "transactions": 51.0,
-        "revenue": 8923710.0,
-        "cvr_pct": 0.24
+        "sessions": 21451.0,
+        "transactions": 47.0,
+        "revenue": 8185500.0,
+        "cvr_pct": 0.219
       },
       "current": {
-        "sessions": 20064.0,
-        "transactions": 74.0,
-        "revenue": 9036810.0,
+        "sessions": 20849.0,
+        "transactions": 77.0,
+        "revenue": 9361300.0,
         "cvr_pct": 0.369
       },
-      "sessions_change_pct": -5.75,
-      "session_delta": -1225,
-      "transactions_delta": 23,
-      "cvr_change_pp": 0.129,
-      "revenue_delta": 113100.0
+      "sessions_change_pct": -2.81,
+      "session_delta": -602,
+      "transactions_delta": 30,
+      "cvr_change_pp": 0.15,
+      "revenue_delta": 1175800.0
     },
     {
       "source_medium": "adwords / ppc",
       "previous": {
-        "sessions": 9913.0,
-        "transactions": 111.0,
-        "revenue": 25726890.0,
-        "cvr_pct": 1.12
+        "sessions": 11957.0,
+        "transactions": 116.0,
+        "revenue": 26863420.0,
+        "cvr_pct": 0.97
       },
       "current": {
-        "sessions": 18782.0,
-        "transactions": 142.0,
-        "revenue": 25446740.0,
-        "cvr_pct": 0.756
+        "sessions": 18710.0,
+        "transactions": 137.0,
+        "revenue": 24589660.0,
+        "cvr_pct": 0.732
       },
-      "sessions_change_pct": 89.47,
-      "session_delta": 8869,
-      "transactions_delta": 31,
-      "cvr_change_pp": -0.364,
-      "revenue_delta": -280150.0
+      "sessions_change_pct": 56.48,
+      "session_delta": 6753,
+      "transactions_delta": 21,
+      "cvr_change_pp": -0.238,
+      "revenue_delta": -2273760.0
     },
     {
       "source_medium": "(direct) / (none)",
       "previous": {
-        "sessions": 12748.0,
-        "transactions": 125.0,
-        "revenue": 27431440.0,
-        "cvr_pct": 0.981
+        "sessions": 13252.0,
+        "transactions": 133.0,
+        "revenue": 27893460.0,
+        "cvr_pct": 1.004
       },
       "current": {
-        "sessions": 17834.0,
-        "transactions": 139.0,
-        "revenue": 20329420.0,
-        "cvr_pct": 0.779
+        "sessions": 17936.0,
+        "transactions": 117.0,
+        "revenue": 16849280.0,
+        "cvr_pct": 0.652
       },
-      "sessions_change_pct": 39.9,
-      "session_delta": 5086,
-      "transactions_delta": 14,
-      "cvr_change_pp": -0.201,
-      "revenue_delta": -7102020.0
+      "sessions_change_pct": 35.35,
+      "session_delta": 4684,
+      "transactions_delta": -16,
+      "cvr_change_pp": -0.351,
+      "revenue_delta": -11044180.0
     },
     {
       "source_medium": "naverbs / cpc",
       "previous": {
-        "sessions": 13119.0,
-        "transactions": 268.0,
-        "revenue": 50600550.0,
-        "cvr_pct": 2.043
+        "sessions": 13426.0,
+        "transactions": 259.0,
+        "revenue": 49908810.0,
+        "cvr_pct": 1.929
       },
       "current": {
-        "sessions": 14976.0,
-        "transactions": 284.0,
-        "revenue": 46636760.0,
-        "cvr_pct": 1.896
+        "sessions": 14911.0,
+        "transactions": 272.0,
+        "revenue": 45503770.0,
+        "cvr_pct": 1.824
       },
-      "sessions_change_pct": 14.16,
-      "session_delta": 1857,
-      "transactions_delta": 16,
-      "cvr_change_pp": -0.146,
-      "revenue_delta": -3963790.0
+      "sessions_change_pct": 11.06,
+      "session_delta": 1485,
+      "transactions_delta": 13,
+      "cvr_change_pp": -0.105,
+      "revenue_delta": -4405040.0
     },
     {
       "source_medium": "criteo / banner",
       "previous": {
-        "sessions": 8721.0,
-        "transactions": 27.0,
-        "revenue": 4044990.0,
-        "cvr_pct": 0.31
+        "sessions": 8941.0,
+        "transactions": 28.0,
+        "revenue": 4046570.0,
+        "cvr_pct": 0.313
       },
       "current": {
-        "sessions": 8008.0,
+        "sessions": 8018.0,
         "transactions": 41.0,
-        "revenue": 4512260.0,
-        "cvr_pct": 0.512
+        "revenue": 4405390.0,
+        "cvr_pct": 0.511
       },
-      "sessions_change_pct": -8.18,
-      "session_delta": -713,
-      "transactions_delta": 14,
-      "cvr_change_pp": 0.202,
-      "revenue_delta": 467270.0
+      "sessions_change_pct": -10.32,
+      "session_delta": -923,
+      "transactions_delta": 13,
+      "cvr_change_pp": 0.198,
+      "revenue_delta": 358820.0
     },
     {
       "source_medium": "naver / cpc",
       "previous": {
-        "sessions": 3537.0,
-        "transactions": 56.0,
-        "revenue": 11808290.0,
-        "cvr_pct": 1.583
+        "sessions": 3637.0,
+        "transactions": 62.0,
+        "revenue": 12670280.0,
+        "cvr_pct": 1.705
       },
       "current": {
-        "sessions": 3829.0,
-        "transactions": 68.0,
-        "revenue": 9694720.0,
-        "cvr_pct": 1.776
+        "sessions": 3817.0,
+        "transactions": 63.0,
+        "revenue": 8470320.0,
+        "cvr_pct": 1.651
       },
-      "sessions_change_pct": 8.26,
-      "session_delta": 292,
-      "transactions_delta": 12,
-      "cvr_change_pp": 0.193,
-      "revenue_delta": -2113570.0
+      "sessions_change_pct": 4.95,
+      "session_delta": 180,
+      "transactions_delta": 1,
+      "cvr_change_pp": -0.054,
+      "revenue_delta": -4199960.0
     },
     {
       "source_medium": "google / organic",
       "previous": {
-        "sessions": 2332.0,
-        "transactions": 36.0,
-        "revenue": 8393430.0,
-        "cvr_pct": 1.544
+        "sessions": 2326.0,
+        "transactions": 31.0,
+        "revenue": 7772810.0,
+        "cvr_pct": 1.333
       },
       "current": {
-        "sessions": 2374.0,
-        "transactions": 30.0,
-        "revenue": 5865100.0,
-        "cvr_pct": 1.264
+        "sessions": 2453.0,
+        "transactions": 34.0,
+        "revenue": 6704470.0,
+        "cvr_pct": 1.386
       },
-      "sessions_change_pct": 1.8,
-      "session_delta": 42,
-      "transactions_delta": -6,
-      "cvr_change_pp": -0.28,
-      "revenue_delta": -2528330.0
+      "sessions_change_pct": 5.46,
+      "session_delta": 127,
+      "transactions_delta": 3,
+      "cvr_change_pp": 0.053,
+      "revenue_delta": -1068340.0
     },
     {
       "source_medium": "KAKAO_alimtalk / KAKAO_alimtalk",
       "previous": {
-        "sessions": 680.0,
-        "transactions": 42.0,
-        "revenue": 6157710.0,
-        "cvr_pct": 6.176
+        "sessions": 789.0,
+        "transactions": 50.0,
+        "revenue": 6766980.0,
+        "cvr_pct": 6.337
       },
       "current": {
-        "sessions": 1926.0,
-        "transactions": 86.0,
-        "revenue": 9135670.0,
-        "cvr_pct": 4.465
+        "sessions": 1855.0,
+        "transactions": 78.0,
+        "revenue": 8277900.0,
+        "cvr_pct": 4.205
       },
-      "sessions_change_pct": 183.24,
-      "session_delta": 1246,
-      "transactions_delta": 44,
-      "cvr_change_pp": -1.711,
-      "revenue_delta": 2977960.0
+      "sessions_change_pct": 135.11,
+      "session_delta": 1066,
+      "transactions_delta": 28,
+      "cvr_change_pp": -2.132,
+      "revenue_delta": 1510920.0
     },
     {
       "source_medium": "m.search.naver.com / referral",
       "previous": {
-        "sessions": 1156.0,
+        "sessions": 1173.0,
         "transactions": 20.0,
-        "revenue": 3972110.0,
-        "cvr_pct": 1.73
+        "revenue": 4073300.0,
+        "cvr_pct": 1.705
       },
       "current": {
-        "sessions": 1460.0,
+        "sessions": 1519.0,
         "transactions": 22.0,
-        "revenue": 4329100.0,
-        "cvr_pct": 1.507
+        "revenue": 4585000.0,
+        "cvr_pct": 1.448
       },
-      "sessions_change_pct": 26.3,
-      "session_delta": 304,
+      "sessions_change_pct": 29.5,
+      "session_delta": 346,
       "transactions_delta": 2,
-      "cvr_change_pp": -0.223,
-      "revenue_delta": 356990.0
+      "cvr_change_pp": -0.257,
+      "revenue_delta": 511700.0
     },
     {
       "source_medium": "KAKAO_CH / KAKAO_CH",
       "previous": {
-        "sessions": 2332.0,
-        "transactions": 52.0,
-        "revenue": 6174440.0,
-        "cvr_pct": 2.23
+        "sessions": 2010.0,
+        "transactions": 55.0,
+        "revenue": 7323330.0,
+        "cvr_pct": 2.736
       },
       "current": {
-        "sessions": 1243.0,
-        "transactions": 50.0,
-        "revenue": 5319310.0,
-        "cvr_pct": 4.023
+        "sessions": 1081.0,
+        "transactions": 40.0,
+        "revenue": 3940140.0,
+        "cvr_pct": 3.7
       },
-      "sessions_change_pct": -46.7,
-      "session_delta": -1089,
-      "transactions_delta": -2,
-      "cvr_change_pp": 1.793,
-      "revenue_delta": -855130.0
-    },
-    {
-      "source_medium": "LMS_ECOM / LMS_ECOM",
-      "previous": {
-        "sessions": 5011.0,
-        "transactions": 30.0,
-        "revenue": 3524900.0,
-        "cvr_pct": 0.599
-      },
-      "current": {
-        "sessions": 1200.0,
-        "transactions": 17.0,
-        "revenue": 1425630.0,
-        "cvr_pct": 1.417
-      },
-      "sessions_change_pct": -76.05,
-      "session_delta": -3811,
-      "transactions_delta": -13,
-      "cvr_change_pp": 0.818,
-      "revenue_delta": -2099270.0
+      "sessions_change_pct": -46.22,
+      "session_delta": -929,
+      "transactions_delta": -15,
+      "cvr_change_pp": 0.964,
+      "revenue_delta": -3383190.0
     },
     {
       "source_medium": "EDM / EDM",
       "previous": {
-        "sessions": 609.0,
-        "transactions": 3.0,
-        "revenue": 379850.0,
-        "cvr_pct": 0.493
+        "sessions": 615.0,
+        "transactions": 2.0,
+        "revenue": 230350.0,
+        "cvr_pct": 0.325
       },
       "current": {
-        "sessions": 725.0,
-        "transactions": 7.0,
-        "revenue": 420920.0,
-        "cvr_pct": 0.966
+        "sessions": 860.0,
+        "transactions": 9.0,
+        "revenue": 542670.0,
+        "cvr_pct": 1.047
       },
-      "sessions_change_pct": 19.05,
-      "session_delta": 116,
-      "transactions_delta": 4,
-      "cvr_change_pp": 0.473,
-      "revenue_delta": 41070.0
-    },
-    {
-      "source_medium": "cr.shopping.naver.com / referral",
-      "previous": {
-        "sessions": 641.0,
-        "transactions": 24.0,
-        "revenue": 2951330.0,
-        "cvr_pct": 3.744
-      },
-      "current": {
-        "sessions": 670.0,
-        "transactions": 27.0,
-        "revenue": 2566180.0,
-        "cvr_pct": 4.03
-      },
-      "sessions_change_pct": 4.52,
-      "session_delta": 29,
-      "transactions_delta": 3,
-      "cvr_change_pp": 0.286,
-      "revenue_delta": -385150.0
+      "sessions_change_pct": 39.84,
+      "session_delta": 245,
+      "transactions_delta": 7,
+      "cvr_change_pp": 0.721,
+      "revenue_delta": 312320.0
     },
     {
       "source_medium": "chatgpt.com / ai-assistant",
       "previous": {
-        "sessions": 448.0,
+        "sessions": 466.0,
         "transactions": 8.0,
-        "revenue": 1721460.0,
-        "cvr_pct": 1.786
+        "revenue": 1663540.0,
+        "cvr_pct": 1.717
       },
       "current": {
-        "sessions": 643.0,
-        "transactions": 15.0,
-        "revenue": 2676820.0,
-        "cvr_pct": 2.333
+        "sessions": 665.0,
+        "transactions": 13.0,
+        "revenue": 2422890.0,
+        "cvr_pct": 1.955
       },
-      "sessions_change_pct": 43.53,
-      "session_delta": 195,
-      "transactions_delta": 7,
-      "cvr_change_pp": 0.547,
-      "revenue_delta": 955360.0
+      "sessions_change_pct": 42.7,
+      "session_delta": 199,
+      "transactions_delta": 5,
+      "cvr_change_pp": 0.238,
+      "revenue_delta": 759350.0
+    },
+    {
+      "source_medium": "cr.shopping.naver.com / referral",
+      "previous": {
+        "sessions": 702.0,
+        "transactions": 28.0,
+        "revenue": 2884040.0,
+        "cvr_pct": 3.989
+      },
+      "current": {
+        "sessions": 658.0,
+        "transactions": 19.0,
+        "revenue": 2101750.0,
+        "cvr_pct": 2.888
+      },
+      "sessions_change_pct": -6.27,
+      "session_delta": -44,
+      "transactions_delta": -9,
+      "cvr_change_pp": -1.101,
+      "revenue_delta": -782290.0
     },
     {
       "source_medium": "daum / organic",
       "previous": {
-        "sessions": 580.0,
-        "transactions": 12.0,
-        "revenue": 2319830.0,
-        "cvr_pct": 2.069
+        "sessions": 602.0,
+        "transactions": 17.0,
+        "revenue": 2902200.0,
+        "cvr_pct": 2.824
       },
       "current": {
-        "sessions": 621.0,
-        "transactions": 12.0,
-        "revenue": 1830440.0,
-        "cvr_pct": 1.932
+        "sessions": 616.0,
+        "transactions": 7.0,
+        "revenue": 1248070.0,
+        "cvr_pct": 1.136
       },
-      "sessions_change_pct": 7.07,
-      "session_delta": 41,
-      "transactions_delta": 0,
-      "cvr_change_pp": -0.137,
-      "revenue_delta": -489390.0
+      "sessions_change_pct": 2.33,
+      "session_delta": 14,
+      "transactions_delta": -10,
+      "cvr_change_pp": -1.688,
+      "revenue_delta": -1654130.0
+    },
+    {
+      "source_medium": "LMS_ECOM / LMS_ECOM",
+      "previous": {
+        "sessions": 5602.0,
+        "transactions": 41.0,
+        "revenue": 4556020.0,
+        "cvr_pct": 0.732
+      },
+      "current": {
+        "sessions": 592.0,
+        "transactions": 6.0,
+        "revenue": 394510.0,
+        "cvr_pct": 1.014
+      },
+      "sessions_change_pct": -89.43,
+      "session_delta": -5010,
+      "transactions_delta": -35,
+      "cvr_change_pp": 0.282,
+      "revenue_delta": -4161510.0
     },
     {
       "source_medium": "naver / organic",
       "previous": {
-        "sessions": 487.0,
-        "transactions": 4.0,
-        "revenue": 433470.0,
-        "cvr_pct": 0.821
+        "sessions": 518.0,
+        "transactions": 7.0,
+        "revenue": 683650.0,
+        "cvr_pct": 1.351
       },
       "current": {
         "sessions": 518.0,
-        "transactions": 7.0,
-        "revenue": 705500.0,
-        "cvr_pct": 1.351
+        "transactions": 5.0,
+        "revenue": 613990.0,
+        "cvr_pct": 0.965
       },
-      "sessions_change_pct": 6.37,
-      "session_delta": 31,
-      "transactions_delta": 3,
-      "cvr_change_pp": 0.53,
-      "revenue_delta": 272030.0
+      "sessions_change_pct": 0.0,
+      "session_delta": 0,
+      "transactions_delta": -2,
+      "cvr_change_pp": -0.386,
+      "revenue_delta": -69660.0
     },
     {
       "source_medium": "ig / social",
       "previous": {
-        "sessions": 385.0,
-        "transactions": 1.0,
-        "revenue": 1298000.0,
-        "cvr_pct": 0.26
+        "sessions": 460.0,
+        "transactions": 5.0,
+        "revenue": 1812470.0,
+        "cvr_pct": 1.087
       },
       "current": {
-        "sessions": 513.0,
-        "transactions": 5.0,
-        "revenue": 681670.0,
-        "cvr_pct": 0.975
+        "sessions": 449.0,
+        "transactions": 1.0,
+        "revenue": 167200.0,
+        "cvr_pct": 0.223
       },
-      "sessions_change_pct": 33.25,
-      "session_delta": 128,
-      "transactions_delta": 4,
-      "cvr_change_pp": 0.715,
-      "revenue_delta": -616330.0
+      "sessions_change_pct": -2.39,
+      "session_delta": -11,
+      "transactions_delta": -4,
+      "cvr_change_pp": -0.864,
+      "revenue_delta": -1645270.0
     },
     {
       "source_medium": "cr2.shopping.naver.com / referral",
       "previous": {
-        "sessions": 385.0,
-        "transactions": 6.0,
-        "revenue": 770300.0,
-        "cvr_pct": 1.558
+        "sessions": 406.0,
+        "transactions": 9.0,
+        "revenue": 1032180.0,
+        "cvr_pct": 2.217
       },
       "current": {
-        "sessions": 322.0,
-        "transactions": 8.0,
-        "revenue": 427710.0,
-        "cvr_pct": 2.484
+        "sessions": 336.0,
+        "transactions": 5.0,
+        "revenue": 165830.0,
+        "cvr_pct": 1.488
       },
-      "sessions_change_pct": -16.36,
-      "session_delta": -63,
-      "transactions_delta": 2,
-      "cvr_change_pp": 0.926,
-      "revenue_delta": -342590.0
+      "sessions_change_pct": -17.24,
+      "session_delta": -70,
+      "transactions_delta": -4,
+      "cvr_change_pp": -0.729,
+      "revenue_delta": -866350.0
     },
     {
       "source_medium": "google / cpc",
       "previous": {
-        "sessions": 150.0,
-        "transactions": 0.0,
-        "revenue": 0.0,
-        "cvr_pct": 0.0
+        "sessions": 162.0,
+        "transactions": 1.0,
+        "revenue": 170550.0,
+        "cvr_pct": 0.617
       },
       "current": {
-        "sessions": 296.0,
-        "transactions": 3.0,
-        "revenue": 220890.0,
-        "cvr_pct": 1.014
+        "sessions": 299.0,
+        "transactions": 2.0,
+        "revenue": 50340.0,
+        "cvr_pct": 0.669
       },
-      "sessions_change_pct": 97.33,
-      "session_delta": 146,
-      "transactions_delta": 3,
-      "cvr_change_pp": 1.014,
-      "revenue_delta": 220890.0
+      "sessions_change_pct": 84.57,
+      "session_delta": 137,
+      "transactions_delta": 1,
+      "cvr_change_pp": 0.052,
+      "revenue_delta": -120210.0
     },
     {
       "source_medium": "(not set) / (not set)",
       "previous": {
-        "sessions": 355.0,
+        "sessions": 324.0,
         "transactions": 1.0,
         "revenue": 482600.0,
-        "cvr_pct": 0.282
+        "cvr_pct": 0.309
       },
       "current": {
-        "sessions": 276.0,
+        "sessions": 289.0,
         "transactions": 2.0,
         "revenue": 128420.0,
-        "cvr_pct": 0.725
+        "cvr_pct": 0.692
       },
-      "sessions_change_pct": -22.25,
-      "session_delta": -79,
+      "sessions_change_pct": -10.8,
+      "session_delta": -35,
       "transactions_delta": 1,
-      "cvr_change_pp": 0.443,
+      "cvr_change_pp": 0.383,
       "revenue_delta": -354180.0
     },
     {
@@ -438,13 +438,13 @@
         "cvr_pct": null
       },
       "current": {
-        "sessions": 268.0,
+        "sessions": 269.0,
         "transactions": 0.0,
         "revenue": 0.0,
         "cvr_pct": 0.0
       },
       "sessions_change_pct": null,
-      "session_delta": 268,
+      "session_delta": 269,
       "transactions_delta": 0,
       "cvr_change_pp": null,
       "revenue_delta": 0.0
@@ -452,42 +452,42 @@
     {
       "source_medium": "naverbs / (not set)",
       "previous": {
-        "sessions": 186.0,
-        "transactions": 7.0,
-        "revenue": 1242370.0,
-        "cvr_pct": 3.763
+        "sessions": 194.0,
+        "transactions": 8.0,
+        "revenue": 1321900.0,
+        "cvr_pct": 4.124
       },
       "current": {
-        "sessions": 222.0,
-        "transactions": 4.0,
-        "revenue": 316160.0,
-        "cvr_pct": 1.802
+        "sessions": 215.0,
+        "transactions": 3.0,
+        "revenue": 236630.0,
+        "cvr_pct": 1.395
       },
-      "sessions_change_pct": 19.35,
-      "session_delta": 36,
-      "transactions_delta": -3,
-      "cvr_change_pp": -1.962,
-      "revenue_delta": -926210.0
+      "sessions_change_pct": 10.82,
+      "session_delta": 21,
+      "transactions_delta": -5,
+      "cvr_change_pp": -2.728,
+      "revenue_delta": -1085270.0
     },
     {
       "source_medium": "m.search.daum.net / referral",
       "previous": {
-        "sessions": 145.0,
+        "sessions": 154.0,
         "transactions": 3.0,
-        "revenue": 958530.0,
-        "cvr_pct": 2.069
+        "revenue": 856080.0,
+        "cvr_pct": 1.948
       },
       "current": {
-        "sessions": 188.0,
-        "transactions": 5.0,
-        "revenue": 662240.0,
-        "cvr_pct": 2.66
+        "sessions": 185.0,
+        "transactions": 4.0,
+        "revenue": 653490.0,
+        "cvr_pct": 2.162
       },
-      "sessions_change_pct": 29.66,
-      "session_delta": 43,
-      "transactions_delta": 2,
-      "cvr_change_pp": 0.591,
-      "revenue_delta": -296290.0
+      "sessions_change_pct": 20.13,
+      "session_delta": 31,
+      "transactions_delta": 1,
+      "cvr_change_pp": 0.214,
+      "revenue_delta": -202590.0
     },
     {
       "source_medium": "t.co / referral",
@@ -498,13 +498,13 @@
         "cvr_pct": null
       },
       "current": {
-        "sessions": 179.0,
+        "sessions": 181.0,
         "transactions": 0.0,
         "revenue": 0.0,
         "cvr_pct": 0.0
       },
       "sessions_change_pct": null,
-      "session_delta": 179,
+      "session_delta": 181,
       "transactions_delta": 0,
       "cvr_change_pp": null,
       "revenue_delta": 0.0
@@ -512,182 +512,182 @@
     {
       "source_medium": "m.search.naver.com / cpc",
       "previous": {
-        "sessions": 144.0,
+        "sessions": 142.0,
+        "transactions": 4.0,
+        "revenue": 679060.0,
+        "cvr_pct": 2.817
+      },
+      "current": {
+        "sessions": 161.0,
         "transactions": 3.0,
-        "revenue": 195060.0,
-        "cvr_pct": 2.083
+        "revenue": 230180.0,
+        "cvr_pct": 1.863
       },
-      "current": {
-        "sessions": 143.0,
-        "transactions": 4.0,
-        "revenue": 714180.0,
-        "cvr_pct": 2.797
-      },
-      "sessions_change_pct": -0.69,
-      "session_delta": -1,
-      "transactions_delta": 1,
-      "cvr_change_pp": 0.714,
-      "revenue_delta": 519120.0
-    },
-    {
-      "source_medium": "bing / organic",
-      "previous": {
-        "sessions": 159.0,
-        "transactions": 2.0,
-        "revenue": 107050.0,
-        "cvr_pct": 1.258
-      },
-      "current": {
-        "sessions": 141.0,
-        "transactions": 1.0,
-        "revenue": 14500.0,
-        "cvr_pct": 0.709
-      },
-      "sessions_change_pct": -11.32,
-      "session_delta": -18,
+      "sessions_change_pct": 13.38,
+      "session_delta": 19,
       "transactions_delta": -1,
-      "cvr_change_pp": -0.549,
-      "revenue_delta": -92550.0
-    },
-    {
-      "source_medium": "LMS_ECOM / (not set)",
-      "previous": {
-        "sessions": 79.0,
-        "transactions": 4.0,
-        "revenue": 153430.0,
-        "cvr_pct": 5.063
-      },
-      "current": {
-        "sessions": 137.0,
-        "transactions": 7.0,
-        "revenue": 284540.0,
-        "cvr_pct": 5.109
-      },
-      "sessions_change_pct": 73.42,
-      "session_delta": 58,
-      "transactions_delta": 3,
-      "cvr_change_pp": 0.046,
-      "revenue_delta": 131110.0
+      "cvr_change_pp": -0.954,
+      "revenue_delta": -448880.0
     },
     {
       "source_medium": "KAKAO_alimtalk / (not set)",
       "previous": {
-        "sessions": 92.0,
+        "sessions": 95.0,
         "transactions": 4.0,
         "revenue": 234530.0,
-        "cvr_pct": 4.348
+        "cvr_pct": 4.211
       },
       "current": {
-        "sessions": 135.0,
+        "sessions": 140.0,
         "transactions": 4.0,
         "revenue": 119070.0,
-        "cvr_pct": 2.963
+        "cvr_pct": 2.857
       },
-      "sessions_change_pct": 46.74,
-      "session_delta": 43,
+      "sessions_change_pct": 47.37,
+      "session_delta": 45,
       "transactions_delta": 0,
-      "cvr_change_pp": -1.385,
+      "cvr_change_pp": -1.353,
       "revenue_delta": -115460.0
+    },
+    {
+      "source_medium": "bing / organic",
+      "previous": {
+        "sessions": 165.0,
+        "transactions": 2.0,
+        "revenue": 107050.0,
+        "cvr_pct": 1.212
+      },
+      "current": {
+        "sessions": 134.0,
+        "transactions": 2.0,
+        "revenue": 588110.0,
+        "cvr_pct": 1.493
+      },
+      "sessions_change_pct": -18.79,
+      "session_delta": -31,
+      "transactions_delta": 0,
+      "cvr_change_pp": 0.28,
+      "revenue_delta": 481060.0
     },
     {
       "source_medium": "google / (not set)",
       "previous": {
-        "sessions": 118.0,
-        "transactions": 1.0,
-        "revenue": 172480.0,
-        "cvr_pct": 0.847
+        "sessions": 109.0,
+        "transactions": 2.0,
+        "revenue": 522040.0,
+        "cvr_pct": 1.835
       },
       "current": {
-        "sessions": 121.0,
+        "sessions": 125.0,
         "transactions": 3.0,
-        "revenue": 855600.0,
-        "cvr_pct": 2.479
+        "revenue": 769820.0,
+        "cvr_pct": 2.4
       },
-      "sessions_change_pct": 2.54,
-      "session_delta": 3,
-      "transactions_delta": 2,
-      "cvr_change_pp": 1.632,
-      "revenue_delta": 683120.0
+      "sessions_change_pct": 14.68,
+      "session_delta": 16,
+      "transactions_delta": 1,
+      "cvr_change_pp": 0.565,
+      "revenue_delta": 247780.0
     },
     {
       "source_medium": "meta / (not set)",
       "previous": {
         "sessions": 124.0,
-        "transactions": 1.0,
-        "revenue": 56450.0,
-        "cvr_pct": 0.806
+        "transactions": 2.0,
+        "revenue": 72450.0,
+        "cvr_pct": 1.613
       },
       "current": {
-        "sessions": 105.0,
+        "sessions": 98.0,
         "transactions": 2.0,
-        "revenue": 148300.0,
-        "cvr_pct": 1.905
+        "revenue": 445300.0,
+        "cvr_pct": 2.041
       },
-      "sessions_change_pct": -15.32,
-      "session_delta": -19,
-      "transactions_delta": 1,
-      "cvr_change_pp": 1.098,
-      "revenue_delta": 91850.0
+      "sessions_change_pct": -20.97,
+      "session_delta": -26,
+      "transactions_delta": 0,
+      "cvr_change_pp": 0.428,
+      "revenue_delta": 372850.0
+    },
+    {
+      "source_medium": "LMS_ECOM / (not set)",
+      "previous": {
+        "sessions": 124.0,
+        "transactions": 4.0,
+        "revenue": 153430.0,
+        "cvr_pct": 3.226
+      },
+      "current": {
+        "sessions": 96.0,
+        "transactions": 7.0,
+        "revenue": 284540.0,
+        "cvr_pct": 7.292
+      },
+      "sessions_change_pct": -22.58,
+      "session_delta": -28,
+      "transactions_delta": 3,
+      "cvr_change_pp": 4.066,
+      "revenue_delta": 131110.0
     },
     {
       "source_medium": "Data Not Available / Data Not Available",
       "previous": {
-        "sessions": 41.0,
+        "sessions": 53.0,
         "transactions": 0.0,
         "revenue": 0.0,
         "cvr_pct": 0.0
       },
       "current": {
-        "sessions": 88.0,
+        "sessions": 85.0,
         "transactions": 1.0,
         "revenue": 127170.0,
-        "cvr_pct": 1.136
+        "cvr_pct": 1.176
       },
-      "sessions_change_pct": 114.63,
-      "session_delta": 47,
+      "sessions_change_pct": 60.38,
+      "session_delta": 32,
       "transactions_delta": 1,
-      "cvr_change_pp": 1.136,
+      "cvr_change_pp": 1.176,
       "revenue_delta": 127170.0
     },
     {
       "source_medium": "Email_mkt / Email_mkt",
       "previous": {
-        "sessions": 84.0,
+        "sessions": 92.0,
         "transactions": 2.0,
-        "revenue": 116080.0,
-        "cvr_pct": 2.381
+        "revenue": 117730.0,
+        "cvr_pct": 2.174
       },
       "current": {
-        "sessions": 83.0,
-        "transactions": 4.0,
-        "revenue": 355700.0,
-        "cvr_pct": 4.819
+        "sessions": 79.0,
+        "transactions": 3.0,
+        "revenue": 294500.0,
+        "cvr_pct": 3.797
       },
-      "sessions_change_pct": -1.19,
-      "session_delta": -1,
-      "transactions_delta": 2,
-      "cvr_change_pp": 2.438,
-      "revenue_delta": 239620.0
+      "sessions_change_pct": -14.13,
+      "session_delta": -13,
+      "transactions_delta": 1,
+      "cvr_change_pp": 1.624,
+      "revenue_delta": 176770.0
     },
     {
       "source_medium": "m.blog.naver.com / referral",
       "previous": {
-        "sessions": 67.0,
+        "sessions": 73.0,
         "transactions": 0.0,
         "revenue": 0.0,
         "cvr_pct": 0.0
       },
       "current": {
-        "sessions": 78.0,
-        "transactions": 0.0,
-        "revenue": 0.0,
-        "cvr_pct": 0.0
+        "sessions": 76.0,
+        "transactions": 1.0,
+        "revenue": 55600.0,
+        "cvr_pct": 1.316
       },
-      "sessions_change_pct": 16.42,
-      "session_delta": 11,
-      "transactions_delta": 0,
-      "cvr_change_pp": 0.0,
-      "revenue_delta": 0.0
+      "sessions_change_pct": 4.11,
+      "session_delta": 3,
+      "transactions_delta": 1,
+      "cvr_change_pp": 1.316,
+      "revenue_delta": 55600.0
     },
     {
       "source_medium": "ntp.msn.com / referral",
@@ -698,33 +698,33 @@
         "cvr_pct": 0.0
       },
       "current": {
-        "sessions": 77.0,
-        "transactions": 0.0,
-        "revenue": 0.0,
-        "cvr_pct": 0.0
+        "sessions": 72.0,
+        "transactions": 1.0,
+        "revenue": 89000.0,
+        "cvr_pct": 1.389
       },
-      "sessions_change_pct": 2.67,
-      "session_delta": 2,
-      "transactions_delta": 0,
-      "cvr_change_pp": 0.0,
-      "revenue_delta": 0.0
+      "sessions_change_pct": -4.0,
+      "session_delta": -3,
+      "transactions_delta": 1,
+      "cvr_change_pp": 1.389,
+      "revenue_delta": 89000.0
     },
     {
       "source_medium": "mpointadmin.hyundaicard.com / referral",
       "previous": {
-        "sessions": 49.0,
+        "sessions": 54.0,
         "transactions": 0.0,
         "revenue": 0.0,
         "cvr_pct": 0.0
       },
       "current": {
-        "sessions": 60.0,
+        "sessions": 59.0,
         "transactions": 0.0,
         "revenue": 0.0,
         "cvr_pct": 0.0
       },
-      "sessions_change_pct": 22.45,
-      "session_delta": 11,
+      "sessions_change_pct": 9.26,
+      "session_delta": 5,
       "transactions_delta": 0,
       "cvr_change_pp": 0.0,
       "revenue_delta": 0.0
@@ -732,142 +732,42 @@
     {
       "source_medium": "EDM / (not set)",
       "previous": {
-        "sessions": 19.0,
+        "sessions": 18.0,
         "transactions": 0.0,
         "revenue": 0.0,
         "cvr_pct": 0.0
       },
       "current": {
-        "sessions": 52.0,
+        "sessions": 55.0,
         "transactions": 2.0,
         "revenue": 60400.0,
-        "cvr_pct": 3.846
+        "cvr_pct": 3.636
       },
-      "sessions_change_pct": 173.68,
-      "session_delta": 33,
+      "sessions_change_pct": 205.56,
+      "session_delta": 37,
       "transactions_delta": 2,
-      "cvr_change_pp": 3.846,
+      "cvr_change_pp": 3.636,
       "revenue_delta": 60400.0
     },
     {
       "source_medium": "Email_mkt / (not set)",
       "previous": {
-        "sessions": 19.0,
+        "sessions": 21.0,
         "transactions": 0.0,
         "revenue": 0.0,
         "cvr_pct": 0.0
       },
       "current": {
-        "sessions": 47.0,
-        "transactions": 0.0,
-        "revenue": 0.0,
-        "cvr_pct": 0.0
-      },
-      "sessions_change_pct": 147.37,
-      "session_delta": 28,
-      "transactions_delta": 0,
-      "cvr_change_pp": 0.0,
-      "revenue_delta": 0.0
-    },
-    {
-      "source_medium": "KAKAO_CH / (not set)",
-      "previous": {
-        "sessions": 101.0,
-        "transactions": 2.0,
-        "revenue": 128010.0,
-        "cvr_pct": 1.98
-      },
-      "current": {
-        "sessions": 46.0,
-        "transactions": 5.0,
-        "revenue": 149650.0,
-        "cvr_pct": 10.87
-      },
-      "sessions_change_pct": -54.46,
-      "session_delta": -55,
-      "transactions_delta": 3,
-      "cvr_change_pp": 8.889,
-      "revenue_delta": 21640.0
-    },
-    {
-      "source_medium": "kakao_coupon / kakao_coupon_welcom",
-      "previous": {
-        "sessions": 23.0,
-        "transactions": 2.0,
-        "revenue": 260850.0,
-        "cvr_pct": 8.696
-      },
-      "current": {
-        "sessions": 45.0,
-        "transactions": 5.0,
-        "revenue": 951930.0,
-        "cvr_pct": 11.111
-      },
-      "sessions_change_pct": 95.65,
-      "session_delta": 22,
-      "transactions_delta": 3,
-      "cvr_change_pp": 2.415,
-      "revenue_delta": 691080.0
-    },
-    {
-      "source_medium": "criteo / display",
-      "previous": {
-        "sessions": 41.0,
-        "transactions": 0.0,
-        "revenue": 0.0,
-        "cvr_pct": 0.0
-      },
-      "current": {
-        "sessions": 42.0,
-        "transactions": 0.0,
-        "revenue": 0.0,
-        "cvr_pct": 0.0
-      },
-      "sessions_change_pct": 2.44,
-      "session_delta": 1,
-      "transactions_delta": 0,
-      "cvr_change_pp": 0.0,
-      "revenue_delta": 0.0
-    },
-    {
-      "source_medium": "teams.public.onecdn.static.microsoft / referral",
-      "previous": {
         "sessions": 46.0,
         "transactions": 0.0,
         "revenue": 0.0,
         "cvr_pct": 0.0
       },
-      "current": {
-        "sessions": 40.0,
-        "transactions": 0.0,
-        "revenue": 0.0,
-        "cvr_pct": 0.0
-      },
-      "sessions_change_pct": -13.04,
-      "session_delta": -6,
+      "sessions_change_pct": 119.05,
+      "session_delta": 25,
       "transactions_delta": 0,
       "cvr_change_pp": 0.0,
       "revenue_delta": 0.0
-    },
-    {
-      "source_medium": "bit.ly / referral",
-      "previous": {
-        "sessions": 12.0,
-        "transactions": 1.0,
-        "revenue": 59000.0,
-        "cvr_pct": 8.333
-      },
-      "current": {
-        "sessions": 39.0,
-        "transactions": 4.0,
-        "revenue": 124030.0,
-        "cvr_pct": 10.256
-      },
-      "sessions_change_pct": 225.0,
-      "session_delta": 27,
-      "transactions_delta": 3,
-      "cvr_change_pp": 1.923,
-      "revenue_delta": 65030.0
     },
     {
       "source_medium": "facebook.com / referral",
@@ -878,44 +778,164 @@
         "cvr_pct": 0.0
       },
       "current": {
-        "sessions": 37.0,
+        "sessions": 45.0,
         "transactions": 0.0,
         "revenue": 0.0,
         "cvr_pct": 0.0
       },
-      "sessions_change_pct": -13.95,
-      "session_delta": -6,
+      "sessions_change_pct": 4.65,
+      "session_delta": 2,
       "transactions_delta": 0,
       "cvr_change_pp": 0.0,
       "revenue_delta": 0.0
     },
     {
-      "source_medium": "gemini.google.com / ai-assistant",
+      "source_medium": "m.facebook.com / referral",
       "previous": {
-        "sessions": 18.0,
+        "sessions": 69.0,
         "transactions": 0.0,
         "revenue": 0.0,
         "cvr_pct": 0.0
       },
       "current": {
-        "sessions": 30.0,
+        "sessions": 43.0,
         "transactions": 0.0,
         "revenue": 0.0,
         "cvr_pct": 0.0
       },
-      "sessions_change_pct": 66.67,
-      "session_delta": 12,
+      "sessions_change_pct": -37.68,
+      "session_delta": -26,
       "transactions_delta": 0,
       "cvr_change_pp": 0.0,
       "revenue_delta": 0.0
     },
     {
+      "source_medium": "kakao_coupon / kakao_coupon_welcom",
+      "previous": {
+        "sessions": 33.0,
+        "transactions": 5.0,
+        "revenue": 568090.0,
+        "cvr_pct": 15.152
+      },
+      "current": {
+        "sessions": 39.0,
+        "transactions": 2.0,
+        "revenue": 644690.0,
+        "cvr_pct": 5.128
+      },
+      "sessions_change_pct": 18.18,
+      "session_delta": 6,
+      "transactions_delta": -3,
+      "cvr_change_pp": -10.023,
+      "revenue_delta": 76600.0
+    },
+    {
+      "source_medium": "criteo / display",
+      "previous": {
+        "sessions": 47.0,
+        "transactions": 0.0,
+        "revenue": 0.0,
+        "cvr_pct": 0.0
+      },
+      "current": {
+        "sessions": 37.0,
+        "transactions": 0.0,
+        "revenue": 0.0,
+        "cvr_pct": 0.0
+      },
+      "sessions_change_pct": -21.28,
+      "session_delta": -10,
+      "transactions_delta": 0,
+      "cvr_change_pp": 0.0,
+      "revenue_delta": 0.0
+    },
+    {
+      "source_medium": "bit.ly / referral",
+      "previous": {
+        "sessions": 19.0,
+        "transactions": 2.0,
+        "revenue": 73000.0,
+        "cvr_pct": 10.526
+      },
+      "current": {
+        "sessions": 34.0,
+        "transactions": 3.0,
+        "revenue": 110030.0,
+        "cvr_pct": 8.824
+      },
+      "sessions_change_pct": 78.95,
+      "session_delta": 15,
+      "transactions_delta": 1,
+      "cvr_change_pp": -1.703,
+      "revenue_delta": 37030.0
+    },
+    {
+      "source_medium": "KAKAO_CH / (not set)",
+      "previous": {
+        "sessions": 86.0,
+        "transactions": 5.0,
+        "revenue": 231500.0,
+        "cvr_pct": 5.814
+      },
+      "current": {
+        "sessions": 29.0,
+        "transactions": 2.0,
+        "revenue": 46160.0,
+        "cvr_pct": 6.897
+      },
+      "sessions_change_pct": -66.28,
+      "session_delta": -57,
+      "transactions_delta": -3,
+      "cvr_change_pp": 1.083,
+      "revenue_delta": -185340.0
+    },
+    {
       "source_medium": "naver / (not set)",
       "previous": {
-        "sessions": 17.0,
+        "sessions": 16.0,
         "transactions": 1.0,
         "revenue": 153380.0,
-        "cvr_pct": 5.882
+        "cvr_pct": 6.25
+      },
+      "current": {
+        "sessions": 28.0,
+        "transactions": 1.0,
+        "revenue": 96100.0,
+        "cvr_pct": 3.571
+      },
+      "sessions_change_pct": 75.0,
+      "session_delta": 12,
+      "transactions_delta": 0,
+      "cvr_change_pp": -2.679,
+      "revenue_delta": -57280.0
+    },
+    {
+      "source_medium": "gemini.google.com / ai-assistant",
+      "previous": {
+        "sessions": 23.0,
+        "transactions": 0.0,
+        "revenue": 0.0,
+        "cvr_pct": 0.0
+      },
+      "current": {
+        "sessions": 28.0,
+        "transactions": 0.0,
+        "revenue": 0.0,
+        "cvr_pct": 0.0
+      },
+      "sessions_change_pct": 21.74,
+      "session_delta": 5,
+      "transactions_delta": 0,
+      "cvr_change_pp": 0.0,
+      "revenue_delta": 0.0
+    },
+    {
+      "source_medium": "l.instagram.com / referral",
+      "previous": {
+        "sessions": 24.0,
+        "transactions": 1.0,
+        "revenue": 102600.0,
+        "cvr_pct": 4.167
       },
       "current": {
         "sessions": 27.0,
@@ -923,31 +943,11 @@
         "revenue": 0.0,
         "cvr_pct": 0.0
       },
-      "sessions_change_pct": 58.82,
-      "session_delta": 10,
+      "sessions_change_pct": 12.5,
+      "session_delta": 3,
       "transactions_delta": -1,
-      "cvr_change_pp": -5.882,
-      "revenue_delta": -153380.0
-    },
-    {
-      "source_medium": "m.facebook.com / referral",
-      "previous": {
-        "sessions": 67.0,
-        "transactions": 0.0,
-        "revenue": 0.0,
-        "cvr_pct": 0.0
-      },
-      "current": {
-        "sessions": 26.0,
-        "transactions": 0.0,
-        "revenue": 0.0,
-        "cvr_pct": 0.0
-      },
-      "sessions_change_pct": -61.19,
-      "session_delta": -41,
-      "transactions_delta": 0,
-      "cvr_change_pp": 0.0,
-      "revenue_delta": 0.0
+      "cvr_change_pp": -4.167,
+      "revenue_delta": -102600.0
     },
     {
       "source_medium": "m.place.naver.com / referral",
@@ -958,73 +958,53 @@
         "cvr_pct": 0.0
       },
       "current": {
-        "sessions": 25.0,
+        "sessions": 26.0,
         "transactions": 0.0,
         "revenue": 0.0,
         "cvr_pct": 0.0
       },
-      "sessions_change_pct": 38.89,
-      "session_delta": 7,
+      "sessions_change_pct": 44.44,
+      "session_delta": 8,
       "transactions_delta": 0,
       "cvr_change_pp": 0.0,
       "revenue_delta": 0.0
     },
     {
-      "source_medium": "l.instagram.com / referral",
+      "source_medium": "teams.public.onecdn.static.microsoft / referral",
       "previous": {
-        "sessions": 29.0,
-        "transactions": 1.0,
-        "revenue": 102600.0,
-        "cvr_pct": 3.448
-      },
-      "current": {
-        "sessions": 21.0,
+        "sessions": 60.0,
         "transactions": 0.0,
         "revenue": 0.0,
         "cvr_pct": 0.0
       },
-      "sessions_change_pct": -27.59,
-      "session_delta": -8,
-      "transactions_delta": -1,
-      "cvr_change_pp": -3.448,
-      "revenue_delta": -102600.0
-    },
-    {
-      "source_medium": "naver.com / referral",
-      "previous": {
-        "sessions": 12.0,
-        "transactions": 1.0,
-        "revenue": 272070.0,
-        "cvr_pct": 8.333
-      },
       "current": {
-        "sessions": 21.0,
+        "sessions": 25.0,
         "transactions": 0.0,
         "revenue": 0.0,
         "cvr_pct": 0.0
       },
-      "sessions_change_pct": 75.0,
-      "session_delta": 9,
-      "transactions_delta": -1,
-      "cvr_change_pp": -8.333,
-      "revenue_delta": -272070.0
+      "sessions_change_pct": -58.33,
+      "session_delta": -35,
+      "transactions_delta": 0,
+      "cvr_change_pp": 0.0,
+      "revenue_delta": 0.0
     },
     {
       "source_medium": "Facebook / banner",
       "previous": {
-        "sessions": 46.0,
+        "sessions": 47.0,
         "transactions": 0.0,
         "revenue": 0.0,
         "cvr_pct": 0.0
       },
       "current": {
-        "sessions": 20.0,
+        "sessions": 19.0,
         "transactions": 0.0,
         "revenue": 0.0,
         "cvr_pct": 0.0
       },
-      "sessions_change_pct": -56.52,
-      "session_delta": -26,
+      "sessions_change_pct": -59.57,
+      "session_delta": -28,
       "transactions_delta": 0,
       "cvr_change_pp": 0.0,
       "revenue_delta": 0.0
@@ -1032,19 +1012,19 @@
     {
       "source_medium": "KAKAO_CH / referral",
       "previous": {
-        "sessions": 35.0,
+        "sessions": 18.0,
         "transactions": 0.0,
         "revenue": 0.0,
         "cvr_pct": 0.0
       },
       "current": {
-        "sessions": 20.0,
+        "sessions": 18.0,
         "transactions": 0.0,
         "revenue": 0.0,
         "cvr_pct": 0.0
       },
-      "sessions_change_pct": -42.86,
-      "session_delta": -15,
+      "sessions_change_pct": 0.0,
+      "session_delta": 0,
       "transactions_delta": 0,
       "cvr_change_pp": 0.0,
       "revenue_delta": 0.0
@@ -1052,47 +1032,67 @@
     {
       "source_medium": "link.naver.com / referral",
       "previous": {
-        "sessions": 13.0,
-        "transactions": 1.0,
-        "revenue": 122670.0,
-        "cvr_pct": 7.692
-      },
-      "current": {
-        "sessions": 20.0,
-        "transactions": 0.0,
-        "revenue": 0.0,
-        "cvr_pct": 0.0
-      },
-      "sessions_change_pct": 53.85,
-      "session_delta": 7,
-      "transactions_delta": -1,
-      "cvr_change_pp": -7.692,
-      "revenue_delta": -122670.0
-    },
-    {
-      "source_medium": "namu.wiki / referral",
-      "previous": {
-        "sessions": 19.0,
-        "transactions": 0.0,
-        "revenue": 0.0,
-        "cvr_pct": 0.0
-      },
-      "current": {
         "sessions": 17.0,
         "transactions": 0.0,
         "revenue": 0.0,
         "cvr_pct": 0.0
       },
-      "sessions_change_pct": -10.53,
-      "session_delta": -2,
+      "current": {
+        "sessions": 18.0,
+        "transactions": 0.0,
+        "revenue": 0.0,
+        "cvr_pct": 0.0
+      },
+      "sessions_change_pct": 5.88,
+      "session_delta": 1,
       "transactions_delta": 0,
       "cvr_change_pp": 0.0,
       "revenue_delta": 0.0
     },
     {
-      "source_medium": "pcmap.place.naver.com / referral",
+      "source_medium": "naver.com / referral",
       "previous": {
-        "sessions": 13.0,
+        "sessions": 15.0,
+        "transactions": 1.0,
+        "revenue": 272070.0,
+        "cvr_pct": 6.667
+      },
+      "current": {
+        "sessions": 18.0,
+        "transactions": 0.0,
+        "revenue": 0.0,
+        "cvr_pct": 0.0
+      },
+      "sessions_change_pct": 20.0,
+      "session_delta": 3,
+      "transactions_delta": -1,
+      "cvr_change_pp": -6.667,
+      "revenue_delta": -272070.0
+    },
+    {
+      "source_medium": "m.keep.naver.com / referral",
+      "previous": {
+        "sessions": 11.0,
+        "transactions": 0.0,
+        "revenue": 0.0,
+        "cvr_pct": 0.0
+      },
+      "current": {
+        "sessions": 16.0,
+        "transactions": 1.0,
+        "revenue": 21020.0,
+        "cvr_pct": 6.25
+      },
+      "sessions_change_pct": 45.45,
+      "session_delta": 5,
+      "transactions_delta": 1,
+      "cvr_change_pp": 6.25,
+      "revenue_delta": 21020.0
+    },
+    {
+      "source_medium": "meta / social",
+      "previous": {
+        "sessions": 8.0,
         "transactions": 0.0,
         "revenue": 0.0,
         "cvr_pct": 0.0
@@ -1103,8 +1103,28 @@
         "revenue": 0.0,
         "cvr_pct": 0.0
       },
-      "sessions_change_pct": 15.38,
-      "session_delta": 2,
+      "sessions_change_pct": 87.5,
+      "session_delta": 7,
+      "transactions_delta": 0,
+      "cvr_change_pp": 0.0,
+      "revenue_delta": 0.0
+    },
+    {
+      "source_medium": "namu.wiki / referral",
+      "previous": {
+        "sessions": 19.0,
+        "transactions": 0.0,
+        "revenue": 0.0,
+        "cvr_pct": 0.0
+      },
+      "current": {
+        "sessions": 15.0,
+        "transactions": 0.0,
+        "revenue": 0.0,
+        "cvr_pct": 0.0
+      },
+      "sessions_change_pct": -21.05,
+      "session_delta": -4,
       "transactions_delta": 0,
       "cvr_change_pp": 0.0,
       "revenue_delta": 0.0
@@ -1130,7 +1150,7 @@
       "revenue_delta": 0.0
     },
     {
-      "source_medium": "m.keep.naver.com / referral",
+      "source_medium": "bing / cpc",
       "previous": {
         "sessions": 10.0,
         "transactions": 0.0,
@@ -1139,20 +1159,20 @@
       },
       "current": {
         "sessions": 14.0,
-        "transactions": 1.0,
-        "revenue": 21020.0,
-        "cvr_pct": 7.143
+        "transactions": 0.0,
+        "revenue": 0.0,
+        "cvr_pct": 0.0
       },
       "sessions_change_pct": 40.0,
       "session_delta": 4,
-      "transactions_delta": 1,
-      "cvr_change_pp": 7.143,
-      "revenue_delta": 21020.0
+      "transactions_delta": 0,
+      "cvr_change_pp": 0.0,
+      "revenue_delta": 0.0
     },
     {
-      "source_medium": "kakao_coupon / (not set)",
+      "source_medium": "pcmap.place.naver.com / referral",
       "previous": {
-        "sessions": 7.0,
+        "sessions": 15.0,
         "transactions": 0.0,
         "revenue": 0.0,
         "cvr_pct": 0.0
@@ -1163,34 +1183,34 @@
         "revenue": 0.0,
         "cvr_pct": 0.0
       },
-      "sessions_change_pct": 100.0,
-      "session_delta": 7,
+      "sessions_change_pct": -6.67,
+      "session_delta": -1,
       "transactions_delta": 0,
       "cvr_change_pp": 0.0,
       "revenue_delta": 0.0
     },
     {
-      "source_medium": "weberp.columbia.com / referral",
+      "source_medium": "kakao / da",
       "previous": {
-        "sessions": 11.0,
-        "transactions": 0.0,
-        "revenue": 0.0,
-        "cvr_pct": 0.0
+        "sessions": 12.0,
+        "transactions": 1.0,
+        "revenue": 291400.0,
+        "cvr_pct": 8.333
       },
       "current": {
-        "sessions": 14.0,
-        "transactions": 0.0,
-        "revenue": 0.0,
-        "cvr_pct": 0.0
+        "sessions": 13.0,
+        "transactions": 1.0,
+        "revenue": 143200.0,
+        "cvr_pct": 7.692
       },
-      "sessions_change_pct": 27.27,
-      "session_delta": 3,
+      "sessions_change_pct": 8.33,
+      "session_delta": 1,
       "transactions_delta": 0,
-      "cvr_change_pp": 0.0,
-      "revenue_delta": 0.0
+      "cvr_change_pp": -0.641,
+      "revenue_delta": -148200.0
     },
     {
-      "source_medium": "bing / cpc",
+      "source_medium": "daum / cpc",
       "previous": {
         "sessions": 9.0,
         "transactions": 0.0,
@@ -1210,121 +1230,41 @@
       "revenue_delta": 0.0
     },
     {
-      "source_medium": "google / pmax",
-      "previous": {
-        "sessions": 6.0,
-        "transactions": 0.0,
-        "revenue": 0.0,
-        "cvr_pct": 0.0
-      },
-      "current": {
-        "sessions": 13.0,
-        "transactions": 0.0,
-        "revenue": 0.0,
-        "cvr_pct": 0.0
-      },
-      "sessions_change_pct": 116.67,
-      "session_delta": 7,
-      "transactions_delta": 0,
-      "cvr_change_pp": 0.0,
-      "revenue_delta": 0.0
-    },
-    {
-      "source_medium": "youtube.com / referral",
-      "previous": {
-        "sessions": 22.0,
-        "transactions": 0.0,
-        "revenue": 0.0,
-        "cvr_pct": 0.0
-      },
-      "current": {
-        "sessions": 12.0,
-        "transactions": 0.0,
-        "revenue": 0.0,
-        "cvr_pct": 0.0
-      },
-      "sessions_change_pct": -45.45,
-      "session_delta": -10,
-      "transactions_delta": 0,
-      "cvr_change_pp": 0.0,
-      "revenue_delta": 0.0
-    },
-    {
       "source_medium": "m.search.daum.net / cpc",
       "previous": {
-        "sessions": 6.0,
+        "sessions": 5.0,
         "transactions": 0.0,
         "revenue": 0.0,
         "cvr_pct": 0.0
       },
       "current": {
-        "sessions": 11.0,
-        "transactions": 0.0,
-        "revenue": 0.0,
-        "cvr_pct": 0.0
-      },
-      "sessions_change_pct": 83.33,
-      "session_delta": 5,
-      "transactions_delta": 0,
-      "cvr_change_pp": 0.0,
-      "revenue_delta": 0.0
-    },
-    {
-      "source_medium": "meta / social",
-      "previous": {
         "sessions": 13.0,
         "transactions": 0.0,
         "revenue": 0.0,
         "cvr_pct": 0.0
       },
-      "current": {
-        "sessions": 11.0,
-        "transactions": 0.0,
-        "revenue": 0.0,
-        "cvr_pct": 0.0
-      },
-      "sessions_change_pct": -15.38,
-      "session_delta": -2,
+      "sessions_change_pct": 160.0,
+      "session_delta": 8,
       "transactions_delta": 0,
       "cvr_change_pp": 0.0,
       "revenue_delta": 0.0
-    },
-    {
-      "source_medium": "kakao / da",
-      "previous": {
-        "sessions": 19.0,
-        "transactions": 1.0,
-        "revenue": 291400.0,
-        "cvr_pct": 5.263
-      },
-      "current": {
-        "sessions": 10.0,
-        "transactions": 1.0,
-        "revenue": 143200.0,
-        "cvr_pct": 10.0
-      },
-      "sessions_change_pct": -47.37,
-      "session_delta": -9,
-      "transactions_delta": 0,
-      "cvr_change_pp": 4.737,
-      "revenue_delta": -148200.0
     },
     {
       "source_medium": "columbiamall.co.kr / referral",
       "previous": {
-        "sessions": 4.0,
+        "sessions": 6.0,
         "transactions": 0.0,
         "revenue": 0.0,
         "cvr_pct": 0.0
       },
       "current": {
-        "sessions": 9.0,
+        "sessions": 10.0,
         "transactions": 0.0,
         "revenue": 0.0,
         "cvr_pct": 0.0
       },
-      "sessions_change_pct": 125.0,
-      "session_delta": 5,
+      "sessions_change_pct": 66.67,
+      "session_delta": 4,
       "transactions_delta": 0,
       "cvr_change_pp": 0.0,
       "revenue_delta": 0.0
@@ -1338,13 +1278,33 @@
         "cvr_pct": 0.0
       },
       "current": {
-        "sessions": 9.0,
+        "sessions": 10.0,
         "transactions": 0.0,
         "revenue": 0.0,
         "cvr_pct": 0.0
       },
-      "sessions_change_pct": 12.5,
-      "session_delta": 1,
+      "sessions_change_pct": 25.0,
+      "session_delta": 2,
+      "transactions_delta": 0,
+      "cvr_change_pp": 0.0,
+      "revenue_delta": 0.0
+    },
+    {
+      "source_medium": "kakao_coupon / (not set)",
+      "previous": {
+        "sessions": 12.0,
+        "transactions": 0.0,
+        "revenue": 0.0,
+        "cvr_pct": 0.0
+      },
+      "current": {
+        "sessions": 10.0,
+        "transactions": 0.0,
+        "revenue": 0.0,
+        "cvr_pct": 0.0
+      },
+      "sessions_change_pct": -16.67,
+      "session_delta": -2,
       "transactions_delta": 0,
       "cvr_change_pp": 0.0,
       "revenue_delta": 0.0
@@ -1370,6 +1330,46 @@
       "revenue_delta": 0.0
     },
     {
+      "source_medium": "google / pmax",
+      "previous": {
+        "sessions": 10.0,
+        "transactions": 0.0,
+        "revenue": 0.0,
+        "cvr_pct": 0.0
+      },
+      "current": {
+        "sessions": 9.0,
+        "transactions": 0.0,
+        "revenue": 0.0,
+        "cvr_pct": 0.0
+      },
+      "sessions_change_pct": -10.0,
+      "session_delta": -1,
+      "transactions_delta": 0,
+      "cvr_change_pp": 0.0,
+      "revenue_delta": 0.0
+    },
+    {
+      "source_medium": "weberp.columbia.com / referral",
+      "previous": {
+        "sessions": 13.0,
+        "transactions": 0.0,
+        "revenue": 0.0,
+        "cvr_pct": 0.0
+      },
+      "current": {
+        "sessions": 9.0,
+        "transactions": 0.0,
+        "revenue": 0.0,
+        "cvr_pct": 0.0
+      },
+      "sessions_change_pct": -30.77,
+      "session_delta": -4,
+      "transactions_delta": 0,
+      "cvr_change_pp": 0.0,
+      "revenue_delta": 0.0
+    },
+    {
       "source_medium": "META_BD / META_BD",
       "previous": {
         "sessions": 15.0,
@@ -1390,9 +1390,9 @@
       "revenue_delta": -162970.0
     },
     {
-      "source_medium": "daum / cpc",
+      "source_medium": "columbiasportswear.ch / referral",
       "previous": {
-        "sessions": 16.0,
+        "sessions": 5.0,
         "transactions": 0.0,
         "revenue": 0.0,
         "cvr_pct": 0.0
@@ -1403,8 +1403,8 @@
         "revenue": 0.0,
         "cvr_pct": 0.0
       },
-      "sessions_change_pct": -50.0,
-      "session_delta": -8,
+      "sessions_change_pct": 60.0,
+      "session_delta": 3,
       "transactions_delta": 0,
       "cvr_change_pp": 0.0,
       "revenue_delta": 0.0
@@ -1430,12 +1430,12 @@
       "revenue_delta": 0.0
     },
     {
-      "source_medium": "search.shopping.naver.com / referral",
+      "source_medium": "naver / shopping_ad",
       "previous": {
-        "sessions": 37.0,
-        "transactions": 1.0,
-        "revenue": 71980.0,
-        "cvr_pct": 2.703
+        "sessions": 20.0,
+        "transactions": 0.0,
+        "revenue": 0.0,
+        "cvr_pct": 0.0
       },
       "current": {
         "sessions": 8.0,
@@ -1443,48 +1443,8 @@
         "revenue": 0.0,
         "cvr_pct": 0.0
       },
-      "sessions_change_pct": -78.38,
-      "session_delta": -29,
-      "transactions_delta": -1,
-      "cvr_change_pp": -2.703,
-      "revenue_delta": -71980.0
-    },
-    {
-      "source_medium": "blog.naver.com / referral",
-      "previous": {
-        "sessions": 12.0,
-        "transactions": 2.0,
-        "revenue": 1331980.0,
-        "cvr_pct": 16.667
-      },
-      "current": {
-        "sessions": 7.0,
-        "transactions": 0.0,
-        "revenue": 0.0,
-        "cvr_pct": 0.0
-      },
-      "sessions_change_pct": -41.67,
-      "session_delta": -5,
-      "transactions_delta": -2,
-      "cvr_change_pp": -16.667,
-      "revenue_delta": -1331980.0
-    },
-    {
-      "source_medium": "columbiasportswear.ch / referral",
-      "previous": {
-        "sessions": 5.0,
-        "transactions": 0.0,
-        "revenue": 0.0,
-        "cvr_pct": 0.0
-      },
-      "current": {
-        "sessions": 7.0,
-        "transactions": 0.0,
-        "revenue": 0.0,
-        "cvr_pct": 0.0
-      },
-      "sessions_change_pct": 40.0,
-      "session_delta": 2,
+      "sessions_change_pct": -60.0,
+      "session_delta": -12,
       "transactions_delta": 0,
       "cvr_change_pp": 0.0,
       "revenue_delta": 0.0
@@ -1492,10 +1452,30 @@
     {
       "source_medium": "inhouse_purchase / inhouse_purchase",
       "previous": {
-        "sessions": 6.0,
+        "sessions": 8.0,
         "transactions": 0.0,
         "revenue": 0.0,
         "cvr_pct": 0.0
+      },
+      "current": {
+        "sessions": 7.0,
+        "transactions": 0.0,
+        "revenue": 0.0,
+        "cvr_pct": 0.0
+      },
+      "sessions_change_pct": -12.5,
+      "session_delta": -1,
+      "transactions_delta": 0,
+      "cvr_change_pp": 0.0,
+      "revenue_delta": 0.0
+    },
+    {
+      "source_medium": "instagram.com / referral",
+      "previous": {
+        "sessions": 6.0,
+        "transactions": 1.0,
+        "revenue": 215200.0,
+        "cvr_pct": 16.667
       },
       "current": {
         "sessions": 7.0,
@@ -1505,34 +1485,34 @@
       },
       "sessions_change_pct": 16.67,
       "session_delta": 1,
+      "transactions_delta": -1,
+      "cvr_change_pp": -16.667,
+      "revenue_delta": -215200.0
+    },
+    {
+      "source_medium": "search.shopping.naver.com / referral",
+      "previous": {
+        "sessions": 19.0,
+        "transactions": 0.0,
+        "revenue": 0.0,
+        "cvr_pct": 0.0
+      },
+      "current": {
+        "sessions": 7.0,
+        "transactions": 0.0,
+        "revenue": 0.0,
+        "cvr_pct": 0.0
+      },
+      "sessions_change_pct": -63.16,
+      "session_delta": -12,
       "transactions_delta": 0,
       "cvr_change_pp": 0.0,
       "revenue_delta": 0.0
     },
     {
-      "source_medium": "instagram.com / referral",
+      "source_medium": "youtube.com / referral",
       "previous": {
-        "sessions": 5.0,
-        "transactions": 1.0,
-        "revenue": 215200.0,
-        "cvr_pct": 20.0
-      },
-      "current": {
-        "sessions": 7.0,
-        "transactions": 0.0,
-        "revenue": 0.0,
-        "cvr_pct": 0.0
-      },
-      "sessions_change_pct": 40.0,
-      "session_delta": 2,
-      "transactions_delta": -1,
-      "cvr_change_pp": -20.0,
-      "revenue_delta": -215200.0
-    },
-    {
-      "source_medium": "place.map.kakao.com / referral",
-      "previous": {
-        "sessions": 1.0,
+        "sessions": 29.0,
         "transactions": 0.0,
         "revenue": 0.0,
         "cvr_pct": 0.0
@@ -1543,10 +1523,90 @@
         "revenue": 0.0,
         "cvr_pct": 0.0
       },
-      "sessions_change_pct": 600.0,
-      "session_delta": 6,
+      "sessions_change_pct": -75.86,
+      "session_delta": -22,
       "transactions_delta": 0,
       "cvr_change_pp": 0.0,
+      "revenue_delta": 0.0
+    },
+    {
+      "source_medium": "m.naver.com / referral",
+      "previous": {
+        "sessions": 8.0,
+        "transactions": 1.0,
+        "revenue": 268500.0,
+        "cvr_pct": 12.5
+      },
+      "current": {
+        "sessions": 6.0,
+        "transactions": 1.0,
+        "revenue": 118200.0,
+        "cvr_pct": 16.667
+      },
+      "sessions_change_pct": -25.0,
+      "session_delta": -2,
+      "transactions_delta": 0,
+      "cvr_change_pp": 4.167,
+      "revenue_delta": -150300.0
+    },
+    {
+      "source_medium": "blog.naver.com / referral",
+      "previous": {
+        "sessions": 11.0,
+        "transactions": 2.0,
+        "revenue": 1331980.0,
+        "cvr_pct": 18.182
+      },
+      "current": {
+        "sessions": 6.0,
+        "transactions": 0.0,
+        "revenue": 0.0,
+        "cvr_pct": 0.0
+      },
+      "sessions_change_pct": -45.45,
+      "session_delta": -5,
+      "transactions_delta": -2,
+      "cvr_change_pp": -18.182,
+      "revenue_delta": -1331980.0
+    },
+    {
+      "source_medium": "dev.columbia.ngrok.app / referral",
+      "previous": {
+        "sessions": 2.0,
+        "transactions": 0.0,
+        "revenue": 0.0,
+        "cvr_pct": 0.0
+      },
+      "current": {
+        "sessions": 6.0,
+        "transactions": 0.0,
+        "revenue": 0.0,
+        "cvr_pct": 0.0
+      },
+      "sessions_change_pct": 200.0,
+      "session_delta": 4,
+      "transactions_delta": 0,
+      "cvr_change_pp": 0.0,
+      "revenue_delta": 0.0
+    },
+    {
+      "source_medium": "m.dcinside.com / referral",
+      "previous": {
+        "sessions": 0.0,
+        "transactions": 0.0,
+        "revenue": 0.0,
+        "cvr_pct": null
+      },
+      "current": {
+        "sessions": 6.0,
+        "transactions": 0.0,
+        "revenue": 0.0,
+        "cvr_pct": 0.0
+      },
+      "sessions_change_pct": null,
+      "session_delta": 6,
+      "transactions_delta": 0,
+      "cvr_change_pp": null,
       "revenue_delta": 0.0
     },
     {
@@ -1558,13 +1618,33 @@
         "cvr_pct": 0.0
       },
       "current": {
-        "sessions": 7.0,
+        "sessions": 6.0,
         "transactions": 0.0,
         "revenue": 0.0,
         "cvr_pct": 0.0
       },
-      "sessions_change_pct": -22.22,
-      "session_delta": -2,
+      "sessions_change_pct": -33.33,
+      "session_delta": -3,
+      "transactions_delta": 0,
+      "cvr_change_pp": 0.0,
+      "revenue_delta": 0.0
+    },
+    {
+      "source_medium": "KAKAO_FridnsTalk / KAKAO_FridnsTalk",
+      "previous": {
+        "sessions": 4.0,
+        "transactions": 0.0,
+        "revenue": 0.0,
+        "cvr_pct": 0.0
+      },
+      "current": {
+        "sessions": 5.0,
+        "transactions": 0.0,
+        "revenue": 0.0,
+        "cvr_pct": 0.0
+      },
+      "sessions_change_pct": 25.0,
+      "session_delta": 1,
       "transactions_delta": 0,
       "cvr_change_pp": 0.0,
       "revenue_delta": 0.0
@@ -1572,62 +1652,42 @@
     {
       "source_medium": "KAKAO_chatbot / KAKAO_chatbot",
       "previous": {
-        "sessions": 8.0,
+        "sessions": 9.0,
         "transactions": 0.0,
         "revenue": 0.0,
         "cvr_pct": 0.0
-      },
-      "current": {
-        "sessions": 6.0,
-        "transactions": 0.0,
-        "revenue": 0.0,
-        "cvr_pct": 0.0
-      },
-      "sessions_change_pct": -25.0,
-      "session_delta": -2,
-      "transactions_delta": 0,
-      "cvr_change_pp": 0.0,
-      "revenue_delta": 0.0
-    },
-    {
-      "source_medium": "dev.columbia.ngrok.app / referral",
-      "previous": {
-        "sessions": 3.0,
-        "transactions": 0.0,
-        "revenue": 0.0,
-        "cvr_pct": 0.0
-      },
-      "current": {
-        "sessions": 6.0,
-        "transactions": 0.0,
-        "revenue": 0.0,
-        "cvr_pct": 0.0
-      },
-      "sessions_change_pct": 100.0,
-      "session_delta": 3,
-      "transactions_delta": 0,
-      "cvr_change_pp": 0.0,
-      "revenue_delta": 0.0
-    },
-    {
-      "source_medium": "m.naver.com / referral",
-      "previous": {
-        "sessions": 10.0,
-        "transactions": 2.0,
-        "revenue": 492960.0,
-        "cvr_pct": 20.0
       },
       "current": {
         "sessions": 5.0,
-        "transactions": 1.0,
-        "revenue": 118200.0,
-        "cvr_pct": 20.0
+        "transactions": 0.0,
+        "revenue": 0.0,
+        "cvr_pct": 0.0
       },
-      "sessions_change_pct": -50.0,
-      "session_delta": -5,
-      "transactions_delta": -1,
+      "sessions_change_pct": -44.44,
+      "session_delta": -4,
+      "transactions_delta": 0,
       "cvr_change_pp": 0.0,
-      "revenue_delta": -374760.0
+      "revenue_delta": 0.0
+    },
+    {
+      "source_medium": "LMS_ECOM / LMS-ECOM",
+      "previous": {
+        "sessions": 0.0,
+        "transactions": 0.0,
+        "revenue": 0.0,
+        "cvr_pct": null
+      },
+      "current": {
+        "sessions": 5.0,
+        "transactions": 0.0,
+        "revenue": 0.0,
+        "cvr_pct": 0.0
+      },
+      "sessions_change_pct": null,
+      "session_delta": 5,
+      "transactions_delta": 0,
+      "cvr_change_pp": null,
+      "revenue_delta": 0.0
     },
     {
       "source_medium": "benz / partnership",
@@ -1650,9 +1710,9 @@
       "revenue_delta": 0.0
     },
     {
-      "source_medium": "m.danawa.com / referral",
+      "source_medium": "chatgpt.com / referral",
       "previous": {
-        "sessions": 6.0,
+        "sessions": 2.0,
         "transactions": 0.0,
         "revenue": 0.0,
         "cvr_pct": 0.0
@@ -1663,14 +1723,54 @@
         "revenue": 0.0,
         "cvr_pct": 0.0
       },
-      "sessions_change_pct": -16.67,
-      "session_delta": -1,
+      "sessions_change_pct": 150.0,
+      "session_delta": 3,
       "transactions_delta": 0,
       "cvr_change_pp": 0.0,
       "revenue_delta": 0.0
     },
     {
-      "source_medium": "m.dcinside.com / referral",
+      "source_medium": "yahoo / organic",
+      "previous": {
+        "sessions": 12.0,
+        "transactions": 0.0,
+        "revenue": 0.0,
+        "cvr_pct": 0.0
+      },
+      "current": {
+        "sessions": 5.0,
+        "transactions": 0.0,
+        "revenue": 0.0,
+        "cvr_pct": 0.0
+      },
+      "sessions_change_pct": -58.33,
+      "session_delta": -7,
+      "transactions_delta": 0,
+      "cvr_change_pp": 0.0,
+      "revenue_delta": 0.0
+    },
+    {
+      "source_medium": "laptop-th05442t.tailbde1a6.ts.net / referral",
+      "previous": {
+        "sessions": 7.0,
+        "transactions": 1.0,
+        "revenue": 186550.0,
+        "cvr_pct": 14.286
+      },
+      "current": {
+        "sessions": 4.0,
+        "transactions": 1.0,
+        "revenue": 91080.0,
+        "cvr_pct": 25.0
+      },
+      "sessions_change_pct": -42.86,
+      "session_delta": -3,
+      "transactions_delta": 0,
+      "cvr_change_pp": 10.714,
+      "revenue_delta": -95470.0
+    },
+    {
+      "source_medium": "42dot.atlassian.net / referral",
       "previous": {
         "sessions": 0.0,
         "transactions": 0.0,
@@ -1678,84 +1778,24 @@
         "cvr_pct": null
       },
       "current": {
-        "sessions": 5.0,
+        "sessions": 4.0,
         "transactions": 0.0,
         "revenue": 0.0,
         "cvr_pct": 0.0
       },
       "sessions_change_pct": null,
-      "session_delta": 5,
+      "session_delta": 4,
       "transactions_delta": 0,
       "cvr_change_pp": null,
       "revenue_delta": 0.0
     },
     {
-      "source_medium": "naver / shopping_ad",
-      "previous": {
-        "sessions": 18.0,
-        "transactions": 0.0,
-        "revenue": 0.0,
-        "cvr_pct": 0.0
-      },
-      "current": {
-        "sessions": 5.0,
-        "transactions": 0.0,
-        "revenue": 0.0,
-        "cvr_pct": 0.0
-      },
-      "sessions_change_pct": -72.22,
-      "session_delta": -13,
-      "transactions_delta": 0,
-      "cvr_change_pp": 0.0,
-      "revenue_delta": 0.0
-    },
-    {
       "source_medium": "IGShopping / Social",
       "previous": {
-        "sessions": 8.0,
+        "sessions": 5.0,
         "transactions": 1.0,
         "revenue": 22000.0,
-        "cvr_pct": 12.5
-      },
-      "current": {
-        "sessions": 4.0,
-        "transactions": 0.0,
-        "revenue": 0.0,
-        "cvr_pct": 0.0
-      },
-      "sessions_change_pct": -50.0,
-      "session_delta": -4,
-      "transactions_delta": -1,
-      "cvr_change_pp": -12.5,
-      "revenue_delta": -22000.0
-    },
-    {
-      "source_medium": "KAKAO_FridnsTalk / KAKAO_FridnsTalk",
-      "previous": {
-        "sessions": 11.0,
-        "transactions": 0.0,
-        "revenue": 0.0,
-        "cvr_pct": 0.0
-      },
-      "current": {
-        "sessions": 4.0,
-        "transactions": 0.0,
-        "revenue": 0.0,
-        "cvr_pct": 0.0
-      },
-      "sessions_change_pct": -63.64,
-      "session_delta": -7,
-      "transactions_delta": 0,
-      "cvr_change_pp": 0.0,
-      "revenue_delta": 0.0
-    },
-    {
-      "source_medium": "ig / paid",
-      "previous": {
-        "sessions": 5.0,
-        "transactions": 0.0,
-        "revenue": 0.0,
-        "cvr_pct": 0.0
+        "cvr_pct": 20.0
       },
       "current": {
         "sessions": 4.0,
@@ -1765,14 +1805,14 @@
       },
       "sessions_change_pct": -20.0,
       "session_delta": -1,
-      "transactions_delta": 0,
-      "cvr_change_pp": 0.0,
-      "revenue_delta": 0.0
+      "transactions_delta": -1,
+      "cvr_change_pp": -20.0,
+      "revenue_delta": -22000.0
     },
     {
-      "source_medium": "lm.facebook.com / referral",
+      "source_medium": "ig / paid",
       "previous": {
-        "sessions": 6.0,
+        "sessions": 4.0,
         "transactions": 0.0,
         "revenue": 0.0,
         "cvr_pct": 0.0
@@ -1783,16 +1823,16 @@
         "revenue": 0.0,
         "cvr_pct": 0.0
       },
-      "sessions_change_pct": -33.33,
-      "session_delta": -2,
+      "sessions_change_pct": 0.0,
+      "session_delta": 0,
       "transactions_delta": 0,
       "cvr_change_pp": 0.0,
       "revenue_delta": 0.0
     },
     {
-      "source_medium": "yahoo / organic",
+      "source_medium": "m.danawa.com / referral",
       "previous": {
-        "sessions": 17.0,
+        "sessions": 7.0,
         "transactions": 0.0,
         "revenue": 0.0,
         "cvr_pct": 0.0
@@ -1803,8 +1843,28 @@
         "revenue": 0.0,
         "cvr_pct": 0.0
       },
-      "sessions_change_pct": -76.47,
-      "session_delta": -13,
+      "sessions_change_pct": -42.86,
+      "session_delta": -3,
+      "transactions_delta": 0,
+      "cvr_change_pp": 0.0,
+      "revenue_delta": 0.0
+    },
+    {
+      "source_medium": "place.map.kakao.com / referral",
+      "previous": {
+        "sessions": 3.0,
+        "transactions": 0.0,
+        "revenue": 0.0,
+        "cvr_pct": 0.0
+      },
+      "current": {
+        "sessions": 4.0,
+        "transactions": 0.0,
+        "revenue": 0.0,
+        "cvr_pct": 0.0
+      },
+      "sessions_change_pct": 33.33,
+      "session_delta": 1,
       "transactions_delta": 0,
       "cvr_change_pp": 0.0,
       "revenue_delta": 0.0
@@ -1850,12 +1910,12 @@
       "revenue_delta": 0.0
     },
     {
-      "source_medium": "chatgpt.com / referral",
+      "source_medium": "cafe.naver.com / referral",
       "previous": {
-        "sessions": 2.0,
+        "sessions": 0.0,
         "transactions": 0.0,
         "revenue": 0.0,
-        "cvr_pct": 0.0
+        "cvr_pct": null
       },
       "current": {
         "sessions": 3.0,
@@ -1863,14 +1923,14 @@
         "revenue": 0.0,
         "cvr_pct": 0.0
       },
-      "sessions_change_pct": 50.0,
-      "session_delta": 1,
+      "sessions_change_pct": null,
+      "session_delta": 3,
       "transactions_delta": 0,
-      "cvr_change_pp": 0.0,
+      "cvr_change_pp": null,
       "revenue_delta": 0.0
     },
     {
-      "source_medium": "fit8.cre.ma / referral",
+      "source_medium": "columbia-find-your-warmth.ing1001.chatgpt.site / referral",
       "previous": {
         "sessions": 0.0,
         "transactions": 0.0,
@@ -1910,9 +1970,9 @@
       "revenue_delta": 0.0
     },
     {
-      "source_medium": "ip14z8y0m1.feishu.cn / referral",
+      "source_medium": "lm.facebook.com / referral",
       "previous": {
-        "sessions": 3.0,
+        "sessions": 8.0,
         "transactions": 0.0,
         "revenue": 0.0,
         "cvr_pct": 0.0
@@ -1923,8 +1983,8 @@
         "revenue": 0.0,
         "cvr_pct": 0.0
       },
-      "sessions_change_pct": 0.0,
-      "session_delta": 0,
+      "sessions_change_pct": -62.5,
+      "session_delta": -5,
       "transactions_delta": 0,
       "cvr_change_pp": 0.0,
       "revenue_delta": 0.0
@@ -1950,6 +2010,26 @@
       "revenue_delta": 0.0
     },
     {
+      "source_medium": "DM / email",
+      "previous": {
+        "sessions": 3.0,
+        "transactions": 2.0,
+        "revenue": 149000.0,
+        "cvr_pct": 66.667
+      },
+      "current": {
+        "sessions": 2.0,
+        "transactions": 0.0,
+        "revenue": 0.0,
+        "cvr_pct": 0.0
+      },
+      "sessions_change_pct": -33.33,
+      "session_delta": -1,
+      "transactions_delta": -2,
+      "cvr_change_pp": -66.667,
+      "revenue_delta": -149000.0
+    },
+    {
       "source_medium": "blind / da",
       "previous": {
         "sessions": 3.0,
@@ -1967,26 +2047,6 @@
       "session_delta": -1,
       "transactions_delta": 0,
       "cvr_change_pp": 0.0,
-      "revenue_delta": 0.0
-    },
-    {
-      "source_medium": "cafe.naver.com / referral",
-      "previous": {
-        "sessions": 0.0,
-        "transactions": 0.0,
-        "revenue": 0.0,
-        "cvr_pct": null
-      },
-      "current": {
-        "sessions": 2.0,
-        "transactions": 0.0,
-        "revenue": 0.0,
-        "cvr_pct": 0.0
-      },
-      "sessions_change_pct": null,
-      "session_delta": 2,
-      "transactions_delta": 0,
-      "cvr_change_pp": null,
       "revenue_delta": 0.0
     },
     {
@@ -2010,6 +2070,26 @@
       "revenue_delta": 0.0
     },
     {
+      "source_medium": "columbiamall.net / referral",
+      "previous": {
+        "sessions": 0.0,
+        "transactions": 0.0,
+        "revenue": 0.0,
+        "cvr_pct": null
+      },
+      "current": {
+        "sessions": 2.0,
+        "transactions": 0.0,
+        "revenue": 0.0,
+        "cvr_pct": 0.0
+      },
+      "sessions_change_pct": null,
+      "session_delta": 2,
+      "transactions_delta": 0,
+      "cvr_change_pp": null,
+      "revenue_delta": 0.0
+    },
+    {
       "source_medium": "duckduckgo / organic",
       "previous": {
         "sessions": 5.0,
@@ -2030,9 +2110,9 @@
       "revenue_delta": 0.0
     },
     {
-      "source_medium": "gcnk3329z4ky.feishu.cn / referral",
+      "source_medium": "fit8.cre.ma / referral",
       "previous": {
-        "sessions": 2.0,
+        "sessions": 1.0,
         "transactions": 0.0,
         "revenue": 0.0,
         "cvr_pct": 0.0
@@ -2043,8 +2123,8 @@
         "revenue": 0.0,
         "cvr_pct": 0.0
       },
-      "sessions_change_pct": 0.0,
-      "session_delta": 0,
+      "sessions_change_pct": 100.0,
+      "session_delta": 1,
       "transactions_delta": 0,
       "cvr_change_pp": 0.0,
       "revenue_delta": 0.0
@@ -2052,7 +2132,7 @@
     {
       "source_medium": "l.facebook.com / referral",
       "previous": {
-        "sessions": 6.0,
+        "sessions": 5.0,
         "transactions": 0.0,
         "revenue": 0.0,
         "cvr_pct": 0.0
@@ -2063,10 +2143,30 @@
         "revenue": 0.0,
         "cvr_pct": 0.0
       },
-      "sessions_change_pct": -66.67,
-      "session_delta": -4,
+      "sessions_change_pct": -60.0,
+      "session_delta": -3,
       "transactions_delta": 0,
       "cvr_change_pp": 0.0,
+      "revenue_delta": 0.0
+    },
+    {
+      "source_medium": "my.feishu.cn / referral",
+      "previous": {
+        "sessions": 0.0,
+        "transactions": 0.0,
+        "revenue": 0.0,
+        "cvr_pct": null
+      },
+      "current": {
+        "sessions": 2.0,
+        "transactions": 0.0,
+        "revenue": 0.0,
+        "cvr_pct": 0.0
+      },
+      "sessions_change_pct": null,
+      "session_delta": 2,
+      "transactions_delta": 0,
+      "cvr_change_pp": null,
       "revenue_delta": 0.0
     },
     {
@@ -2132,7 +2232,7 @@
     {
       "source_medium": "prod.danawa.com / referral",
       "previous": {
-        "sessions": 3.0,
+        "sessions": 1.0,
         "transactions": 0.0,
         "revenue": 0.0,
         "cvr_pct": 0.0
@@ -2143,8 +2243,8 @@
         "revenue": 0.0,
         "cvr_pct": 0.0
       },
-      "sessions_change_pct": -33.33,
-      "session_delta": -1,
+      "sessions_change_pct": 100.0,
+      "session_delta": 1,
       "transactions_delta": 0,
       "cvr_change_pp": 0.0,
       "revenue_delta": 0.0
@@ -2210,9 +2310,9 @@
       "revenue_delta": 0.0
     },
     {
-      "source_medium": "valuu.net / referral",
+      "source_medium": "tagassistant.google.com / referral",
       "previous": {
-        "sessions": 13.0,
+        "sessions": 6.0,
         "transactions": 0.0,
         "revenue": 0.0,
         "cvr_pct": 0.0
@@ -2223,14 +2323,34 @@
         "revenue": 0.0,
         "cvr_pct": 0.0
       },
-      "sessions_change_pct": -84.62,
-      "session_delta": -11,
+      "sessions_change_pct": -66.67,
+      "session_delta": -4,
       "transactions_delta": 0,
       "cvr_change_pp": 0.0,
       "revenue_delta": 0.0
     },
     {
-      "source_medium": "google / (none)",
+      "source_medium": "valuu.net / referral",
+      "previous": {
+        "sessions": 11.0,
+        "transactions": 0.0,
+        "revenue": 0.0,
+        "cvr_pct": 0.0
+      },
+      "current": {
+        "sessions": 2.0,
+        "transactions": 0.0,
+        "revenue": 0.0,
+        "cvr_pct": 0.0
+      },
+      "sessions_change_pct": -81.82,
+      "session_delta": -9,
+      "transactions_delta": 0,
+      "cvr_change_pp": 0.0,
+      "revenue_delta": 0.0
+    },
+    {
+      "source_medium": "ECOM / ECOM",
       "previous": {
         "sessions": 0.0,
         "transactions": 0.0,
@@ -2239,54 +2359,14 @@
       },
       "current": {
         "sessions": 1.0,
-        "transactions": 1.0,
-        "revenue": 290950.0,
-        "cvr_pct": 100.0
+        "transactions": 0.0,
+        "revenue": 0.0,
+        "cvr_pct": 0.0
       },
       "sessions_change_pct": null,
       "session_delta": 1,
-      "transactions_delta": 1,
-      "cvr_change_pp": null,
-      "revenue_delta": 290950.0
-    },
-    {
-      "source_medium": "DM / email",
-      "previous": {
-        "sessions": 3.0,
-        "transactions": 2.0,
-        "revenue": 149000.0,
-        "cvr_pct": 66.667
-      },
-      "current": {
-        "sessions": 1.0,
-        "transactions": 0.0,
-        "revenue": 0.0,
-        "cvr_pct": 0.0
-      },
-      "sessions_change_pct": -66.67,
-      "session_delta": -2,
-      "transactions_delta": -2,
-      "cvr_change_pp": -66.667,
-      "revenue_delta": -149000.0
-    },
-    {
-      "source_medium": "ECOM / ECOM",
-      "previous": {
-        "sessions": 1.0,
-        "transactions": 0.0,
-        "revenue": 0.0,
-        "cvr_pct": 0.0
-      },
-      "current": {
-        "sessions": 1.0,
-        "transactions": 0.0,
-        "revenue": 0.0,
-        "cvr_pct": 0.0
-      },
-      "sessions_change_pct": 0.0,
-      "session_delta": 0,
       "transactions_delta": 0,
-      "cvr_change_pp": 0.0,
+      "cvr_change_pp": null,
       "revenue_delta": 0.0
     },
     {
@@ -2310,12 +2390,12 @@
       "revenue_delta": 0.0
     },
     {
-      "source_medium": "KAKAO_CH / cpc",
+      "source_medium": "Instagram / Feed",
       "previous": {
-        "sessions": 57.0,
-        "transactions": 1.0,
-        "revenue": 59120.0,
-        "cvr_pct": 1.754
+        "sessions": 0.0,
+        "transactions": 0.0,
+        "revenue": 0.0,
+        "cvr_pct": null
       },
       "current": {
         "sessions": 1.0,
@@ -2323,11 +2403,51 @@
         "revenue": 0.0,
         "cvr_pct": 0.0
       },
-      "sessions_change_pct": -98.25,
-      "session_delta": -56,
-      "transactions_delta": -1,
-      "cvr_change_pp": -1.754,
-      "revenue_delta": -59120.0
+      "sessions_change_pct": null,
+      "session_delta": 1,
+      "transactions_delta": 0,
+      "cvr_change_pp": null,
+      "revenue_delta": 0.0
+    },
+    {
+      "source_medium": "Instagram / feed",
+      "previous": {
+        "sessions": 0.0,
+        "transactions": 0.0,
+        "revenue": 0.0,
+        "cvr_pct": null
+      },
+      "current": {
+        "sessions": 1.0,
+        "transactions": 0.0,
+        "revenue": 0.0,
+        "cvr_pct": 0.0
+      },
+      "sessions_change_pct": null,
+      "session_delta": 1,
+      "transactions_delta": 0,
+      "cvr_change_pp": null,
+      "revenue_delta": 0.0
+    },
+    {
+      "source_medium": "KAKAO_CH / cpc",
+      "previous": {
+        "sessions": 26.0,
+        "transactions": 0.0,
+        "revenue": 0.0,
+        "cvr_pct": 0.0
+      },
+      "current": {
+        "sessions": 1.0,
+        "transactions": 0.0,
+        "revenue": 0.0,
+        "cvr_pct": 0.0
+      },
+      "sessions_change_pct": -96.15,
+      "session_delta": -25,
+      "transactions_delta": 0,
+      "cvr_change_pp": 0.0,
+      "revenue_delta": 0.0
     },
     {
       "source_medium": "LMS_ECOM / LMS_ECOM_0424_FamilyGift",
@@ -2352,7 +2472,7 @@
     {
       "source_medium": "YOUTUBE_BD / YOUTUBE_BD",
       "previous": {
-        "sessions": 6.0,
+        "sessions": 5.0,
         "transactions": 0.0,
         "revenue": 0.0,
         "cvr_pct": 0.0
@@ -2363,19 +2483,19 @@
         "revenue": 0.0,
         "cvr_pct": 0.0
       },
-      "sessions_change_pct": -83.33,
-      "session_delta": -5,
+      "sessions_change_pct": -80.0,
+      "session_delta": -4,
       "transactions_delta": 0,
       "cvr_change_pp": 0.0,
       "revenue_delta": 0.0
     },
     {
-      "source_medium": "ads.as.criteo.com / referral",
+      "source_medium": "adsmanager.facebook.com / referral",
       "previous": {
-        "sessions": 0.0,
+        "sessions": 2.0,
         "transactions": 0.0,
         "revenue": 0.0,
-        "cvr_pct": null
+        "cvr_pct": 0.0
       },
       "current": {
         "sessions": 1.0,
@@ -2383,30 +2503,10 @@
         "revenue": 0.0,
         "cvr_pct": 0.0
       },
-      "sessions_change_pct": null,
-      "session_delta": 1,
+      "sessions_change_pct": -50.0,
+      "session_delta": -1,
       "transactions_delta": 0,
-      "cvr_change_pp": null,
-      "revenue_delta": 0.0
-    },
-    {
-      "source_medium": "br.nate.com / referral",
-      "previous": {
-        "sessions": 0.0,
-        "transactions": 0.0,
-        "revenue": 0.0,
-        "cvr_pct": null
-      },
-      "current": {
-        "sessions": 1.0,
-        "transactions": 0.0,
-        "revenue": 0.0,
-        "cvr_pct": 0.0
-      },
-      "sessions_change_pct": null,
-      "session_delta": 1,
-      "transactions_delta": 0,
-      "cvr_change_pp": null,
+      "cvr_change_pp": 0.0,
       "revenue_delta": 0.0
     },
     {
@@ -2450,26 +2550,6 @@
       "revenue_delta": 0.0
     },
     {
-      "source_medium": "columbiamall.net / referral",
-      "previous": {
-        "sessions": 0.0,
-        "transactions": 0.0,
-        "revenue": 0.0,
-        "cvr_pct": null
-      },
-      "current": {
-        "sessions": 1.0,
-        "transactions": 0.0,
-        "revenue": 0.0,
-        "cvr_pct": 0.0
-      },
-      "sessions_change_pct": null,
-      "session_delta": 1,
-      "transactions_delta": 0,
-      "cvr_change_pp": null,
-      "revenue_delta": 0.0
-    },
-    {
       "source_medium": "columbiasportswear.be / referral",
       "previous": {
         "sessions": 1.0,
@@ -2492,7 +2572,7 @@
     {
       "source_medium": "columbiasportswear.co.uk / referral",
       "previous": {
-        "sessions": 6.0,
+        "sessions": 3.0,
         "transactions": 0.0,
         "revenue": 0.0,
         "cvr_pct": 0.0
@@ -2503,14 +2583,34 @@
         "revenue": 0.0,
         "cvr_pct": 0.0
       },
-      "sessions_change_pct": -83.33,
-      "session_delta": -5,
+      "sessions_change_pct": -66.67,
+      "session_delta": -2,
       "transactions_delta": 0,
       "cvr_change_pp": 0.0,
       "revenue_delta": 0.0
     },
     {
       "source_medium": "columbiasportswear.es / referral",
+      "previous": {
+        "sessions": 0.0,
+        "transactions": 0.0,
+        "revenue": 0.0,
+        "cvr_pct": null
+      },
+      "current": {
+        "sessions": 1.0,
+        "transactions": 0.0,
+        "revenue": 0.0,
+        "cvr_pct": 0.0
+      },
+      "sessions_change_pct": null,
+      "session_delta": 1,
+      "transactions_delta": 0,
+      "cvr_change_pp": null,
+      "revenue_delta": 0.0
+    },
+    {
+      "source_medium": "forms.cloud.microsoft / referral",
       "previous": {
         "sessions": 0.0,
         "transactions": 0.0,
@@ -2610,6 +2710,26 @@
       "revenue_delta": 0.0
     },
     {
+      "source_medium": "ip14z8y0m1.feishu.cn / referral",
+      "previous": {
+        "sessions": 5.0,
+        "transactions": 0.0,
+        "revenue": 0.0,
+        "cvr_pct": 0.0
+      },
+      "current": {
+        "sessions": 1.0,
+        "transactions": 0.0,
+        "revenue": 0.0,
+        "cvr_pct": 0.0
+      },
+      "sessions_change_pct": -80.0,
+      "session_delta": -4,
+      "transactions_delta": 0,
+      "cvr_change_pp": 0.0,
+      "revenue_delta": 0.0
+    },
+    {
       "source_medium": "keep.naver.com / referral",
       "previous": {
         "sessions": 1.0,
@@ -2652,10 +2772,10 @@
     {
       "source_medium": "l.meta.ai / referral",
       "previous": {
-        "sessions": 2.0,
+        "sessions": 0.0,
         "transactions": 0.0,
         "revenue": 0.0,
-        "cvr_pct": 0.0
+        "cvr_pct": null
       },
       "current": {
         "sessions": 1.0,
@@ -2663,10 +2783,10 @@
         "revenue": 0.0,
         "cvr_pct": 0.0
       },
-      "sessions_change_pct": -50.0,
-      "session_delta": -1,
+      "sessions_change_pct": null,
+      "session_delta": 1,
       "transactions_delta": 0,
-      "cvr_change_pp": 0.0,
+      "cvr_change_pp": null,
       "revenue_delta": 0.0
     },
     {
@@ -2687,6 +2807,26 @@
       "session_delta": 1,
       "transactions_delta": 0,
       "cvr_change_pp": null,
+      "revenue_delta": 0.0
+    },
+    {
+      "source_medium": "localhost:3000 / referral",
+      "previous": {
+        "sessions": 2.0,
+        "transactions": 0.0,
+        "revenue": 0.0,
+        "cvr_pct": 0.0
+      },
+      "current": {
+        "sessions": 1.0,
+        "transactions": 0.0,
+        "revenue": 0.0,
+        "cvr_pct": 0.0
+      },
+      "sessions_change_pct": -50.0,
+      "session_delta": -1,
+      "transactions_delta": 0,
+      "cvr_change_pp": 0.0,
       "revenue_delta": 0.0
     },
     {
@@ -2747,26 +2887,6 @@
       "session_delta": 0,
       "transactions_delta": 0,
       "cvr_change_pp": 0.0,
-      "revenue_delta": 0.0
-    },
-    {
-      "source_medium": "m.kin.naver.com / referral",
-      "previous": {
-        "sessions": 0.0,
-        "transactions": 0.0,
-        "revenue": 0.0,
-        "cvr_pct": null
-      },
-      "current": {
-        "sessions": 1.0,
-        "transactions": 0.0,
-        "revenue": 0.0,
-        "cvr_pct": 0.0
-      },
-      "sessions_change_pct": null,
-      "session_delta": 1,
-      "transactions_delta": 0,
-      "cvr_change_pp": null,
       "revenue_delta": 0.0
     },
     {
@@ -2832,7 +2952,7 @@
     {
       "source_medium": "msearch.shopping.naver.com / referral",
       "previous": {
-        "sessions": 14.0,
+        "sessions": 4.0,
         "transactions": 0.0,
         "revenue": 0.0,
         "cvr_pct": 0.0
@@ -2843,19 +2963,19 @@
         "revenue": 0.0,
         "cvr_pct": 0.0
       },
-      "sessions_change_pct": -92.86,
-      "session_delta": -13,
+      "sessions_change_pct": -75.0,
+      "session_delta": -3,
       "transactions_delta": 0,
       "cvr_change_pp": 0.0,
       "revenue_delta": 0.0
     },
     {
-      "source_medium": "my.feishu.cn / referral",
+      "source_medium": "n-zl5wsknxedmsysk7xuoj3divxbfdhi3mhm6tloi-0lu-script.googleusercontent.com / referral",
       "previous": {
-        "sessions": 1.0,
+        "sessions": 0.0,
         "transactions": 0.0,
         "revenue": 0.0,
-        "cvr_pct": 0.0
+        "cvr_pct": null
       },
       "current": {
         "sessions": 1.0,
@@ -2863,19 +2983,19 @@
         "revenue": 0.0,
         "cvr_pct": 0.0
       },
-      "sessions_change_pct": 0.0,
-      "session_delta": 0,
+      "sessions_change_pct": null,
+      "session_delta": 1,
       "transactions_delta": 0,
-      "cvr_change_pp": 0.0,
+      "cvr_change_pp": null,
       "revenue_delta": 0.0
     },
     {
-      "source_medium": "n-spzgylgeihlsur4u6mrt6ofptssk6bhnf6doq3q-0lu-script.googleusercontent.com / referral",
+      "source_medium": "nextgeeker.com / referral",
       "previous": {
-        "sessions": 1.0,
+        "sessions": 0.0,
         "transactions": 0.0,
         "revenue": 0.0,
-        "cvr_pct": 0.0
+        "cvr_pct": null
       },
       "current": {
         "sessions": 1.0,
@@ -2883,14 +3003,14 @@
         "revenue": 0.0,
         "cvr_pct": 0.0
       },
-      "sessions_change_pct": 0.0,
-      "session_delta": 0,
+      "sessions_change_pct": null,
+      "session_delta": 1,
       "transactions_delta": 0,
-      "cvr_change_pp": 0.0,
+      "cvr_change_pp": null,
       "revenue_delta": 0.0
     },
     {
-      "source_medium": "originalsunday.vrich619.com / referral",
+      "source_medium": "pcc.siren24.com / referral",
       "previous": {
         "sessions": 0.0,
         "transactions": 0.0,
@@ -2927,6 +3047,26 @@
       "session_delta": -1,
       "transactions_delta": 0,
       "cvr_change_pp": 0.0,
+      "revenue_delta": 0.0
+    },
+    {
+      "source_medium": "perplexity.ai / ai-assistant",
+      "previous": {
+        "sessions": 0.0,
+        "transactions": 0.0,
+        "revenue": 0.0,
+        "cvr_pct": null
+      },
+      "current": {
+        "sessions": 1.0,
+        "transactions": 0.0,
+        "revenue": 0.0,
+        "cvr_pct": 0.0
+      },
+      "sessions_change_pct": null,
+      "session_delta": 1,
+      "transactions_delta": 0,
+      "cvr_change_pp": null,
       "revenue_delta": 0.0
     },
     {
@@ -2972,7 +3112,7 @@
     {
       "source_medium": "shield-ui.nsa-front-end.svc.pr1.io.navercorp.com / referral",
       "previous": {
-        "sessions": 5.0,
+        "sessions": 1.0,
         "transactions": 0.0,
         "revenue": 0.0,
         "cvr_pct": 0.0
@@ -2983,8 +3123,8 @@
         "revenue": 0.0,
         "cvr_pct": 0.0
       },
-      "sessions_change_pct": -80.0,
-      "session_delta": -4,
+      "sessions_change_pct": 0.0,
+      "session_delta": 0,
       "transactions_delta": 0,
       "cvr_change_pp": 0.0,
       "revenue_delta": 0.0
@@ -3125,26 +3265,6 @@
       },
       "sessions_change_pct": null,
       "session_delta": 1,
-      "transactions_delta": 0,
-      "cvr_change_pp": null,
-      "revenue_delta": 0.0
-    },
-    {
-      "source_medium": "(not set) / cpc",
-      "previous": {
-        "sessions": 1.0,
-        "transactions": 0.0,
-        "revenue": 0.0,
-        "cvr_pct": 0.0
-      },
-      "current": {
-        "sessions": 0.0,
-        "transactions": 0.0,
-        "revenue": 0.0,
-        "cvr_pct": null
-      },
-      "sessions_change_pct": -100.0,
-      "session_delta": -1,
       "transactions_delta": 0,
       "cvr_change_pp": null,
       "revenue_delta": 0.0
@@ -3310,9 +3430,9 @@
       "revenue_delta": 0.0
     },
     {
-      "source_medium": "adsmanager.facebook.com / referral",
+      "source_medium": "ads.as.criteo.com / referral",
       "previous": {
-        "sessions": 2.0,
+        "sessions": 1.0,
         "transactions": 0.0,
         "revenue": 0.0,
         "cvr_pct": 0.0
@@ -3324,7 +3444,7 @@
         "cvr_pct": null
       },
       "sessions_change_pct": -100.0,
-      "session_delta": -2,
+      "session_delta": -1,
       "transactions_delta": 0,
       "cvr_change_pp": null,
       "revenue_delta": 0.0
@@ -3350,9 +3470,9 @@
       "revenue_delta": 0.0
     },
     {
-      "source_medium": "baidu / organic",
+      "source_medium": "br.nate.com / referral",
       "previous": {
-        "sessions": 2.0,
+        "sessions": 1.0,
         "transactions": 0.0,
         "revenue": 0.0,
         "cvr_pct": 0.0
@@ -3364,7 +3484,7 @@
         "cvr_pct": null
       },
       "sessions_change_pct": -100.0,
-      "session_delta": -2,
+      "session_delta": -1,
       "transactions_delta": 0,
       "cvr_change_pp": null,
       "revenue_delta": 0.0
@@ -3530,9 +3650,9 @@
       "revenue_delta": 0.0
     },
     {
-      "source_medium": "kakao / (not set)",
+      "source_medium": "gcnk3329z4ky.feishu.cn / referral",
       "previous": {
-        "sessions": 1.0,
+        "sessions": 3.0,
         "transactions": 0.0,
         "revenue": 0.0,
         "cvr_pct": 0.0
@@ -3544,13 +3664,13 @@
         "cvr_pct": null
       },
       "sessions_change_pct": -100.0,
-      "session_delta": -1,
+      "session_delta": -3,
       "transactions_delta": 0,
       "cvr_change_pp": null,
       "revenue_delta": 0.0
     },
     {
-      "source_medium": "kkaesaem.tistory.com / referral",
+      "source_medium": "kakao / (not set)",
       "previous": {
         "sessions": 1.0,
         "transactions": 0.0,
@@ -3610,46 +3730,6 @@
       "revenue_delta": 0.0
     },
     {
-      "source_medium": "laptop-th05442t.tailbde1a6.ts.net / referral",
-      "previous": {
-        "sessions": 9.0,
-        "transactions": 3.0,
-        "revenue": 556650.0,
-        "cvr_pct": 33.333
-      },
-      "current": {
-        "sessions": 0.0,
-        "transactions": 0.0,
-        "revenue": 0.0,
-        "cvr_pct": null
-      },
-      "sessions_change_pct": -100.0,
-      "session_delta": -9,
-      "transactions_delta": -3,
-      "cvr_change_pp": null,
-      "revenue_delta": -556650.0
-    },
-    {
-      "source_medium": "localhost:3000 / referral",
-      "previous": {
-        "sessions": 6.0,
-        "transactions": 0.0,
-        "revenue": 0.0,
-        "cvr_pct": 0.0
-      },
-      "current": {
-        "sessions": 0.0,
-        "transactions": 0.0,
-        "revenue": 0.0,
-        "cvr_pct": null
-      },
-      "sessions_change_pct": -100.0,
-      "session_delta": -6,
-      "transactions_delta": 0,
-      "cvr_change_pp": null,
-      "revenue_delta": 0.0
-    },
-    {
       "source_medium": "localhost:3001 / referral",
       "previous": {
         "sessions": 2.0,
@@ -3665,6 +3745,26 @@
       },
       "sessions_change_pct": -100.0,
       "session_delta": -2,
+      "transactions_delta": 0,
+      "cvr_change_pp": null,
+      "revenue_delta": 0.0
+    },
+    {
+      "source_medium": "m.kin.naver.com / referral",
+      "previous": {
+        "sessions": 1.0,
+        "transactions": 0.0,
+        "revenue": 0.0,
+        "cvr_pct": 0.0
+      },
+      "current": {
+        "sessions": 0.0,
+        "transactions": 0.0,
+        "revenue": 0.0,
+        "cvr_pct": null
+      },
+      "sessions_change_pct": -100.0,
+      "session_delta": -1,
       "transactions_delta": 0,
       "cvr_change_pp": null,
       "revenue_delta": 0.0
@@ -3730,6 +3830,46 @@
       "revenue_delta": 0.0
     },
     {
+      "source_medium": "n-spzgylgeihlsur4u6mrt6ofptssk6bhnf6doq3q-0lu-script.googleusercontent.com / referral",
+      "previous": {
+        "sessions": 2.0,
+        "transactions": 0.0,
+        "revenue": 0.0,
+        "cvr_pct": 0.0
+      },
+      "current": {
+        "sessions": 0.0,
+        "transactions": 0.0,
+        "revenue": 0.0,
+        "cvr_pct": null
+      },
+      "sessions_change_pct": -100.0,
+      "session_delta": -2,
+      "transactions_delta": 0,
+      "cvr_change_pp": null,
+      "revenue_delta": 0.0
+    },
+    {
+      "source_medium": "originalsunday.vrich619.com / referral",
+      "previous": {
+        "sessions": 1.0,
+        "transactions": 0.0,
+        "revenue": 0.0,
+        "cvr_pct": 0.0
+      },
+      "current": {
+        "sessions": 0.0,
+        "transactions": 0.0,
+        "revenue": 0.0,
+        "cvr_pct": null
+      },
+      "sessions_change_pct": -100.0,
+      "session_delta": -1,
+      "transactions_delta": 0,
+      "cvr_change_pp": null,
+      "revenue_delta": 0.0
+    },
+    {
       "source_medium": "serpcraft.online / referral",
       "previous": {
         "sessions": 1.0,
@@ -3765,26 +3905,6 @@
       },
       "sessions_change_pct": -100.0,
       "session_delta": -1,
-      "transactions_delta": 0,
-      "cvr_change_pp": null,
-      "revenue_delta": 0.0
-    },
-    {
-      "source_medium": "tagassistant.google.com / referral",
-      "previous": {
-        "sessions": 6.0,
-        "transactions": 0.0,
-        "revenue": 0.0,
-        "cvr_pct": 0.0
-      },
-      "current": {
-        "sessions": 0.0,
-        "transactions": 0.0,
-        "revenue": 0.0,
-        "cvr_pct": null
-      },
-      "sessions_change_pct": -100.0,
-      "session_delta": -6,
       "transactions_delta": 0,
       "cvr_change_pp": null,
       "revenue_delta": 0.0
@@ -3832,7 +3952,7 @@
     {
       "source_medium": "themango.co.kr / referral",
       "previous": {
-        "sessions": 3.0,
+        "sessions": 2.0,
         "transactions": 0.0,
         "revenue": 0.0,
         "cvr_pct": 0.0
@@ -3844,27 +3964,7 @@
         "cvr_pct": null
       },
       "sessions_change_pct": -100.0,
-      "session_delta": -3,
-      "transactions_delta": 0,
-      "cvr_change_pp": null,
-      "revenue_delta": 0.0
-    },
-    {
-      "source_medium": "tmg5817.mycafe24.com / referral",
-      "previous": {
-        "sessions": 1.0,
-        "transactions": 0.0,
-        "revenue": 0.0,
-        "cvr_pct": 0.0
-      },
-      "current": {
-        "sessions": 0.0,
-        "transactions": 0.0,
-        "revenue": 0.0,
-        "cvr_pct": null
-      },
-      "sessions_change_pct": -100.0,
-      "session_delta": -1,
+      "session_delta": -2,
       "transactions_delta": 0,
       "cvr_change_pp": null,
       "revenue_delta": 0.0
@@ -3910,19 +4010,19 @@
       "revenue_delta": 0.0
     }
   ],
-  "row_count": 194,
+  "row_count": 199,
   "cost": {
     "per_query_cap": 3229614080,
     "combined_cap": 6442450944,
     "dry_run_required": true,
     "dry_run_bytes": {
-      "previous": 2257572444,
-      "current": 2560146819
+      "previous": 2225079744,
+      "current": 2496597663
     },
-    "dry_run_total_bytes": 4817719263,
+    "dry_run_total_bytes": 4721677407,
     "billed_bytes": {
-      "previous": 2257584128,
-      "current": 2560622592
+      "previous": 2226126848,
+      "current": 2496659456
     }
   },
   "caveat": "Source/medium performance is observational, not incremental causal lift; GA4 export sessions and revenue may differ from GA4 API and administrative totals.",
@@ -3930,42 +4030,42 @@
     "weekly_reconciliation": {
       "current": {
         "sessions": {
-          "observed": 99274.0,
-          "kpi": 99265.0,
-          "difference": 9.0,
-          "difference_pct": 0.0091
+          "observed": 99371.0,
+          "kpi": 99348.0,
+          "difference": 23.0,
+          "difference_pct": 0.0232
         },
         "transactions": {
-          "observed": 1094.0,
-          "kpi": 1097.0,
+          "observed": 998.0,
+          "kpi": 1001.0,
           "difference": -3.0,
-          "difference_pct": -0.2735
+          "difference_pct": -0.2997
         },
         "revenue": {
-          "observed": 156846910.0,
-          "kpi": 157026440.0,
+          "observed": 145747190.0,
+          "kpi": 145926720.0,
           "difference": -179530.0,
-          "difference_pct": -0.1143
+          "difference_pct": -0.123
         }
       },
       "previous": {
         "sessions": {
-          "observed": 87418.0,
-          "kpi": 87393.0,
-          "difference": 25.0,
-          "difference_pct": 0.0286
+          "observed": 91381.0,
+          "kpi": 91355.0,
+          "difference": 26.0,
+          "difference_pct": 0.0285
         },
         "transactions": {
-          "observed": 929.0,
-          "kpi": 930.0,
+          "observed": 977.0,
+          "kpi": 978.0,
           "difference": -1.0,
-          "difference_pct": -0.1075
+          "difference_pct": -0.1022
         },
         "revenue": {
-          "observed": 175182120.0,
-          "kpi": 175389190.0,
+          "observed": 180393570.0,
+          "kpi": 180600640.0,
           "difference": -207070.0,
-          "difference_pct": -0.1181
+          "difference_pct": -0.1147
         }
       }
     },

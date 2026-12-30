@@ -1,11 +1,122 @@
 {
   "schema": 1,
-  "report_date": "2026-12-28",
-  "status": "source_not_aligned",
-  "products": [],
+  "report_date": "2026-12-29",
+  "status": "ga4_measured",
+  "products": [
+    {
+      "name": "Hope Pines Forest III Jacket",
+      "item_code_count": 3,
+      "previous": {
+        "view_sessions": 1977.0,
+        "cart_sessions": 50.0,
+        "purchase_sessions": 14.0,
+        "cart_after_view_sessions": 41.0,
+        "purchase_after_cart_sessions": 10.0,
+        "view_events": 3279.0,
+        "cart_events": 94.0,
+        "purchase_units": 14.0,
+        "view_to_cart_pct": 2.07,
+        "view_to_purchase_pct": 0.51
+      },
+      "current": {
+        "view_sessions": 3056.0,
+        "cart_sessions": 50.0,
+        "purchase_sessions": 12.0,
+        "cart_after_view_sessions": 40.0,
+        "purchase_after_cart_sessions": 8.0,
+        "view_events": 4589.0,
+        "cart_events": 91.0,
+        "purchase_units": 13.0,
+        "view_to_cart_pct": 1.31,
+        "view_to_purchase_pct": 0.26
+      },
+      "view_to_cart_delta_pp": -0.76,
+      "first_touch_sources": [
+        {
+          "source": "google",
+          "previous_view_sessions": 495,
+          "current_view_sessions": 1403
+        },
+        {
+          "source": "naverbs",
+          "previous_view_sessions": 528,
+          "current_view_sessions": 565
+        },
+        {
+          "source": "(direct)",
+          "previous_view_sessions": 261,
+          "current_view_sessions": 349
+        },
+        {
+          "source": "meta",
+          "previous_view_sessions": 138,
+          "current_view_sessions": 195
+        }
+      ],
+      "matched_purchase_coverage_pct": 100.0,
+      "coverage_reliable": true,
+      "note": "동일 GA4 세션 내 시간순 view_item→add_to_cart→purchase. 세션 식별 결측은 제외. source는 최초 유입 출처로 현재 세션/캠페인 귀속이 아님."
+    },
+    {
+      "name": "Helvetia II Half Snap Fleece",
+      "item_code_count": 9,
+      "previous": {
+        "view_sessions": 1925.0,
+        "cart_sessions": 160.0,
+        "purchase_sessions": 48.0,
+        "cart_after_view_sessions": 147.0,
+        "purchase_after_cart_sessions": 41.0,
+        "view_events": 6621.0,
+        "cart_events": 325.0,
+        "purchase_units": 50.0,
+        "view_to_cart_pct": 7.64,
+        "view_to_purchase_pct": 2.13
+      },
+      "current": {
+        "view_sessions": 2571.0,
+        "cart_sessions": 163.0,
+        "purchase_sessions": 57.0,
+        "cart_after_view_sessions": 156.0,
+        "purchase_after_cart_sessions": 41.0,
+        "view_events": 6917.0,
+        "cart_events": 319.0,
+        "purchase_units": 59.0,
+        "view_to_cart_pct": 6.07,
+        "view_to_purchase_pct": 1.59
+      },
+      "view_to_cart_delta_pp": -1.57,
+      "first_touch_sources": [
+        {
+          "source": "meta",
+          "previous_view_sessions": 273,
+          "current_view_sessions": 740
+        },
+        {
+          "source": "naverbs",
+          "previous_view_sessions": 519,
+          "current_view_sessions": 510
+        },
+        {
+          "source": "(direct)",
+          "previous_view_sessions": 264,
+          "current_view_sessions": 385
+        },
+        {
+          "source": "google",
+          "previous_view_sessions": 228,
+          "current_view_sessions": 316
+        }
+      ],
+      "matched_purchase_coverage_pct": 96.7,
+      "coverage_reliable": true,
+      "note": "동일 GA4 세션 내 시간순 view_item→add_to_cart→purchase. 세션 식별 결측은 제외. source는 최초 유입 출처로 현재 세션/캠페인 귀속이 아님."
+    }
+  ],
   "cost": {
     "maximum_bytes_billed": 2147483648,
-    "dry_run_required": true
+    "dry_run_required": true,
+    "dry_run_bytes": 1259709325,
+    "billed_bytes": 1260388352
   },
   "scope": "14-day exact item IDs; ordered same-session GA4 funnel; aggregates only"
 }
