@@ -1,81 +1,52 @@
 {
-  "date": "2026-12-29",
-  "status": "PARTIAL",
+  "date": "2026-12-30",
+  "status": "READY",
   "quality": {
     "overall": true,
-    "channel": false,
+    "channel": true,
     "pdp": true,
-    "paid": false,
+    "paid": true,
     "issues": [
-      {
-        "code": "UNASSIGNED_TRAFFIC",
-        "level": "block",
-        "message": "ETC 27.3% — 미귀속 세션 상세 및 GA4 (not set)/(other) 점검 필요"
-      },
-      {
-        "code": "PAID_NOT_VERIFIED",
-        "level": "info",
-        "message": "Paid 상세 성과와 매체별 ROAS 판단을 보류합니다."
-      },
       {
         "code": "ADMIN_UNAVAILABLE",
         "level": "info",
         "message": "어드민 실적이 0으로 내려왔습니다. 실제 매출 0으로 단정하지 않습니다."
       }
     ],
-    "etc_share": 0.272785806266991,
+    "etc_share": 0.001635322976287817,
     "channel_gap": 0.0,
-    "status": "PARTIAL"
+    "status": "READY"
   },
   "metrics": [
     {
       "name": "세션",
       "key": "sessions",
-      "current": 13978.0,
-      "wow_pct": 0.5973371716444742,
-      "yoy_pct": 19.993132457721696
+      "current": 18345.0,
+      "wow_pct": 54.21149966375252,
+      "yoy_pct": 51.49888512676522
     },
     {
       "name": "주문",
       "key": "orders",
-      "current": 94.0,
-      "wow_pct": -50.526315789473685,
-      "yoy_pct": -36.48648648648649
+      "current": 139.0,
+      "wow_pct": 4.511278195488733,
+      "yoy_pct": -12.0253164556962
     },
     {
       "name": "매출",
       "key": "revenue",
-      "current": 15171570.0,
-      "wow_pct": -42.2503805484999,
-      "yoy_pct": -15.822323030171548
+      "current": 21687440.0,
+      "wow_pct": 25.738212173058006,
+      "yoy_pct": -3.059766305783529
     },
     {
       "name": "구매 CVR",
       "key": "cvr",
-      "current": 0.0067248533409643724,
-      "wow_pct": -50.820085698578964,
-      "yoy_pct": -47.069042858855425
+      "current": 0.007576996456800218,
+      "wow_pct": -32.228609135266616,
+      "yoy_pct": -41.93047462316846
     }
   ],
-  "actions": [
-    {
-      "code": "CHANNEL_QA",
-      "title": "채널별 성과 분석 보류",
-      "observation": "채널 합계 또는 ETC 귀속 상태가 기준을 충족하지 않음",
-      "hypothesis": "GA4 집계 시점 지연, session 차원 중복, 귀속 분류 미확정 가능성",
-      "validation": "동일 날짜 GA4 전체 sessions vs sessionDefaultChannelGroup 합계 비교, (not set)/(other) 상세, 조회 API 샘플링·쿼리 차원 확인",
-      "owner": "데이터/GA4 담당",
-      "priority": "P0"
-    },
-    {
-      "code": "CONVERSION",
-      "title": "유입 대비 구매 전환 급락",
-      "observation": "전주 동요일 대비 세션 +0.6%, 주문 -50.5%, CVR -50.8%",
-      "hypothesis": "랜딩·상품 구성·가격·재고·결제 경험 중 하나 이상이 영향을 줬을 가능성",
-      "validation": "채널별 신규/재방문 구매율, PDP→Cart→Checkout→Purchase, 상품별 재고·가격을 비교",
-      "owner": "이커머스/분석 담당",
-      "priority": "P1"
-    }
-  ],
+  "actions": [],
   "note": "데이터 미검증 영역의 원인 설명은 가설이며 광고 예산 조정은 자동 수행하지 않습니다. 매체 ROAS는 신뢰 가능한 비용 데이터 부재 시 계산하지 않습니다."
 }
