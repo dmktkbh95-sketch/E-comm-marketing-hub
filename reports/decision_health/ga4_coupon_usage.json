@@ -1,29 +1,29 @@
 {
   "schema": 1,
-  "report_date": "2026-12-29",
+  "report_date": "2026-12-30",
   "status": "partial_quality",
   "periods": {
     "previous": {
-      "orders_with_items": 978,
-      "orders_with_item_coupon": 978,
-      "observed_item_rows": 1264,
-      "item_coupon_rows": 1264,
-      "coupon_units": 1289.0,
-      "units": 1289.0,
-      "coupon_item_revenue": 197653250.0,
-      "item_revenue": 197653250.0,
+      "orders_with_items": 1001,
+      "orders_with_item_coupon": 1001,
+      "observed_item_rows": 1279,
+      "item_coupon_rows": 1279,
+      "coupon_units": 1307.0,
+      "units": 1307.0,
+      "coupon_item_revenue": 198881100.0,
+      "item_revenue": 198881100.0,
       "missing_values": 0,
       "order_coupon_presence_pct": 100.0
     },
     "current": {
-      "orders_with_items": 1000,
-      "orders_with_item_coupon": 1000,
-      "observed_item_rows": 1272,
-      "item_coupon_rows": 1272,
-      "coupon_units": 1291.0,
-      "units": 1291.0,
-      "coupon_item_revenue": 163586750.0,
-      "item_revenue": 163586750.0,
+      "orders_with_items": 1007,
+      "orders_with_item_coupon": 1007,
+      "observed_item_rows": 1283,
+      "item_coupon_rows": 1283,
+      "coupon_units": 1304.0,
+      "units": 1304.0,
+      "coupon_item_revenue": 168781350.0,
+      "item_revenue": 168781350.0,
       "missing_values": 0,
       "order_coupon_presence_pct": 100.0
     }
@@ -34,16 +34,16 @@
   "quality_caveat": "An item may have coupon code without an applied monetary discount. Counts are not discount savings.",
   "quality_checks": {
     "purchase_events_without_item_rows": {
-      "previous": 1,
-      "current": 1
+      "previous": 2,
+      "current": 0
     },
     "coupon_marker_present_in_all_item_rows": true,
     "can_interpret_coupon_as_applied_discount": false,
     "reason": "GA4 item.coupon alone does not establish monetary discount; unmatched purchase events and uniformly populated marker prevent a fully reconciled coupon usage rate."
   },
   "cost": {
-    "estimated_bytes": 203430078,
-    "billed_bytes": 204472320,
+    "estimated_bytes": 206784498,
+    "billed_bytes": 207618048,
     "maximum_bytes_billed": 536870912,
     "dry_run_required": true
   }
