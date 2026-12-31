@@ -2,15 +2,15 @@
   "date": "2026-12-25",
   "selected_date": "2026-12-25",
   "loaded_date": "2026-12-25",
-  "latest_available_date": "2026-12-29",
+  "latest_available_date": "2026-12-30",
   "available_dates": [
-    "2026-12-23",
     "2026-12-24",
     "2026-12-25",
     "2026-12-26",
     "2026-12-27",
     "2026-12-28",
-    "2026-12-29"
+    "2026-12-29",
+    "2026-12-30"
   ],
   "campaign_dates": [
     "2026-12-25"
@@ -2681,7 +2681,7 @@
       "term": "PointReminder",
       "item_id": "C74PG2037022",
       "item_name": "Men’s Archer Ridge IV Jacket",
-      "user_id": "masked_ca29e3509b4e",
+      "user_id": "21269",
       "items": 1,
       "revenue": 181300.0
     },
@@ -2696,7 +2696,7 @@
       "term": "PointDdayClosed",
       "item_id": "C74XE9996028",
       "item_name": "Time to Trail Omni-Heat Pant",
-      "user_id": "masked_a82852f51ee1",
+      "user_id": "246450",
       "items": 1,
       "revenue": 111200.0
     },
@@ -2711,7 +2711,7 @@
       "term": "-",
       "item_id": "C64WR2845278",
       "item_name": "High Cascades Reversible Vest",
-      "user_id": "masked_107290aa4aaf",
+      "user_id": "245383",
       "items": 1,
       "revenue": 58050.0
     },
@@ -2726,7 +2726,7 @@
       "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
       "item_id": "C76YU0369287",
       "item_name": "Bonre Forest 20L Packable Backpack",
-      "user_id": "masked_244b60d98738",
+      "user_id": "328125",
       "items": 1,
       "revenue": 69000.0
     },
@@ -2741,7 +2741,7 @@
       "term": "PointDdayClosed",
       "item_id": "C75YU9611010",
       "item_name": "River Meadow Pines mid socks",
-      "user_id": "masked_96511eaf8463",
+      "user_id": "278380",
       "items": 2,
       "revenue": 30000.0
     },
@@ -2756,7 +2756,7 @@
       "term": "KAKAO_alimtalk_COUPONCLOSE",
       "item_id": "C74AE8888464",
       "item_name": "Timber Crest MTR Fleece Full Zip",
-      "user_id": "masked_a19a4f7f26fa",
+      "user_id": "324540",
       "items": 1,
       "revenue": 71200.0
     },
@@ -2771,7 +2771,7 @@
       "term": "PointDdayClosed",
       "item_id": "C76PU7278010",
       "item_name": "Byside Mini Shoulder",
-      "user_id": "masked_a03cf40c04e6",
+      "user_id": "292830",
       "items": 1,
       "revenue": 39200.0
     },
@@ -2786,7 +2786,7 @@
       "term": "PointDdayClosed",
       "item_id": "C74AM2289366",
       "item_name": "Pitchstone Shirt Jacket",
-      "user_id": "masked_4c6d67957d0d",
+      "user_id": "138518",
       "items": 1,
       "revenue": 97300.0
     },
@@ -2801,7 +2801,7 @@
       "term": "PointDdayClosed",
       "item_id": "C64YM7587211",
       "item_name": "M’s Dart Forest Corduroy Shirts",
-      "user_id": "masked_4c6d67957d0d",
+      "user_id": "138518",
       "items": 1,
       "revenue": 80550.0
     },
@@ -2816,7 +2816,7 @@
       "term": "PointDdayClosed",
       "item_id": "C76PU2409010",
       "item_name": "Price Stream Earphone Case",
-      "user_id": "masked_4c6d67957d0d",
+      "user_id": "138518",
       "items": 1,
       "revenue": 10000.0
     },
@@ -2831,7 +2831,7 @@
       "term": "KAKAO_alimtalk_pointreview",
       "item_id": "C74AE4498447",
       "item_name": "Helvetia II Printed Half Snap Fleece",
-      "user_id": "masked_59b90cfdcf53",
+      "user_id": "327483",
       "items": 1,
       "revenue": 95200.0
     },
@@ -2846,7 +2846,7 @@
       "term": "-",
       "item_id": "C74XE6524010",
       "item_name": "Hope Pines Forest III Jacket",
-      "user_id": "masked_7b50b720063c",
+      "user_id": "321961",
       "items": 1,
       "revenue": 207200.0
     },
@@ -2861,7 +2861,7 @@
       "term": "KAKAO_alimtalk_0623NEWMEMBERS_1",
       "item_id": "C74YM3674046",
       "item_name": "M’s MT.Hood Down Jacket",
-      "user_id": "masked_a881a3e8583c",
+      "user_id": "328174",
       "items": 1,
       "revenue": 440300.0
     },
@@ -2876,7 +2876,7 @@
       "term": "PointReminder",
       "item_id": "C72AE3375013",
       "item_name": "CSC Heavyweight Iconic Tee",
-      "user_id": "masked_2aa7980243da",
+      "user_id": "105383",
       "items": 1,
       "revenue": 29400.0
     },
@@ -2891,7 +2891,7 @@
       "term": "CoupounDdayClosed",
       "item_id": "C64XR9092191",
       "item_name": "Misty Trees II Interchange Jacket",
-      "user_id": "masked_5e59f8ebfbf4",
+      "user_id": "324493",
       "items": 1,
       "revenue": 179550.0
     },
@@ -2906,7 +2906,7 @@
       "term": "CoupounDdayClosed",
       "item_id": "C76YU9626010",
       "item_name": "SAPLAND IV WP OMNI-HEAT INFINITY",
-      "user_id": "masked_5e59f8ebfbf4",
+      "user_id": "324493",
       "items": 1,
       "revenue": 183200.0
     },
@@ -2921,7 +2921,7 @@
       "term": "CoupounDdayClosed",
       "item_id": "C64WE4925779",
       "item_name": "High Cascades Shirt Jacket",
-      "user_id": "masked_5e59f8ebfbf4",
+      "user_id": "324493",
       "items": 1,
       "revenue": 71550.0
     },
@@ -2936,7 +2936,7 @@
       "term": "CoupounDdayClosed",
       "item_id": "C73YL5599742",
       "item_name": "W’s Adventure 365 Softshell Jacket",
-      "user_id": "masked_5e59f8ebfbf4",
+      "user_id": "324493",
       "items": 1,
       "revenue": 175200.0
     },
@@ -2951,7 +2951,7 @@
       "term": "CoupounDdayClosed",
       "item_id": "C76YU0679046",
       "item_name": "FRIO HIKE Ⅱ CAP",
-      "user_id": "masked_5e59f8ebfbf4",
+      "user_id": "324493",
       "items": 1,
       "revenue": 43200.0
     },
@@ -2966,7 +2966,7 @@
       "term": "CoupounDdayClosed",
       "item_id": "C74YL8583287",
       "item_name": "W’’s Hakaru Cone Skirts",
-      "user_id": "masked_5e59f8ebfbf4",
+      "user_id": "324493",
       "items": 1,
       "revenue": 97300.0
     },
@@ -2981,7 +2981,7 @@
       "term": "KAKAO_alimtalk_0623NEWMEMBERS_2",
       "item_id": "C74YM3688011",
       "item_name": "M’s Star Range II Down Jacket",
-      "user_id": "masked_526e4ba3cc3e",
+      "user_id": "328132",
       "items": 1,
       "revenue": 321300.0
     }
