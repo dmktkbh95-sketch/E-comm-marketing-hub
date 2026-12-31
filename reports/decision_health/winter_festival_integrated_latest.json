@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "generated_at_kst": "2026-12-30T16:48:10+09:00",
+  "generated_at_kst": "2026-12-31T11:03:53+09:00",
   "report_date": "2026-12-29",
   "event": {
     "status": "verified_ga4",
@@ -191,15 +191,15 @@
   },
   "weekly_media": {
     "status": "ga4_measured",
-    "report_date": "2026-12-28",
+    "report_date": "2026-12-29",
     "period": {
       "previous": {
-        "start": "2026-12-15",
-        "end": "2026-12-21"
+        "start": "2026-12-16",
+        "end": "2026-12-22"
       },
       "current": {
-        "start": "2026-12-22",
-        "end": "2026-12-28"
+        "start": "2026-12-23",
+        "end": "2026-12-29"
       }
     },
     "rows": [
@@ -209,37 +209,18 @@
         "label": "네이버 브랜드검색",
         "kind": "paid",
         "previous": {
-          "sessions": 13119,
-          "orders": 268,
-          "revenue": 50600550,
-          "cvr_pct": 2.043
+          "sessions": 13426,
+          "orders": 259,
+          "revenue": 49908810,
+          "cvr_pct": 1.929
         },
         "current": {
-          "sessions": 14976,
-          "orders": 284,
-          "revenue": 46636760,
-          "cvr_pct": 1.896
+          "sessions": 14911,
+          "orders": 272,
+          "revenue": 45503770,
+          "cvr_pct": 1.824
         },
-        "revenue_delta": -3963790
-      },
-      {
-        "id": "naver_cpc",
-        "source_medium": "naver / cpc",
-        "label": "네이버 일반검색",
-        "kind": "paid",
-        "previous": {
-          "sessions": 3537,
-          "orders": 56,
-          "revenue": 11808290,
-          "cvr_pct": 1.583
-        },
-        "current": {
-          "sessions": 3829,
-          "orders": 68,
-          "revenue": 9694720,
-          "cvr_pct": 1.776
-        },
-        "revenue_delta": -2113570
+        "revenue_delta": -4405040
       },
       {
         "id": "meta_banner",
@@ -247,18 +228,37 @@
         "label": "Meta / banner",
         "kind": "paid",
         "previous": {
-          "sessions": 21289,
-          "orders": 51,
-          "revenue": 8923710,
-          "cvr_pct": 0.24
+          "sessions": 21451,
+          "orders": 47,
+          "revenue": 8185500,
+          "cvr_pct": 0.219
         },
         "current": {
-          "sessions": 20064,
-          "orders": 74,
-          "revenue": 9036810,
+          "sessions": 20849,
+          "orders": 77,
+          "revenue": 9361300,
           "cvr_pct": 0.369
         },
-        "revenue_delta": 113100
+        "revenue_delta": 1175800
+      },
+      {
+        "id": "naver_cpc",
+        "source_medium": "naver / cpc",
+        "label": "네이버 일반검색",
+        "kind": "paid",
+        "previous": {
+          "sessions": 3637,
+          "orders": 62,
+          "revenue": 12670280,
+          "cvr_pct": 1.705
+        },
+        "current": {
+          "sessions": 3817,
+          "orders": 63,
+          "revenue": 8470320,
+          "cvr_pct": 1.651
+        },
+        "revenue_delta": -4199960
       },
       {
         "id": "criteo",
@@ -266,18 +266,18 @@
         "label": "Criteo / banner",
         "kind": "paid",
         "previous": {
-          "sessions": 8721,
-          "orders": 27,
-          "revenue": 4044990,
-          "cvr_pct": 0.31
+          "sessions": 8941,
+          "orders": 28,
+          "revenue": 4046570,
+          "cvr_pct": 0.313
         },
         "current": {
-          "sessions": 8008,
+          "sessions": 8018,
           "orders": 41,
-          "revenue": 4512260,
-          "cvr_pct": 0.512
+          "revenue": 4405390,
+          "cvr_pct": 0.511
         },
-        "revenue_delta": 467270
+        "revenue_delta": 358820
       },
       {
         "id": "kakao_da",
@@ -285,16 +285,16 @@
         "label": "카카오 DA",
         "kind": "paid",
         "previous": {
-          "sessions": 19,
+          "sessions": 12,
           "orders": 1,
           "revenue": 291400,
-          "cvr_pct": 5.263
+          "cvr_pct": 8.333
         },
         "current": {
-          "sessions": 10,
+          "sessions": 13,
           "orders": 1,
           "revenue": 143200,
-          "cvr_pct": 10.0
+          "cvr_pct": 7.692
         },
         "revenue_delta": -148200
       },
@@ -304,13 +304,13 @@
         "label": "Facebook / banner",
         "kind": "paid",
         "previous": {
-          "sessions": 46,
+          "sessions": 47,
           "orders": 0,
           "revenue": 0,
           "cvr_pct": 0.0
         },
         "current": {
-          "sessions": 20,
+          "sessions": 19,
           "orders": 0,
           "revenue": 0,
           "cvr_pct": 0.0
@@ -342,18 +342,18 @@
         "label": "Google 자연검색",
         "kind": "organic",
         "previous": {
-          "sessions": 2332,
-          "orders": 36,
-          "revenue": 8393430,
-          "cvr_pct": 1.544
+          "sessions": 2326,
+          "orders": 31,
+          "revenue": 7772810,
+          "cvr_pct": 1.333
         },
         "current": {
-          "sessions": 2374,
-          "orders": 30,
-          "revenue": 5865100,
-          "cvr_pct": 1.264
+          "sessions": 2453,
+          "orders": 34,
+          "revenue": 6704470,
+          "cvr_pct": 1.386
         },
-        "revenue_delta": -2528330
+        "revenue_delta": -1068340
       },
       {
         "id": "kakao_owned",
@@ -361,37 +361,18 @@
         "label": "카카오 채널",
         "kind": "crm",
         "previous": {
-          "sessions": 2332,
-          "orders": 52,
-          "revenue": 6174440,
-          "cvr_pct": 2.23
+          "sessions": 2010,
+          "orders": 55,
+          "revenue": 7323330,
+          "cvr_pct": 2.736
         },
         "current": {
-          "sessions": 1243,
-          "orders": 50,
-          "revenue": 5319310,
-          "cvr_pct": 4.023
+          "sessions": 1081,
+          "orders": 40,
+          "revenue": 3940140,
+          "cvr_pct": 3.7
         },
-        "revenue_delta": -855130
-      },
-      {
-        "id": "lms_owned",
-        "source_medium": "LMS_ECOM / LMS_ECOM",
-        "label": "LMS",
-        "kind": "crm",
-        "previous": {
-          "sessions": 5011,
-          "orders": 30,
-          "revenue": 3524900,
-          "cvr_pct": 0.599
-        },
-        "current": {
-          "sessions": 1200,
-          "orders": 17,
-          "revenue": 1425630,
-          "cvr_pct": 1.417
-        },
-        "revenue_delta": -2099270
+        "revenue_delta": -3383190
       },
       {
         "id": "naver_organic",
@@ -399,18 +380,18 @@
         "label": "Naver 자연검색",
         "kind": "organic",
         "previous": {
-          "sessions": 487,
-          "orders": 4,
-          "revenue": 433470,
-          "cvr_pct": 0.821
+          "sessions": 518,
+          "orders": 7,
+          "revenue": 683650,
+          "cvr_pct": 1.351
         },
         "current": {
           "sessions": 518,
-          "orders": 7,
-          "revenue": 705500,
-          "cvr_pct": 1.351
+          "orders": 5,
+          "revenue": 613990,
+          "cvr_pct": 0.965
         },
-        "revenue_delta": 272030
+        "revenue_delta": -69660
       },
       {
         "id": "edm_owned",
@@ -418,21 +399,40 @@
         "label": "EDM",
         "kind": "crm",
         "previous": {
-          "sessions": 609,
-          "orders": 3,
-          "revenue": 379850,
-          "cvr_pct": 0.493
+          "sessions": 615,
+          "orders": 2,
+          "revenue": 230350,
+          "cvr_pct": 0.325
         },
         "current": {
-          "sessions": 725,
-          "orders": 7,
-          "revenue": 420920,
-          "cvr_pct": 0.966
+          "sessions": 860,
+          "orders": 9,
+          "revenue": 542670,
+          "cvr_pct": 1.047
         },
-        "revenue_delta": 41070
+        "revenue_delta": 312320
+      },
+      {
+        "id": "lms_owned",
+        "source_medium": "LMS_ECOM / LMS_ECOM",
+        "label": "LMS",
+        "kind": "crm",
+        "previous": {
+          "sessions": 5602,
+          "orders": 41,
+          "revenue": 4556020,
+          "cvr_pct": 0.732
+        },
+        "current": {
+          "sessions": 592,
+          "orders": 6,
+          "revenue": 394510,
+          "cvr_pct": 1.014
+        },
+        "revenue_delta": -4161510
       }
     ],
-    "date_aligned_with_daily_kpi": false,
+    "date_aligned_with_daily_kpi": true,
     "source_type": "ga4_session_source_medium",
     "comparison": "current_7d_vs_previous_7d_NOT_year_over_year",
     "caveat": "GA4 session-attributed metrics. This 7-day period is not a festival-only D1-D3 cohort."
@@ -1443,11 +1443,11 @@
   "quality": {
     "reliable_event_days": 9,
     "event_media_measured": true,
-    "weekly_media_date_aligned": false,
+    "weekly_media_date_aligned": true,
     "roas_eligible": false,
     "caution": "GA4 attribution is descriptive, not causal. Media costs are separately verified. No ad-platform campaign spend is implied.",
     "source_report_date": "2026-11-28",
     "latest_day_finality": "daily_partition",
-    "marketing_ops_date": "2026-12-28"
+    "marketing_ops_date": "2026-12-29"
   }
 }
