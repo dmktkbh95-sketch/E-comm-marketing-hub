@@ -13,7 +13,7 @@
   "owned_discount_pair_available": true,
   "accessible_brands": 10,
   "accessible_pct": 90.91,
-  "collected_pages": 198,
+  "collected_pages": 215,
   "strict_candidate_brands": 3,
   "strict_candidate_pct": 27.27,
   "target_met_strict_candidate": false,
@@ -25,28 +25,41 @@
   "verified_success_pct": null,
   "verified_sample_count": null,
   "target_met_verified": null,
-  "checked_at_kst": "2026-12-30T10:57:02.524275+09:00",
+  "checked_at_kst": "2026-12-31T10:46:57.669109+09:00",
   "target": 11,
   "denominator": 11,
-  "candidate_usable": 5,
-  "candidate_coverage_pct": 45.45,
+  "candidate_usable": 6,
+  "candidate_coverage_pct": 54.55,
   "target_met_candidate_only": false,
   "brands": [
     {
       "brand": "TNF",
-      "pages": 36,
-      "promotion_pages": 17,
-      "price_pages": 33,
+      "pages": 33,
+      "promotion_pages": 12,
+      "price_pages": 31,
       "candidate_usable": true,
       "strict_candidate": true,
-      "dated_promotion_pages": 17,
+      "dated_promotion_pages": 12,
       "structured_price_pair_count": 0,
-      "discount_candidate_count": 26,
+      "discount_candidate_count": 20,
       "verified_sample_count": null,
       "verified_correct_count": null,
       "verified_accuracy_pct": null,
-      "errors": [],
-      "paired_discount_cards_count": 26,
+      "errors": [
+        {
+          "url": "https://www.thenorthfacekorea.co.kr/",
+          "error": "robots HTTP 403"
+        },
+        {
+          "url": "https://www.thenorthfacekorea.co.kr/event/view/eventlistnf/85573",
+          "error": "robots HTTP 403"
+        },
+        {
+          "url": "https://www.thenorthfacekorea.co.kr/category/n/activity?sold_out=false&sort=SALES_COUNT_DESC",
+          "error": "robots HTTP 403"
+        }
+      ],
+      "paired_discount_cards_count": 20,
       "structured_product_prices_count": 0
     },
     {
@@ -58,7 +71,7 @@
       "strict_candidate": false,
       "dated_promotion_pages": 0,
       "structured_price_pair_count": 0,
-      "discount_candidate_count": 78,
+      "discount_candidate_count": 76,
       "verified_sample_count": null,
       "verified_correct_count": null,
       "verified_accuracy_pct": null,
@@ -68,7 +81,7 @@
           "error": "navigation failed HTTP 200"
         }
       ],
-      "paired_discount_cards_count": 78,
+      "paired_discount_cards_count": 76,
       "structured_product_prices_count": 0
     },
     {
@@ -113,11 +126,11 @@
     {
       "brand": "NEPA",
       "pages": 36,
-      "promotion_pages": 24,
+      "promotion_pages": 23,
       "price_pages": 28,
       "candidate_usable": true,
       "strict_candidate": false,
-      "dated_promotion_pages": 18,
+      "dated_promotion_pages": 17,
       "structured_price_pair_count": 0,
       "discount_candidate_count": 0,
       "verified_sample_count": null,
@@ -130,19 +143,19 @@
     {
       "brand": "KOLON SPORT",
       "pages": 36,
-      "promotion_pages": 11,
+      "promotion_pages": 12,
       "price_pages": 32,
       "candidate_usable": true,
       "strict_candidate": true,
-      "dated_promotion_pages": 11,
+      "dated_promotion_pages": 12,
       "structured_price_pair_count": 0,
-      "discount_candidate_count": 611,
+      "discount_candidate_count": 606,
       "verified_sample_count": null,
       "verified_correct_count": null,
       "verified_accuracy_pct": null,
       "errors": [],
-      "paired_discount_cards_count": 611,
-      "structured_product_prices_count": 6
+      "paired_discount_cards_count": 606,
+      "structured_product_prices_count": 5
     },
     {
       "brand": "EIDER",
@@ -153,7 +166,7 @@
       "strict_candidate": true,
       "dated_promotion_pages": 13,
       "structured_price_pair_count": 0,
-      "discount_candidate_count": 44,
+      "discount_candidate_count": 26,
       "verified_sample_count": null,
       "verified_correct_count": null,
       "verified_accuracy_pct": null,
@@ -163,7 +176,7 @@
           "error": "navigation failed HTTP 200"
         }
       ],
-      "paired_discount_cards_count": 44,
+      "paired_discount_cards_count": 26,
       "structured_product_prices_count": 0
     },
     {
@@ -194,14 +207,14 @@
     },
     {
       "brand": "SNOW PEAK",
-      "pages": 13,
-      "promotion_pages": 0,
-      "price_pages": 8,
-      "candidate_usable": false,
+      "pages": 33,
+      "promotion_pages": 2,
+      "price_pages": 25,
+      "candidate_usable": true,
       "strict_candidate": false,
       "dated_promotion_pages": 0,
       "structured_price_pair_count": 0,
-      "discount_candidate_count": 7,
+      "discount_candidate_count": 30,
       "verified_sample_count": null,
       "verified_correct_count": null,
       "verified_accuracy_pct": null,
@@ -215,31 +228,11 @@
           "error": "robots disallowed path"
         },
         {
-          "url": "https://m.snowpeakstore.co.kr/board/list.php?bdId=event",
-          "error": "Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://m.snowpeakstore.co.kr/board/list.php?bdId=event\", waiting until \"domcontentloaded\"\n"
-        },
-        {
-          "url": "https://m.snowpeakstore.co.kr/goods/goods_search.php?keyword=%ED%8F%B4%EB%9D%BC%ED%85%8D",
-          "error": "Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://m.snowpeakstore.co.kr/goods/goods_search.php?keyword=%ED%8F%B4%EB%9D%BC%ED%85%8D\", waiting until \"domcontentloaded\"\n"
-        },
-        {
-          "url": "https://m.snowpeakstore.co.kr/goods/goods_search.php?keyword=%ED%94%8C%EB%A6%AC%EC%8A%A4",
-          "error": "Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://m.snowpeakstore.co.kr/goods/goods_search.php?keyword=%ED%94%8C%EB%A6%AC%EC%8A%A4\", waiting until \"domcontentloaded\"\n"
-        },
-        {
-          "url": "https://m.snowpeakstore.co.kr/goods/goods_search.php?keyword=%EA%B3%A0%EC%96%B4%ED%85%8D%EC%8A%A4",
-          "error": "Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://m.snowpeakstore.co.kr/goods/goods_search.php?keyword=%EA%B3%A0%EC%96%B4%ED%85%8D%EC%8A%A4\", waiting until \"domcontentloaded\"\n"
-        },
-        {
-          "url": "https://m.snowpeakstore.co.kr/goods/goods_search.php?keyword=%EB%A7%A8%ED%88%AC%EB%A7%A8",
-          "error": "Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://m.snowpeakstore.co.kr/goods/goods_search.php?keyword=%EB%A7%A8%ED%88%AC%EB%A7%A8\", waiting until \"domcontentloaded\"\n"
-        },
-        {
-          "url": "https://m.snowpeakstore.co.kr/goods/goods_search.php?keyword=%EC%9E%A5%EA%B0%91",
-          "error": "Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://m.snowpeakstore.co.kr/goods/goods_search.php?keyword=%EC%9E%A5%EA%B0%91\", waiting until \"domcontentloaded\"\n"
+          "url": "https://snowpeakstore.co.kr/goods/event_sale.php?sno=649",
+          "error": "robots disallowed path"
         }
       ],
-      "paired_discount_cards_count": 7,
+      "paired_discount_cards_count": 30,
       "structured_product_prices_count": 0
     },
     {
@@ -333,16 +326,16 @@
   ],
   "owned": {
     "brand": "COLUMBIA",
-    "pages": 24,
-    "promotion_pages": 23,
-    "price_pages": 19,
+    "pages": 35,
+    "promotion_pages": 34,
+    "price_pages": 30,
     "candidate_usable": true,
     "strict_candidate": false,
     "paired_discount_cards": [
       {
         "name": "남성 익스페디셔니스트 피크 ODX 부츠",
         "url": "https://www.columbiakorea.co.kr/product/view.asp?pno=20377",
-        "image": "",
+        "image": "https://assetscdn49.styleship.com/assets/columbia/data/productimages/a/3/C66BM2186010.jpg",
         "regular_price": 259000,
         "sale_price": 181300,
         "discount_pct": 30,
@@ -362,24 +355,12 @@
       {
         "url": "https://www.columbiakorea.co.kr/event/240322/montrail1.asp",
         "error": "navigation failed HTTP 404"
-      },
-      {
-        "url": "https://www.columbiakorea.co.kr/event/261112/ohidown.asp",
-        "error": "Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.columbiakorea.co.kr/event/261112/ohidown.asp\", waiting until \"domcontentloaded\"\n"
-      },
-      {
-        "url": "https://www.columbiakorea.co.kr/event/261109/winter_acc.asp",
-        "error": "Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.columbiakorea.co.kr/event/261109/winter_acc.asp\", waiting until \"domcontentloaded\"\n"
-      },
-      {
-        "url": "https://www.columbiakorea.co.kr/event/261116/bugaboo.asp",
-        "error": "Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.columbiakorea.co.kr/event/261116/bugaboo.asp\", waiting until \"domcontentloaded\"\n"
       }
     ]
   },
   "note": "Candidate coverage only; human verification of dates and paired prices still required.",
-  "run_id": "52658548726",
-  "source_sha": "3c6742c7b4caad66f87f36a5173cbeff4168a16c",
+  "run_id": "52881071615",
+  "source_sha": "f2f0d9be077f550195d519c0b24bf62e9625ac0f",
   "job_status": "failure",
-  "published_at": "2026-12-30T02:16:18.677028+00:00"
+  "published_at": "2026-12-31T02:01:08.886851+00:00"
 }
