@@ -19,7 +19,7 @@
     "orders": 127.0,
     "revenue": 19987800.0,
     "cvr": 0.008703399122807017,
-    "signups": 87.0
+    "signups": 103.0
   },
   "channels": {
     "Awareness": {
@@ -73,11 +73,11 @@
     "2026-12-31": "daily"
   },
   "ga_api_reference": {
-    "sessions": 14636.0,
+    "sessions": 14323.0,
     "transactions": 127.0,
     "purchaseRevenue": 19987799.994948
   },
-  "built_at_kst": "2027-01-01 11:15:19",
+  "built_at_kst": "2027-01-01 22:46:59",
   "meta": {
     "mode": "daily",
     "end_date": "2026-12-31",
@@ -102,7 +102,7 @@
         "2026-12-31": "daily"
       },
       "ga_api_reference": {
-        "sessions": 14636.0,
+        "sessions": 14323.0,
         "transactions": 127.0,
         "purchaseRevenue": 19987799.994948
       }
@@ -191,7 +191,7 @@
     }
   },
   "signup_users": {
-    "current": 87.0,
+    "current": 103.0,
     "prev": 106.0,
     "yoy": 142.0
   },
@@ -863,11 +863,11 @@
     },
     {
       "metric": "Sign-up Users",
-      "value_fmt": "87",
-      "delta_prev": -0.1792452830188679,
-      "delta_prev_fmt": "-17.9%",
-      "delta_yoy": -0.3873239436619718,
-      "delta_yoy_fmt": "-38.7%"
+      "value_fmt": "103",
+      "delta_prev": -0.02830188679245283,
+      "delta_prev_fmt": "-2.8%",
+      "delta_yoy": -0.2746478873239437,
+      "delta_yoy_fmt": "-27.5%"
     }
   ],
   "trend_series": {
@@ -965,7 +965,7 @@
       16072.0,
       14453.0,
       18724.0,
-      14636.0
+      14323.0
     ],
     "revenue": [
       12049859.995536,
@@ -1029,7 +1029,7 @@
       0.008835241413638626,
       0.006503840033211098,
       0.007423627430036317,
-      0.00867723421699918
+      0.008866857501919989
     ]
   },
   "best_sellers": [
@@ -1366,7 +1366,7 @@
       "itemName": "M’s River Point™ Down Jacket",
       "qty": 19,
       "views": 2297,
-      "revenue": 5152799.9993509995,
+      "revenue": 5152799.999351,
       "delta": 304.0,
       "delta_label": "Views Δ",
       "image_url": ""
@@ -1376,7 +1376,7 @@
       "itemName": "YELLOWTAIL SHORTY WP OH",
       "qty": 5,
       "views": 2003,
-      "revenue": 555999.999639,
+      "revenue": 555999.9996389999,
       "delta": 579.0,
       "delta_label": "Views Δ",
       "image_url": "https://assetscdn49.styleship.com/assets/columbia/data/ProductImages/a/4/C76YU2743010.jpg"
@@ -2056,7 +2056,11 @@
       "count": 4
     },
     {
-      "searchTerm": "AE3907",
+      "searchTerm": "코노스 TRS 아웃드라이",
+      "count": 3
+    },
+    {
+      "searchTerm": "C74YL3674010",
       "count": 3
     },
     {
@@ -2069,10 +2073,6 @@
     },
     {
       "searchTerm": "C74-YMD381",
-      "count": 3
-    },
-    {
-      "searchTerm": "C74YL3674010",
       "count": 3
     }
   ],
@@ -2103,19 +2103,14 @@
       "count": 23
     },
     {
-      "searchTerm": "슬리퍼",
-      "pct": 200.00000000000006,
-      "count": 4
-    },
-    {
       "searchTerm": "옐로우테일",
       "pct": 200.00000000000006,
       "count": 4
     },
     {
-      "searchTerm": "패딩조끼",
-      "pct": 200.0,
-      "count": 3
+      "searchTerm": "슬리퍼",
+      "pct": 200.00000000000006,
+      "count": 4
     },
     {
       "searchTerm": "C76YU0672013",
@@ -2124,6 +2119,11 @@
     },
     {
       "searchTerm": "WR9847",
+      "pct": 200.0,
+      "count": 3
+    },
+    {
+      "searchTerm": "패딩조끼",
       "pct": 200.0,
       "count": 3
     }
@@ -2673,75 +2673,75 @@
   "glink_paid_snapshot": {},
   "weather_forecast": {
     "location": "Seoul",
-    "status": "error",
+    "status": "ok",
     "source": "KMA API Hub",
     "days": [
       {
         "date": "2027-01-01",
         "label": "Fri",
-        "min_temp": null,
-        "max_temp": null,
-        "pop": null,
-        "weather": "-",
-        "weather_emoji": "🌤️"
+        "min_temp": -9.0,
+        "max_temp": -9.0,
+        "pop": 0,
+        "weather": "Sunny",
+        "weather_emoji": "☀️"
       },
       {
         "date": "2027-01-02",
         "label": "Sat",
-        "min_temp": null,
-        "max_temp": null,
-        "pop": null,
-        "weather": "-",
-        "weather_emoji": "🌤️"
+        "min_temp": -12.0,
+        "max_temp": -4.0,
+        "pop": 30,
+        "weather": "Sunny",
+        "weather_emoji": "☀️"
       },
       {
         "date": "2027-01-03",
         "label": "Sun",
-        "min_temp": null,
-        "max_temp": null,
-        "pop": null,
-        "weather": "-",
-        "weather_emoji": "🌤️"
+        "min_temp": -12.0,
+        "max_temp": -1.0,
+        "pop": 60,
+        "weather": "Sunny",
+        "weather_emoji": "☀️"
       },
       {
         "date": "2027-01-04",
         "label": "Mon",
-        "min_temp": null,
-        "max_temp": null,
-        "pop": null,
-        "weather": "-",
-        "weather_emoji": "🌤️"
+        "min_temp": -8.0,
+        "max_temp": -1.0,
+        "pop": 60,
+        "weather": "Sunny",
+        "weather_emoji": "☀️"
       },
       {
         "date": "2027-01-05",
         "label": "Tue",
-        "min_temp": null,
-        "max_temp": null,
-        "pop": null,
-        "weather": "-",
+        "min_temp": -7.0,
+        "max_temp": -3.0,
+        "pop": 10,
+        "weather": "맑음",
         "weather_emoji": "🌤️"
       },
       {
         "date": "2027-01-06",
         "label": "Wed",
-        "min_temp": null,
-        "max_temp": null,
-        "pop": null,
-        "weather": "-",
+        "min_temp": -11.0,
+        "max_temp": -4.0,
+        "pop": 10,
+        "weather": "맑음",
         "weather_emoji": "🌤️"
       },
       {
         "date": "2027-01-07",
         "label": "Thu",
-        "min_temp": null,
-        "max_temp": null,
-        "pop": null,
-        "weather": "-",
+        "min_temp": -9.0,
+        "max_temp": 1.0,
+        "pop": 10,
+        "weather": "맑음",
         "weather_emoji": "🌤️"
       }
     ],
-    "generated_at": "2027-01-01 11:08:10",
-    "error": "short_forecast_failed: TimeoutError: The read operation timed out | mid_forecast_failed: TimeoutError: The read operation timed out"
+    "generated_at": "2027-01-01 22:39:56",
+    "error": ""
   },
   "brand_powerlink_status": [
     {
@@ -2770,7 +2770,7 @@
         "스타워즈 컬렉션",
         "윈터 시즌오프"
       ],
-      "collected_at": "2027-01-01 11:08:10",
+      "collected_at": "2027-01-01 22:39:56",
       "source": "https://search.naver.com/search.naver?query=%EC%BB%AC%EB%9F%BC%EB%B9%84%EC%95%84",
       "capture_path": "reports/daily_digest/data/powerlink_captures/컬럼비아.png",
       "capture_method": "playwright_element:desktop",
@@ -2866,9 +2866,9 @@
       "query": "노스페이스",
       "status": "ok",
       "status_label": "수집 성공",
-      "headline": "SOLIS ON JACKET",
-      "main_copy": "가벼움은 입고, 추위는 벗고",
-      "sub_copy": "솔리스 온볼로 완성한 겨울",
+      "headline": "윈터 클리어런스 세일",
+      "main_copy": "풍성한 연말을 위한 쇼핑 혜택",
+      "sub_copy": "시즌 상품 할인 & 금액대별 추가 혜택까지",
       "tags": [
         "신상품",
         "베스트랭킹",
@@ -2876,49 +2876,44 @@
         "액티비티"
       ],
       "cards": [
-        "윈터세일",
         "눕시 컬렉션",
-        "스튜디오 에디션"
+        "솔리스온볼패딩",
+        "프로젝트 다운"
       ],
       "keyword_highlights": [
         "신상품",
         "베스트랭킹",
         "온라인전용",
         "액티비티",
-        "윈터세일",
-        "눕시 컬렉션"
+        "눕시 컬렉션",
+        "솔리스온볼패딩"
       ],
-      "collected_at": "2027-01-01 11:08:10",
+      "collected_at": "2027-01-01 22:39:56",
       "source": "https://search.naver.com/search.naver?query=%EB%85%B8%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4",
       "capture_path": "reports/daily_digest/data/powerlink_captures/노스페이스.png",
       "capture_method": "playwright_element:desktop",
-      "hero_image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261218_160%2F1797581694327VffQh_JPEG%2F6b24eb7ef095e14bcd749f9d.jpg&type=o&size=472x472&ttype=input&autoRotate=true",
-      "thumb_area_image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261218_160%2F1797581694327VffQh_JPEG%2F6b24eb7ef095e14bcd749f9d.jpg&type=o&size=472x472&ttype=input&autoRotate=true",
+      "hero_image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261211_178%2F1796966204245J56LE_JPEG%2F6b1b873c862a4304f6d0d647.jpg&type=o&size=472x472&ttype=input&autoRotate=true",
+      "thumb_area_image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261211_178%2F1796966204245J56LE_JPEG%2F6b1b873c862a4304f6d0d647.jpg&type=o&size=472x472&ttype=input&autoRotate=true",
       "cards_detail": [
         {
-          "name": "윈터세일",
-          "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261204_280%2F1796360678427Maphq_JPEG%2F6b1249e60ab3656e50c3877f.jpg&type=o&size=232x152&ttype=input&autoRotate=true",
-          "alt": ""
-        },
-        {
           "name": "눕시 컬렉션",
-          "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261119_156%2F17950698846845s8MI_JPEG%2F6afe97bcddceb5784f374540.jpg&type=o&size=232x152&ttype=input&autoRotate=true",
+          "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261210_267%2F1796866402764bShMF_JPEG%2F6b1a01626840553c39f278dc.jpg&type=o&size=232x152&ttype=input&autoRotate=true",
           "alt": ""
         },
         {
-          "name": "스튜디오 에디션",
-          "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261218_235%2F1797581694326s44RS_JPEG%2F6b24eb7ef095e14bcd749f9f.jpg&type=o&size=232x152&ttype=input&autoRotate=true",
+          "name": "솔리스온볼패딩",
+          "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261218_183%2F1797582163256wYVfS_JPEG%2F6b24ed53462c38e831c98881.jpg&type=o&size=232x152&ttype=input&autoRotate=true",
+          "alt": ""
+        },
+        {
+          "name": "프로젝트 다운",
+          "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261210_136%2F1796866402763C3Kti_JPEG%2F6b1a01626840553c39f278db.jpg&type=o&size=232x152&ttype=input&autoRotate=true",
           "alt": ""
         }
       ],
-      "change_flag": true,
-      "change_label": "변동",
-      "changed_parts": [
-        "대표문구",
-        "서브카피",
-        "하단 카드",
-        "대표 이미지"
-      ],
+      "change_flag": false,
+      "change_label": "",
+      "changed_parts": [],
       "ab_flag": false,
       "ab_label": "",
       "ab_variant_count": 1,
@@ -2985,45 +2980,48 @@
       "query": "뉴발란스",
       "status": "ok",
       "status_label": "수집 성공",
-      "headline": "뉴발란스 공식 온라인 스토어",
-      "main_copy": "We Got Now",
-      "sub_copy": "바로 지금이 우리의 시간",
+      "headline": "뉴발란스 레트로 아이콘 530",
+      "main_copy": "2000년대 러닝 헤리티지와 편안한 쿠셔닝",
+      "sub_copy": "시대를 초월한 클래식 스타일을 완성하세요",
       "tags": [
-        "러닝",
-        "라이프스타일",
-        "BEST"
+        "740",
+        "2010",
+        "188W",
+        "204L"
       ],
       "cards": [
-        "러닝",
-        "라이프스타일",
+        "BEST",
+        "윈터 아우터",
         "회원가입 혜택"
       ],
       "keyword_highlights": [
-        "러닝",
-        "라이프스타일",
+        "740",
+        "2010",
+        "188W",
+        "204L",
         "BEST",
-        "회원가입 혜택"
+        "윈터 아우터"
       ],
-      "collected_at": "2027-01-01 11:08:10",
+      "collected_at": "2027-01-01 22:39:56",
       "source": "https://search.naver.com/search.naver?query=%EB%89%B4%EB%B0%9C%EB%9E%80%EC%8A%A4",
       "capture_path": "reports/daily_digest/data/powerlink_captures/뉴발란스.png",
       "capture_method": "playwright_element:desktop",
-      "hero_image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261221_32%2F1797841942836bwhi9_JPEG%2F6b28e416de1b5daa3ab7b65f.jpg&type=o&size=472x472&ttype=input&autoRotate=true",
-      "thumb_area_image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261221_32%2F1797841942836bwhi9_JPEG%2F6b28e416de1b5daa3ab7b65f.jpg&type=o&size=472x472&ttype=input&autoRotate=true",
+      "hero_image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261224_299%2F1798101632239wPNG1_JPEG%2F6b2cda80bab5c679b5311682.jpg&type=o&size=472x472&ttype=input&autoRotate=true",
+      "thumb_area_image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261224_299%2F1798101632239wPNG1_JPEG%2F6b2cda80bab5c679b5311682.jpg&type=o&size=472x472&ttype=input&autoRotate=true",
       "cards_detail": [
         {
-          "name": "러닝",
-          "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261221_299%2F1797841942838Nv5qI_JPEG%2F6b28e416de1b5daa3ab7b660.jpg&type=o&size=232x152&ttype=input&autoRotate=true",
+          "name": "BEST",
+          "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261224_27%2F1798095775024mhTxX_PNG%2F6b2cc39fec6ba3635cee79aa.png&type=o&size=232x152&ttype=input&autoRotate=true",
           "alt": ""
         },
         {
-          "name": "라이프스타일",
-          "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261221_170%2F1797841942841hFMnp_JPEG%2F6b28e416de1b5daa3ab7b65c.jpg&type=o&size=232x152&ttype=input&autoRotate=true",
+          "name": "윈터 아우터",
+          "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261224_83%2F1798095775031XVHMJ_JPEG%2F6b2cc39eec6ba3635cee79a8.jpg&type=o&size=232x152&ttype=input&autoRotate=true",
           "alt": ""
         },
         {
           "name": "회원가입 혜택",
-          "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261221_34%2F1797841006099fD0I7_JPEG%2F6b28e06e71072151c319da93.jpg&type=o&size=232x152&ttype=input&autoRotate=true",
+          "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261224_155%2F1798095981836chrP3_PNG%2F6b2cc46dbb1d3e17a3f0f7c0.png&type=o&size=232x152&ttype=input&autoRotate=true",
           "alt": ""
         }
       ],
@@ -3089,7 +3087,7 @@
         "여성",
         "남성"
       ],
-      "collected_at": "2027-01-01 11:08:10",
+      "collected_at": "2027-01-01 22:39:56",
       "source": "https://search.naver.com/search.naver?query=%EC%95%84%ED%81%AC%ED%85%8C%EB%A6%AD%EC%8A%A4",
       "capture_path": "reports/daily_digest/data/powerlink_captures/아크테릭스.png",
       "capture_method": "playwright_element:desktop",
@@ -3181,9 +3179,9 @@
       "query": "블랙야크",
       "status": "ok",
       "status_label": "수집 성공",
-      "headline": "다이아퓨즈 다운자켓",
-      "main_copy": "강한 내구성과 뛰어난 경량성",
-      "sub_copy": "경험해보지 못한 고기능성 원단",
+      "headline": "STONE MASTER",
+      "main_copy": "실제 클라이머의 스타일",
+      "sub_copy": "스톤마스터, 가볍고 따뜻하게",
       "tags": [
         "남성 의류",
         "여성 의류",
@@ -3191,7 +3189,7 @@
         "등산배낭"
       ],
       "cards": [
-        "스톤마스터",
+        "다이아퓨즈",
         "히마 WSP",
         "방한화"
       ],
@@ -3200,19 +3198,19 @@
         "여성 의류",
         "신발",
         "등산배낭",
-        "스톤마스터",
+        "다이아퓨즈",
         "히마 WSP"
       ],
-      "collected_at": "2027-01-01 11:08:10",
+      "collected_at": "2027-01-01 22:39:56",
       "source": "https://search.naver.com/search.naver?query=%EB%B8%94%EB%9E%99%EC%95%BC%ED%81%AC",
       "capture_path": "reports/daily_digest/data/powerlink_captures/블랙야크.png",
       "capture_method": "playwright_element:desktop",
-      "hero_image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261217_71%2F1797501269147QEQ3E_PNG%2F6b23b1553c36b74812f2e0d7.png&type=o&size=472x472&ttype=input&autoRotate=true",
-      "thumb_area_image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261217_71%2F1797501269147QEQ3E_PNG%2F6b23b1553c36b74812f2e0d7.png&type=o&size=472x472&ttype=input&autoRotate=true",
+      "hero_image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261217_217%2F1797501417181j7m37_PNG%2F6b23b1e9462c38e831c96574.png&type=o&size=472x472&ttype=input&autoRotate=true",
+      "thumb_area_image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261217_217%2F1797501417181j7m37_PNG%2F6b23b1e9462c38e831c96574.png&type=o&size=472x472&ttype=input&autoRotate=true",
       "cards_detail": [
         {
-          "name": "스톤마스터",
-          "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261130_188%2F1796020314325CDgHa_JPEG%2F6b0d185ab77f5ae316ea534e.jpg&type=o&size=232x152&ttype=input&autoRotate=true",
+          "name": "다이아퓨즈",
+          "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261130_291%2F1796020354326lsOia_JPEG%2F6b0d1882ba219d225f316121.jpg&type=o&size=232x152&ttype=input&autoRotate=true",
           "alt": ""
         },
         {
@@ -3226,14 +3224,9 @@
           "alt": ""
         }
       ],
-      "change_flag": true,
-      "change_label": "변동",
-      "changed_parts": [
-        "대표문구",
-        "서브카피",
-        "하단 카드",
-        "대표 이미지"
-      ],
+      "change_flag": false,
+      "change_label": "",
+      "changed_parts": [],
       "ab_flag": false,
       "ab_label": "",
       "ab_variant_count": 1,
@@ -3321,7 +3314,7 @@
         "경량패딩",
         "헤비다운"
       ],
-      "collected_at": "2027-01-01 11:08:10",
+      "collected_at": "2027-01-01 22:39:56",
       "source": "https://search.naver.com/search.naver?query=%EC%95%84%EC%9D%B4%EB%8D%94",
       "capture_path": "reports/daily_digest/data/powerlink_captures/아이더.png",
       "capture_method": "playwright_element:desktop",
@@ -3439,7 +3432,7 @@
         "트리니티퀸",
         "씬에어 아토"
       ],
-      "collected_at": "2027-01-01 11:08:10",
+      "collected_at": "2027-01-01 22:39:56",
       "source": "https://search.naver.com/search.naver?query=K2",
       "capture_path": "reports/daily_digest/data/powerlink_captures/K2.png",
       "capture_method": "playwright_element:desktop",
@@ -3552,7 +3545,7 @@
         "남성 다운",
         "슈즈"
       ],
-      "collected_at": "2027-01-01 11:08:10",
+      "collected_at": "2027-01-01 22:39:56",
       "source": "https://search.naver.com/search.naver?query=%EB%94%94%EC%8A%A4%EC%BB%A4%EB%B2%84%EB%A6%AC",
       "capture_path": "reports/daily_digest/data/powerlink_captures/디스커버리.png",
       "capture_method": "playwright_element:desktop",
@@ -3663,7 +3656,7 @@
         "퍼텍스 시테",
         "폴라텍알파"
       ],
-      "collected_at": "2027-01-01 11:08:10",
+      "collected_at": "2027-01-01 22:39:56",
       "source": "https://search.naver.com/search.naver?query=%EB%B0%80%EB%A0%88",
       "capture_path": "reports/daily_digest/data/powerlink_captures/밀레.png",
       "capture_method": "playwright_element:desktop",
@@ -3765,8 +3758,8 @@
         "신규혜택"
       ],
       "cards": [
-        "아르테 럭스다운",
-        "벤투스 다운",
+        "아르테 필드파카",
+        "아르테 럭스테크",
         "프리미아 럭스"
       ],
       "keyword_highlights": [
@@ -3774,24 +3767,24 @@
         "신상 모아보기",
         "등산화",
         "신규혜택",
-        "아르테 럭스다운",
-        "벤투스 다운"
+        "아르테 필드파카",
+        "아르테 럭스테크"
       ],
-      "collected_at": "2027-01-01 11:08:10",
+      "collected_at": "2027-01-01 22:39:56",
       "source": "https://search.naver.com/search.naver?query=%EB%84%A4%ED%8C%8C",
       "capture_path": "reports/daily_digest/data/powerlink_captures/네파.png",
       "capture_method": "playwright_element:desktop",
-      "hero_image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261103_152%2F1793675765597FVOt0_JPEG%2F6ae951f5e3a3c6476c8048b8.jpg&type=o&size=472x472&ttype=input&autoRotate=true",
-      "thumb_area_image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261103_152%2F1793675765597FVOt0_JPEG%2F6ae951f5e3a3c6476c8048b8.jpg&type=o&size=472x472&ttype=input&autoRotate=true",
+      "hero_image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261103_29%2F17936759666561hVJj_JPEG%2F6ae952be379d9324cd4ee583.jpg&type=o&size=472x472&ttype=input&autoRotate=true",
+      "thumb_area_image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261103_29%2F17936759666561hVJj_JPEG%2F6ae952be379d9324cd4ee583.jpg&type=o&size=472x472&ttype=input&autoRotate=true",
       "cards_detail": [
         {
-          "name": "아르테 럭스다운",
-          "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261103_13%2F1793675765592OVNYI_JPEG%2F6ae951f5e3a3c6476c8048b5.jpg&type=o&size=232x152&ttype=input&autoRotate=true",
+          "name": "아르테 필드파카",
+          "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261103_287%2F1793675966658NoSI4_JPEG%2F6ae952be379d9324cd4ee585.jpg&type=o&size=232x152&ttype=input&autoRotate=true",
           "alt": ""
         },
         {
-          "name": "벤투스 다운",
-          "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261127_159%2F1795763903722mbHCU_JPEG%2F6b092ebf9591f5946124dc92.jpg&type=o&size=232x152&ttype=input&autoRotate=true",
+          "name": "아르테 럭스테크",
+          "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fditto-phinf.pstatic.net%2F20261127_94%2F1795763981457RHn0t_JPEG%2F6b092f0d6d4aaea50930cf66.jpg&type=o&size=232x152&ttype=input&autoRotate=true",
           "alt": ""
         },
         {
@@ -3800,9 +3793,12 @@
           "alt": ""
         }
       ],
-      "change_flag": false,
-      "change_label": "",
-      "changed_parts": [],
+      "change_flag": true,
+      "change_label": "변동",
+      "changed_parts": [
+        "하단 카드",
+        "대표 이미지"
+      ],
       "ab_flag": false,
       "ab_label": "",
       "ab_variant_count": 1,
@@ -4150,7 +4146,7 @@
         "itemName": "M’s River Point™ Down Jacket",
         "qty": 19,
         "views": 2297,
-        "revenue": 5152799.9993509995,
+        "revenue": 5152799.999351,
         "delta": 304.0,
         "delta_label": "Views Δ",
         "image_url": "",
@@ -4161,7 +4157,7 @@
         "itemName": "YELLOWTAIL SHORTY WP OH",
         "qty": 5,
         "views": 2003,
-        "revenue": 555999.999639,
+        "revenue": 555999.9996389999,
         "delta": 579.0,
         "delta_label": "Views Δ",
         "image_url": "https://assetscdn49.styleship.com/assets/columbia/data/ProductImages/a/4/C76YU2743010.jpg",
