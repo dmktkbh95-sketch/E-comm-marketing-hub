@@ -1,5 +1,5 @@
 {
-  "build": "2027.01.01 (Fri) 09:52 KST",
+  "build": "2027.01.01 (Fri) 11:06 KST",
   "overall_status": "stale",
   "reports": {
     "utm_channel": {
@@ -62,7 +62,7 @@
       "data_end": null,
       "age_days": null,
       "max_age_days": 5,
-      "source_file": "reports/ai_agent/data/2026-09-04.json",
+      "source_file": "reports/ai_agent/data/2026-09-30.json",
       "note": "data end date could not be resolved"
     }
   }
