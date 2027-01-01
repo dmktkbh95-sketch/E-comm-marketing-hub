@@ -1,11 +1,11 @@
-# CSK Marketing Intelligence — 2026-12-30
+# CSK Marketing Intelligence — 2026-12-31
 검증 상태: READY
 
 ## KPI (전주 동요일 / 전년 동요일)
-- 세션: 18,345 | WoW +54.2% | YoY +51.5%
-- 주문: 139 | WoW +4.5% | YoY -12.0%
-- 매출: 21,687,440원 | WoW +25.7% | YoY -3.1%
-- 구매 CVR: 0.76% | WoW -32.2% | YoY -41.9%
+- 세션: 14,592 | WoW +18.1% | YoY +27.9%
+- 주문: 127 | WoW +27.0% | YoY -3.8%
+- 매출: 19,987,800원 | WoW +48.5% | YoY +8.4%
+- 구매 CVR: 0.87% | WoW +7.5% | YoY -24.8%
 
 ## 데이터 품질
 - [INFO] 어드민 실적이 0으로 내려왔습니다. 실제 매출 0으로 단정하지 않습니다.
@@ -14,4 +14,4 @@
 
 데이터 미검증 영역의 원인 설명은 가설이며 광고 예산 조정은 자동 수행하지 않습니다. 매체 ROAS는 신뢰 가능한 비용 데이터 부재 시 계산하지 않습니다.
 
-원본: reports/daily_digest/data/daily/2026-12-30.json
+원본: reports/daily_digest/data/daily/2026-12-31.json
