@@ -13,7 +13,7 @@
   "owned_discount_pair_available": true,
   "accessible_brands": 10,
   "accessible_pct": 90.91,
-  "collected_pages": 215,
+  "collected_pages": 214,
   "strict_candidate_brands": 3,
   "strict_candidate_pct": 27.27,
   "target_met_strict_candidate": false,
@@ -25,7 +25,7 @@
   "verified_success_pct": null,
   "verified_sample_count": null,
   "target_met_verified": null,
-  "checked_at_kst": "2026-12-31T10:46:57.669109+09:00",
+  "checked_at_kst": "2027-01-01T10:57:38.965326+09:00",
   "target": 11,
   "denominator": 11,
   "candidate_usable": 6,
@@ -125,20 +125,25 @@
     },
     {
       "brand": "NEPA",
-      "pages": 36,
-      "promotion_pages": 23,
-      "price_pages": 28,
+      "pages": 35,
+      "promotion_pages": 31,
+      "price_pages": 25,
       "candidate_usable": true,
       "strict_candidate": false,
-      "dated_promotion_pages": 17,
+      "dated_promotion_pages": 23,
       "structured_price_pair_count": 0,
       "discount_candidate_count": 0,
       "verified_sample_count": null,
       "verified_correct_count": null,
       "verified_accuracy_pct": null,
-      "errors": [],
+      "errors": [
+        {
+          "url": "https://www.nplus.co.kr/promotion/view.asp?EventNo=832",
+          "error": "Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.nplus.co.kr/promotion/view.asp?EventNo=832\", waiting until \"domcontentloaded\"\n"
+        }
+      ],
       "paired_discount_cards_count": 0,
-      "structured_product_prices_count": 1
+      "structured_product_prices_count": 0
     },
     {
       "brand": "KOLON SPORT",
@@ -149,12 +154,12 @@
       "strict_candidate": true,
       "dated_promotion_pages": 12,
       "structured_price_pair_count": 0,
-      "discount_candidate_count": 606,
+      "discount_candidate_count": 603,
       "verified_sample_count": null,
       "verified_correct_count": null,
       "verified_accuracy_pct": null,
       "errors": [],
-      "paired_discount_cards_count": 606,
+      "paired_discount_cards_count": 603,
       "structured_product_prices_count": 5
     },
     {
@@ -166,7 +171,7 @@
       "strict_candidate": true,
       "dated_promotion_pages": 13,
       "structured_price_pair_count": 0,
-      "discount_candidate_count": 26,
+      "discount_candidate_count": 28,
       "verified_sample_count": null,
       "verified_correct_count": null,
       "verified_accuracy_pct": null,
@@ -176,7 +181,7 @@
           "error": "navigation failed HTTP 200"
         }
       ],
-      "paired_discount_cards_count": 26,
+      "paired_discount_cards_count": 28,
       "structured_product_prices_count": 0
     },
     {
@@ -214,7 +219,7 @@
       "strict_candidate": false,
       "dated_promotion_pages": 0,
       "structured_price_pair_count": 0,
-      "discount_candidate_count": 30,
+      "discount_candidate_count": 33,
       "verified_sample_count": null,
       "verified_correct_count": null,
       "verified_accuracy_pct": null,
@@ -232,7 +237,7 @@
           "error": "robots disallowed path"
         }
       ],
-      "paired_discount_cards_count": 30,
+      "paired_discount_cards_count": 33,
       "structured_product_prices_count": 0
     },
     {
@@ -359,8 +364,8 @@
     ]
   },
   "note": "Candidate coverage only; human verification of dates and paired prices still required.",
-  "run_id": "52881071615",
-  "source_sha": "f2f0d9be077f550195d519c0b24bf62e9625ac0f",
+  "run_id": "53072389201",
+  "source_sha": "e38d89d02b2f9af63e1c6f513f9e4a2014cfb6bd",
   "job_status": "failure",
-  "published_at": "2026-12-31T02:01:08.886851+00:00"
+  "published_at": "2027-01-01T02:12:08.430927+00:00"
 }
