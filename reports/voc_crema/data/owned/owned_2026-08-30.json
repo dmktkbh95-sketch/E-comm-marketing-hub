@@ -2,7 +2,7 @@
   "date": "2026-08-30",
   "selected_date": "2026-08-30",
   "loaded_date": "2026-08-30",
-  "latest_available_date": "2026-12-30",
+  "latest_available_date": "2026-12-31",
   "available_dates": [
     "2025-01-01",
     "2025-01-02",
@@ -732,7 +732,8 @@
     "2026-12-27",
     "2026-12-28",
     "2026-12-29",
-    "2026-12-30"
+    "2026-12-30",
+    "2026-12-31"
   ],
   "campaign_dates": [
     "2026-08-30"
@@ -2399,10 +2400,10 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MENU_260603_SEASONOFF",
-      "campaign": "KAKAO_CH_MENU_260603_SEASONOFF",
-      "term": "-",
-      "item_id": "C66YU0368397",
+      "send_id": "KAKAO_alimtalk_COUPONCLOSE",
+      "campaign": "KAKAO_alimtalk",
+      "term": "KAKAO_alimtalk_COUPONCLOSE",
+      "item_id": "C66YU0368010",
       "item_name": "DUGLAS PASS 30 BACKPACK",
       "items": 1,
       "revenue": 104300.0
@@ -2427,13 +2428,13 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "kakao_coupon_welcom",
-      "campaign": "(direct)",
-      "term": "kakao_coupon_welcom",
-      "item_id": "C76YU0369060",
-      "item_name": "Bonre Forest 20L Packable Backpack",
+      "send_id": "KAKAO_CH_MENU_260603_SEASONOFF",
+      "campaign": "KAKAO_CH_MENU_260603_SEASONOFF",
+      "term": "-",
+      "item_id": "C66YU0368397",
+      "item_name": "DUGLAS PASS 30 BACKPACK",
       "items": 1,
-      "revenue": 69000.0
+      "revenue": 104300.0
     },
     {
       "date": "2026-08-30",
@@ -2441,13 +2442,13 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "KAKAO_alimtalk_COUPONCLOSE",
-      "campaign": "KAKAO_alimtalk",
-      "term": "KAKAO_alimtalk_COUPONCLOSE",
-      "item_id": "C66YU0368010",
-      "item_name": "DUGLAS PASS 30 BACKPACK",
+      "send_id": "KAKO_CH_MESSAGE_0817_SUMMERCLEARANCE",
+      "campaign": "KAKO_CH_MESSAGE_0817_SUMMERCLEARANCE",
+      "term": "-",
+      "item_id": "C76BI0652241",
+      "item_name": "CRESTWOOD MID WATERPROOF WIDE",
       "items": 1,
-      "revenue": 104300.0
+      "revenue": 127200.0
     },
     {
       "date": "2026-08-30",
@@ -2462,34 +2463,6 @@
       "item_name": "Pepper Rock 23L Backpack",
       "items": 1,
       "revenue": 69300.0
-    },
-    {
-      "date": "2026-08-30",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "CoupounDdayClosed",
-      "campaign": "KAKAO_alimtalk",
-      "term": "CoupounDdayClosed",
-      "item_id": "C62AE3282010",
-      "item_name": "Cove Beach Pocket Tee",
-      "items": 1,
-      "revenue": 41000.0
-    },
-    {
-      "date": "2026-08-30",
-      "year": "2026",
-      "mmdd": "0803",
-      "has_group_mmdd": true,
-      "channel": "LMS",
-      "send_id": "0803_Clearance",
-      "campaign": "0803_Clearance",
-      "term": "MAIN_PURCHASE",
-      "item_id": "C62AE3282010",
-      "item_name": "Cove Beach Pocket Tee",
-      "items": 1,
-      "revenue": 41000.0
     },
     {
       "date": "2026-08-30",
@@ -2514,7 +2487,7 @@
       "send_id": "CoupounDdayClosed",
       "campaign": "KAKAO_alimtalk",
       "term": "CoupounDdayClosed",
-      "item_id": "C62AE3282125",
+      "item_id": "C62AE3282010",
       "item_name": "Cove Beach Pocket Tee",
       "items": 1,
       "revenue": 41000.0
@@ -2532,6 +2505,20 @@
       "item_name": "Bonre Forest 20L Packable Backpack",
       "items": 1,
       "revenue": 69000.0
+    },
+    {
+      "date": "2026-08-30",
+      "year": "2026",
+      "mmdd": "0803",
+      "has_group_mmdd": true,
+      "channel": "LMS",
+      "send_id": "0803_Clearance",
+      "campaign": "0803_Clearance",
+      "term": "MAIN_PURCHASE",
+      "item_id": "C62AE3282010",
+      "item_name": "Cove Beach Pocket Tee",
+      "items": 1,
+      "revenue": 41000.0
     },
     {
       "date": "2026-08-30",
@@ -2553,33 +2540,32 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "KAKO_CH_MESSAGE_0817_SUMMERCLEARANCE",
-      "campaign": "KAKO_CH_MESSAGE_0817_SUMMERCLEARANCE",
-      "term": "-",
-      "item_id": "C76BI0652241",
-      "item_name": "CRESTWOOD MID WATERPROOF WIDE",
+      "send_id": "CoupounDdayClosed",
+      "campaign": "KAKAO_alimtalk",
+      "term": "CoupounDdayClosed",
+      "item_id": "C62AE3282125",
+      "item_name": "Cove Beach Pocket Tee",
       "items": 1,
-      "revenue": 127200.0
+      "revenue": 41000.0
+    },
+    {
+      "date": "2026-08-30",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "kakao_coupon_welcom",
+      "campaign": "(direct)",
+      "term": "kakao_coupon_welcom",
+      "item_id": "C76YU0369060",
+      "item_name": "Bonre Forest 20L Packable Backpack",
+      "items": 1,
+      "revenue": 69000.0
     }
   ],
   "product_users": [
     {
       "date": "2026-08-30",
-      "year": "2026",
-      "mmdd": "0803",
-      "has_group_mmdd": true,
-      "channel": "LMS",
-      "send_id": "0803_Clearance",
-      "campaign": "0803_Clearance",
-      "term": "MAIN_PURCHASE",
-      "item_id": "C62AE3282010",
-      "item_name": "Cove Beach Pocket Tee",
-      "user_id": "masked_058949edea44",
-      "items": 1,
-      "revenue": 41000.0
-    },
-    {
-      "date": "2026-08-30",
       "year": "",
       "mmdd": "",
       "has_group_mmdd": false,
@@ -2587,9 +2573,9 @@
       "send_id": "CoupounDdayClosed",
       "campaign": "KAKAO_alimtalk",
       "term": "CoupounDdayClosed",
-      "item_id": "C62AE3282010",
+      "item_id": "C62AE3282125",
       "item_name": "Cove Beach Pocket Tee",
-      "user_id": "masked_82bdb10af7d7",
+      "user_id": "294638",
       "items": 1,
       "revenue": 41000.0
     },
@@ -2599,29 +2585,14 @@
       "mmdd": "",
       "has_group_mmdd": false,
       "channel": "KAKAO",
-      "send_id": "KAKO_CH_MESSAGE_0817_SUMMERCLEARANCE",
-      "campaign": "KAKO_CH_MESSAGE_0817_SUMMERCLEARANCE",
+      "send_id": "KAKAO_CH_MENU_0211_NEW_MEN",
+      "campaign": "KAKAO_CH_MENU_0211_NEW_MEN",
       "term": "-",
-      "item_id": "C76BI0652241",
-      "item_name": "CRESTWOOD MID WATERPROOF WIDE",
-      "user_id": "masked_5966c8ba4244",
+      "item_id": "C75BI1209089",
+      "item_name": "CRESTWOOD WATERPROOF WIDE",
+      "user_id": "311971",
       "items": 1,
-      "revenue": 127200.0
-    },
-    {
-      "date": "2026-08-30",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MENU_260603_SEASONOFF",
-      "campaign": "KAKAO_CH_MENU_260603_SEASONOFF",
-      "term": "-",
-      "item_id": "C66YU0368397",
-      "item_name": "DUGLAS PASS 30 BACKPACK",
-      "user_id": "masked_14143e8dfc63",
-      "items": 1,
-      "revenue": 104300.0
+      "revenue": 119200.0
     },
     {
       "date": "2026-08-30",
@@ -2634,7 +2605,7 @@
       "term": "KAKAO_alimtalk_COUPONCLOSE",
       "item_id": "C66YU0368010",
       "item_name": "DUGLAS PASS 30 BACKPACK",
-      "user_id": "masked_e7dd95501072",
+      "user_id": "309920",
       "items": 1,
       "revenue": 104300.0
     },
@@ -2647,11 +2618,26 @@
       "send_id": "CoupounDdayClosed",
       "campaign": "KAKAO_alimtalk",
       "term": "CoupounDdayClosed",
-      "item_id": "C62AE3282125",
-      "item_name": "Cove Beach Pocket Tee",
-      "user_id": "masked_82bdb10af7d7",
+      "item_id": "C66PU8712010",
+      "item_name": "Pepper Rock 23L Backpack",
+      "user_id": "294638",
       "items": 1,
-      "revenue": 41000.0
+      "revenue": 69300.0
+    },
+    {
+      "date": "2026-08-30",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKAO_CH_MENU_260603_SEASONOFF",
+      "campaign": "KAKAO_CH_MENU_260603_SEASONOFF",
+      "term": "-",
+      "item_id": "C66YU0368397",
+      "item_name": "DUGLAS PASS 30 BACKPACK",
+      "user_id": "312027",
+      "items": 1,
+      "revenue": 104300.0
     },
     {
       "date": "2026-08-30",
@@ -2662,11 +2648,41 @@
       "send_id": "CoupounDdayClosed",
       "campaign": "KAKAO_alimtalk",
       "term": "CoupounDdayClosed",
-      "item_id": "C66PU8712010",
-      "item_name": "Pepper Rock 23L Backpack",
-      "user_id": "masked_82bdb10af7d7",
+      "item_id": "C62AE3282010",
+      "item_name": "Cove Beach Pocket Tee",
+      "user_id": "294638",
       "items": 1,
-      "revenue": 69300.0
+      "revenue": 41000.0
+    },
+    {
+      "date": "2026-08-30",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "kakao_coupon_welcom",
+      "campaign": "(direct)",
+      "term": "kakao_coupon_welcom",
+      "item_id": "C76YU0369060",
+      "item_name": "Bonre Forest 20L Packable Backpack",
+      "user_id": "311969",
+      "items": 1,
+      "revenue": 69000.0
+    },
+    {
+      "date": "2026-08-30",
+      "year": "2026",
+      "mmdd": "0803",
+      "has_group_mmdd": true,
+      "channel": "LMS",
+      "send_id": "0803_Clearance",
+      "campaign": "0803_Clearance",
+      "term": "MAIN_PURCHASE",
+      "item_id": "C62AE3282010",
+      "item_name": "Cove Beach Pocket Tee",
+      "user_id": "197882",
+      "items": 1,
+      "revenue": 41000.0
     },
     {
       "date": "2026-08-30",
@@ -2679,7 +2695,7 @@
       "term": "KAKAO_alimtalk_COUPONCLOSE",
       "item_id": "C76YU0369021",
       "item_name": "Bonre Forest 20L Packable Backpack",
-      "user_id": "masked_aa5e27351a95",
+      "user_id": "225407",
       "items": 1,
       "revenue": 69000.0
     },
@@ -2694,39 +2710,9 @@
       "term": "KAKAO_alimtalk_COUPONCLOSE",
       "item_id": "C66YU0428010",
       "item_name": "HOVERTUBER II WATERPROOF",
-      "user_id": "masked_bbcf1497aaba",
+      "user_id": "284493",
       "items": 1,
       "revenue": 77400.0
-    },
-    {
-      "date": "2026-08-30",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "KAKAO_CH_MENU_0211_NEW_MEN",
-      "campaign": "KAKAO_CH_MENU_0211_NEW_MEN",
-      "term": "-",
-      "item_id": "C75BI1209089",
-      "item_name": "CRESTWOOD WATERPROOF WIDE",
-      "user_id": "masked_1eee515a1533",
-      "items": 1,
-      "revenue": 119200.0
-    },
-    {
-      "date": "2026-08-30",
-      "year": "",
-      "mmdd": "",
-      "has_group_mmdd": false,
-      "channel": "KAKAO",
-      "send_id": "kakao_coupon_welcom",
-      "campaign": "(direct)",
-      "term": "kakao_coupon_welcom",
-      "item_id": "C76YU0369060",
-      "item_name": "Bonre Forest 20L Packable Backpack",
-      "user_id": "masked_d6910dd4262e",
-      "items": 1,
-      "revenue": 69000.0
     },
     {
       "date": "2026-08-30",
@@ -2739,9 +2725,24 @@
       "term": "-",
       "item_id": "C62AK9443659",
       "item_name": "W Cool Tempo Polo",
-      "user_id": "masked_d306da0efc73",
+      "user_id": "282909",
       "items": 1,
       "revenue": 53000.0
+    },
+    {
+      "date": "2026-08-30",
+      "year": "",
+      "mmdd": "",
+      "has_group_mmdd": false,
+      "channel": "KAKAO",
+      "send_id": "KAKO_CH_MESSAGE_0817_SUMMERCLEARANCE",
+      "campaign": "KAKO_CH_MESSAGE_0817_SUMMERCLEARANCE",
+      "term": "-",
+      "item_id": "C76BI0652241",
+      "item_name": "CRESTWOOD MID WATERPROOF WIDE",
+      "user_id": "73080",
+      "items": 1,
+      "revenue": 127200.0
     }
   ],
   "message_log": [
