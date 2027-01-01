@@ -1,10 +1,10 @@
 # Dashboard health: stale
 
-Build: 2026.12.31 (Thu) 16:39 KST
+Build: 2027.01.01 (Fri) 09:52 KST
 
 ## Attention required
 
-- **purchase_pattern**: stale · data_end=2026-06-02 · age=212 days · data is 212 days old
+- **purchase_pattern**: stale · data_end=2026-06-02 · age=213 days · data is 213 days old
 - **funnel**: missing · data_end=None · age=None days · data end date could not be resolved
 - **member**: missing · data_end=None · age=None days · data end date could not be resolved
 - **ai_agent**: missing · data_end=None · age=None days · data end date could not be resolved
