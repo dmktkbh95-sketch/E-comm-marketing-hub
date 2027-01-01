@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-31T01:21:46.589669+00:00",
+  "generated_at": "2027-01-01T01:42:19.738798+00:00",
   "scope": "KR public HTML and first-party script; no runtime send confirmation",
   "stages": [
     {
@@ -60,17 +60,50 @@
     {
       "brand": "TNF",
       "url": "https://www.thenorthfacekorea.co.kr/",
-      "pages": [],
+      "pages": [
+        "https://www.thenorthfacekorea.co.kr/",
+        "https://www.thenorthfacekorea.co.kr/event/view/eventlistnf/93003",
+        "https://www.thenorthfacekorea.co.kr/product/NJ1DS50J"
+      ],
       "scripts": [],
-      "evidence": [],
-      "vendors": [],
-      "failures": [
+      "evidence": [
         {
+          "scenario": "welcome",
+          "kind": "visible_text",
           "source": "https://www.thenorthfacekorea.co.kr/",
-          "reason": "robots HTTP 403"
+          "signal": "회원가입",
+          "status": "public_clue"
         }
       ],
-      "status": "blocked_or_unavailable"
+      "vendors": [
+        {
+          "name": "GA4/GTM",
+          "source": "https://www.thenorthfacekorea.co.kr/",
+          "kind": "inline_script"
+        },
+        {
+          "name": "Groobee",
+          "source": "https://www.thenorthfacekorea.co.kr/",
+          "kind": "inline_script"
+        },
+        {
+          "name": "Meta Pixel",
+          "source": "https://www.thenorthfacekorea.co.kr/",
+          "kind": "inline_script"
+        },
+        {
+          "name": "CREMA",
+          "source": "https://www.thenorthfacekorea.co.kr/",
+          "kind": "inline_script"
+        },
+        {
+          "name": "Clarity",
+          "source": "https://www.thenorthfacekorea.co.kr/",
+          "kind": "inline_script"
+        }
+      ],
+      "failures": [],
+      "status": "scanned"
     },
     {
       "brand": "KOLON SPORT",
@@ -192,13 +225,6 @@
           "status": "technical_signal"
         },
         {
-          "scenario": "wishlist",
-          "kind": "external_script",
-          "source": "https://www.discovery-expedition.com/_next/static/chunks/9934-a1193cc2e550555d.js",
-          "signal": "재입고 알림",
-          "status": "technical_signal"
-        },
-        {
           "scenario": "welcome",
           "kind": "external_script",
           "source": "https://www.discovery-expedition.com/_next/static/chunks/pages/_app-a25dbad2bb583f24.js",
@@ -223,6 +249,11 @@
           "name": "Datarize",
           "source": "https://www.discovery-expedition.com/",
           "kind": "inline_script"
+        },
+        {
+          "name": "CREMA",
+          "source": "https://www.discovery-expedition.com/_next/static/chunks/1670-b45411718184bc74.js",
+          "kind": "external_script"
         }
       ],
       "failures": [],
@@ -256,6 +287,13 @@
           "source": "https://salomon.co.kr/",
           "signal": "첫 구매",
           "status": "public_clue"
+        },
+        {
+          "scenario": "wishlist",
+          "kind": "visible_text",
+          "source": "https://salomon.co.kr/",
+          "signal": "관심상품",
+          "status": "public_clue"
         }
       ],
       "vendors": [
@@ -287,7 +325,22 @@
         "https://www.byn.kr/wm_engine_SW/_engine/common/jquery/jquery-1.11.3.min.js",
         "https://www.byn.kr/wm_engine_SW/_engine/common/jquery/jquery-ui-1.11.3.min.js"
       ],
-      "evidence": [],
+      "evidence": [
+        {
+          "scenario": "welcome",
+          "kind": "inline_script",
+          "source": "https://www.byn.kr/blackyak",
+          "signal": "signUp",
+          "status": "technical_signal"
+        },
+        {
+          "scenario": "cart",
+          "kind": "inline_script",
+          "source": "https://www.byn.kr/blackyak",
+          "signal": "addToCart",
+          "status": "technical_signal"
+        }
+      ],
       "vendors": [
         {
           "name": "Meta Pixel",
@@ -311,6 +364,11 @@
         },
         {
           "name": "IGAWorks",
+          "source": "https://www.byn.kr/blackyak",
+          "kind": "inline_script"
+        },
+        {
+          "name": "CREMA",
           "source": "https://www.byn.kr/blackyak",
           "kind": "inline_script"
         }
@@ -462,7 +520,7 @@
         "https://www.nplus.co.kr/customer/policy.asp",
         "https://www.nplus.co.kr/customer/faq.asp",
         "https://www.nplus.co.kr/customer/notice.asp",
-        "https://www.nplus.co.kr/customer/policy_ci.asp"
+        "https://www.nplus.co.kr/customer/membership2.asp"
       ],
       "scripts": [
         "https://www.nplus.co.kr/pc/resource/js/pages/filter.js",
@@ -482,22 +540,36 @@
         {
           "scenario": "welcome",
           "kind": "visible_text",
-          "source": "https://www.nplus.co.kr/customer/policy.asp",
+          "source": "https://www.nplus.co.kr/customer/membership.asp",
           "signal": "회원가입",
           "status": "public_clue"
         },
         {
-          "scenario": "winback",
+          "scenario": "first_order",
           "kind": "visible_text",
-          "source": "https://www.nplus.co.kr/customer/policy.asp",
-          "signal": "휴면회원",
+          "source": "https://www.nplus.co.kr/customer/membership.asp",
+          "signal": "첫구매",
+          "status": "public_clue"
+        },
+        {
+          "scenario": "coupon",
+          "kind": "visible_text",
+          "source": "https://www.nplus.co.kr/customer/membership.asp",
+          "signal": "쿠폰 유효기간",
+          "status": "public_clue"
+        },
+        {
+          "scenario": "review",
+          "kind": "visible_text",
+          "source": "https://www.nplus.co.kr/customer/membership.asp",
+          "signal": "구매 후",
           "status": "public_clue"
         },
         {
           "scenario": "loyalty",
           "kind": "visible_text",
-          "source": "https://www.nplus.co.kr/customer/policy.asp",
-          "signal": "마일리지 적립",
+          "source": "https://www.nplus.co.kr/customer/membership.asp",
+          "signal": "생일쿠폰",
           "status": "public_clue"
         },
         {
@@ -517,8 +589,15 @@
         {
           "scenario": "welcome",
           "kind": "visible_text",
-          "source": "https://www.nplus.co.kr/customer/policy_ci.asp",
+          "source": "https://www.nplus.co.kr/customer/membership2.asp",
           "signal": "회원가입",
+          "status": "public_clue"
+        },
+        {
+          "scenario": "loyalty",
+          "kind": "visible_text",
+          "source": "https://www.nplus.co.kr/customer/membership2.asp",
+          "signal": "마일리지 적립",
           "status": "public_clue"
         }
       ],
@@ -600,6 +679,13 @@
           "status": "public_clue"
         },
         {
+          "scenario": "repeat",
+          "kind": "inline_script",
+          "source": "https://arcteryx.co.kr/board/faq/delivery",
+          "signal": "재구매",
+          "status": "technical_signal"
+        },
+        {
           "scenario": "welcome",
           "kind": "visible_text",
           "source": "https://arcteryx.co.kr/board/notice",
@@ -628,18 +714,18 @@
           "status": "public_clue"
         },
         {
+          "scenario": "repeat",
+          "kind": "inline_script",
+          "source": "https://arcteryx.co.kr/contents/privacy",
+          "signal": "재구매",
+          "status": "technical_signal"
+        },
+        {
           "scenario": "welcome",
           "kind": "visible_text",
           "source": "https://arcteryx.co.kr/board/faq/product",
           "signal": "회원가입",
           "status": "public_clue"
-        },
-        {
-          "scenario": "repeat",
-          "kind": "inline_script",
-          "source": "https://arcteryx.co.kr/board/faq/product",
-          "signal": "재구매",
-          "status": "technical_signal"
         }
       ],
       "vendors": [
@@ -662,7 +748,7 @@
       "failures": [
         {
           "source": "https://www.snowpeakstore.co.kr/",
-          "reason": "robots disallowed path"
+          "reason": "robots TimeoutError"
         }
       ],
       "status": "blocked_or_unavailable"
@@ -685,17 +771,40 @@
     {
       "brand": "NATIONAL GEOGRAPHIC",
       "url": "https://www.nstationmall.com/natgeo",
-      "pages": [],
+      "pages": [
+        "https://www.nstationmall.com/natgeo"
+      ],
       "scripts": [],
       "evidence": [],
-      "vendors": [],
-      "failures": [
+      "vendors": [
         {
+          "name": "Kakao",
           "source": "https://www.nstationmall.com/natgeo",
-          "reason": "robots HTTP 403"
+          "kind": "script_reference"
+        },
+        {
+          "name": "Meta Pixel",
+          "source": "https://www.nstationmall.com/natgeo",
+          "kind": "inline_script"
+        },
+        {
+          "name": "Criteo",
+          "source": "https://www.nstationmall.com/natgeo",
+          "kind": "script_reference"
+        },
+        {
+          "name": "GA4/GTM",
+          "source": "https://www.nstationmall.com/natgeo",
+          "kind": "inline_script"
+        },
+        {
+          "name": "Datarize",
+          "source": "https://www.nstationmall.com/natgeo",
+          "kind": "inline_script"
         }
       ],
-      "status": "blocked_or_unavailable"
+      "failures": [],
+      "status": "scanned"
     },
     {
       "brand": "COLUMBIA",
@@ -870,7 +979,7 @@
         },
         {
           "name": "Kakao",
-          "source": "https://www.columbiakorea.co.kr/about/notice.asp",
+          "source": "https://www.columbiakorea.co.kr/customer/faq.asp",
           "kind": "inline_script"
         }
       ],
