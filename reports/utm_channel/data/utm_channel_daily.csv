@@ -1470,7 +1470,7 @@
 2026-12-29,5. Owned Channel,LMS,lms_ecom,lms_ecom,LMS_ECOM_1st_purchase_5000p,(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
 2026-12-29,5. Owned Channel,LMS,lms_ecom,ppc,[PF_Pmax] 컬럼비아 상시,(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,2.0
 2026-12-29,5. Owned Channel,Meta,meta,lms_ecom,LMS_ECOM_NEWMEMBER,(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
-2026-12-29,6. etc,Other,(not set),(not set),(not set),(not set),(not set),2369,2108,8,0.3,19.6,3,5,0.2,5,5,743380.0,148676.0,4.0
+2026-12-29,6. etc,Other,(not set),(not set),(not set),(not set),(not set),2369,2108,8,0.3,19.6,2,5,0.2,5,5,743380.0,148676.0,4.0
 2026-12-29,6. etc,Other,perplexity.ai,ai-assistant,(ai-assistant),(not set),(not set),1,1,0,0.0,,0,0,0.0,0,0,0.0,,56.0
 2026-12-28,1. Awareness,Meta,meta_bd,meta_bd,META_BD_HEAVYDOWN,120255047648340440,PDP_ROCKDOWN,1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
 2026-12-28,2. Paid Ad,Blind,blind,da,blind_onedayspecial,winterfestival,winterfestival,1,1,0,0.0,,0,0,0.0,0,0,0.0,,1.0
