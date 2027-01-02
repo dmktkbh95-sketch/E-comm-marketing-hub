@@ -1,11 +1,176 @@
 {
   "schema": 1,
-  "report_date": "2026-12-31",
-  "status": "source_not_aligned",
-  "products": [],
+  "report_date": "2027-01-01",
+  "status": "ga4_measured",
+  "products": [
+    {
+      "name": "YELLOWTAIL SHORTY WP OH",
+      "item_code_count": 4,
+      "previous": {
+        "view_sessions": 1507.0,
+        "cart_sessions": 78.0,
+        "purchase_sessions": 29.0,
+        "cart_after_view_sessions": 68.0,
+        "purchase_after_cart_sessions": 21.0,
+        "view_events": 3764.0,
+        "cart_events": 154.0,
+        "purchase_units": 30.0,
+        "view_to_cart_pct": 4.51,
+        "view_to_purchase_pct": 1.39
+      },
+      "current": {
+        "view_sessions": 2356.0,
+        "cart_sessions": 84.0,
+        "purchase_sessions": 26.0,
+        "cart_after_view_sessions": 68.0,
+        "purchase_after_cart_sessions": 23.0,
+        "view_events": 5960.0,
+        "cart_events": 207.0,
+        "purchase_units": 29.0,
+        "view_to_cart_pct": 2.89,
+        "view_to_purchase_pct": 0.98
+      },
+      "view_to_cart_delta_pp": -1.62,
+      "first_touch_sources": [
+        {
+          "source": "meta",
+          "previous_view_sessions": 252,
+          "current_view_sessions": 578
+        },
+        {
+          "source": "(direct)",
+          "previous_view_sessions": 351,
+          "current_view_sessions": 519
+        },
+        {
+          "source": "naverbs",
+          "previous_view_sessions": 267,
+          "current_view_sessions": 362
+        },
+        {
+          "source": "google",
+          "previous_view_sessions": 224,
+          "current_view_sessions": 331
+        }
+      ],
+      "matched_purchase_coverage_pct": 96.7,
+      "coverage_reliable": true,
+      "note": "동일 GA4 세션 내 시간순 view_item→add_to_cart→purchase. 세션 식별 결측은 제외. source는 최초 유입 출처로 현재 세션/캠페인 귀속이 아님."
+    },
+    {
+      "name": "Terwilliger Trail Heat Seal Hdd Jacket",
+      "item_code_count": 3,
+      "previous": {
+        "view_sessions": 2236.0,
+        "cart_sessions": 80.0,
+        "purchase_sessions": 18.0,
+        "cart_after_view_sessions": 74.0,
+        "purchase_after_cart_sessions": 15.0,
+        "view_events": 3663.0,
+        "cart_events": 125.0,
+        "purchase_units": 19.0,
+        "view_to_cart_pct": 3.31,
+        "view_to_purchase_pct": 0.67
+      },
+      "current": {
+        "view_sessions": 1672.0,
+        "cart_sessions": 34.0,
+        "purchase_sessions": 3.0,
+        "cart_after_view_sessions": 25.0,
+        "purchase_after_cart_sessions": 3.0,
+        "view_events": 2466.0,
+        "cart_events": 80.0,
+        "purchase_units": 3.0,
+        "view_to_cart_pct": 1.5,
+        "view_to_purchase_pct": 0.18
+      },
+      "view_to_cart_delta_pp": -1.81,
+      "first_touch_sources": [
+        {
+          "source": "naverbs",
+          "previous_view_sessions": 540,
+          "current_view_sessions": 367
+        },
+        {
+          "source": "meta",
+          "previous_view_sessions": 410,
+          "current_view_sessions": 347
+        },
+        {
+          "source": "google",
+          "previous_view_sessions": 271,
+          "current_view_sessions": 300
+        },
+        {
+          "source": "(direct)",
+          "previous_view_sessions": 228,
+          "current_view_sessions": 181
+        }
+      ],
+      "matched_purchase_coverage_pct": 100.0,
+      "coverage_reliable": true,
+      "note": "동일 GA4 세션 내 시간순 view_item→add_to_cart→purchase. 세션 식별 결측은 제외. source는 최초 유입 출처로 현재 세션/캠페인 귀속이 아님."
+    },
+    {
+      "name": "Helvetia II Half Snap Fleece",
+      "item_code_count": 10,
+      "previous": {
+        "view_sessions": 1959.0,
+        "cart_sessions": 176.0,
+        "purchase_sessions": 57.0,
+        "cart_after_view_sessions": 165.0,
+        "purchase_after_cart_sessions": 48.0,
+        "view_events": 6236.0,
+        "cart_events": 351.0,
+        "purchase_units": 59.0,
+        "view_to_cart_pct": 8.42,
+        "view_to_purchase_pct": 2.45
+      },
+      "current": {
+        "view_sessions": 3720.0,
+        "cart_sessions": 228.0,
+        "purchase_sessions": 59.0,
+        "cart_after_view_sessions": 217.0,
+        "purchase_after_cart_sessions": 45.0,
+        "view_events": 9911.0,
+        "cart_events": 422.0,
+        "purchase_units": 64.0,
+        "view_to_cart_pct": 5.83,
+        "view_to_purchase_pct": 1.21
+      },
+      "view_to_cart_delta_pp": -2.59,
+      "first_touch_sources": [
+        {
+          "source": "meta",
+          "previous_view_sessions": 391,
+          "current_view_sessions": 1181
+        },
+        {
+          "source": "naverbs",
+          "previous_view_sessions": 466,
+          "current_view_sessions": 615
+        },
+        {
+          "source": "(direct)",
+          "previous_view_sessions": 300,
+          "current_view_sessions": 533
+        },
+        {
+          "source": "google",
+          "previous_view_sessions": 230,
+          "current_view_sessions": 377
+        }
+      ],
+      "matched_purchase_coverage_pct": 90.1,
+      "coverage_reliable": true,
+      "note": "동일 GA4 세션 내 시간순 view_item→add_to_cart→purchase. 세션 식별 결측은 제외. source는 최초 유입 출처로 현재 세션/캠페인 귀속이 아님."
+    }
+  ],
   "cost": {
     "maximum_bytes_billed": 2147483648,
-    "dry_run_required": true
+    "dry_run_required": true,
+    "dry_run_bytes": 1270290948,
+    "billed_bytes": 1270874112
   },
   "scope": "14-day exact item IDs; ordered same-session GA4 funnel; aggregates only"
 }

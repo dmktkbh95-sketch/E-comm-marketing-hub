@@ -1,16 +1,16 @@
 {
   "schema": 1,
-  "report_date": "2026-12-31",
+  "report_date": "2027-01-01",
   "status": "unavailable",
   "source": "reports/decision_health/source_medium_weekly.json",
   "period": {
     "previous": {
-      "start": "2026-12-18",
-      "end": "2026-12-24"
+      "start": "2026-12-19",
+      "end": "2026-12-25"
     },
     "current": {
-      "start": "2026-12-25",
-      "end": "2026-12-31"
+      "start": "2026-12-26",
+      "end": "2027-01-01"
     }
   },
   "rows": [],
