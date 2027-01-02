@@ -13,7 +13,7 @@
   "owned_discount_pair_available": true,
   "accessible_brands": 10,
   "accessible_pct": 90.91,
-  "collected_pages": 214,
+  "collected_pages": 203,
   "strict_candidate_brands": 3,
   "strict_candidate_pct": 27.27,
   "target_met_strict_candidate": false,
@@ -25,7 +25,7 @@
   "verified_success_pct": null,
   "verified_sample_count": null,
   "target_met_verified": null,
-  "checked_at_kst": "2027-01-01T10:57:38.965326+09:00",
+  "checked_at_kst": "2027-01-02T11:02:46.025517+09:00",
   "target": 11,
   "denominator": 11,
   "candidate_usable": 6,
@@ -34,32 +34,19 @@
   "brands": [
     {
       "brand": "TNF",
-      "pages": 33,
-      "promotion_pages": 12,
-      "price_pages": 31,
+      "pages": 36,
+      "promotion_pages": 17,
+      "price_pages": 33,
       "candidate_usable": true,
       "strict_candidate": true,
-      "dated_promotion_pages": 12,
+      "dated_promotion_pages": 17,
       "structured_price_pair_count": 0,
-      "discount_candidate_count": 20,
+      "discount_candidate_count": 26,
       "verified_sample_count": null,
       "verified_correct_count": null,
       "verified_accuracy_pct": null,
-      "errors": [
-        {
-          "url": "https://www.thenorthfacekorea.co.kr/",
-          "error": "robots HTTP 403"
-        },
-        {
-          "url": "https://www.thenorthfacekorea.co.kr/event/view/eventlistnf/85573",
-          "error": "robots HTTP 403"
-        },
-        {
-          "url": "https://www.thenorthfacekorea.co.kr/category/n/activity?sold_out=false&sort=SALES_COUNT_DESC",
-          "error": "robots HTTP 403"
-        }
-      ],
-      "paired_discount_cards_count": 20,
+      "errors": [],
+      "paired_discount_cards_count": 26,
       "structured_product_prices_count": 0
     },
     {
@@ -108,9 +95,9 @@
     },
     {
       "brand": "BLACKYAK",
-      "pages": 36,
+      "pages": 26,
       "promotion_pages": 0,
-      "price_pages": 20,
+      "price_pages": 10,
       "candidate_usable": false,
       "strict_candidate": false,
       "dated_promotion_pages": 0,
@@ -119,47 +106,64 @@
       "verified_sample_count": null,
       "verified_correct_count": null,
       "verified_accuracy_pct": null,
-      "errors": [],
-      "paired_discount_cards_count": 0,
-      "structured_product_prices_count": 0
-    },
-    {
-      "brand": "NEPA",
-      "pages": 35,
-      "promotion_pages": 31,
-      "price_pages": 25,
-      "candidate_usable": true,
-      "strict_candidate": false,
-      "dated_promotion_pages": 23,
-      "structured_price_pair_count": 0,
-      "discount_candidate_count": 0,
-      "verified_sample_count": null,
-      "verified_correct_count": null,
-      "verified_accuracy_pct": null,
       "errors": [
         {
-          "url": "https://www.nplus.co.kr/promotion/view.asp?EventNo=832",
-          "error": "Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.nplus.co.kr/promotion/view.asp?EventNo=832\", waiting until \"domcontentloaded\"\n"
+          "url": "https://www.byn.kr/blackyak/shop/detail.php?pno=B6B6898FC35E971153AF26A60558BB8D&rURL=https%3A%2F%2Fwww.byn.kr%2Fshop%2Fbig_section.php%3Fhta_brand%3Dblackyak%26cno1%3D1612&ctype=1&cno1=1612",
+          "error": "Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.byn.kr/blackyak/shop/detail.php?pno=B6B6898FC35E971153AF26A60558BB8D&rURL=https%3A%2F%2Fwww.byn.kr%2Fshop%2Fbig_section.php%3Fhta_brand%3Dblackyak%26cno1%3D1612&ctype=1&cno1=1612\", waiting until \"domcontentloaded\"\n"
+        },
+        {
+          "url": "https://www.byn.kr/blackyak/shop/detail.php?pno=549C5A7673E36671A74FFBA405036141&rURL=https%3A%2F%2Fwww.byn.kr%2Fshop%2Fbig_section.php%3Fhta_brand%3Dblackyak%26cno1%3D1612&ctype=1&cno1=1612",
+          "error": "Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.byn.kr/blackyak/shop/detail.php?pno=549C5A7673E36671A74FFBA405036141&rURL=https%3A%2F%2Fwww.byn.kr%2Fshop%2Fbig_section.php%3Fhta_brand%3Dblackyak%26cno1%3D1612&ctype=1&cno1=1612\", waiting until \"domcontentloaded\"\n"
+        },
+        {
+          "url": "https://www.byn.kr/blackyak/shop/detail.php?pno=E196865B9ABDB3178259863D38134FBA&rURL=https%3A%2F%2Fwww.byn.kr%2Fshop%2Fbig_section.php%3Fhta_brand%3Dblackyak%26cno1%3D1612&ctype=1&cno1=1612",
+          "error": "Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.byn.kr/blackyak/shop/detail.php?pno=E196865B9ABDB3178259863D38134FBA&rURL=https%3A%2F%2Fwww.byn.kr%2Fshop%2Fbig_section.php%3Fhta_brand%3Dblackyak%26cno1%3D1612&ctype=1&cno1=1612\", waiting until \"domcontentloaded\"\n"
+        },
+        {
+          "url": "https://www.byn.kr/blackyak/shop/detail.php?pno=DBAD507087059FCDBF1F3F10F21E1D9B&rURL=https%3A%2F%2Fwww.byn.kr%2Fshop%2Fbig_section.php%3Fhta_brand%3Dblackyak%26cno1%3D1612&ctype=1&cno1=1612",
+          "error": "Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.byn.kr/blackyak/shop/detail.php?pno=DBAD507087059FCDBF1F3F10F21E1D9B&rURL=https%3A%2F%2Fwww.byn.kr%2Fshop%2Fbig_section.php%3Fhta_brand%3Dblackyak%26cno1%3D1612&ctype=1&cno1=1612\", waiting until \"domcontentloaded\"\n"
         }
       ],
       "paired_discount_cards_count": 0,
       "structured_product_prices_count": 0
     },
     {
-      "brand": "KOLON SPORT",
+      "brand": "NEPA",
       "pages": 36,
-      "promotion_pages": 12,
-      "price_pages": 32,
+      "promotion_pages": 32,
+      "price_pages": 26,
       "candidate_usable": true,
-      "strict_candidate": true,
-      "dated_promotion_pages": 12,
+      "strict_candidate": false,
+      "dated_promotion_pages": 24,
       "structured_price_pair_count": 0,
-      "discount_candidate_count": 603,
+      "discount_candidate_count": 0,
       "verified_sample_count": null,
       "verified_correct_count": null,
       "verified_accuracy_pct": null,
       "errors": [],
-      "paired_discount_cards_count": 603,
+      "paired_discount_cards_count": 0,
+      "structured_product_prices_count": 0
+    },
+    {
+      "brand": "KOLON SPORT",
+      "pages": 35,
+      "promotion_pages": 11,
+      "price_pages": 32,
+      "candidate_usable": true,
+      "strict_candidate": true,
+      "dated_promotion_pages": 11,
+      "structured_price_pair_count": 0,
+      "discount_candidate_count": 611,
+      "verified_sample_count": null,
+      "verified_correct_count": null,
+      "verified_accuracy_pct": null,
+      "errors": [
+        {
+          "url": "https://www.kolonsport.com/Event",
+          "error": "Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.kolonsport.com/Event\", waiting until \"domcontentloaded\"\n"
+        }
+      ],
+      "paired_discount_cards_count": 611,
       "structured_product_prices_count": 5
     },
     {
@@ -171,7 +175,7 @@
       "strict_candidate": true,
       "dated_promotion_pages": 13,
       "structured_price_pair_count": 0,
-      "discount_candidate_count": 28,
+      "discount_candidate_count": 27,
       "verified_sample_count": null,
       "verified_correct_count": null,
       "verified_accuracy_pct": null,
@@ -181,7 +185,7 @@
           "error": "navigation failed HTTP 200"
         }
       ],
-      "paired_discount_cards_count": 28,
+      "paired_discount_cards_count": 27,
       "structured_product_prices_count": 0
     },
     {
@@ -212,9 +216,9 @@
     },
     {
       "brand": "SNOW PEAK",
-      "pages": 33,
+      "pages": 29,
       "promotion_pages": 2,
-      "price_pages": 25,
+      "price_pages": 21,
       "candidate_usable": true,
       "strict_candidate": false,
       "dated_promotion_pages": 0,
@@ -235,6 +239,18 @@
         {
           "url": "https://snowpeakstore.co.kr/goods/event_sale.php?sno=649",
           "error": "robots disallowed path"
+        },
+        {
+          "url": "https://m.snowpeakstore.co.kr/goods/goods_search.php?keyword=%ED%94%8C%EB%A6%AC%EC%8A%A4",
+          "error": "Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://m.snowpeakstore.co.kr/goods/goods_search.php?keyword=%ED%94%8C%EB%A6%AC%EC%8A%A4\", waiting until \"domcontentloaded\"\n"
+        },
+        {
+          "url": "https://m.snowpeakstore.co.kr/goods/goods_search.php?keyword=%EA%B3%A0%EC%96%B4%ED%85%8D%EC%8A%A4",
+          "error": "Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://m.snowpeakstore.co.kr/goods/goods_search.php?keyword=%EA%B3%A0%EC%96%B4%ED%85%8D%EC%8A%A4\", waiting until \"domcontentloaded\"\n"
+        },
+        {
+          "url": "https://m.snowpeakstore.co.kr/goods/goods_list.php?cateCd=074008",
+          "error": "Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://m.snowpeakstore.co.kr/goods/goods_list.php?cateCd=074008\", waiting until \"domcontentloaded\"\n"
         }
       ],
       "paired_discount_cards_count": 33,
@@ -331,9 +347,9 @@
   ],
   "owned": {
     "brand": "COLUMBIA",
-    "pages": 35,
-    "promotion_pages": 34,
-    "price_pages": 30,
+    "pages": 5,
+    "promotion_pages": 4,
+    "price_pages": 3,
     "candidate_usable": true,
     "strict_candidate": false,
     "paired_discount_cards": [
@@ -358,14 +374,54 @@
     "verified_accuracy_pct": null,
     "errors": [
       {
+        "url": "https://www.columbiakorea.co.kr/event/261120/teaser.asp",
+        "error": "Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.columbiakorea.co.kr/event/261120/teaser.asp\", waiting until \"domcontentloaded\"\n"
+      },
+      {
+        "url": "https://www.columbiakorea.co.kr/event/261029/efw.asp",
+        "error": "Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.columbiakorea.co.kr/event/261029/efw.asp\", waiting until \"domcontentloaded\"\n"
+      },
+      {
+        "url": "https://www.columbiakorea.co.kr/event/261218/starwars.asp",
+        "error": "Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.columbiakorea.co.kr/event/261218/starwars.asp\", waiting until \"domcontentloaded\"\n"
+      },
+      {
+        "url": "https://www.columbiakorea.co.kr/event/261130/ski_collection.asp",
+        "error": "Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.columbiakorea.co.kr/event/261130/ski_collection.asp\", waiting until \"domcontentloaded\"\n"
+      },
+      {
+        "url": "https://www.columbiakorea.co.kr/event/260917/hike365.asp",
+        "error": "Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.columbiakorea.co.kr/event/260917/hike365.asp\", waiting until \"domcontentloaded\"\n"
+      },
+      {
+        "url": "https://www.columbiakorea.co.kr/event/260924/heritage.asp",
+        "error": "Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.columbiakorea.co.kr/event/260924/heritage.asp\", waiting until \"domcontentloaded\"\n"
+      },
+      {
+        "url": "https://www.columbiakorea.co.kr/event/260820/jonas.asp",
+        "error": "Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.columbiakorea.co.kr/event/260820/jonas.asp\", waiting until \"domcontentloaded\"\n"
+      },
+      {
         "url": "https://www.columbiakorea.co.kr/event/240322/montrail1.asp",
-        "error": "navigation failed HTTP 404"
+        "error": "Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.columbiakorea.co.kr/event/240322/montrail1.asp\", waiting until \"domcontentloaded\"\n"
+      },
+      {
+        "url": "https://www.columbiakorea.co.kr/event/261230/newhelvetia.asp",
+        "error": "Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.columbiakorea.co.kr/event/261230/newhelvetia.asp\", waiting until \"domcontentloaded\"\n"
+      },
+      {
+        "url": "https://www.columbiakorea.co.kr/event/261218/riverpoint.asp",
+        "error": "Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.columbiakorea.co.kr/event/261218/riverpoint.asp\", waiting until \"domcontentloaded\"\n"
+      },
+      {
+        "url": "https://www.columbiakorea.co.kr/event/261203/seasonoff.asp",
+        "error": "Page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.columbiakorea.co.kr/event/261203/seasonoff.asp\", waiting until \"domcontentloaded\"\n"
       }
     ]
   },
   "note": "Candidate coverage only; human verification of dates and paired prices still required.",
-  "run_id": "53072389201",
-  "source_sha": "e38d89d02b2f9af63e1c6f513f9e4a2014cfb6bd",
+  "run_id": "53233036765",
+  "source_sha": "50b8c72326d5482f2f143dbba698c254da2a337d",
   "job_status": "failure",
-  "published_at": "2027-01-01T02:12:08.430927+00:00"
+  "published_at": "2027-01-02T02:21:23.212875+00:00"
 }
