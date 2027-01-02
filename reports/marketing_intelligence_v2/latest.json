@@ -1,7 +1,7 @@
 {
   "version": "2.0",
-  "report_date": "2026-12-31",
-  "generated_at_kst": "2027-01-01T16:59:49+09:00",
+  "report_date": "2027-01-01",
+  "generated_at_kst": "2027-01-02T16:39:28+09:00",
   "status": "READY",
   "quality": {
     "overall": true,
@@ -15,7 +15,7 @@
         "message": "어드민 실적이 0으로 내려왔습니다. 실제 매출 0으로 단정하지 않습니다."
       }
     ],
-    "etc_share": 0.002398574561403509,
+    "etc_share": 0.00418368363382807,
     "channel_gap": 0.0,
     "status": "READY"
   },
@@ -23,39 +23,39 @@
     {
       "name": "세션",
       "key": "sessions",
-      "current": 14592.0,
-      "wow_pct": 18.144279815399567,
-      "yoy_pct": 27.865404837013674
+      "current": 10039.0,
+      "wow_pct": -24.00454201362604,
+      "yoy_pct": 8.859249620472776
     },
     {
       "name": "주문",
       "key": "orders",
-      "current": 127.0,
-      "wow_pct": 27.0,
-      "yoy_pct": -3.7878787878787845
+      "current": 77.0,
+      "wow_pct": -36.36363636363637,
+      "yoy_pct": -37.903225806451616
     },
     {
       "name": "매출",
       "key": "revenue",
-      "current": 19987800.0,
-      "wow_pct": 48.48916630388431,
-      "yoy_pct": 8.419285460507231
+      "current": 11679670.0,
+      "wow_pct": -38.89813696829938,
+      "yoy_pct": -36.43350310276402
     },
     {
       "name": "구매 CVR",
       "key": "cvr",
-      "current": 0.008703399122807017,
-      "wow_pct": 7.495682565789474,
-      "yoy_pct": -24.75515849282297
+      "current": 0.007670086662018129,
+      "wow_pct": -16.262938177471508,
+      "yoy_pct": -42.95682322812001
     }
   ],
   "product": {
     "status": "ready",
     "source": "reports/pdp_opportunity/data.json",
-    "data_start": "2026-12-03",
-    "data_end": "2027-01-01",
+    "data_start": "2026-12-04",
+    "data_end": "2027-01-02",
     "notes": [
-      "PDP 상품 분석 종료일 2027-01-01은 Daily Digest 기준일 2026-12-31과 다름. 별도 30일 관측으로만 사용하며 당일 매출 감소의 원인으로 단정하지 않음",
+      "PDP 상품 분석 종료일 2027-01-02은 Daily Digest 기준일 2027-01-01과 다름. 별도 30일 관측으로만 사용하며 당일 매출 감소의 원인으로 단정하지 않음",
       "상품 퍼널 지표는 30일 GA4 상품별 세션 기준. 재고/광고 원인 및 매출 하락 기여도를 직접 증명하지 않음"
     ],
     "candidates": [
@@ -63,14 +63,14 @@
         "code": "C74XM8790206",
         "name": "Cassian Yavin 4 Jacket",
         "category": "미분류",
-        "sessions": 3797,
+        "sessions": 3865,
         "cart_sessions": 1,
         "purchase_sessions": 0,
         "atc_rate": 0.03,
         "purchase_rate": 0.0,
         "priority_score": 100.0,
         "measurement_watch": true,
-        "source_period": "2026-12-03 ~ 2027-01-01",
+        "source_period": "2026-12-04 ~ 2027-01-02",
         "reason": "상품별 구매 이벤트/상품코드 매칭 검증 필요",
         "validation": "동기간 GA4 purchase.item_id·view_item.item_id·어드민 상품별 주문을 먼저 대조"
       },
@@ -78,44 +78,29 @@
         "code": "C73PG2065465",
         "name": "Bugaboo Light Interchange Jacket",
         "category": "미분류",
-        "sessions": 809,
+        "sessions": 801,
         "cart_sessions": 1,
         "purchase_sessions": 0,
         "atc_rate": 0.12,
         "purchase_rate": 0.0,
         "priority_score": 100.0,
         "measurement_watch": true,
-        "source_period": "2026-12-03 ~ 2027-01-01",
+        "source_period": "2026-12-04 ~ 2027-01-02",
         "reason": "상품별 구매 이벤트/상품코드 매칭 검증 필요",
         "validation": "동기간 GA4 purchase.item_id·view_item.item_id·어드민 상품별 주문을 먼저 대조"
-      },
-      {
-        "code": "C71YM3502494",
-        "name": "M`s Cow Mountain 2L Jacket",
-        "category": "미분류",
-        "sessions": 321,
-        "cart_sessions": 0,
-        "purchase_sessions": 0,
-        "atc_rate": 0.0,
-        "purchase_rate": 0.0,
-        "priority_score": 100.0,
-        "measurement_watch": false,
-        "source_period": "2026-12-03 ~ 2027-01-01",
-        "reason": "PDP→Cart 전환 낮음",
-        "validation": "동기간 재고·사이즈 품절·가격·프로모션과 유입 매체를 확인해야 원인 판단 가능"
       },
       {
         "code": "C75YE4769271",
         "name": "TRANS TREKKER OUTDRY WIDE",
         "category": "미분류",
-        "sessions": 305,
+        "sessions": 304,
         "cart_sessions": 0,
         "purchase_sessions": 0,
         "atc_rate": 0.0,
         "purchase_rate": 0.0,
         "priority_score": 100.0,
         "measurement_watch": false,
-        "source_period": "2026-12-03 ~ 2027-01-01",
+        "source_period": "2026-12-04 ~ 2027-01-02",
         "reason": "PDP→Cart 전환 낮음",
         "validation": "동기간 재고·사이즈 품절·가격·프로모션과 유입 매체를 확인해야 원인 판단 가능"
       },
@@ -123,29 +108,14 @@
         "code": "C76PU8662191",
         "name": "Castle Rock 25L Backpack II",
         "category": "미분류",
-        "sessions": 292,
+        "sessions": 284,
         "cart_sessions": 0,
         "purchase_sessions": 0,
         "atc_rate": 0.0,
         "purchase_rate": 0.0,
         "priority_score": 100.0,
         "measurement_watch": false,
-        "source_period": "2026-12-03 ~ 2027-01-01",
-        "reason": "PDP→Cart 전환 낮음",
-        "validation": "동기간 재고·사이즈 품절·가격·프로모션과 유입 매체를 확인해야 원인 판단 가능"
-      },
-      {
-        "code": "C73AE2740278",
-        "name": "Superior Summit Grid Full Zip M",
-        "category": "미분류",
-        "sessions": 250,
-        "cart_sessions": 0,
-        "purchase_sessions": 0,
-        "atc_rate": 0.0,
-        "purchase_rate": 0.0,
-        "priority_score": 100.0,
-        "measurement_watch": false,
-        "source_period": "2026-12-03 ~ 2027-01-01",
+        "source_period": "2026-12-04 ~ 2027-01-02",
         "reason": "PDP→Cart 전환 낮음",
         "validation": "동기간 재고·사이즈 품절·가격·프로모션과 유입 매체를 확인해야 원인 판단 가능"
       },
@@ -153,14 +123,29 @@
         "code": "C73YM5599735",
         "name": "M’s Adventure 365 Softshell Jacket",
         "category": "미분류",
-        "sessions": 248,
+        "sessions": 241,
         "cart_sessions": 0,
         "purchase_sessions": 0,
         "atc_rate": 0.0,
         "purchase_rate": 0.0,
         "priority_score": 100.0,
         "measurement_watch": false,
-        "source_period": "2026-12-03 ~ 2027-01-01",
+        "source_period": "2026-12-04 ~ 2027-01-02",
+        "reason": "PDP→Cart 전환 낮음",
+        "validation": "동기간 재고·사이즈 품절·가격·프로모션과 유입 매체를 확인해야 원인 판단 가능"
+      },
+      {
+        "code": "C73AE2740278",
+        "name": "Superior Summit Grid Full Zip M",
+        "category": "미분류",
+        "sessions": 236,
+        "cart_sessions": 0,
+        "purchase_sessions": 0,
+        "atc_rate": 0.0,
+        "purchase_rate": 0.0,
+        "priority_score": 100.0,
+        "measurement_watch": false,
+        "source_period": "2026-12-04 ~ 2027-01-02",
         "reason": "PDP→Cart 전환 낮음",
         "validation": "동기간 재고·사이즈 품절·가격·프로모션과 유입 매체를 확인해야 원인 판단 가능"
       },
@@ -168,19 +153,34 @@
         "code": "C76YU0397395",
         "name": "365 TREK Small Bag",
         "category": "미분류",
-        "sessions": 202,
+        "sessions": 199,
         "cart_sessions": 0,
         "purchase_sessions": 0,
         "atc_rate": 0.0,
         "purchase_rate": 0.0,
         "priority_score": 100.0,
         "measurement_watch": false,
-        "source_period": "2026-12-03 ~ 2027-01-01",
+        "source_period": "2026-12-04 ~ 2027-01-02",
+        "reason": "PDP→Cart 전환 낮음",
+        "validation": "동기간 재고·사이즈 품절·가격·프로모션과 유입 매체를 확인해야 원인 판단 가능"
+      },
+      {
+        "code": "C74YL6682231",
+        "name": "W`s Elden Valley Half Zip up",
+        "category": "미분류",
+        "sessions": 175,
+        "cart_sessions": 0,
+        "purchase_sessions": 0,
+        "atc_rate": 0.0,
+        "purchase_rate": 0.0,
+        "priority_score": 100.0,
+        "measurement_watch": false,
+        "source_period": "2026-12-04 ~ 2027-01-02",
         "reason": "PDP→Cart 전환 낮음",
         "validation": "동기간 재고·사이즈 품절·가격·프로모션과 유입 매체를 확인해야 원인 판단 가능"
       }
     ],
-    "row_count": 844
+    "row_count": 842
   },
   "agency": {
     "status": "traffic_only",
@@ -204,16 +204,7 @@
         "is_finding": false
       }
     ],
-    "flagged_media": [
-      {
-        "media": "google search",
-        "sessions": 486,
-        "orders": 2,
-        "session_change_pct": 37.3,
-        "order_change_pct": -75.0,
-        "note": "세션 증가·주문 감소 동시 관측, 캠페인/유입 품질 검증 필요"
-      }
-    ],
+    "flagged_media": [],
     "spend_status": "미연결: 광고비·ROAS 자동 판정 보류"
   },
   "crm": {
@@ -244,7 +235,7 @@
     "paid_cost": {
       "status": "stale",
       "latest_date": "2026-04-06",
-      "lag_days": 269,
+      "lag_days": 270,
       "source": "reports/daily_digest/data/paid_media_spend_history.csv",
       "rows": 1302,
       "providers": [
@@ -255,7 +246,7 @@
       "current_spend": null,
       "roas_eligible": false,
       "issues": [
-        "마지막 광고비 2026-04-06 (보고일 대비 269일 지연) — 광고 효율 자동 판단 중지"
+        "마지막 광고비 2026-04-06 (보고일 대비 270일 지연) — 광고 효율 자동 판단 중지"
       ]
     },
     "warehouse": {
@@ -265,7 +256,7 @@
       "inventory": "connection_error",
       "product_source_valid": false,
       "crm_source_valid": false,
-      "report_date": "2026-12-31",
+      "report_date": "2027-01-01",
       "notes": [
         "상품 어드민 주문 데이터로 매출 하락 원인을 분해할 수 없음",
         "완전한 실재고 원본 미확인 — 품절을 실제 원인으로 단정하지 않음",
@@ -293,9 +284,9 @@
       "owner": "인프라/DBA 담당",
       "status": "OPEN",
       "first_seen": "2026-11-14",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "observed_today": true,
-      "observations": 40,
+      "observations": 41,
       "note": ""
     },
     {
@@ -309,9 +300,9 @@
       "owner": "퍼포먼스 대행사/매체 담당",
       "status": "OPEN",
       "first_seen": "2026-11-14",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "observed_today": true,
-      "observations": 40,
+      "observations": 41,
       "note": ""
     },
     {
@@ -319,15 +310,15 @@
       "priority": "P0",
       "domain": "DATA",
       "title": "Bugaboo Light Interchange Jacket 상품별 이벤트 정합성 검증",
-      "observation": "지난 30일 PDP 세션 809, 상품 구매 세션 0 (기준 2026-12-03 ~ 2027-01-01)",
+      "observation": "지난 30일 PDP 세션 801, 상품 구매 세션 0 (기준 2026-12-04 ~ 2027-01-02)",
       "hypothesis": "미판매 가능성과 GA4 item_id 조인·구매 태깅 누락 가능성을 구분해야 함",
       "validation": "동기간 GA4 purchase.item_id·view_item.item_id·어드민 상품별 주문을 먼저 대조",
       "owner": "데이터/이커머스",
       "status": "OPEN",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "observed_today": true,
-      "observations": 10,
+      "observations": 11,
       "note": ""
     },
     {
@@ -335,15 +326,15 @@
       "priority": "P0",
       "domain": "DATA",
       "title": "Cassian Yavin 4 Jacket 상품별 이벤트 정합성 검증",
-      "observation": "지난 30일 PDP 세션 3,797, 상품 구매 세션 0 (기준 2026-12-03 ~ 2027-01-01)",
+      "observation": "지난 30일 PDP 세션 3,865, 상품 구매 세션 0 (기준 2026-12-04 ~ 2027-01-02)",
       "hypothesis": "미판매 가능성과 GA4 item_id 조인·구매 태깅 누락 가능성을 구분해야 함",
       "validation": "동기간 GA4 purchase.item_id·view_item.item_id·어드민 상품별 주문을 먼저 대조",
       "owner": "데이터/이커머스",
       "status": "OPEN",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "observed_today": true,
-      "observations": 17,
+      "observations": 18,
       "note": ""
     },
     {
@@ -357,25 +348,9 @@
       "owner": "데이터 엔지니어/BigQuery 담당",
       "status": "OPEN",
       "first_seen": "2026-11-14",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "observed_today": true,
-      "observations": 40,
-      "note": ""
-    },
-    {
-      "id": "PRODUCT_C71YM3502494",
-      "priority": "P1",
-      "domain": "PRODUCT",
-      "title": "M`s Cow Mountain 2L Jacket 상세페이지 개선 검토",
-      "observation": "지난 30일 PDP 세션 321, 장바구니 전환 0.0%, 구매 전환 0.0% (기준 2026-12-03 ~ 2027-01-01)",
-      "hypothesis": "상세페이지 구성·재고·판매가·유입 캠페인 영향 가능성 — 인과관계 미검증",
-      "validation": "동기간 재고·사이즈 품절·가격·프로모션과 유입 매체를 확인해야 원인 판단 가능",
-      "owner": "이커머스/MD",
-      "status": "OPEN",
-      "first_seen": "2026-12-30",
-      "last_seen": "2026-12-31",
-      "observed_today": true,
-      "observations": 2,
+      "observations": 41,
       "note": ""
     },
     {
@@ -383,16 +358,32 @@
       "priority": "P1",
       "domain": "PRODUCT",
       "title": "TRANS TREKKER OUTDRY WIDE 상세페이지 개선 검토",
-      "observation": "지난 30일 PDP 세션 305, 장바구니 전환 0.0%, 구매 전환 0.0% (기준 2026-12-03 ~ 2027-01-01)",
+      "observation": "지난 30일 PDP 세션 304, 장바구니 전환 0.0%, 구매 전환 0.0% (기준 2026-12-04 ~ 2027-01-02)",
       "hypothesis": "상세페이지 구성·재고·판매가·유입 캠페인 영향 가능성 — 인과관계 미검증",
       "validation": "동기간 재고·사이즈 품절·가격·프로모션과 유입 매체를 확인해야 원인 판단 가능",
       "owner": "이커머스/MD",
       "status": "OPEN",
       "first_seen": "2026-12-29",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "observed_today": true,
-      "observations": 3,
+      "observations": 4,
       "note": ""
+    },
+    {
+      "id": "PRODUCT_C76PU8662191",
+      "priority": "P1",
+      "domain": "PRODUCT",
+      "title": "Castle Rock 25L Backpack II 상세페이지 개선 검토",
+      "observation": "지난 30일 PDP 세션 284, 장바구니 전환 0.0%, 구매 전환 0.0% (기준 2026-12-04 ~ 2027-01-02)",
+      "hypothesis": "상세페이지 구성·재고·판매가·유입 캠페인 영향 가능성 — 인과관계 미검증",
+      "validation": "동기간 재고·사이즈 품절·가격·프로모션과 유입 매체를 확인해야 원인 판단 가능",
+      "owner": "이커머스/MD",
+      "status": "OPEN",
+      "first_seen": "2026-12-28",
+      "last_seen": "2027-01-01",
+      "observed_today": true,
+      "observations": 2,
+      "note": "최근 집계에서 재관측되지 않음. 미발견은 문제 해결의 증거가 아닙니다."
     },
     {
       "id": "CRM_SEGMENT_SOURCE",
@@ -405,9 +396,9 @@
       "owner": "CRM/데이터 담당",
       "status": "OPEN",
       "first_seen": "2026-11-14",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "observed_today": true,
-      "observations": 40,
+      "observations": 41,
       "note": ""
     },
     {
@@ -635,6 +626,22 @@
       "note": "최근 집계에서 재관측되지 않음. 미발견은 문제 해결의 증거가 아닙니다."
     },
     {
+      "id": "PRODUCT_C71YM3502494",
+      "priority": "P1",
+      "domain": "PRODUCT",
+      "title": "M`s Cow Mountain 2L Jacket 상세페이지 개선 검토",
+      "observation": "지난 30일 PDP 세션 321, 장바구니 전환 0.0%, 구매 전환 0.0% (기준 2026-12-03 ~ 2027-01-01)",
+      "hypothesis": "상세페이지 구성·재고·판매가·유입 캠페인 영향 가능성 — 인과관계 미검증",
+      "validation": "동기간 재고·사이즈 품절·가격·프로모션과 유입 매체를 확인해야 원인 판단 가능",
+      "owner": "이커머스/MD",
+      "status": "OPEN",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
+      "observed_today": false,
+      "observations": 2,
+      "note": "최근 집계에서 재관측되지 않음. 미발견은 문제 해결의 증거가 아닙니다."
+    },
+    {
       "id": "PRODUCT_C73AR3742278",
       "priority": "P1",
       "domain": "PRODUCT",
@@ -747,22 +754,6 @@
       "note": "최근 집계에서 재관측되지 않음. 미발견은 문제 해결의 증거가 아닙니다."
     },
     {
-      "id": "PRODUCT_C76PU8662191",
-      "priority": "P1",
-      "domain": "PRODUCT",
-      "title": "Castle Rock 25L Backpack II 상세페이지 개선 검토",
-      "observation": "지난 30일 PDP 세션 296, 장바구니 전환 0.0%, 구매 전환 0.0% (기준 2026-11-30 ~ 2026-12-29)",
-      "hypothesis": "상세페이지 구성·재고·판매가·유입 캠페인 영향 가능성 — 인과관계 미검증",
-      "validation": "동기간 재고·사이즈 품절·가격·프로모션과 유입 매체를 확인해야 원인 판단 가능",
-      "owner": "이커머스/MD",
-      "status": "OPEN",
-      "first_seen": "2026-12-28",
-      "last_seen": "2026-12-28",
-      "observed_today": false,
-      "observations": 1,
-      "note": "최근 집계에서 재관측되지 않음. 미발견은 문제 해결의 증거가 아닙니다."
-    },
-    {
       "id": "AOV",
       "priority": "P2",
       "domain": "COMMERCE",
@@ -787,7 +778,7 @@
   },
   "governance": {
     "source_systems": [
-      "reports/daily_digest/data/daily/2026-12-31.json",
+      "reports/daily_digest/data/daily/2027-01-01.json",
       "reports/pdp_opportunity/data.json",
       "reports/pdp_opportunity/meta.json"
     ],
