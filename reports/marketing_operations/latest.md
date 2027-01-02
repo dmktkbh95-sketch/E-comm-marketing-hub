@@ -1,4 +1,4 @@
-# CSK Marketing Operations 3.0 — 2026-12-31
+# CSK Marketing Operations 3.0 — 2027-01-01
 
 **보고 상태: READY** · 원천 복구 우선
 
@@ -13,29 +13,29 @@
 
 ## 7일 KPI (전주 완결 기간 비교)
 상태: **ready**
-기간: 2026-12-25 ~ 2026-12-31 / 비교: 2026-12-18 ~ 2026-12-24
-- 세션 108,053 · WoW +21.4%
-- 주문 1,034 · WoW +12.0%
-- 매출 ₩156,893,090 · WoW +14.2%
-- 구매 CVR 0.96% · 상대 WoW -7.8%
+기간: 2026-12-26 ~ 2027-01-01 / 비교: 2026-12-19 ~ 2026-12-25
+- 세션 104,882 · WoW +16.8%
+- 주문 990 · WoW +6.3%
+- 매출 ₩149,457,680 · WoW +8.9%
+- 구매 CVR 0.94% · 상대 WoW -8.9%
 
 ## 마케팅 캘린더 (기간과 출처 확인)
-올해 2026-12-25 ~ 2026-12-31: not_connected
-전년 동요일 대응 기간 2025-12-26 ~ 2026-01-01: available
+올해 2026-12-26 ~ 2027-01-01: not_connected
+전년 동요일 대응 기간 2025-12-27 ~ 2026-01-02: available
 ### 전년 확인 활동
 - 2025-12-15 [event] Holiday Gift 추천 기획전 · W50 · 8p
 - 2025-12-18 [event] 방한용품 연합전 · W51 · 8p
 - 2025-12-29 [message] (광고) 컬럼비아 악세서리 추천! · 트래픽현황 2026 · 2025 비교기준 75행
 
 ## 상품/PDP 개선 검토
-- [MEASUREMENT_QA] Cassian Yavin 4 Jacket (C74XM8790206) · PDP 3,797 · Cart 0.03% · 구매 이벤트와 어드민 상품코드 일치 여부 검증 필요
-- [MEASUREMENT_QA] Bugaboo Light Interchange Jacket (C73PG2065465) · PDP 809 · Cart 0.12% · 구매 이벤트와 어드민 상품코드 일치 여부 검증 필요
-- [CRO_HYPOTHESIS] M`s Cow Mountain 2L Jacket (C71YM3502494) · PDP 321 · Cart 0.00% · PDP→Cart 이탈 후보. 유입 매체·재고·상세페이지 요인 검증 전
-- [CRO_HYPOTHESIS] TRANS TREKKER OUTDRY WIDE (C75YE4769271) · PDP 305 · Cart 0.00% · PDP→Cart 이탈 후보. 유입 매체·재고·상세페이지 요인 검증 전
-- [CRO_HYPOTHESIS] Castle Rock 25L Backpack II (C76PU8662191) · PDP 292 · Cart 0.00% · PDP→Cart 이탈 후보. 유입 매체·재고·상세페이지 요인 검증 전
-- [CRO_HYPOTHESIS] Superior Summit Grid Full Zip M (C73AE2740278) · PDP 250 · Cart 0.00% · PDP→Cart 이탈 후보. 유입 매체·재고·상세페이지 요인 검증 전
-- [CRO_HYPOTHESIS] M’s Adventure 365 Softshell Jacket (C73YM5599735) · PDP 248 · Cart 0.00% · PDP→Cart 이탈 후보. 유입 매체·재고·상세페이지 요인 검증 전
-- [CRO_HYPOTHESIS] 365 TREK Small Bag (C76YU0397395) · PDP 202 · Cart 0.00% · PDP→Cart 이탈 후보. 유입 매체·재고·상세페이지 요인 검증 전
+- [MEASUREMENT_QA] Cassian Yavin 4 Jacket (C74XM8790206) · PDP 3,865 · Cart 0.03% · 구매 이벤트와 어드민 상품코드 일치 여부 검증 필요
+- [MEASUREMENT_QA] Bugaboo Light Interchange Jacket (C73PG2065465) · PDP 801 · Cart 0.12% · 구매 이벤트와 어드민 상품코드 일치 여부 검증 필요
+- [CRO_HYPOTHESIS] TRANS TREKKER OUTDRY WIDE (C75YE4769271) · PDP 304 · Cart 0.00% · PDP→Cart 이탈 후보. 유입 매체·재고·상세페이지 요인 검증 전
+- [CRO_HYPOTHESIS] Castle Rock 25L Backpack II (C76PU8662191) · PDP 284 · Cart 0.00% · PDP→Cart 이탈 후보. 유입 매체·재고·상세페이지 요인 검증 전
+- [CRO_HYPOTHESIS] M’s Adventure 365 Softshell Jacket (C73YM5599735) · PDP 241 · Cart 0.00% · PDP→Cart 이탈 후보. 유입 매체·재고·상세페이지 요인 검증 전
+- [CRO_HYPOTHESIS] Superior Summit Grid Full Zip M (C73AE2740278) · PDP 236 · Cart 0.00% · PDP→Cart 이탈 후보. 유입 매체·재고·상세페이지 요인 검증 전
+- [CRO_HYPOTHESIS] 365 TREK Small Bag (C76YU0397395) · PDP 199 · Cart 0.00% · PDP→Cart 이탈 후보. 유입 매체·재고·상세페이지 요인 검증 전
+- [CRO_HYPOTHESIS] W`s Elden Valley Half Zip up (C74YL6682231) · PDP 175 · Cart 0.00% · PDP→Cart 이탈 후보. 유입 매체·재고·상세페이지 요인 검증 전
 
 ## 경쟁사 가격 참고 (동일 SKU 비교 불가)
 수집 상태: reference_fresh
